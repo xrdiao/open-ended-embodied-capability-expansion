@@ -1,0 +1,32 @@
+{
+  "source_task": "E5 W1",
+  "freeze_manifest_sha256": "d95dd781e5c41098f236b48e7d33abaf3c8968f4f6de1baaa93044734505ae23",
+  "candidate_work_manifest_sha256": "3454bd755817131634ace6c6ee4aa4b12c1a1a6a488f69f9b6e4e92326c4f5eb",
+  "replays": [
+    {
+      "task_id": "W1-CALIB-SUPINE",
+      "pose": "supine",
+      "workspace": "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1-CALIB-SUPINE",
+      "evaluation": "/home/sysu/atest/oce-capability-update-20261213/platform/tasks/W1-CALIB-SUPINE/evaluation.json",
+      "work_files": 8,
+      "work_manifest_sha256": "3454bd755817131634ace6c6ee4aa4b12c1a1a6a488f69f9b6e4e92326c4f5eb"
+    },
+    {
+      "task_id": "W1-CALIB-PRONE",
+      "pose": "prone",
+      "workspace": "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1-CALIB-PRONE",
+      "evaluation": "/home/sysu/atest/oce-capability-update-20261213/platform/tasks/W1-CALIB-PRONE/evaluation.json",
+      "work_files": 8,
+      "work_manifest_sha256": "3454bd755817131634ace6c6ee4aa4b12c1a1a6a488f69f9b6e4e92326c4f5eb"
+    },
+    {
+      "task_id": "W1-CALIB-SIDE",
+      "pose": "side",
+      "workspace": "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1-CALIB-SIDE",
+      "evaluation": "/home/sysu/atest/oce-capability-update-20261213/platform/tasks/W1-CALIB-SIDE/evaluation.json",
+      "work_files": 8,
+      "work_manifest_sha256": "3454bd755817131634ace6c6ee4aa4b12c1a1a6a488f69f9b6e4e92326c4f5eb"
+    }
+  ],
+  "budget": "1 formal run per pose; 50 simulation seconds; zero practice; no solver sessions"
+}

@@ -1,0 +1,100 @@
+{
+  "aloha": {
+    "robot": "ALOHA 2",
+    "status": "BASELINE_PASS",
+    "installed": true,
+    "gaps": [
+      "选择原配置的双 ViperX 跟随臂，整臂使用关节位置接口；裸总线电流模式不属于该配置",
+      "四路 D405 RGB-D 为理想化光学近似；无原厂像素标定、曝光与 DYNAMIXEL 串口协议仿真"
+    ]
+  },
+  "franka_emika_panda": {
+    "robot": "Franka Emika Panda",
+    "status": "BASELINE_PASS",
+    "installed": true,
+    "gaps": [
+      "FCI 公开位置、速度、末端与力矩语义以通用 ROS 接口模拟；含刚体重力补偿，摩擦补偿、外力估计和闭源碰撞反射未复现",
+      "夹爪状态为仿真宽度和驱动力，未模拟厂商固件与力阈值检测"
+    ]
+  },
+  "franka_fr3_duo": {
+    "robot": "Franka FR3 Duo",
+    "status": "BASELINE_PASS",
+    "installed": true,
+    "gaps": [
+      "裸法兰桌面型号未装夹爪与外部相机，保留传感器安装支架",
+      "公开 FCI 控制语义以 MuJoCo/ROS 模拟；未复现闭源反射、外力估算和硬件摩擦补偿"
+    ]
+  },
+  "hello_robot_stretch_3": {
+    "robot": "Hello Robot Stretch 3",
+    "status": "BASELINE_PASS",
+    "installed": true,
+    "gaps": [
+      "固定底座姿态时末端平移限于升降和伸缩平面，第三平移维度由移动底座提供，姿态使用三腕关节",
+      "相机/LiDAR 为几何近似，未标定实际噪声；控制接口为通用 ROS 适配"
+    ]
+  },
+  "pal_tiago_dual": {
+    "robot": "PAL TIAGo++",
+    "status": "PARTIAL",
+    "installed": false,
+    "gaps": [
+      "当前四轮圆柱接触只验收前后与偏航，真实全向配置的横移未对齐，尝试的方向摩擦近似失稳并已撤回",
+      "双臂末端、速度控制、双 SICK LiDAR 尚未接入"
+    ]
+  },
+  "robot_soccer_kit": {
+    "robot": "Robot Soccer Kit omniwheel base",
+    "status": "PARTIAL",
+    "installed": false,
+    "gaps": [
+      "三向运动通过方向检查，尤其倒车存在偏航漂移，未达到出厂运动精度",
+      "编码器积分为仿真推算，真实系统使用外部视觉定位",
+      "固件/Bluetooth 和原厂客户端不兼容，踢球机构不属于当前底盘验收"
+    ]
+  },
+  "turtlebot3_burger": {
+    "robot": "TurtleBot3 Burger LDS-02",
+    "status": "BASELINE_PASS",
+    "installed": true,
+    "gaps": [
+      "几何、传感器与电机为 MuJoCo 近似；未复现 OpenCR 串口固件与实测噪声"
+    ]
+  },
+  "ufactory_xarm7": {
+    "robot": "UFACTORY xArm7",
+    "status": "PARTIAL",
+    "installed": false,
+    "gaps": [
+      "厂商在线伺服速度和模式语义未接入",
+      "力/力矩状态是仿真已施加力，外部力估计未对齐"
+    ]
+  },
+  "unitree_go1": {
+    "robot": "Unitree Go1",
+    "status": "BASELINE_PASS",
+    "installed": true,
+    "gaps": [
+      "启用躯干、头和腿部与场景接触；自碰撞、完整跌倒恢复仍未验证",
+      "Go1 EDU 五组相机使用官方 URDF 外参和 120° 透视 RGB-D 近似；不复现原始 222° 鱼眼与硬件立体深度误差",
+      "低层阻尼可能触地；平地已验收原地重新起立及步态接管，未覆盖任意跌倒姿态"
+    ]
+  },
+  "universal_robots_ur5e": {
+    "robot": "Universal Robots UR5e",
+    "status": "PARTIAL",
+    "installed": false,
+    "gaps": [
+      "RTDE 外部控制模式、速度命令和腕部力/力矩流未接入",
+      "当前裸法兰配置没有夹爪"
+    ]
+  },
+  "unitree_a1": {
+    "status": "MODEL_ONLY",
+    "installed": false,
+    "gaps": [
+      "no matching controller and physical commissioning"
+    ]
+  }
+}

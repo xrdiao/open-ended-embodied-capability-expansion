@@ -1,0 +1,58 @@
+{
+  "P08/L2": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "pending_or_blocked": 0
+  },
+  "P08/C2": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 0,
+    "successes": 0,
+    "pending_or_blocked": 5
+  },
+  "P08/C2-compat": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "pending_or_blocked": 0
+  },
+  "X02/L2": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "pending_or_blocked": 0
+  },
+  "X02/C2": {
+    "registered": 5,
+    "opened": 0,
+    "observed": 0,
+    "successes": 0,
+    "pending_or_blocked": 5
+  },
+  "X02/C2-compat": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 1,
+    "successes": 0,
+    "pending_or_blocked": 4
+  },
+  "A05/L1": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "pending_or_blocked": 0
+  },
+  "A05/V9": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "pending_or_blocked": 0
+  }
+}

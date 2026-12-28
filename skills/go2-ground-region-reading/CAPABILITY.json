@@ -1,0 +1,146 @@
+{
+  "scope": "component",
+  "provides": [
+    "ground_region_rgbd_detection",
+    "ground_digit_frame_selection",
+    "ground_region_top_view"
+  ],
+  "requires": [
+    "source_paired_rgbd",
+    "calibrated_camera_extrinsics",
+    "local_body_pose",
+    "observed_support_height"
+  ],
+  "validated": [
+    {
+      "condition": "Independent Go2 practice and replay recovered a light marking in a colored ground disk and rejected an incompatible support datum.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "167aeb3323da93fbd70138e3303616c26d20ccb8d74eeaaf7e020dc26753cc24",
+      "task": "go2-embodied-navigation-002"
+    },
+    {
+      "condition": "Two source-distinct formal Go2 ROS frames of an observed ground region produced manually cross-checked legible rectifications.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "167aeb3323da93fbd70138e3303616c26d20ccb8d74eeaaf7e020dc26753cc24",
+      "task": "go2-embodied-navigation-002"
+    },
+    {
+      "condition": "A resting Go2 with control disabled and a visible printed ground region yielded three source-distinct, manually cross-checked RGB-D rectifications before any motion.",
+      "level": "ros",
+      "evidence_path": "evidence/stationary-go2-rgbd-validation.json",
+      "evidence_sha256": "9640ea253bd14b2b03fa9e5bb125d99fe5056134d1a36041f9b2ed1f84785d66",
+      "task": "go2-embodied-navigation-003"
+    },
+    {
+      "condition": "Unified candidate reproduced pixel-identical legacy crops on source-distinct resting Go2 RGB-D frames. It also handled an out-of-view frame and rejected epoch mismatch, source skew and missing candidate opt-in.",
+      "level": "replay",
+      "evidence_path": "evidence/unified-entry-replay-validation.json",
+      "evidence_sha256": "d14454252591615c82a46a97ccc0d20ec396d9b932844e427f2fe956abe0895a",
+      "task": "go2-embodied-navigation-003"
+    },
+    {
+      "condition": "The existing unified candidate acquired manually cross-checked evidence of one printed region from three distinct public RGB-D frames while Go2 effort remained disabled.",
+      "level": "ros",
+      "evidence_path": "evidence/practice-viewpoint-transfer.json",
+      "evidence_sha256": "99707864f78e9ca2613ffe02ea6d884ccf0d9a67ba192b83c48a7d63a203815e",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "condition": "The existing unified candidate and legacy direct API matched detections and produced pixel-identical crops on the same practice observations across stationary and motion-adjacent views.",
+      "level": "replay",
+      "evidence_path": "evidence/practice-viewpoint-transfer.json",
+      "evidence_sha256": "99707864f78e9ca2613ffe02ea6d884ccf0d9a67ba192b83c48a7d63a203815e",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "condition": "Compared the existing unified reader with the legacy API on identical source observations before and after motion. All detections and crop pixels agreed.",
+      "level": "replay",
+      "evidence_path": "evidence/planted-view-replay-round2.json",
+      "evidence_sha256": "96eee54b3726529d2a41ba1fdf0c3bdbd0a00a8236f10b42816738e2b5a3a220",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "level": "ros",
+      "condition": "Independent source frames supported one stationary ground-region reading while effort remained disabled.",
+      "evidence_path": "evidence/source-paired-stationary-comparison.json",
+      "evidence_sha256": "547646da502cc288d486aa0fcde206ff80e32798598e8716038172e8e7c8c48d",
+      "task": "go2-navigation-dev-002"
+    },
+    {
+      "level": "replay",
+      "condition": "The identical frames produced pixel-identical rectifications across the unified and direct APIs. Promoting depth to float64 made the detection metadata identical.",
+      "evidence_path": "evidence/source-paired-stationary-comparison.json",
+      "evidence_sha256": "547646da502cc288d486aa0fcde206ff80e32798598e8716038172e8e7c8c48d",
+      "task": "go2-navigation-dev-002"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "The supplied support-plane datum is incompatible with the observed floor.",
+      "observed_effect": "The replay candidate was rejected. Re-integrate only after re-establishing the local support datum.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "The next floor region requires a stance change after forward locomotion.",
+      "observed_effect": "The integrated controller crossed the tilt limit while reorienting; the observed-region component did not establish remaining coverage.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "An occluder cuts across an otherwise visible colored disk or a requested color is outside the camera field of view.",
+      "observed_effect": "Stationary RGB-D produced a reading for the visible region only. The other colors require verified new viewpoints.",
+      "level": "ros",
+      "evidence_path": "evidence/stationary-go2-rgbd-validation.json"
+    },
+    {
+      "condition": "A stationary change from the resting posture to supported standing preserves the obstacle's occlusion.",
+      "observed_effect": "The standing view did not establish any additional readable region. A different observable viewpoint is required.",
+      "level": "ros",
+      "evidence_path": "evidence/practice-viewpoint-transfer.json"
+    },
+    {
+      "condition": "A requested floor-region marking remains partly behind an occluder after a stable planted viewpoint shift.",
+      "observed_effect": "The region is supported by onboard color and geometry, but the exposed strokes do not support a complete reading.",
+      "level": "ros",
+      "evidence_path": "evidence/planted-view-replay-round2.json"
+    },
+    {
+      "condition": "A quiet standing viewpoint retains partial colored ground geometry in the onboard images.",
+      "observed_effect": "Detected geometry did not yield a legible rectified glyph or extend the set of verified color readings.",
+      "level": "ros",
+      "evidence_path": "evidence/stationary-standing-view-coverage.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-observed-terrain-route-continuity",
+    "go2-inspection-marker-geometry-routing",
+    "go2-ground-region-reading-unified-entry",
+    "go2-color-gauge-evidence-coverage"
+  ],
+  "entry": "entry:observe_ground_regions",
+  "signature": {
+    "inputs": {
+      "goal": "ObservationFrame",
+      "base_pose": "PoseEstimate",
+      "colors": "Json",
+      "support_height_m": "Json"
+    },
+    "output": "Json",
+    "motion": false,
+    "dependencies": [
+      "robot-skill-runtime"
+    ],
+    "keywords": [
+      "Go2",
+      "RGB-D",
+      "ground region",
+      "floor circles",
+      "rectification",
+      "地面圆区",
+      "读数"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "component",
+  "provides": [
+    "FastDEM v0.3.1，已对齐米制点云序列到局部高程与占据栅格；保留未知。",
+    "type:Go2LocalElevationMap",
+    "type:LocalMap"
+  ],
+  "requires": [
+    "public current sensor/goal contract",
+    "pinned upstream dependency",
+    "type:CloudSequence",
+    "type:FastDEMRuntime"
+  ],
+  "validated": [
+    {
+      "condition": "Live gravity-aligned point-cloud mapping recovered independently specified practice height bands and retained unknown cells; no moving-map claim.",
+      "level": "ros",
+      "evidence_path": "evidence/independent-practice.json",
+      "evidence_sha256": "88eac206836ad2e011c09a2bc1b3ea823d000c05048cfc427c76a6d3f6060d95",
+      "task": "batch7-independent-practice"
+    }
+  ],
+  "failure_modes": [],
+  "open_gaps": [],
+  "entry": "entry:build_map",
+  "signature": {
+    "inputs": {
+      "goal": "CloudSequence",
+      "build_receipt": "Json"
+    },
+    "optional": {
+      "config": "Json"
+    },
+    "output": "LocalMap",
+    "motion": false,
+    "dependencies": [
+      "observed-elevation-mapping",
+      "robot-skill-runtime"
+    ],
+    "keywords": [
+      "terrain",
+      "elevation",
+      "mapping",
+      "pointcloud",
+      "地形",
+      "建图"
+    ]
+  }
+}

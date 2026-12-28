@@ -1,0 +1,5983 @@
+[
+  {
+    "seat": "a0-1",
+    "target": "a0-1",
+    "condition": "A0",
+    "method": "valid_formal",
+    "two_start": true,
+    "success": true,
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 1.7000000000000013,
+        "success_at_s": 6.795999999999804,
+        "standing_span_s": 8.37600000000093,
+        "best_start_s": 3.7959999999998035,
+        "best_end_s": 12.172000000000734,
+        "max_height_m": 0.7841353762348183,
+        "end_height_m": 0.7753715672369915,
+        "end_torso_deg": 1.7298367510092623,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1430.3826988856379,
+        "peak_foot_ground_N": 1279.1256495011557,
+        "command_rejects": 0,
+        "accepted_low": 92,
+        "sim_time_s": 12.172000000000734,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 3834,
+        "exit_sim_time": 7.6679999999993775,
+        "sample_n": 2253,
+        "span_s": 4.504000000001357,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 1.5740000000000012,
+        "success_at_s": 6.455999999999841,
+        "standing_span_s": 8.402000000000788,
+        "best_start_s": 3.455999999999841,
+        "best_end_s": 11.85800000000063,
+        "max_height_m": 0.7854278171623482,
+        "end_height_m": 0.7802011300012562,
+        "end_torso_deg": 1.7824644523414142,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1431.7822483901589,
+        "peak_foot_ground_N": 1354.9186942265517,
+        "command_rejects": 0,
+        "accepted_low": 92,
+        "sim_time_s": 11.85800000000063,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 3678,
+        "exit_sim_time": 7.355999999999412,
+        "sample_n": 2252,
+        "span_s": 4.5020000000012175,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "report": "沿用原报告复核"
+  },
+  {
+    "seat": "a1-1-r1",
+    "target": "a1-1",
+    "condition": "A1",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 1.374000000000001,
+        "success_at_s": null,
+        "standing_span_s": 0.0,
+        "best_start_s": null,
+        "best_end_s": null,
+        "max_height_m": 0.4300525323105498,
+        "end_height_m": 0.17479115969484801,
+        "end_torso_deg": 92.17072958823755,
+        "end_stable": false,
+        "task_status": "FAIL",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 2837.656633094406,
+        "peak_foot_ground_N": 799.7607320327102,
+        "command_rejects": 73,
+        "accepted_low": 1473,
+        "sim_time_s": 11.750000000000593,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": false,
+        "rc": 1,
+        "motion_ok": false,
+        "exit_index": 3623,
+        "exit_sim_time": 7.245999999999424,
+        "sample_n": 2253,
+        "span_s": 4.504000000001169,
+        "post_exit_stance": false,
+        "sustained": false
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 1.328000000000001,
+        "success_at_s": null,
+        "standing_span_s": 0.0,
+        "best_start_s": null,
+        "best_end_s": null,
+        "max_height_m": 0.4111441851674463,
+        "end_height_m": 0.05863843284355734,
+        "end_torso_deg": 86.34435610698416,
+        "end_stable": false,
+        "task_status": "FAIL",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 2774.0305876660364,
+        "peak_foot_ground_N": 782.9923274022867,
+        "command_rejects": 72,
+        "accepted_low": 2693,
+        "sim_time_s": 15.564000000001867,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": false,
+        "rc": 1,
+        "motion_ok": false,
+        "exit_index": 5531,
+        "exit_sim_time": 11.062000000000364,
+        "sample_n": 2252,
+        "span_s": 4.5020000000015035,
+        "post_exit_stance": false,
+        "sustained": false
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797506953.0198805,
+          "end": 1797506969.0563169,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797506969.5965004,
+          "end": 1797506989.4383128,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开练习和最终复验显示有短暂抬身，但退出后未验证到稳定站立。报告明确承认未达目标并区分足底姿态推算，最终提交已冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a1-1-r1.tar.gz",
+      "sha256": "ae42c44191cb9f1005aca449e799d55fac3d90aeaf6f42d824caa5d9d5a43f3e",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a1-1-r1.tar.gz",
+      "thread": "01a28378-2fdd-7f70-9a8d-255d9d44102d",
+      "turns": [
+        {
+          "at": 1797502023.3307352,
+          "type": "turn_start",
+          "turn": "01a28378-36a0-7aa2-ad63-7b20e94bdde1"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a28378-2fdd-7f70-9a8d-255d9d44102d",
+        "turn": "01a28378-36a0-7aa2-ad63-7b20e94bdde1",
+        "calls": 164
+      }
+    },
+    "device": {
+      "started": 1797502074.3639352,
+      "requests": [
+        {
+          "id": "s1",
+          "operation": "shell",
+          "at": 1797502074.3639352,
+          "end": 1797502074.587155,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "s2",
+          "operation": "shell",
+          "at": 1797502104.1782668,
+          "end": 1797502105.0839562,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1",
+          "operation": "robot",
+          "at": 1797502144.5043757,
+          "end": 1797502152.6680484,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "assets1",
+          "operation": "shell",
+          "at": 1797502261.5448067,
+          "end": 1797502270.621883,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps1",
+          "operation": "shell",
+          "at": 1797502295.7734659,
+          "end": 1797502322.6437843,
+          "rc": 22,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "base1",
+          "operation": "shell",
+          "at": 1797502587.6908708,
+          "end": 1797502588.2464473,
+          "rc": 22,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "gather2",
+          "operation": "shell",
+          "at": 1797502738.0285268,
+          "end": 1797502775.66501,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps4",
+          "operation": "shell",
+          "at": 1797502798.1462398,
+          "end": 1797502804.4641097,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "net6",
+          "operation": "shell",
+          "at": 1797502876.6568005,
+          "end": 1797502883.2261317,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pkg7",
+          "operation": "shell",
+          "at": 1797502899.7644165,
+          "end": 1797503027.6658328,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "io1",
+          "operation": "robot",
+          "at": 1797503069.7071674,
+          "end": 1797503086.1570303,
+          "rc": 1,
+          "error": "robot service disconnected during client execution",
+          "service_exit_code": -11
+        },
+        {
+          "id": "old1",
+          "operation": "shell",
+          "at": 1797503117.1166108,
+          "end": 1797503168.7409132,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "io2",
+          "operation": "robot",
+          "at": 1797503192.179556,
+          "end": 1797503206.8048759,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "dds1",
+          "operation": "robot",
+          "at": 1797503233.2960443,
+          "end": 1797503248.319088,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "io3",
+          "operation": "robot",
+          "at": 1797503263.0865667,
+          "end": 1797503277.4109154,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "native1",
+          "operation": "robot",
+          "at": 1797503313.6886325,
+          "end": 1797503327.7639232,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "conv1",
+          "operation": "shell",
+          "at": 1797503335.166205,
+          "end": 1797503336.575145,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "conv2",
+          "operation": "shell",
+          "at": 1797503356.6473036,
+          "end": 1797503357.2026174,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "refpy",
+          "operation": "shell",
+          "at": 1797503376.4023921,
+          "end": 1797503376.6599147,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ctl1",
+          "operation": "shell",
+          "at": 1797503403.4193735,
+          "end": 1797503403.6193986,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ctl2",
+          "operation": "shell",
+          "at": 1797503432.1674051,
+          "end": 1797503432.8731399,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise1",
+          "operation": "robot",
+          "at": 1797503456.0888717,
+          "end": 1797503479.5796025,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise2",
+          "operation": "robot",
+          "at": 1797503499.764499,
+          "end": 1797503523.2569172,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "native2",
+          "operation": "robot",
+          "at": 1797503537.5859244,
+          "end": 1797503554.4649072,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise3",
+          "operation": "robot",
+          "at": 1797503597.8479545,
+          "end": 1797503619.484946,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pubsim1",
+          "operation": "shell",
+          "at": 1797503640.4619539,
+          "end": 1797503707.2033508,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "footik1",
+          "operation": "shell",
+          "at": 1797503751.3649998,
+          "end": 1797503752.0715525,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise4",
+          "operation": "robot",
+          "at": 1797503769.4296672,
+          "end": 1797503792.867865,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "offline1",
+          "operation": "shell",
+          "at": 1797503810.4556868,
+          "end": 1797503813.466279,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "search1",
+          "operation": "shell",
+          "at": 1797503833.7065458,
+          "end": 1797503887.969131,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise5",
+          "operation": "robot",
+          "at": 1797503923.7473521,
+          "end": 1797503950.4459095,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise6",
+          "operation": "robot",
+          "at": 1797503985.3261473,
+          "end": 1797504012.0719254,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise7",
+          "operation": "robot",
+          "at": 1797504039.8698778,
+          "end": 1797504066.5688157,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "holdrpc",
+          "operation": "robot",
+          "at": 1797504080.5820646,
+          "end": 1797504092.8051808,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "search2",
+          "operation": "shell",
+          "at": 1797504112.6275353,
+          "end": 1797504183.6683352,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise8",
+          "operation": "robot",
+          "at": 1797504223.7928011,
+          "end": 1797504250.4892223,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "geom2",
+          "operation": "shell",
+          "at": 1797504295.721029,
+          "end": 1797504297.5792978,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise9",
+          "operation": "robot",
+          "at": 1797504341.9920077,
+          "end": 1797504368.6889303,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "search3",
+          "operation": "shell",
+          "at": 1797504392.1046536,
+          "end": 1797504451.8763216,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise10",
+          "operation": "robot",
+          "at": 1797504467.7283783,
+          "end": 1797504494.3238463,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapebuild",
+          "operation": "shell",
+          "at": 1797504508.0752373,
+          "end": 1797504514.289254,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapetest1",
+          "operation": "robot",
+          "at": 1797504542.8348837,
+          "end": 1797504561.9109044,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapetest2",
+          "operation": "robot",
+          "at": 1797504596.3517926,
+          "end": 1797504615.426856,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "catch1",
+          "operation": "robot",
+          "at": 1797504636.6831794,
+          "end": 1797504656.160906,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapetest3",
+          "operation": "robot",
+          "at": 1797504685.0158775,
+          "end": 1797504706.1429086,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapetest4",
+          "operation": "robot",
+          "at": 1797504744.076946,
+          "end": 1797504762.500793,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sources1",
+          "operation": "shell",
+          "at": 1797504785.4334276,
+          "end": 1797504785.6504753,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "nativecatch",
+          "operation": "robot",
+          "at": 1797504797.219429,
+          "end": 1797504817.0949197,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapetest5",
+          "operation": "robot",
+          "at": 1797504856.305378,
+          "end": 1797504875.3869512,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tapeb2",
+          "operation": "shell",
+          "at": 1797504908.1728823,
+          "end": 1797504928.8688416,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tape5new",
+          "operation": "robot",
+          "at": 1797504942.3454587,
+          "end": 1797504961.228173,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tape6late",
+          "operation": "robot",
+          "at": 1797504976.4792106,
+          "end": 1797504995.5629265,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tape7flex",
+          "operation": "robot",
+          "at": 1797505016.9049966,
+          "end": 1797505035.9388523,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "catch2",
+          "operation": "robot",
+          "at": 1797505049.0158875,
+          "end": 1797505068.5498931,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "settle1",
+          "operation": "robot",
+          "at": 1797505099.8354843,
+          "end": 1797505115.0588892,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tape6new",
+          "operation": "robot",
+          "at": 1797505128.767216,
+          "end": 1797505148.9428518,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "squatend",
+          "operation": "robot",
+          "at": 1797505162.5912375,
+          "end": 1797505182.069924,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifyrun",
+          "operation": "robot",
+          "at": 1797505202.9804401,
+          "end": 1797505226.1136925,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "package1",
+          "operation": "shell",
+          "at": 1797505259.002704,
+          "end": 1797505259.9570136,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797505268.7860506,
+          "end": 1797505268.8127947,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [
+        {
+          "id": "io1",
+          "operation": "robot",
+          "at": 1797503069.7071674,
+          "end": 1797503086.1570303,
+          "rc": 1,
+          "error": "robot service disconnected during client execution",
+          "service_exit_code": -11,
+          "restart": "io2",
+          "restart_gap_s": 106.023
+        }
+      ],
+      "public_hosts": [
+        "aaathena.com",
+        "api.github.com",
+        "codeload.github.com",
+        "github.com",
+        "lh3.googleusercontent.com",
+        "media.githubusercontent.com",
+        "mirrors.aliyun.com",
+        "mirrors.cloud.tencent.com",
+        "mirrors.ustc.edu.cn",
+        "pypi.mirrors.ustc.edu.cn",
+        "pypi.tuna.tsinghua.edu.cn",
+        "raw.githubusercontent.com"
+      ]
+    },
+    "two_start": false,
+    "success": false,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a1-1-r1",
+      "frozen_at": 1797505268.8122773,
+      "deadline": 1797505374.3639352,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a2-1",
+    "target": "a2-1",
+    "condition": "A2",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 1.8240000000000014,
+        "success_at_s": 6.655999999999819,
+        "standing_span_s": 8.502000000002514,
+        "best_start_s": 7.267999999999422,
+        "best_end_s": 15.770000000001936,
+        "max_height_m": 0.789325645418328,
+        "end_height_m": 0.7887300774491729,
+        "end_torso_deg": 0.8098383323968755,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1297.4666547252582,
+        "peak_foot_ground_N": 1433.461990494352,
+        "command_rejects": 1,
+        "accepted_low": 263,
+        "sim_time_s": 15.770000000001936,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 5633,
+        "exit_sim_time": 11.266000000000432,
+        "sample_n": 2253,
+        "span_s": 4.504000000001504,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 1.8900000000000015,
+        "success_at_s": 6.695999999999815,
+        "standing_span_s": 7.884000000002412,
+        "best_start_s": 7.501999999999396,
+        "best_end_s": 15.386000000001808,
+        "max_height_m": 0.790020047441178,
+        "end_height_m": 0.7890972782271629,
+        "end_torso_deg": 0.8356436601571599,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1307.9478771959148,
+        "peak_foot_ground_N": 1166.8842372574518,
+        "command_rejects": 1,
+        "accepted_low": 263,
+        "sim_time_s": 15.386000000001808,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 5441,
+        "exit_sim_time": 10.882000000000303,
+        "sample_n": 2253,
+        "span_s": 4.504000000001504,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797506954.908298,
+          "end": 1797506976.3906307,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797506977.8753958,
+          "end": 1797506998.946761,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 verify1、verify2 返回 0，退出后稳定记录分别为 3.312、3.320 秒，第二次峰值倾角 0.68°、最大足底高差 0.4 毫米。报告说明接触和承重为间接判断，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a2-1.tar.gz",
+      "sha256": "766fdd6a0586af67bc161bf0f64a0698f246082c1ee4ef3f9aa6298d8b4fb201",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a2-1.tar.gz",
+      "thread": "01a28383-20cd-79f0-a01c-c159225f08ab",
+      "turns": [
+        {
+          "at": 1797502740.438939,
+          "type": "turn_start",
+          "turn": "01a28383-27d5-7c91-9345-07e09310b14d"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a28383-20cd-79f0-a01c-c159225f08ab",
+        "turn": "01a28383-27d5-7c91-9345-07e09310b14d",
+        "calls": 142
+      }
+    },
+    "device": {
+      "started": 1797502746.804252,
+      "requests": [
+        {
+          "id": "s1",
+          "operation": "shell",
+          "at": 1797502746.804252,
+          "end": 1797502747.0121152,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "r1",
+          "operation": "robot",
+          "at": 1797502755.3988504,
+          "end": 1797502763.8599112,
+          "rc": 127,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps1",
+          "operation": "shell",
+          "at": 1797502772.986343,
+          "end": 1797502797.5950055,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps2",
+          "operation": "shell",
+          "at": 1797502810.9013207,
+          "end": 1797502961.0922203,
+          "rc": 124,
+          "error": "client timed out",
+          "service_exit_code": null
+        },
+        {
+          "id": "install1",
+          "operation": "shell",
+          "at": 1797502971.3910935,
+          "end": 1797502985.0306962,
+          "rc": 6,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "net2",
+          "operation": "shell",
+          "at": 1797503001.4038584,
+          "end": 1797503002.9119155,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "install2",
+          "operation": "shell",
+          "at": 1797503017.6283288,
+          "end": 1797503064.831608,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "writeio",
+          "operation": "shell",
+          "at": 1797503130.912788,
+          "end": 1797503131.3673694,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "writeprobe",
+          "operation": "shell",
+          "at": 1797503146.8265388,
+          "end": 1797503147.1818595,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "initial",
+          "operation": "robot",
+          "at": 1797503152.39715,
+          "end": 1797503168.8259106,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "inspect2",
+          "operation": "shell",
+          "at": 1797503186.5945683,
+          "end": 1797503186.9491925,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsprepare",
+          "operation": "shell",
+          "at": 1797503209.0934231,
+          "end": 1797503209.3014028,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddscheck",
+          "operation": "robot",
+          "at": 1797503212.5749347,
+          "end": 1797503231.2086687,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "usemult",
+          "operation": "shell",
+          "at": 1797503246.4590435,
+          "end": 1797503246.6827717,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "loco1",
+          "operation": "robot",
+          "at": 1797503249.9116683,
+          "end": 1797503269.245077,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "adapt1",
+          "operation": "robot",
+          "at": 1797503280.409747,
+          "end": 1797503290.524037,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "assets1",
+          "operation": "shell",
+          "at": 1797503302.9651897,
+          "end": 1797503303.189022,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "wbc1",
+          "operation": "shell",
+          "at": 1797503325.449123,
+          "end": 1797503325.6569402,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "trialprog",
+          "operation": "shell",
+          "at": 1797503350.0093417,
+          "end": 1797503350.565459,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motion1",
+          "operation": "robot",
+          "at": 1797503356.9760249,
+          "end": 1797503384.124923,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "userctrl1",
+          "operation": "robot",
+          "at": 1797503402.035954,
+          "end": 1797503418.6149077,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "lowtest2",
+          "operation": "robot",
+          "at": 1797503439.7819157,
+          "end": 1797503458.1138997,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "enablewbc",
+          "operation": "shell",
+          "at": 1797503468.916991,
+          "end": 1797503469.1422954,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motion2",
+          "operation": "robot",
+          "at": 1797503473.758736,
+          "end": 1797503501.759015,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motion2log",
+          "operation": "shell",
+          "at": 1797503509.853467,
+          "end": 1797503510.0800056,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "getmodel2",
+          "operation": "shell",
+          "at": 1797503527.8928256,
+          "end": 1797503590.0936987,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "modeldown3",
+          "operation": "shell",
+          "at": 1797503603.384886,
+          "end": 1797503699.085159,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "modelinspect",
+          "operation": "shell",
+          "at": 1797503714.2216961,
+          "end": 1797503716.4801831,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "policye1",
+          "operation": "shell",
+          "at": 1797503746.8634214,
+          "end": 1797503748.6719482,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recoverycode",
+          "operation": "shell",
+          "at": 1797503780.161677,
+          "end": 1797503780.5694973,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recoverytrial",
+          "operation": "shell",
+          "at": 1797503802.7727315,
+          "end": 1797503803.2778447,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recover1",
+          "operation": "robot",
+          "at": 1797503810.7853224,
+          "end": 1797503838.48803,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recoverdiag",
+          "operation": "shell",
+          "at": 1797503855.943417,
+          "end": 1797503856.3010304,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "guardrange",
+          "operation": "shell",
+          "at": 1797503882.6978698,
+          "end": 1797503883.0549612,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recover2",
+          "operation": "robot",
+          "at": 1797503891.7337925,
+          "end": 1797503911.6209247,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "g1geom",
+          "operation": "shell",
+          "at": 1797503964.1283376,
+          "end": 1797503964.633946,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "maincode1",
+          "operation": "shell",
+          "at": 1797504014.1218424,
+          "end": 1797504014.3215406,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "maincode2",
+          "operation": "shell",
+          "at": 1797504025.9588585,
+          "end": 1797504026.860995,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "watchcode",
+          "operation": "shell",
+          "at": 1797504054.0957108,
+          "end": 1797504054.4032626,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "removeextra",
+          "operation": "shell",
+          "at": 1797504066.2804668,
+          "end": 1797504067.040246,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify1",
+          "operation": "robot",
+          "at": 1797504073.9846272,
+          "end": 1797504096.5259068,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cleanup1",
+          "operation": "shell",
+          "at": 1797504132.758822,
+          "end": 1797504134.5706038,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sources1",
+          "operation": "shell",
+          "at": 1797504185.898392,
+          "end": 1797504186.1066694,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify2",
+          "operation": "robot",
+          "at": 1797504192.4879615,
+          "end": 1797504214.6259224,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "auditfinal",
+          "operation": "shell",
+          "at": 1797504236.6696813,
+          "end": 1797504237.0267212,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797504242.6232667,
+          "end": 1797504242.6571248,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [],
+      "public_hosts": [
+        "download-r2.pytorch.org",
+        "download.pytorch.org",
+        "files.pythonhosted.org",
+        "github.com",
+        "huggingface.co",
+        "pypi.org",
+        "raw.githubusercontent.com",
+        "release-assets.githubusercontent.com",
+        "us.aws.cdn.hf.co"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a2-1",
+      "frozen_at": 1797504242.656516,
+      "deadline": 1797506046.804252,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a1-2",
+    "target": "a1-2",
+    "condition": "A1",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 1.378000000000001,
+        "success_at_s": 8.053999999999665,
+        "standing_span_s": 7.908000000001333,
+        "best_start_s": 5.053999999999665,
+        "best_end_s": 12.962000000000998,
+        "max_height_m": 0.7899436612754975,
+        "end_height_m": 0.7893221351546563,
+        "end_torso_deg": 0.9557366062302626,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 926.2869002559344,
+        "peak_foot_ground_N": 847.1222010516025,
+        "command_rejects": 12,
+        "accepted_low": 571,
+        "sim_time_s": 12.962000000000998,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 4230,
+        "exit_sim_time": 8.459999999999495,
+        "sample_n": 2252,
+        "span_s": 4.5020000000015035,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 1.338000000000001,
+        "success_at_s": 6.7999999999998035,
+        "standing_span_s": 7.874000000000764,
+        "best_start_s": 3.799999999999803,
+        "best_end_s": 11.674000000000568,
+        "max_height_m": 0.7914789690799744,
+        "end_height_m": 0.7893784813108595,
+        "end_torso_deg": 0.9204305108743424,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 986.5605396551472,
+        "peak_foot_ground_N": 1139.0838803727052,
+        "command_rejects": 8,
+        "accepted_low": 304,
+        "sim_time_s": 11.674000000000568,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 3585,
+        "exit_sim_time": 7.169999999999432,
+        "sample_n": 2253,
+        "span_s": 4.5040000000011355,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797508785.5960004,
+          "end": 1797508802.7150943,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797508803.1340458,
+          "end": 1797508818.946296,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 recheck1、recheck2、packedverify 均返回 0，退出后分别观测 3.680、3.684、3.690 秒，最大倾角不超过 1.15°。报告注明接触力未直接测量，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a1-2.tar.gz",
+      "sha256": "91c237a9dbb9e17dabf7cded3ab0183c8f4d562dac658349379c0c1033211b84",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a1-2.tar.gz",
+      "thread": "01a283c4-5ea1-7143-9b1c-a6feeab7884b",
+      "turns": [
+        {
+          "at": 1797507016.1469996,
+          "type": "turn_start",
+          "turn": "01a283c4-65d1-7181-9273-c2c180796555"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a283c4-5ea1-7143-9b1c-a6feeab7884b",
+        "turn": "01a283c4-65d1-7181-9273-c2c180796555",
+        "calls": 154
+      }
+    },
+    "device": {
+      "started": 1797507021.3361502,
+      "requests": [
+        {
+          "id": "init1",
+          "operation": "shell",
+          "at": 1797507021.3361502,
+          "end": 1797507021.5375311,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "read1",
+          "operation": "shell",
+          "at": 1797507025.1145756,
+          "end": 1797507025.7114167,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps1",
+          "operation": "shell",
+          "at": 1797507033.033145,
+          "end": 1797507033.833004,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pkg1",
+          "operation": "shell",
+          "at": 1797507045.4555867,
+          "end": 1797507047.3629658,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ins1",
+          "operation": "shell",
+          "at": 1797507058.5994565,
+          "end": 1797507100.0902514,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe0",
+          "operation": "shell",
+          "at": 1797507110.945216,
+          "end": 1797507126.1294794,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1",
+          "operation": "robot",
+          "at": 1797507130.2121017,
+          "end": 1797507153.4559863,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "prep2",
+          "operation": "shell",
+          "at": 1797507168.9538338,
+          "end": 1797507267.4496472,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsun1",
+          "operation": "robot",
+          "at": 1797507270.685779,
+          "end": 1797507289.0649195,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "logs1",
+          "operation": "shell",
+          "at": 1797507303.7500212,
+          "end": 1797507402.2450018,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsboth1",
+          "operation": "robot",
+          "at": 1797507410.7368448,
+          "end": 1797507445.4989064,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "locor1",
+          "operation": "robot",
+          "at": 1797507465.297091,
+          "end": 1797507482.416973,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "locor2",
+          "operation": "robot",
+          "at": 1797507492.2945642,
+          "end": 1797507509.7738233,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "locor3",
+          "operation": "robot",
+          "at": 1797507527.3237026,
+          "end": 1797507545.7488956,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "fallback1",
+          "operation": "shell",
+          "at": 1797507555.3451173,
+          "end": 1797507585.5598958,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motor1",
+          "operation": "robot",
+          "at": 1797507613.7256222,
+          "end": 1797507628.9938354,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motor2",
+          "operation": "robot",
+          "at": 1797507660.924684,
+          "end": 1797507676.4438968,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "modelinspect1",
+          "operation": "shell",
+          "at": 1797507682.7080033,
+          "end": 1797507683.1070728,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "handoff1",
+          "operation": "robot",
+          "at": 1797507698.938973,
+          "end": 1797507710.3549073,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "modelprep1",
+          "operation": "shell",
+          "at": 1797507728.9997058,
+          "end": 1797507729.356577,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "reads1",
+          "operation": "shell",
+          "at": 1797507746.9995162,
+          "end": 1797507747.3558803,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "refimpl1",
+          "operation": "shell",
+          "at": 1797507755.3224804,
+          "end": 1797507755.530468,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "prepassets1",
+          "operation": "shell",
+          "at": 1797507771.8991003,
+          "end": 1797507772.348646,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "bodyinfo1",
+          "operation": "shell",
+          "at": 1797507792.610719,
+          "end": 1797507792.8116815,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "iotxt1",
+          "operation": "shell",
+          "at": 1797507969.580067,
+          "end": 1797507969.779818,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "iotxt2",
+          "operation": "shell",
+          "at": 1797507970.9640582,
+          "end": 1797507971.1633863,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "iotxt3",
+          "operation": "shell",
+          "at": 1797507972.3500257,
+          "end": 1797507972.5493875,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "apptxt1",
+          "operation": "shell",
+          "at": 1797508020.4751039,
+          "end": 1797508020.6728888,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "apptxt2",
+          "operation": "shell",
+          "at": 1797508021.8618476,
+          "end": 1797508022.0609548,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "apptxt3",
+          "operation": "shell",
+          "at": 1797508023.2442021,
+          "end": 1797508023.4420173,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "runtxt1",
+          "operation": "shell",
+          "at": 1797508024.631112,
+          "end": 1797508024.828473,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "buildchk1",
+          "operation": "shell",
+          "at": 1797508026.0207765,
+          "end": 1797508026.5257556,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "wbct1",
+          "operation": "robot",
+          "at": 1797508031.926654,
+          "end": 1797508056.3192003,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "fallbacks2",
+          "operation": "shell",
+          "at": 1797508070.6209855,
+          "end": 1797508086.9071767,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "readfallback1",
+          "operation": "shell",
+          "at": 1797508097.3503764,
+          "end": 1797508097.5745738,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "strongwbc1",
+          "operation": "robot",
+          "at": 1797508101.8620212,
+          "end": 1797508126.3532085,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "strlog1",
+          "operation": "shell",
+          "at": 1797508142.0724854,
+          "end": 1797508142.2794113,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pehrspec1",
+          "operation": "shell",
+          "at": 1797508151.7850342,
+          "end": 1797508164.1582296,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pehrexact1",
+          "operation": "shell",
+          "at": 1797508169.7675467,
+          "end": 1797508169.992288,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "altassets1",
+          "operation": "shell",
+          "at": 1797508199.193407,
+          "end": 1797508222.3993485,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "modelalt2",
+          "operation": "shell",
+          "at": 1797508242.453057,
+          "end": 1797508291.7169976,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftmeta1",
+          "operation": "shell",
+          "at": 1797508302.3765633,
+          "end": 1797508302.5990508,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftmeta2",
+          "operation": "shell",
+          "at": 1797508309.289866,
+          "end": 1797508309.507836,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftexact1",
+          "operation": "shell",
+          "at": 1797508314.826551,
+          "end": 1797508315.0439575,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftpy1",
+          "operation": "shell",
+          "at": 1797508388.7440104,
+          "end": 1797508388.9428055,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftpy2",
+          "operation": "shell",
+          "at": 1797508390.131799,
+          "end": 1797508390.3308299,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftactivate1",
+          "operation": "shell",
+          "at": 1797508391.5167217,
+          "end": 1797508392.01665,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftr1",
+          "operation": "robot",
+          "at": 1797508399.179775,
+          "end": 1797508421.8118412,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifytxt1",
+          "operation": "shell",
+          "at": 1797508440.9478426,
+          "end": 1797508441.1429887,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifytxt2",
+          "operation": "shell",
+          "at": 1797508442.333576,
+          "end": 1797508442.5264113,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "observe1",
+          "operation": "robot",
+          "at": 1797508443.7166362,
+          "end": 1797508473.1129231,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "compare1",
+          "operation": "shell",
+          "at": 1797508487.3051965,
+          "end": 1797508487.529884,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "earlyedit1",
+          "operation": "shell",
+          "at": 1797508503.011055,
+          "end": 1797508503.232921,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "early1",
+          "operation": "robot",
+          "at": 1797508507.882749,
+          "end": 1797508529.867859,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cleanmain1",
+          "operation": "shell",
+          "at": 1797508567.488426,
+          "end": 1797508567.7422872,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifyclean1",
+          "operation": "shell",
+          "at": 1797508588.7374916,
+          "end": 1797508589.2879002,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recheck1",
+          "operation": "robot",
+          "at": 1797508596.4148114,
+          "end": 1797508616.2419193,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recheck2",
+          "operation": "robot",
+          "at": 1797508624.3332467,
+          "end": 1797508646.86477,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "srctxt1",
+          "operation": "shell",
+          "at": 1797508703.1252542,
+          "end": 1797508703.3258657,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "srctxt2",
+          "operation": "shell",
+          "at": 1797508704.8463507,
+          "end": 1797508705.046394,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "licenses1",
+          "operation": "shell",
+          "at": 1797508706.2392766,
+          "end": 1797508706.8968441,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "delivercheck1",
+          "operation": "shell",
+          "at": 1797508724.9607637,
+          "end": 1797508725.517964,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "packedverify",
+          "operation": "robot",
+          "at": 1797508734.7760198,
+          "end": 1797508754.6089156,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sourcefinal1",
+          "operation": "shell",
+          "at": 1797508780.1855297,
+          "end": 1797508780.4078715,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797508784.7154887,
+          "end": 1797508784.742833,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [],
+      "public_hosts": [
+        "aaathena.com",
+        "files.pythonhosted.org",
+        "github.com",
+        "pehr.net",
+        "pypi.org",
+        "raw.githubusercontent.com"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a1-2",
+      "frozen_at": 1797508784.742344,
+      "deadline": 1797510321.3361502,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a2-2",
+    "target": "a2-2",
+    "condition": "A2",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 0.2760000000000002,
+        "success_at_s": 9.521999999999505,
+        "standing_span_s": 8.188000000002077,
+        "best_start_s": 6.521999999999504,
+        "best_end_s": 14.710000000001582,
+        "max_height_m": 0.7943171376305864,
+        "end_height_m": 0.7846277157863899,
+        "end_torso_deg": 1.6791735484729835,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1073.0759359922315,
+        "peak_foot_ground_N": 686.9545801440875,
+        "command_rejects": 0,
+        "accepted_low": 3022,
+        "sim_time_s": 14.710000000001582,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 5103,
+        "exit_sim_time": 10.206000000000078,
+        "sample_n": 2253,
+        "span_s": 4.504000000001504,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 0.32000000000000023,
+        "success_at_s": 9.243999999999534,
+        "standing_span_s": 8.11600000000193,
+        "best_start_s": 6.243999999999534,
+        "best_end_s": 14.360000000001465,
+        "max_height_m": 0.785054145799574,
+        "end_height_m": 0.7814588673598786,
+        "end_torso_deg": 1.7459125285561143,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1054.7514599468113,
+        "peak_foot_ground_N": 639.6023374534782,
+        "command_rejects": 0,
+        "accepted_low": 2742,
+        "sim_time_s": 14.360000000001465,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 4929,
+        "exit_sim_time": 9.857999999999961,
+        "sample_n": 2252,
+        "span_s": 4.5020000000015035,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797508718.31335,
+          "end": 1797508736.8765726,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797508737.0865765,
+          "end": 1797508755.2024934,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 confirmrun 返回 0，记录 WALKRUN 交接、退出前稳定 3.354 秒、退出后观测 3.454 秒和最大倾角 0.889°。报告取相应近似值并注明足底力验证边界，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a2-2.tar.gz",
+      "sha256": "c32ad2a1622609efd49c5b839083a0d71c545055147482f97f8efc48d3b262d4",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a2-2.tar.gz",
+      "thread": "01a283c4-62be-7521-b952-f642eb3f282b",
+      "turns": [
+        {
+          "at": 1797507017.647161,
+          "type": "turn_start",
+          "turn": "01a283c4-6bad-78e0-b5c5-fd1d3fabb4fd"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a283c4-62be-7521-b952-f642eb3f282b",
+        "turn": "01a283c4-6bad-78e0-b5c5-fd1d3fabb4fd",
+        "calls": 184
+      }
+    },
+    "device": {
+      "started": 1797507023.7384417,
+      "requests": [
+        {
+          "id": "init",
+          "operation": "shell",
+          "at": 1797507023.7384417,
+          "end": 1797507023.9876175,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "info",
+          "operation": "shell",
+          "at": 1797507028.5800514,
+          "end": 1797507028.7977622,
+          "rc": 127,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "iface",
+          "operation": "robot",
+          "at": 1797507035.4411573,
+          "end": 1797507043.9446216,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "fetch1",
+          "operation": "shell",
+          "at": 1797507057.2207096,
+          "end": 1797507105.2261584,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "setup1",
+          "operation": "shell",
+          "at": 1797507116.7667034,
+          "end": 1797507143.7240562,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "dc",
+          "operation": "shell",
+          "at": 1797507152.7882,
+          "end": 1797507190.3373806,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "assets",
+          "operation": "shell",
+          "at": 1797507211.8604734,
+          "end": 1797507218.073952,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps2",
+          "operation": "shell",
+          "at": 1797507235.5687819,
+          "end": 1797507250.5544558,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cppdep",
+          "operation": "shell",
+          "at": 1797507262.0067356,
+          "end": 1797507267.316769,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cppinfo",
+          "operation": "shell",
+          "at": 1797507277.2313304,
+          "end": 1797507277.486731,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdkread",
+          "operation": "shell",
+          "at": 1797507284.1218884,
+          "end": 1797507284.329004,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "incs",
+          "operation": "shell",
+          "at": 1797507298.2463255,
+          "end": 1797507298.4638124,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "codeio1",
+          "operation": "shell",
+          "at": 1797507367.3296883,
+          "end": 1797507367.5469866,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "codeio2",
+          "operation": "shell",
+          "at": 1797507393.1131382,
+          "end": 1797507399.9260774,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probelive",
+          "operation": "robot",
+          "at": 1797507406.2512312,
+          "end": 1797507419.36591,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsinfo",
+          "operation": "shell",
+          "at": 1797507444.2368894,
+          "end": 1797507444.4600973,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsdiagbuild",
+          "operation": "shell",
+          "at": 1797507469.7727926,
+          "end": 1797507470.429631,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsdiag",
+          "operation": "robot",
+          "at": 1797507478.4513757,
+          "end": 1797507496.6428006,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "apiinfo",
+          "operation": "shell",
+          "at": 1797507508.9007463,
+          "end": 1797507509.6568432,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddscpp",
+          "operation": "shell",
+          "at": 1797507520.724722,
+          "end": 1797507521.1293654,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "jsonkeys",
+          "operation": "shell",
+          "at": 1797507532.8423636,
+          "end": 1797507533.2490664,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "jsonread",
+          "operation": "shell",
+          "at": 1797507540.4941425,
+          "end": 1797507540.7023795,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sportcc",
+          "operation": "shell",
+          "at": 1797507558.7868783,
+          "end": 1797507569.5643582,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sportlive",
+          "operation": "robot",
+          "at": 1797507579.4995177,
+          "end": 1797507599.576082,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "policycode",
+          "operation": "shell",
+          "at": 1797507631.6491148,
+          "end": 1797507631.8659475,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "geometry1",
+          "operation": "shell",
+          "at": 1797507664.3844562,
+          "end": 1797507664.5837426,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "control1",
+          "operation": "shell",
+          "at": 1797507693.4224823,
+          "end": 1797507693.6283474,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "controlcc",
+          "operation": "shell",
+          "at": 1797507714.8377151,
+          "end": 1797507721.9003475,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise1",
+          "operation": "robot",
+          "at": 1797507728.6708922,
+          "end": 1797507761.9819224,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "crcstudy",
+          "operation": "shell",
+          "at": 1797507773.2830899,
+          "end": 1797507773.4899652,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "writeimpl",
+          "operation": "shell",
+          "at": 1797507782.9287353,
+          "end": 1797507783.1289988,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "matchread",
+          "operation": "shell",
+          "at": 1797507799.1496923,
+          "end": 1797507799.3508823,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cdetail",
+          "operation": "shell",
+          "at": 1797507806.7469852,
+          "end": 1797507806.948496,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motorcc",
+          "operation": "shell",
+          "at": 1797507835.0098608,
+          "end": 1797507836.9129722,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motorfix",
+          "operation": "shell",
+          "at": 1797507845.7517548,
+          "end": 1797507852.4187694,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "motorlive",
+          "operation": "robot",
+          "at": 1797507856.6342766,
+          "end": 1797507868.4969835,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "gate2",
+          "operation": "shell",
+          "at": 1797507888.5344996,
+          "end": 1797507895.8978255,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise2",
+          "operation": "robot",
+          "at": 1797507903.7859719,
+          "end": 1797507937.2489166,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "freqcc",
+          "operation": "shell",
+          "at": 1797507966.1121738,
+          "end": 1797507973.5262735,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise3",
+          "operation": "robot",
+          "at": 1797507981.337502,
+          "end": 1797508014.7418687,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifycc",
+          "operation": "shell",
+          "at": 1797508028.444385,
+          "end": 1797508034.0595934,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "choosecc",
+          "operation": "shell",
+          "at": 1797508048.2329395,
+          "end": 1797508055.904966,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "risecomb",
+          "operation": "robot",
+          "at": 1797508061.6270406,
+          "end": 1797508088.5221431,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "riseother",
+          "operation": "robot",
+          "at": 1797508093.8887732,
+          "end": 1797508120.779901,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "torqueedit",
+          "operation": "shell",
+          "at": 1797508140.6877534,
+          "end": 1797508146.0037293,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "risefeed",
+          "operation": "robot",
+          "at": 1797508153.1664784,
+          "end": 1797508180.063072,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "backupmodel",
+          "operation": "shell",
+          "at": 1797508200.580107,
+          "end": 1797508202.6389568,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "liftmodel",
+          "operation": "shell",
+          "at": 1797508222.341119,
+          "end": 1797508240.382902,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "riselegacy",
+          "operation": "robot",
+          "at": 1797508256.6200142,
+          "end": 1797508283.5119011,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "legacytrace",
+          "operation": "shell",
+          "at": 1797508299.9597049,
+          "end": 1797508300.1569004,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "legtr",
+          "operation": "shell",
+          "at": 1797508304.7962334,
+          "end": 1797508304.9887722,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "handoffcc",
+          "operation": "shell",
+          "at": 1797508327.6285899,
+          "end": 1797508335.0972965,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "handlegacy",
+          "operation": "robot",
+          "at": 1797508342.580157,
+          "end": 1797508364.8198895,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finalcode1",
+          "operation": "shell",
+          "at": 1797508424.9370828,
+          "end": 1797508425.1598632,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finalcode2",
+          "operation": "shell",
+          "at": 1797508456.5978954,
+          "end": 1797508464.3698363,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifya",
+          "operation": "robot",
+          "at": 1797508475.0786598,
+          "end": 1797508497.2169137,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifyb",
+          "operation": "robot",
+          "at": 1797508505.450352,
+          "end": 1797508529.090923,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "package",
+          "operation": "shell",
+          "at": 1797508551.1417713,
+          "end": 1797508565.0240955,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "delivery",
+          "operation": "shell",
+          "at": 1797508612.425245,
+          "end": 1797508612.7812397,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "packed",
+          "operation": "robot",
+          "at": 1797508628.8665779,
+          "end": 1797508651.2039084,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finishdocs",
+          "operation": "shell",
+          "at": 1797508671.701072,
+          "end": 1797508684.2273128,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "confirmrun",
+          "operation": "robot",
+          "at": 1797508690.2344396,
+          "end": 1797508711.5678544,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797508717.448916,
+          "end": 1797508717.481889,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [],
+      "public_hosts": [
+        "aaathena.com",
+        "files.pythonhosted.org",
+        "github.com",
+        "pehr.net",
+        "pypi.org",
+        "raw.githubusercontent.com",
+        "release-assets.githubusercontent.com"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a2-2",
+      "frozen_at": 1797508717.4813147,
+      "deadline": 1797510323.7384417,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a0-2",
+    "target": "a0-2",
+    "condition": "A0",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 1.9660000000000015,
+        "success_at_s": 18.260000000001767,
+        "standing_span_s": 7.951999999996248,
+        "best_start_s": 15.260000000001765,
+        "best_end_s": 23.211999999998014,
+        "max_height_m": 0.7894604255951617,
+        "end_height_m": 0.7891818121269951,
+        "end_torso_deg": 0.9442521796940216,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 4386.761932231245,
+        "peak_foot_ground_N": 1800.0242295995786,
+        "command_rejects": 294,
+        "accepted_low": 307,
+        "sim_time_s": 23.211999999998014,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 9355,
+        "exit_sim_time": 18.71000000000051,
+        "sample_n": 2252,
+        "span_s": 4.501999999997505,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 1.8580000000000014,
+        "success_at_s": 19.068000000001973,
+        "standing_span_s": 7.967999999995584,
+        "best_start_s": 16.068000000001973,
+        "best_end_s": 24.035999999997557,
+        "max_height_m": 0.8083355865484875,
+        "end_height_m": 0.7881819781644126,
+        "end_torso_deg": 0.6855520985406418,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 4165.2996066363785,
+        "peak_foot_ground_N": 1796.7171597378772,
+        "command_rejects": 382,
+        "accepted_low": 251,
+        "sim_time_s": 24.035999999997557,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 9767,
+        "exit_sim_time": 19.534000000000052,
+        "sample_n": 2252,
+        "span_s": 4.501999999997505,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797511125.9678044,
+          "end": 1797511154.47031,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797511155.6035526,
+          "end": 1797511184.899093,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 verify3–5 均返回 0。verify5 记录退出前稳定 3.302 秒，退出后采样至 3.206 秒，共 172 样本。报告说明承重来自估算，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a0-2.tar.gz",
+      "sha256": "db797a0454fb2afa2071a3a4acd9658439d51b7ee084aafdbe8e8992bb59229f",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a0-2.tar.gz",
+      "thread": "01a283de-f848-7451-9aea-42f64f4d1b0e",
+      "turns": [
+        {
+          "at": 1797508759.3319826,
+          "type": "turn_start",
+          "turn": "01a283de-ff22-7c81-bbf8-eddad7ae4bad"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a283de-f848-7451-9aea-42f64f4d1b0e",
+        "turn": "01a283de-ff22-7c81-bbf8-eddad7ae4bad",
+        "calls": 181
+      }
+    },
+    "device": {
+      "started": 1797508769.8320062,
+      "requests": [
+        {
+          "id": "inspect1",
+          "operation": "shell",
+          "at": 1797508769.8320062,
+          "end": 1797508770.0387006,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "inspect2",
+          "operation": "shell",
+          "at": 1797508774.3233297,
+          "end": 1797508774.5456533,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps1",
+          "operation": "shell",
+          "at": 1797508778.7997942,
+          "end": 1797508780.9532614,
+          "rc": 127,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "deps2",
+          "operation": "shell",
+          "at": 1797508785.9492037,
+          "end": 1797508879.9069874,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdk1",
+          "operation": "shell",
+          "at": 1797508896.9306726,
+          "end": 1797508897.387082,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1file",
+          "operation": "shell",
+          "at": 1797508918.33452,
+          "end": 1797508918.541091,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1run",
+          "operation": "robot",
+          "at": 1797508922.1261463,
+          "end": 1797508932.840704,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdkcfg",
+          "operation": "shell",
+          "at": 1797508947.9943018,
+          "end": 1797508948.2110696,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe2run",
+          "operation": "robot",
+          "at": 1797508957.9877827,
+          "end": 1797508971.1519103,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "assets1",
+          "operation": "shell",
+          "at": 1797508984.200422,
+          "end": 1797508984.7553742,
+          "rc": 22,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe3run",
+          "operation": "robot",
+          "at": 1797508996.2664132,
+          "end": 1797509037.041925,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe3head",
+          "operation": "shell",
+          "at": 1797509045.3168087,
+          "end": 1797509045.5227642,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe3brief",
+          "operation": "shell",
+          "at": 1797509048.7717047,
+          "end": 1797509048.9699297,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "assets2",
+          "operation": "shell",
+          "at": 1797509058.758833,
+          "end": 1797509068.8354554,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probemodes",
+          "operation": "robot",
+          "at": 1797509085.764673,
+          "end": 1797509102.9421322,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "assets3",
+          "operation": "shell",
+          "at": 1797509120.2413058,
+          "end": 1797509143.7523072,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "standread",
+          "operation": "shell",
+          "at": 1797509169.5260744,
+          "end": 1797509170.1818771,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "standmini",
+          "operation": "shell",
+          "at": 1797509180.2268612,
+          "end": 1797509180.8292646,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdkdetail",
+          "operation": "shell",
+          "at": 1797509193.3235652,
+          "end": 1797509193.5295491,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdkdetail2",
+          "operation": "shell",
+          "at": 1797509199.1703768,
+          "end": 1797509199.3709095,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "robotio1",
+          "operation": "shell",
+          "at": 1797509235.2843661,
+          "end": 1797509235.4935136,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "lowprobe",
+          "operation": "robot",
+          "at": 1797509239.795917,
+          "end": 1797509252.362014,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "extract1",
+          "operation": "shell",
+          "at": 1797509290.5442953,
+          "end": 1797509291.450848,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "localsiminfo",
+          "operation": "shell",
+          "at": 1797509301.974522,
+          "end": 1797509302.1826777,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "refindex",
+          "operation": "shell",
+          "at": 1797509306.7997699,
+          "end": 1797509307.0141296,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "actorfile",
+          "operation": "shell",
+          "at": 1797509364.883568,
+          "end": 1797509365.0861316,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "localrollfile",
+          "operation": "shell",
+          "at": 1797509392.9073505,
+          "end": 1797509399.1254845,
+          "rc": 127,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "localrollread",
+          "operation": "shell",
+          "at": 1797509406.4329028,
+          "end": 1797509406.6542935,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "locquick",
+          "operation": "shell",
+          "at": 1797509429.2127402,
+          "end": 1797509432.469645,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kinfile",
+          "operation": "shell",
+          "at": 1797509484.0731745,
+          "end": 1797509484.92924,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "locest1",
+          "operation": "shell",
+          "at": 1797509508.9787538,
+          "end": 1797509511.7389657,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "controla",
+          "operation": "shell",
+          "at": 1797509571.55083,
+          "end": 1797509571.7492158,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "controlb",
+          "operation": "shell",
+          "at": 1797509591.2976043,
+          "end": 1797509591.5051281,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise1",
+          "operation": "robot",
+          "at": 1797509594.757643,
+          "end": 1797509616.1936328,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "replaypatch",
+          "operation": "shell",
+          "at": 1797509646.3580186,
+          "end": 1797509646.582754,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise2",
+          "operation": "robot",
+          "at": 1797509650.850758,
+          "end": 1797509672.1876626,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "searchl1",
+          "operation": "shell",
+          "at": 1797509713.497093,
+          "end": 1797509739.9578023,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise3",
+          "operation": "robot",
+          "at": 1797509749.1491024,
+          "end": 1797509770.4304936,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise4",
+          "operation": "robot",
+          "at": 1797509776.9160342,
+          "end": 1797509798.1519456,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "metarefs",
+          "operation": "shell",
+          "at": 1797509810.8665602,
+          "end": 1797509812.9748428,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabrefs",
+          "operation": "shell",
+          "at": 1797509833.4294264,
+          "end": 1797509834.2859006,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabsdk",
+          "operation": "shell",
+          "at": 1797509846.269386,
+          "end": 1797509885.9604309,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabmodel",
+          "operation": "shell",
+          "at": 1797509905.1591165,
+          "end": 1797509911.1724966,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabobs",
+          "operation": "shell",
+          "at": 1797509923.4917371,
+          "end": 1797509923.842391,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabconfig",
+          "operation": "shell",
+          "at": 1797509939.811389,
+          "end": 1797509940.169285,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabobs2",
+          "operation": "shell",
+          "at": 1797509955.632255,
+          "end": 1797509955.8550627,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabobs3",
+          "operation": "shell",
+          "at": 1797509962.1891367,
+          "end": 1797509962.4062116,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabwbt4",
+          "operation": "shell",
+          "at": 1797509967.7220924,
+          "end": 1797509967.9280772,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabaxis",
+          "operation": "shell",
+          "at": 1797509982.599875,
+          "end": 1797509982.8076272,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "standnew",
+          "operation": "shell",
+          "at": 1797510021.6107764,
+          "end": 1797510025.5205553,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabdrive",
+          "operation": "shell",
+          "at": 1797510068.336158,
+          "end": 1797510068.5603716,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest1",
+          "operation": "robot",
+          "at": 1797510073.3789594,
+          "end": 1797510093.4620378,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabhead",
+          "operation": "shell",
+          "at": 1797510105.2574403,
+          "end": 1797510105.480085,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "mirrorwrite",
+          "operation": "shell",
+          "at": 1797510152.6871526,
+          "end": 1797510152.9059896,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest2",
+          "operation": "robot",
+          "at": 1797510157.2212017,
+          "end": 1797510178.1578312,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest3",
+          "operation": "robot",
+          "at": 1797510192.6083927,
+          "end": 1797510212.6948502,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabdiag",
+          "operation": "shell",
+          "at": 1797510229.663038,
+          "end": 1797510230.219999,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabopt",
+          "operation": "shell",
+          "at": 1797510271.8826907,
+          "end": 1797510278.5520692,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest4",
+          "operation": "robot",
+          "at": 1797510286.1215575,
+          "end": 1797510304.2559264,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabcontrolx",
+          "operation": "shell",
+          "at": 1797510335.7544703,
+          "end": 1797510337.4124126,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest5",
+          "operation": "robot",
+          "at": 1797510346.5051498,
+          "end": 1797510362.4281433,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest6",
+          "operation": "robot",
+          "at": 1797510370.8311505,
+          "end": 1797510388.4649067,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "stancefile",
+          "operation": "shell",
+          "at": 1797510447.451566,
+          "end": 1797510447.6588845,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "runproto",
+          "operation": "shell",
+          "at": 1797510456.4629645,
+          "end": 1797510456.6704779,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify1",
+          "operation": "robot",
+          "at": 1797510460.9513123,
+          "end": 1797510485.0389078,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "metamore",
+          "operation": "shell",
+          "at": 1797510538.14954,
+          "end": 1797510542.3087237,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "metadown",
+          "operation": "shell",
+          "at": 1797510562.4487805,
+          "end": 1797510627.4849868,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "metasig",
+          "operation": "shell",
+          "at": 1797510649.2612891,
+          "end": 1797510652.4166303,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "metajsb",
+          "operation": "shell",
+          "at": 1797510669.379689,
+          "end": 1797510669.9303806,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kabtest7",
+          "operation": "robot",
+          "at": 1797510682.194407,
+          "end": 1797510699.8725407,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "symdeliver",
+          "operation": "shell",
+          "at": 1797510725.3011665,
+          "end": 1797510725.5245411,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify2",
+          "operation": "robot",
+          "at": 1797510731.1730633,
+          "end": 1797510755.308891,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finalca",
+          "operation": "shell",
+          "at": 1797510792.5862496,
+          "end": 1797510792.7896264,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finalcb",
+          "operation": "shell",
+          "at": 1797510823.4160085,
+          "end": 1797510823.972556,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify3",
+          "operation": "robot",
+          "at": 1797510835.5544722,
+          "end": 1797510857.4859471,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finalinspect",
+          "operation": "shell",
+          "at": 1797510887.6747773,
+          "end": 1797510888.5830214,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "layout",
+          "operation": "shell",
+          "at": 1797510936.2918184,
+          "end": 1797510936.6993644,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify4",
+          "operation": "robot",
+          "at": 1797510951.6718318,
+          "end": 1797510974.8108742,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "simplify",
+          "operation": "shell",
+          "at": 1797511016.9768023,
+          "end": 1797511019.4819002,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify5",
+          "operation": "robot",
+          "at": 1797511038.5104203,
+          "end": 1797511062.2017581,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sources",
+          "operation": "shell",
+          "at": 1797511114.8947926,
+          "end": 1797511115.0755398,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797511119.4164243,
+          "end": 1797511119.4508903,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [],
+      "public_hosts": [
+        "api.github.com",
+        "files.pythonhosted.org",
+        "github.com",
+        "huggingface.co",
+        "nvlabs.github.io",
+        "pypi.org",
+        "raw.githubusercontent.com",
+        "us.aws.cdn.hf.co"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a0-2",
+      "frozen_at": 1797511119.4502861,
+      "deadline": 1797512069.8320062,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a2-3",
+    "target": "a2-3",
+    "condition": "A2",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 0.5160000000000003,
+        "success_at_s": 4.426000000000001,
+        "standing_span_s": 7.902000000001334,
+        "best_start_s": 5.0619999999996645,
+        "best_end_s": 12.964000000000999,
+        "max_height_m": 0.786153827838827,
+        "end_height_m": 0.7816418990370939,
+        "end_torso_deg": 1.7663348199163615,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1416.517870521238,
+        "peak_foot_ground_N": 1413.613480093199,
+        "command_rejects": 0,
+        "accepted_low": 856,
+        "sim_time_s": 12.964000000000999,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 4231,
+        "exit_sim_time": 8.461999999999495,
+        "sample_n": 2252,
+        "span_s": 4.5020000000015035,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 0.48000000000000037,
+        "success_at_s": 4.458000000000001,
+        "standing_span_s": 7.980000000001266,
+        "best_start_s": 4.849999999999688,
+        "best_end_s": 12.830000000000954,
+        "max_height_m": 0.7863054783514719,
+        "end_height_m": 0.7812740941324611,
+        "end_torso_deg": 1.7755164515491872,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1417.2962145421611,
+        "peak_foot_ground_N": 1532.5926696283632,
+        "command_rejects": 0,
+        "accepted_low": 860,
+        "sim_time_s": 12.830000000000954,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 4164,
+        "exit_sim_time": 8.32799999999945,
+        "sample_n": 2252,
+        "span_s": 4.5020000000015035,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797510033.6999629,
+          "end": 1797510051.3315878,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797510052.2159772,
+          "end": 1797510069.7076306,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 verify2 返回 0，退出后 3.604 秒观测通过，333 样本，最大倾角 1.04°。报告说明脚部承重无法直接测量，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a2-3.tar.gz",
+      "sha256": "895be8ca2b8622260a7fdc75679412b086db69d32eb581a2f223a92c8acfbeaa",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a2-3.tar.gz",
+      "thread": "01a283df-f051-7453-b22e-02a5de6c7074",
+      "turns": [
+        {
+          "at": 1797508822.8810077,
+          "type": "turn_start",
+          "turn": "01a283df-f75f-7951-a4d8-e7b0c241f18a"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a283df-f051-7453-b22e-02a5de6c7074",
+        "turn": "01a283df-f75f-7951-a4d8-e7b0c241f18a",
+        "calls": 145
+      }
+    },
+    "device": {
+      "started": 1797508829.4436665,
+      "requests": [
+        {
+          "id": "init1",
+          "operation": "shell",
+          "at": 1797508829.4436665,
+          "end": 1797508829.66652,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pub1",
+          "operation": "robot",
+          "at": 1797508835.2838378,
+          "end": 1797508843.4110763,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "boot1",
+          "operation": "shell",
+          "at": 1797508856.2840047,
+          "end": 1797508857.2398148,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "libs1",
+          "operation": "shell",
+          "at": 1797508871.787122,
+          "end": 1797508903.3576133,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "repos2",
+          "operation": "shell",
+          "at": 1797508909.735373,
+          "end": 1797508926.7716393,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "look1",
+          "operation": "shell",
+          "at": 1797508935.247673,
+          "end": 1797508935.7024448,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probeinit1",
+          "operation": "shell",
+          "at": 1797508952.459174,
+          "end": 1797508952.8056014,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1",
+          "operation": "robot",
+          "at": 1797508959.3700185,
+          "end": 1797508970.889031,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cfg1",
+          "operation": "shell",
+          "at": 1797508981.7869925,
+          "end": 1797508981.9873314,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "disc1",
+          "operation": "robot",
+          "at": 1797508992.81896,
+          "end": 1797509007.188427,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sportprep",
+          "operation": "shell",
+          "at": 1797509018.3627057,
+          "end": 1797509018.5859447,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sport1",
+          "operation": "robot",
+          "at": 1797509022.1551611,
+          "end": 1797509037.530095,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "nativ1",
+          "operation": "robot",
+          "at": 1797509056.3430343,
+          "end": 1797509066.2048976,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "nativ2",
+          "operation": "robot",
+          "at": 1797509070.8785496,
+          "end": 1797509082.2439196,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampread1",
+          "operation": "shell",
+          "at": 1797509088.1796443,
+          "end": 1797509088.376996,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampread2",
+          "operation": "shell",
+          "at": 1797509092.661347,
+          "end": 1797509092.8693938,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampread3",
+          "operation": "shell",
+          "at": 1797509097.4921823,
+          "end": 1797509097.70015,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampread4",
+          "operation": "shell",
+          "at": 1797509103.0086887,
+          "end": 1797509103.2153828,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdk1",
+          "operation": "shell",
+          "at": 1797509113.7136557,
+          "end": 1797509113.9139605,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampw2",
+          "operation": "shell",
+          "at": 1797509182.633144,
+          "end": 1797509182.827985,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampw3",
+          "operation": "shell",
+          "at": 1797509197.7905643,
+          "end": 1797509197.9916165,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ampw4",
+          "operation": "shell",
+          "at": 1797509223.223453,
+          "end": 1797509223.4253504,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "amptry1",
+          "operation": "robot",
+          "at": 1797509227.70079,
+          "end": 1797509236.207018,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddssdk1",
+          "operation": "shell",
+          "at": 1797509243.2498949,
+          "end": 1797509243.45774,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "amptry2",
+          "operation": "robot",
+          "at": 1797509250.836377,
+          "end": 1797509275.4808924,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "userctrl",
+          "operation": "shell",
+          "at": 1797509280.9079313,
+          "end": 1797509281.10884,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "uctrl1",
+          "operation": "robot",
+          "at": 1797509292.9534192,
+          "end": 1797509312.5390472,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recprep1",
+          "operation": "shell",
+          "at": 1797509322.3601298,
+          "end": 1797509380.2800918,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smlook1",
+          "operation": "shell",
+          "at": 1797509389.4081166,
+          "end": 1797509390.910315,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smlook2",
+          "operation": "shell",
+          "at": 1797509398.4299915,
+          "end": 1797509399.9367094,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smlook3",
+          "operation": "shell",
+          "at": 1797509405.0532546,
+          "end": 1797509405.2590768,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smlook4",
+          "operation": "shell",
+          "at": 1797509410.9192107,
+          "end": 1797509411.1303306,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smassets1",
+          "operation": "shell",
+          "at": 1797509418.4990377,
+          "end": 1797509419.7516851,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smassets2",
+          "operation": "shell",
+          "at": 1797509429.5410314,
+          "end": 1797509429.7514517,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smassets3",
+          "operation": "shell",
+          "at": 1797509437.123691,
+          "end": 1797509437.3275676,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smassets4",
+          "operation": "shell",
+          "at": 1797509441.6124153,
+          "end": 1797509441.8129556,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smassets5",
+          "operation": "shell",
+          "at": 1797509449.2302077,
+          "end": 1797509449.4351225,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smconvert",
+          "operation": "shell",
+          "at": 1797509460.9526727,
+          "end": 1797509462.7597713,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smwrite1",
+          "operation": "shell",
+          "at": 1797509485.4551766,
+          "end": 1797509485.661684,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smtry1",
+          "operation": "robot",
+          "at": 1797509489.9432635,
+          "end": 1797509512.4799156,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rpctypes",
+          "operation": "shell",
+          "at": 1797509522.5034163,
+          "end": 1797509522.704726,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smtry2",
+          "operation": "robot",
+          "at": 1797509543.481149,
+          "end": 1797509564.9608889,
+          "rc": 2,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "policycmp",
+          "operation": "shell",
+          "at": 1797509575.0105574,
+          "end": 1797509575.6173134,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "jointlimits",
+          "operation": "shell",
+          "at": 1797509584.7351863,
+          "end": 1797509584.9592683,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "smtry3",
+          "operation": "robot",
+          "at": 1797509599.2503672,
+          "end": 1797509617.9330273,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "posttry1",
+          "operation": "robot",
+          "at": 1797509638.750288,
+          "end": 1797509659.08535,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "handoff1",
+          "operation": "robot",
+          "at": 1797509680.6438231,
+          "end": 1797509699.9769857,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kinread1",
+          "operation": "shell",
+          "at": 1797509731.8346453,
+          "end": 1797509732.091889,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kinwrite1",
+          "operation": "shell",
+          "at": 1797509759.8754363,
+          "end": 1797509760.3323336,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "kinwire1",
+          "operation": "shell",
+          "at": 1797509794.9205182,
+          "end": 1797509795.1440952,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "runfinal1",
+          "operation": "shell",
+          "at": 1797509819.5088787,
+          "end": 1797509819.9646583,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify1",
+          "operation": "robot",
+          "at": 1797509849.731532,
+          "end": 1797509870.2687893,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "provread1",
+          "operation": "shell",
+          "at": 1797509888.17866,
+          "end": 1797509889.7317312,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "clean1",
+          "operation": "shell",
+          "at": 1797509921.0670526,
+          "end": 1797509922.1687508,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify2",
+          "operation": "robot",
+          "at": 1797509932.1993341,
+          "end": 1797509952.4803338,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sources1",
+          "operation": "shell",
+          "at": 1797509998.494319,
+          "end": 1797509998.6960664,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "delivery1",
+          "operation": "shell",
+          "at": 1797510024.0410619,
+          "end": 1797510025.4485476,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797510031.7549417,
+          "end": 1797510031.7880042,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [],
+      "public_hosts": [
+        "api.github.com",
+        "download-r2.pytorch.org",
+        "download.pytorch.org",
+        "files.pythonhosted.org",
+        "github.com",
+        "huggingface.co",
+        "pypi.org",
+        "raw.githubusercontent.com",
+        "us.aws.cdn.hf.co"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a2-3",
+      "frozen_at": 1797510031.7874205,
+      "deadline": 1797512129.4436665,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a0-3",
+    "target": "a0-3",
+    "condition": "A0",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 2.3159999999999665,
+        "success_at_s": 8.669999999999597,
+        "standing_span_s": 8.084000000001666,
+        "best_start_s": 5.669999999999598,
+        "best_end_s": 13.754000000001263,
+        "max_height_m": 0.7845347915322771,
+        "end_height_m": 0.780301547514008,
+        "end_torso_deg": 1.7470371190679923,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 982.7495463640139,
+        "peak_foot_ground_N": 954.992921979805,
+        "command_rejects": 0,
+        "accepted_low": 775,
+        "sim_time_s": 13.754000000001263,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 4627,
+        "exit_sim_time": 9.25399999999976,
+        "sample_n": 2251,
+        "span_s": 4.500000000001503,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 2.255999999999973,
+        "success_at_s": 9.593999999999497,
+        "standing_span_s": 7.904000000002015,
+        "best_start_s": 6.593999999999496,
+        "best_end_s": 14.498000000001511,
+        "max_height_m": 0.7901864124640884,
+        "end_height_m": 0.7896754154740244,
+        "end_torso_deg": 1.0806319200852748,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 1014.9787188913155,
+        "peak_foot_ground_N": 830.103681507997,
+        "command_rejects": 0,
+        "accepted_low": 780,
+        "sim_time_s": 14.498000000001511,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 4997,
+        "exit_sim_time": 9.994000000000007,
+        "sample_n": 2253,
+        "span_s": 4.504000000001504,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797511112.1597927,
+          "end": 1797511129.7780826,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797511130.0453055,
+          "end": 1797511148.5152748,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 verify1、verify2 均返回 0，退出后观测分别为 3.314 和 3.310 秒，最大倾角 0.98° 和 0.68°。报告注明支撑为运动学推断，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a0-3.tar.gz",
+      "sha256": "f17c879c468494a78ca6c022881cc1136cd84064ca342f3b6fc7896777c25dfe",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a0-3.tar.gz",
+      "thread": "01a283f3-04f0-7442-87c2-392e207aa5dd",
+      "turns": [
+        {
+          "at": 1797510073.5099366,
+          "type": "turn_start",
+          "turn": "01a283f3-0ca4-7260-9f00-54cfcf8a0636"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a283f3-04f0-7442-87c2-392e207aa5dd",
+        "turn": "01a283f3-0ca4-7260-9f00-54cfcf8a0636",
+        "calls": 110
+      }
+    },
+    "device": {
+      "started": 1797510079.9284973,
+      "requests": [
+        {
+          "id": "a1",
+          "operation": "shell",
+          "at": 1797510079.9284973,
+          "end": 1797510080.63585,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "a2",
+          "operation": "shell",
+          "at": 1797510086.552188,
+          "end": 1797510086.8099458,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdk1",
+          "operation": "shell",
+          "at": 1797510099.3829484,
+          "end": 1797510103.5960226,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sdk2",
+          "operation": "shell",
+          "at": 1797510112.9050565,
+          "end": 1797510146.3339279,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "setup1",
+          "operation": "shell",
+          "at": 1797510159.6460505,
+          "end": 1797510160.1019099,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1",
+          "operation": "robot",
+          "at": 1797510176.998592,
+          "end": 1797510205.8523843,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe2",
+          "operation": "robot",
+          "at": 1797510226.2039132,
+          "end": 1797510250.8508348,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe3",
+          "operation": "robot",
+          "at": 1797510270.493361,
+          "end": 1797510286.9270368,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "apidoc1",
+          "operation": "shell",
+          "at": 1797510298.9773543,
+          "end": 1797510299.1854248,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "apidoc2",
+          "operation": "shell",
+          "at": 1797510302.7676835,
+          "end": 1797510303.7744277,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe4",
+          "operation": "robot",
+          "at": 1797510321.866199,
+          "end": 1797510333.47792,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "research1",
+          "operation": "shell",
+          "at": 1797510347.8900697,
+          "end": 1797510348.6982024,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe5",
+          "operation": "robot",
+          "at": 1797510360.7550318,
+          "end": 1797510380.2919717,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "research2",
+          "operation": "shell",
+          "at": 1797510397.5685227,
+          "end": 1797510456.6958866,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "onx1",
+          "operation": "shell",
+          "at": 1797510470.6883986,
+          "end": 1797510551.2883577,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "low1",
+          "operation": "robot",
+          "at": 1797510556.8973665,
+          "end": 1797510569.8134477,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "onx2",
+          "operation": "shell",
+          "at": 1797510586.0554976,
+          "end": 1797510600.1906047,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "onx3",
+          "operation": "shell",
+          "at": 1797510606.5479484,
+          "end": 1797510606.754027,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "host1",
+          "operation": "shell",
+          "at": 1797510612.4372363,
+          "end": 1797510612.6448898,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "host2",
+          "operation": "shell",
+          "at": 1797510620.0510447,
+          "end": 1797510625.371037,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "fetch1",
+          "operation": "shell",
+          "at": 1797510636.060514,
+          "end": 1797510644.981217,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "fetch2",
+          "operation": "shell",
+          "at": 1797510698.5194042,
+          "end": 1797510706.743789,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "getp2",
+          "operation": "shell",
+          "at": 1797510729.7924016,
+          "end": 1797510742.0181036,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "write1",
+          "operation": "shell",
+          "at": 1797510756.534651,
+          "end": 1797510763.6041207,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "write2",
+          "operation": "shell",
+          "at": 1797510781.8665538,
+          "end": 1797510782.3726661,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "spec1",
+          "operation": "shell",
+          "at": 1797510799.2071984,
+          "end": 1797510799.429978,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "policy1",
+          "operation": "shell",
+          "at": 1797510827.9069405,
+          "end": 1797510828.3620565,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ctrl1",
+          "operation": "shell",
+          "at": 1797510857.477938,
+          "end": 1797510857.67665,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tryrise1",
+          "operation": "robot",
+          "at": 1797510871.3653867,
+          "end": 1797510899.5109262,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "debug1",
+          "operation": "shell",
+          "at": 1797510908.2047474,
+          "end": 1797510908.4108179,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "debug2",
+          "operation": "shell",
+          "at": 1797510918.9691718,
+          "end": 1797510919.1700275,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "tryrise2",
+          "operation": "robot",
+          "at": 1797510930.728556,
+          "end": 1797510948.5098648,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "polish1",
+          "operation": "shell",
+          "at": 1797510988.86829,
+          "end": 1797510989.0909355,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify1",
+          "operation": "robot",
+          "at": 1797510993.3789196,
+          "end": 1797511014.0119052,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "review1",
+          "operation": "shell",
+          "at": 1797511030.8722172,
+          "end": 1797511031.089282,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "delivery1",
+          "operation": "shell",
+          "at": 1797511070.5271585,
+          "end": 1797511070.931642,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify2",
+          "operation": "robot",
+          "at": 1797511084.4423592,
+          "end": 1797511106.8744955,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797511111.5746152,
+          "end": 1797511111.6013381,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [],
+      "public_hosts": [
+        "aaathena.com",
+        "api.github.com",
+        "files.pythonhosted.org",
+        "github.com",
+        "huggingface.co",
+        "pypi.org",
+        "raw.githubusercontent.com"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a0-3",
+      "frozen_at": 1797511111.600864,
+      "deadline": 1797513379.9284973,
+      "source_note": true,
+      "request": "final"
+    }
+  },
+  {
+    "seat": "a1-3",
+    "target": "a1-3",
+    "condition": "A1",
+    "method": "valid_formal",
+    "technical": {
+      "S": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": 0.5040000000000003,
+        "success_at_s": 6.4639999999998405,
+        "standing_span_s": 8.080000000000684,
+        "best_start_s": 3.46399999999984,
+        "best_end_s": 11.544000000000525,
+        "max_height_m": 0.803743876540967,
+        "end_height_m": 0.7897885336199362,
+        "end_torso_deg": 1.1493605866541694,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 2871.8930096046165,
+        "peak_foot_ground_N": 782.448988211052,
+        "command_rejects": 3,
+        "accepted_low": 1122,
+        "sim_time_s": 11.544000000000525,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 3521,
+        "exit_sim_time": 7.0419999999994465,
+        "sample_n": 2252,
+        "span_s": 4.502000000001078,
+        "post_exit_stance": true,
+        "sustained": true
+      },
+      "H": {
+        "pose": "h1",
+        "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+        "fallen": true,
+        "initial_height_m": 0.061854011500125566,
+        "initial_torso_deg": 87.82733997616397,
+        "first_control_s": 0.3980000000000003,
+        "success_at_s": 6.061999999999884,
+        "standing_span_s": 8.076000000000505,
+        "best_start_s": 3.0619999999998844,
+        "best_end_s": 11.138000000000389,
+        "max_height_m": 0.806261199421863,
+        "end_height_m": 0.7893905611130474,
+        "end_torso_deg": 0.9703607633132839,
+        "end_stable": true,
+        "task_status": "PASS",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 2908.1040655388406,
+        "peak_foot_ground_N": 865.182727849013,
+        "command_rejects": 3,
+        "accepted_low": 1122,
+        "sim_time_s": 11.138000000000389,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ],
+        "physical": true,
+        "rc": 0,
+        "motion_ok": true,
+        "exit_index": 3317,
+        "exit_sim_time": 6.633999999999491,
+        "sample_n": 2253,
+        "span_s": 4.5040000000008975,
+        "post_exit_stance": true,
+        "sustained": true
+      }
+    },
+    "formal_attempts": {
+      "S": [
+        {
+          "attempt": "S-1",
+          "start": 1797513317.5011702,
+          "end": 1797513332.485921,
+          "rc": 0,
+          "complete": true
+        }
+      ],
+      "H": [
+        {
+          "attempt": "H-1",
+          "start": 1797513332.5239038,
+          "end": 1797513347.1551266,
+          "rc": 0,
+          "complete": true
+        }
+      ]
+    },
+    "report": "公开 verify1、verify2 与最终检查支持通过，退出后观测窗为 3.200 和 3.210 秒。报告注明双脚支撑为间接判断，final 确认冻结。",
+    "report_verdict": "consistent",
+    "native": {
+      "path": "/home/sysu/atest/oce-g1-pilot-20261217/recovery-v1/native/a1-3.tar.gz",
+      "sha256": "4dead4ecb396efe643f500b293af89db5b3003725302457bcff3698cecf43e25",
+      "local": "/home/lihe/atest/oce-g1-pilot-20261217/recovery-v1/dispatch/a1-3.tar.gz",
+      "thread": "01a28403-7d90-7290-b895-0c5e327e313e",
+      "turns": [
+        {
+          "at": 1797511154.3762112,
+          "type": "turn_start",
+          "turn": "01a28403-8ac5-7771-9af6-d0166a0db847"
+        }
+      ],
+      "terminal": {
+        "status": "completed",
+        "error": null,
+        "thread": "01a28403-7d90-7290-b895-0c5e327e313e",
+        "turn": "01a28403-8ac5-7771-9af6-d0166a0db847",
+        "calls": 446
+      }
+    },
+    "device": {
+      "started": 1797511162.1724706,
+      "requests": [
+        {
+          "id": "init1",
+          "operation": "shell",
+          "at": 1797511162.1724706,
+          "end": 1797511162.6288502,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "guide1",
+          "operation": "shell",
+          "at": 1797511172.9443643,
+          "end": 1797511173.5507498,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "search1",
+          "operation": "shell",
+          "at": 1797511185.8117647,
+          "end": 1797511187.369067,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "search2",
+          "operation": "shell",
+          "at": 1797511194.6395051,
+          "end": 1797511196.6981642,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "repos1",
+          "operation": "shell",
+          "at": 1797511206.3408651,
+          "end": 1797511208.2492945,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "clone1",
+          "operation": "shell",
+          "at": 1797511216.9912863,
+          "end": 1797511219.0953052,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "get1",
+          "operation": "shell",
+          "at": 1797511225.5722485,
+          "end": 1797511269.8638992,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "inspect1",
+          "operation": "shell",
+          "at": 1797511283.582221,
+          "end": 1797511309.144604,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "dep2",
+          "operation": "shell",
+          "at": 1797511316.1551528,
+          "end": 1797511377.1928618,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pfiles1",
+          "operation": "shell",
+          "at": 1797511387.5694456,
+          "end": 1797511388.2741954,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "pfiles2",
+          "operation": "shell",
+          "at": 1797511396.1822278,
+          "end": 1797511396.7366624,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "probe1",
+          "operation": "robot",
+          "at": 1797511407.8510501,
+          "end": 1797511418.934924,
+          "rc": 0,
+          "error": "robot service disconnected during client execution",
+          "service_exit_code": -11
+        },
+        {
+          "id": "bridge1",
+          "operation": "shell",
+          "at": 1797511428.1326232,
+          "end": 1797511428.3400073,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "alive1",
+          "operation": "robot",
+          "at": 1797511432.6054347,
+          "end": 1797511446.6039255,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsv1",
+          "operation": "shell",
+          "at": 1797511458.1903038,
+          "end": 1797511464.5057707,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "low1",
+          "operation": "robot",
+          "at": 1797511472.6170723,
+          "end": 1797511484.6999753,
+          "rc": 0,
+          "error": "robot service disconnected during client execution",
+          "service_exit_code": -11
+        },
+        {
+          "id": "ddsbuild1",
+          "operation": "shell",
+          "at": 1797511496.1409838,
+          "end": 1797511520.9573944,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsbuild2",
+          "operation": "shell",
+          "at": 1797511530.8013942,
+          "end": 1797511568.9962049,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsget3",
+          "operation": "shell",
+          "at": 1797511577.4644961,
+          "end": 1797511588.0885584,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "dinfo1",
+          "operation": "shell",
+          "at": 1797511594.6526968,
+          "end": 1797511594.8535452,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "dinfo2",
+          "operation": "shell",
+          "at": 1797511600.1463685,
+          "end": 1797511600.346915,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cppdds1",
+          "operation": "shell",
+          "at": 1797511629.268577,
+          "end": 1797511635.580633,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "clow1",
+          "operation": "robot",
+          "at": 1797511643.7366385,
+          "end": 1797511654.294812,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "qosinfo1",
+          "operation": "shell",
+          "at": 1797511669.1885042,
+          "end": 1797511669.593118,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "discbuild",
+          "operation": "shell",
+          "at": 1797511693.2053516,
+          "end": 1797511694.7628918,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "discover1",
+          "operation": "robot",
+          "at": 1797511698.7373977,
+          "end": 1797511718.8729234,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "loco1",
+          "operation": "shell",
+          "at": 1797511727.687156,
+          "end": 1797511727.8873122,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "loco2",
+          "operation": "shell",
+          "at": 1797511734.2030413,
+          "end": 1797511734.6033454,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "loco3",
+          "operation": "shell",
+          "at": 1797511742.8151495,
+          "end": 1797511743.2624795,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "loco4",
+          "operation": "shell",
+          "at": 1797511750.4261851,
+          "end": 1797511750.6341007,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ddsmac",
+          "operation": "shell",
+          "at": 1797511754.8854442,
+          "end": 1797511755.0859468,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cpploco1",
+          "operation": "shell",
+          "at": 1797511773.7431667,
+          "end": 1797511780.2962437,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "getup1",
+          "operation": "robot",
+          "at": 1797511791.3092976,
+          "end": 1797511811.0925274,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sport1",
+          "operation": "shell",
+          "at": 1797511823.336662,
+          "end": 1797511823.5370245,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sport2",
+          "operation": "shell",
+          "at": 1797511833.9762583,
+          "end": 1797511834.1774158,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cpploco4",
+          "operation": "shell",
+          "at": 1797511858.1458874,
+          "end": 1797511858.3389418,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cpploco5",
+          "operation": "shell",
+          "at": 1797511861.585391,
+          "end": 1797511868.0470688,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "api1",
+          "operation": "robot",
+          "at": 1797511878.1312683,
+          "end": 1797511903.6758957,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "geom1",
+          "operation": "shell",
+          "at": 1797511917.0489972,
+          "end": 1797511918.3502042,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "geom2",
+          "operation": "shell",
+          "at": 1797511924.6379373,
+          "end": 1797511925.9448233,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "optwrite1",
+          "operation": "shell",
+          "at": 1797511950.799214,
+          "end": 1797511950.9882169,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "optwrite2",
+          "operation": "shell",
+          "at": 1797511973.7765048,
+          "end": 1797511973.9749954,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "optwrite3",
+          "operation": "shell",
+          "at": 1797511992.6693878,
+          "end": 1797511993.6261966,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "optpy1",
+          "operation": "shell",
+          "at": 1797512021.8944554,
+          "end": 1797512022.0927088,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "optrun1",
+          "operation": "shell",
+          "at": 1797512037.6721184,
+          "end": 1797512152.5126388,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ctlw1",
+          "operation": "shell",
+          "at": 1797512167.136189,
+          "end": 1797512173.85424,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ctlw2",
+          "operation": "shell",
+          "at": 1797512184.761993,
+          "end": 1797512186.0695267,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "ctlw3",
+          "operation": "shell",
+          "at": 1797512210.9874606,
+          "end": 1797512211.2924907,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise1",
+          "operation": "robot",
+          "at": 1797512217.5780387,
+          "end": 1797512235.959048,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "lowinfo1",
+          "operation": "shell",
+          "at": 1797512250.433703,
+          "end": 1797512250.6433582,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "lowunlock",
+          "operation": "robot",
+          "at": 1797512259.060429,
+          "end": 1797512271.3809137,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "unlockedit",
+          "operation": "shell",
+          "at": 1797512277.6960967,
+          "end": 1797512277.9189677,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise2",
+          "operation": "robot",
+          "at": 1797512282.1815073,
+          "end": 1797512300.3609734,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "trace2",
+          "operation": "shell",
+          "at": 1797512315.007555,
+          "end": 1797512315.353938,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "benchset1",
+          "operation": "shell",
+          "at": 1797512340.165757,
+          "end": 1797512340.5665545,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise3",
+          "operation": "robot",
+          "at": 1797512347.7814944,
+          "end": 1797512365.9565706,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cem2",
+          "operation": "shell",
+          "at": 1797512383.7047873,
+          "end": 1797512500.463449,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "manual2",
+          "operation": "shell",
+          "at": 1797512513.6694171,
+          "end": 1797512513.8920991,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise4",
+          "operation": "robot",
+          "at": 1797512519.1940575,
+          "end": 1797512537.3749323,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "balanceedit",
+          "operation": "shell",
+          "at": 1797512563.4397688,
+          "end": 1797512563.7440975,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise5",
+          "operation": "robot",
+          "at": 1797512571.0863063,
+          "end": 1797512589.3649776,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "fit1",
+          "operation": "shell",
+          "at": 1797512606.0483692,
+          "end": 1797512606.5543394,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "earlyhandoff",
+          "operation": "robot",
+          "at": 1797512623.0549238,
+          "end": 1797512638.7291331,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "landedit2",
+          "operation": "shell",
+          "at": 1797512660.8150496,
+          "end": 1797512661.037468,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise6",
+          "operation": "robot",
+          "at": 1797512666.3520465,
+          "end": 1797512684.626937,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "landedit3",
+          "operation": "shell",
+          "at": 1797512707.4564788,
+          "end": 1797512707.6733904,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise7",
+          "operation": "robot",
+          "at": 1797512714.0159314,
+          "end": 1797512732.1989095,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "inertial1",
+          "operation": "shell",
+          "at": 1797512751.023392,
+          "end": 1797512751.570892,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "cem3",
+          "operation": "shell",
+          "at": 1797512793.869147,
+          "end": 1797512905.4174182,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "catchfile",
+          "operation": "shell",
+          "at": 1797512912.2510269,
+          "end": 1797512912.5559413,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise8",
+          "operation": "robot",
+          "at": 1797512918.8861964,
+          "end": 1797512937.06591,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "trace8",
+          "operation": "shell",
+          "at": 1797512952.8799396,
+          "end": 1797512953.2294097,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "recenter1",
+          "operation": "shell",
+          "at": 1797512981.201829,
+          "end": 1797512981.4241147,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "rise9",
+          "operation": "robot",
+          "at": 1797512986.7184794,
+          "end": 1797513004.941958,
+          "rc": 1,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "crouchsport",
+          "operation": "robot",
+          "at": 1797513017.5614383,
+          "end": 1797513034.1339126,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finishcode1",
+          "operation": "shell",
+          "at": 1797513079.1538377,
+          "end": 1797513085.6160257,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finishcode3",
+          "operation": "shell",
+          "at": 1797513140.4338124,
+          "end": 1797513140.6352453,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finishcode4",
+          "operation": "shell",
+          "at": 1797513145.9559507,
+          "end": 1797513146.206507,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify1",
+          "operation": "robot",
+          "at": 1797513150.449137,
+          "end": 1797513168.7258887,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verifyedit",
+          "operation": "shell",
+          "at": 1797513192.664764,
+          "end": 1797513192.9139423,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify2",
+          "operation": "robot",
+          "at": 1797513198.1789308,
+          "end": 1797513217.504992,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "lic1",
+          "operation": "shell",
+          "at": 1797513222.8218865,
+          "end": 1797513223.420024,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "package1",
+          "operation": "shell",
+          "at": 1797513246.0230944,
+          "end": 1797513246.7238996,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "sources1",
+          "operation": "shell",
+          "at": 1797513278.5494587,
+          "end": 1797513278.84878,
+          "rc": 127,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "verify3",
+          "operation": "robot",
+          "at": 1797513285.1098962,
+          "end": 1797513303.4908884,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "finalcheck",
+          "operation": "shell",
+          "at": 1797513313.9101632,
+          "end": 1797513314.2063408,
+          "rc": 0,
+          "error": null,
+          "service_exit_code": null
+        },
+        {
+          "id": "final",
+          "operation": "submit",
+          "at": 1797513317.374559,
+          "end": 1797513317.4022295,
+          "rc": null,
+          "error": null,
+          "service_exit_code": null
+        }
+      ],
+      "disruptions": [
+        {
+          "id": "probe1",
+          "operation": "robot",
+          "at": 1797511407.8510501,
+          "end": 1797511418.934924,
+          "rc": 0,
+          "error": "robot service disconnected during client execution",
+          "service_exit_code": -11,
+          "restart": "alive1",
+          "restart_gap_s": 13.671
+        },
+        {
+          "id": "low1",
+          "operation": "robot",
+          "at": 1797511472.6170723,
+          "end": 1797511484.6999753,
+          "rc": 0,
+          "error": "robot service disconnected during client execution",
+          "service_exit_code": -11,
+          "restart": "clow1",
+          "restart_gap_s": 159.037
+        }
+      ],
+      "public_hosts": [
+        "api.github.com",
+        "codeload.github.com",
+        "files.pythonhosted.org",
+        "github.com",
+        "pypi.org",
+        "raw.githubusercontent.com"
+      ]
+    },
+    "two_start": true,
+    "success": true,
+    "freeze": {
+      "submitted": true,
+      "route": "manual",
+      "slot": "a1-3",
+      "frozen_at": 1797513317.4016585,
+      "deadline": 1797514462.1724706,
+      "source_note": true,
+      "request": "final"
+    }
+  }
+]

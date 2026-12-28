@@ -1,0 +1,5 @@
+task,case_id,method,initial_status,status,success,physical_steps,wall_seconds,sim_host,evidence,reason,native_id
+P01,spatial-0-0,O3,awaiting_historical_equivalence,reused,1,,,sysu-System-Product-Name,analysis/embodied_comparison_20261215/results/peer-corrected/libero_spatial-0-0/result.json,success,
+P01,spatial-0-1,O3,awaiting_historical_equivalence,reused,0,,,sysu-System-Product-Name,analysis/embodied_comparison_20261215/results/peer-corrected/libero_spatial-0-1/result.json,decision_budget,
+P02,object-0-0,O3,awaiting_historical_equivalence,reused,0,,,sysu-System-Product-Name,analysis/embodied_comparison_20261215/results/peer-corrected/libero_object-0-0/result.json,solver_done,
+P02,object-0-1,O3,awaiting_historical_equivalence,reused,0,,,sysu-System-Product-Name,analysis/embodied_comparison_20261215/results/peer-corrected/libero_object-0-1/result.json,solver_done,

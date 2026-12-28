@@ -1,0 +1,5 @@
+﻿id,request,route,attempts,path
+BH1,https://files.pythonhosted.org/packages/10/9d/ed885e74440cc145f56f661e128b66702cc880cba969a8444453b50ec202/ifcopenshell-0.8.5-py310-none-manylinux_2_31_x86_64.whl,proxy,"direct,mirror,proxy",resource-0002.json
+BH3,https://files.pythonhosted.org/packages/76/39/8083b7968458a5c0b265a6726e0a55bd3b8852e5d95ab1206f367a650a4a/ifcopenshell-0.8.3-py310-none-manylinux_2_31_x86_64.whl,mirror,"direct,mirror",resource-0002.json
+VN2,https://files.pythonhosted.org/packages/76/39/8083b7968458a5c0b265a6726e0a55bd3b8852e5d95ab1206f367a650a4a/ifcopenshell-0.8.3-py310-none-manylinux_2_31_x86_64.whl,direct,direct,resource-0002.json
+TN1,https://files.pythonhosted.org/packages/76/39/8083b7968458a5c0b265a6726e0a55bd3b8852e5d95ab1206f367a650a4a/ifcopenshell-0.8.3-py310-none-manylinux_2_31_x86_64.whl,direct,direct,resource-0002.json

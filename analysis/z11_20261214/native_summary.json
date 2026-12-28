@@ -1,0 +1,101 @@
+{
+ "a": {
+  "contexts": [
+   {
+    "turn_id": "01a27529-0820-7c62-9d6b-34400f51fe16",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "service_tier": null,
+    "cwd": "/home/lihe/atest/oce-z11-20261214/a"
+   }
+  ],
+  "config_ok": true,
+  "events": [
+   [
+    "task_started",
+    "2026-12-14T15:25:53.058Z"
+   ],
+   [
+    "task_complete",
+    "2026-12-14T15:45:33.491Z"
+   ]
+  ],
+  "sha256": "6b3cccba9aaf0ecf7b37a95747eda719e5c6761d3c2b0fc557723a51d5a0de48",
+  "thread": "01a27529-0594-77d3-91f4-5f67238b8d19",
+  "turn": "01a27529-0820-7c62-9d6b-34400f51fe16",
+  "call_n": 85,
+  "web_tool_bodies": 9,
+  "called": [
+   "mcp__ra_peer__rd_control",
+   "mcp__ra_peer__rd_fusion_collaborate",
+   "mcp__ra_peer__rd_read",
+   "web__run"
+  ],
+  "work": "fc5d6938-008a-4867-8683-0cfb69683a19",
+  "state": "completed",
+  "peer_summary": {
+   "redacted-device-01_run_command_SUCCEEDED_": 63,
+   "redacted-device-01_run_command_FAILED_invalid_command": 1
+  },
+  "duration_ms": 1178814
+ },
+ "b": {
+  "contexts": [
+   {
+    "turn_id": "01a27529-89a9-71d3-b064-728c06ce343f",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "service_tier": null,
+    "cwd": "/home/lihe/atest/oce-z11-20261214/b"
+   }
+  ],
+  "config_ok": true,
+  "events": [
+   [
+    "task_started",
+    "2026-12-14T15:26:26.220Z"
+   ],
+   [
+    "task_complete",
+    "2026-12-14T15:44:32.923Z"
+   ]
+  ],
+  "sha256": "ea903abff6fbff71c2c6b0c35a7811fea397e1e0679f95996abba133843ca39e",
+  "thread": "01a27529-871e-7361-8675-37eda5197e17",
+  "turn": "01a27529-89a9-71d3-b064-728c06ce343f",
+  "call_n": 62,
+  "web_tool_bodies": 9,
+  "called": [
+   "mcp__ra_peer__rd_control",
+   "mcp__ra_peer__rd_fusion_collaborate",
+   "mcp__ra_peer__rd_read",
+   "web__run"
+  ],
+  "work": "d6c5a6d5-c0c6-4d00-8101-a5e2a065fa64",
+  "state": "completed",
+  "peer_summary": {
+   "redacted-device-01_describe_READ_": 1,
+   "redacted-device-01_run_command_SUCCEEDED_": 50
+  },
+  "duration_ms": 1084617
+ },
+ "c": {
+  "sha256": "94a9e021f21c515f375da5dd31c9287febe59fff50b9917fbb343266cdbbebef",
+  "contexts": [
+   {
+    "model": "gpt-6.2-sol",
+    "service_tier": null,
+    "effort": "high",
+    "turn_id": "01a27564-21f2-7b32-a5b3-3e121d61f4d4",
+    "cwd": "/home/lihe/atest/oce-z11-20261214/c"
+   }
+  ],
+  "work": "cd5ead50-8764-4c61-8ea9-e3318672662d",
+  "thread": "01a27564-1f76-7a61-919f-dee625afd313",
+  "state": "completed",
+  "peer_summary": {
+   "redacted-device-01_run_command_SUCCEEDED_": 1
+  },
+  "duration_ms": 16160
+ }
+}

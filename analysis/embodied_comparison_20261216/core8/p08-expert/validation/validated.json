@@ -1,0 +1,10 @@
+[
+  {
+    "path": "validation/seed-1502",
+    "seed": 1502,
+    "controls": 921,
+    "frames": 116,
+    "first_stable": 868,
+    "stable_steps": 73
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "status": "verified",
+  "at": 1797550754.2233188,
+  "p01_formal": [
+    2,
+    3,
+    4
+  ],
+  "p01_practice": 0,
+  "storage_formal": [
+    "state0",
+    "state1",
+    "state2"
+  ],
+  "storage_practice": "state4",
+  "p01_initial_hashes": {
+    "0": "795c456432924c9c03ea0c427b672a6922d0693a5e729d42fe00d3821559bbe1",
+    "2": "37765325d6e4cbe4d214749aa5c7eccddf38e6b0232572e0e90659ac52169599",
+    "3": "929b1ca3011d4676ae84acd54294b84031b0a73050dfa479078f754124f34c4c",
+    "4": "ce75f6a48565e9db62ed12e521243a1c44b23d0867e911c4864663ea781029d9"
+  },
+  "storage_model_hashes": {
+    "state0": "6ff0ed21cc389d981b9b741345a08e0704224ea18d0a1f808dc42888618ef9f5",
+    "state1": "b4b319d509795126b2d0930e512061693786e7c258b8cfca882636db796902f3",
+    "state2": "05926c8713a5cd3473941920684421f10ec4bc61185d155f5e7c3b7f8a23bc50",
+    "state4": "55722416c7f002b7f50cc9642ae5a1a6fd88a0b5d03c9dc9a95bbfd7f5270e82"
+  },
+  "storage_initial_status": {
+    "state0": "FAIL",
+    "state1": "FAIL",
+    "state2": "FAIL",
+    "state4": "FAIL"
+  },
+  "p01_initial_image_hashes": {
+    "0": {
+      "agentview": "64480591014488d5a37553f68b81e63b01af97acc2c2712feb49c4a360fed04e",
+      "robot0_eye_in_hand": "9e080ec93c28fe8024cc005eff6e70af1c8394facb4216328ad5c1b3e53a72b7"
+    },
+    "2": {
+      "agentview": "b21808288662da312dcad4870894451f063fe6410b7fe0184a4ba4816732fe84",
+      "robot0_eye_in_hand": "cf31a243c162ac2944872988f7e15524de1682f2490824ec72500ef4f5502b16"
+    },
+    "3": {
+      "agentview": "a6df578536e81a8a400a07d7bee2a06ee66f130c438b5a2087d61abe4a7b69f6",
+      "robot0_eye_in_hand": "b70dcc2580bb5f734118ef1bd70418ae02584b183f96262289cc17f1c47fbdff"
+    },
+    "4": {
+      "agentview": "b4dfcaf1834fbbe50b56492fcd6ad90b6bc81c16e277d51f686c61a17a6bc40a",
+      "robot0_eye_in_hand": "00f043d8ed3d82ecf9fc914f71c7e836d19406ba0886e07d277617e0e26e8624"
+    }
+  },
+  "preflight_file_sha256": "4866b7b5da417a51077910d43e75dbaa7e497cc460b689ac0438d8a6f6ad193c"
+}

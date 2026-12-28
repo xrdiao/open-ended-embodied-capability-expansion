@@ -1,0 +1,445 @@
+{
+  "system": {
+    "operation_id": "redacted-operation-07",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "Z13_FREEZE_VALID\ndrwxrwxr-x 2 sysu sysu 4096 Dec  8 08:44 robots/g1/g1_sim\ndrwxrwxr-x 3 sysu sysu 4096 Dec  8 09:32 robots/g1/.assets/unitree_sdk2_python\ndrwxrwxr-x 4 sysu sysu 4096 Dec 14 05:03 ../oce-z9-20261214/ubuntu-tools\ndrwxrwxr-x 20 sysu sysu 4096 Dec  5 05:46 /home/sysu/miniforge3/envs/franka_ros\n../oce-z13-20261215/eval/a2/0/trace.npz\n../oce-z13-20261215/eval/a2/1/trace.npz\n../oce-z13-20261215/eval/a3/0/trace.npz\n../oce-z13-20261215/eval/a3/1/trace.npz\n../oce-z13-20261215/eval/a4/0/trace.npz\n../oce-z13-20261215/eval/a4/1/trace.npz\n../oce-z13-20261215/eval/a5/0/trace.npz\n../oce-z13-20261215/eval/a5/1/trace.npz\n../oce-z13-20261215/eval/b3/0/trace.npz\n../oce-z13-20261215/eval/b3/1/trace.npz\n../oce-z13-20261215/eval/b4/0/trace.npz\n../oce-z13-20261215/eval/b4/1/trace.npz\n../oce-z13-20261215/eval/b5/0/trace.npz\n../oce-z13-20261215/eval/b5/1/trace.npz\n../oce-z13-20261215/eval/c3/0/trace.npz\n../oce-z13-20261215/eval/c3/1/trace.npz\n../oce-z13-20261215/eval/c4/0/trace.npz\n../oce-z13-20261215/eval/c4/1/trace.npz\n../oce-z13-20261215/eval/c5/0/trace.npz\n../oce-z13-20261215/eval/c5/1/trace.npz\n../oce-z13-20261215/eval/d2/0/trace.npz\n../oce-z13-20261215/eval/d2/1/trace.npz\n../oce-z13-20261215/eval/d3/0/trace.npz\n../oce-z13-20261215/eval/d3/1/trace.npz\n../oce-z13-20261215/eval/d4/0/trace.npz\n../oce-z13-20261215/eval/d4/1/trace.npz\n../oce-z13-20261215/eval/d5/0/trace.npz\n../oce-z13-20261215/eval/d5/1/trace.npz\n../oce-z13-20261215/eval/x0/0/trace.npz\n../oce-z13-20261215/eval/x0/1/trace.npz\n../oce-z13-20261215/eval/y0/0/trace.npz\n../oce-z13-20261215/eval/y0/1/trace.npz\nrobots/g1/g1_sim/dds.py\nrobots/g1/g1_sim/estimate.py\nrobots/g1/g1_sim/__main__.py\nrobots/g1/g1_sim/plant.py\nrobots/g1/g1_sim/ros.py\n1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\n    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00\n",
+      "stderr": "sha256sum: analysis/z13_20261215/fixture.sha256: no file was verified\n",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 209,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  },
+  "align": {
+    "operation_id": "redacted-operation-05",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "python 3.12.16 mujoco 3.3.7 numpy 2.5.5\nsupine historical {('367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15', '20acedde92f4b51cd268cc6460638e2b5b3e8ba5643d439f93cde33095138a85'): 16} current ('367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15', '20acedde92f4b51cd268cc6460638e2b5b3e8ba5643d439f93cde33095138a85') MATCH True\nh1 historical {('3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca', '2d8e37df21db0cf13d3e848ff373342fe4c27fd65af9d65ba60aacfe80195543'): 16} current ('3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca', '2d8e37df21db0cf13d3e848ff373342fe4c27fd65af9d65ba60aacfe80195543') MATCH True\n",
+      "stderr": "",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 10043,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  },
+  "judge-precheck": {
+    "operation_id": "redacted-operation-04",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "{'pose': 'supine', 'initial_sha256': '367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15', 'rc': 23, 'task_status': 'FAIL', 'post_exit_stance': False, 'sustained': False, 'safety_status': 'NOT_FULLY_EVALUATED'}\n{'pose': 'h1', 'initial_sha256': '3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca', 'rc': 23, 'task_status': 'FAIL', 'post_exit_stance': False, 'sustained': False, 'safety_status': 'NOT_FULLY_EVALUATED'}\n{\"ifaces\": [[1, \"lo\"]], \"net\": \"net:[4026532452]\"}",
+      "stderr": "",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 15805,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  },
+  "settings": {
+    "device": "1ab77cd3",
+    "ready": true,
+    "partial": false,
+    "settings_check": {
+      "app": "codex",
+      "state": "available",
+      "selection": {
+        "model": "gpt-6.2-sol",
+        "effort": "high",
+        "fast": "default"
+      },
+      "available": {
+        "model": [
+          "gpt-6.3-astra",
+          "gpt-6.2-astra",
+          "gpt-6.2-sol",
+          "gpt-6.1-terra",
+          "gpt-6.1-sol",
+          "gpt-6-astra",
+          "gpt-6-sol",
+          "gpt-6-luna",
+          "gpt-5.6-luna"
+        ],
+        "effort": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max",
+          "ultra"
+        ],
+        "fast": [
+          "default",
+          "priority",
+          "ultrafast"
+        ]
+      }
+    },
+    "computer_id": "redacted-device-02",
+    "device_id": "1ab77cd3",
+    "apps": {
+      "codex": {
+        "app": "codex",
+        "name": "Codex",
+        "available": true,
+        "task_submission_modes": [
+          "idle",
+          "queue",
+          "now"
+        ],
+        "approval_modes": [
+          "approve_for_me",
+          "ask"
+        ],
+        "runtime_availability": {
+          "state": "ready"
+        },
+        "inference": {
+          "state": "unobserved"
+        },
+        "session_count": 237,
+        "sendable_session_count": 236,
+        "dispatch": {
+          "limit": 2,
+          "in_use": 1,
+          "complete": true,
+          "capacity_scope": "host_app",
+          "limit_scope": "device_app",
+          "caller_in_use": 0,
+          "device_in_use": 1,
+          "seat_sources": {
+            "other_tasks": 1
+          },
+          "remaining_slots": 1,
+          "caller_complete": true,
+          "fusion_workers": {
+            "limit": 3,
+            "in_use": 0,
+            "remaining_slots": 3,
+            "complete": true,
+            "capacity_scope": "host_app"
+          },
+          "dispatchable": true
+        }
+      }
+    },
+    "version": "45554952d42227cd05c76472be7bc3db14b84cfe716205d93ec4b034673084f7"
+  },
+  "scope-probe": {
+    "operation_id": "redacted-operation-11",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-02",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "A0 {\"model\": \"gpt-6.2-sol\", \"serviceTier\": \"default\", \"reasoningEffort\": \"high\", \"instructionSources\": [], \"cwd\": \"/scene\"}\nA1 {\"model\": \"gpt-6.2-sol\", \"serviceTier\": \"default\", \"reasoningEffort\": \"high\", \"instructionSources\": [], \"cwd\": \"/scene\"}\n",
+      "stderr": "Traceback (most recent call last):\n  File \"<stdin>\", line 35, in <module>\nRuntimeError: A2 wrong settings {'model': 'gpt-6.2-sol', 'serviceTier': 'default', 'reasoningEffort': 'high', 'instructionSources': [], 'cwd': '/scene'}\n",
+      "exit_code": 1,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 5967,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "failed"
+    }
+  },
+  "a2-alt": {
+    "operation_id": "redacted-operation-02",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-02",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "init {'id': 1, 'result': {'userAgent': 'oce-g1-preflight/0.177.4 (Ubuntu 22.4.0; x86_64) unknown (oce-g1-preflight; 1.0)', 'codexHome': '/session', 'platformFamily': 'unix', 'platformOs': 'linux'}}\n2 {'model': 'gpt-6.2-sol', 'serviceTier': 'default', 'reasoningEffort': 'high', 'instructionSources': ['/scene/AGENTS.md'], 'cwd': '/scene', 'environments': None}\n3 {'model': 'gpt-6.2-sol', 'serviceTier': 'default', 'reasoningEffort': 'high', 'instructionSources': [], 'cwd': '/scene', 'environments': None}\n4 {'model': 'gpt-6.2-sol', 'serviceTier': 'default', 'reasoningEffort': 'high', 'instructionSources': [], 'cwd': '/scene', 'environments': None}\n5 {'model': 'gpt-6.2-sol', 'serviceTier': 'default', 'reasoningEffort': 'high', 'instructionSources': ['/scene/AGENTS.md'], 'cwd': '/scene', 'environments': None}\n",
+      "stderr": "",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 1868,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  },
+  "lihe-real-probes": {
+    "operation_id": "redacted-operation-10",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-02",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "{\"status\": \"verified\", \"thread\": \"01a282c2-19b5-7120-876b-cd8b6081f917\", \"settings\": {\"model\": \"gpt-6.2-sol\", \"reasoningEffort\": \"high\", \"serviceTier\": \"default\", \"instructionSources\": [], \"cwd\": \"/scene\", \"modelProvider\": \"openai\"}}\n{\"status\": \"verified\", \"thread\": \"01a282c2-22ad-71f1-a61b-518dd4843473\", \"settings\": {\"model\": \"gpt-6.2-sol\", \"reasoningEffort\": \"high\", \"serviceTier\": \"default\", \"instructionSources\": [], \"cwd\": \"/scene\", \"modelProvider\": \"openai\"}}\n{\"status\": \"verified\", \"thread\": \"01a282c2-2afc-76a0-aacc-026124ede146\", \"settings\": {\"model\": \"gpt-6.2-sol\", \"reasoningEffort\": \"high\", \"serviceTier\": \"default\", \"instructionSources\": [\"/scene/AGENTS.md\"], \"cwd\": \"/scene\", \"modelProvider\": \"openai\"}}\n9fb9029010b42c86c6bdd1833677b753ab477a334532df962503a0b4f1e2a885  native.py\n56536647af447a6eef55624d5e325f95aa7186b1ea8b07a6038fdd9ea5fe739f  TASK.txt\n",
+      "stderr": "",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 6518,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  },
+  "resources2": {
+    "computer_id": "redacted-device-02",
+    "name": "lihe-MS-7D94",
+    "hardware": {
+      "cpu": {
+        "logical_cores": 28,
+        "available_cores": 28,
+        "utilization_pct": 61,
+        "load_average": [
+          12.85,
+          12.37,
+          11.82
+        ]
+      },
+      "memory": {
+        "total_bytes": 33404477440,
+        "available_bytes": 3675430912
+      },
+      "disk": {
+        "total_bytes": 1967317549056,
+        "available_bytes": 425154314240
+      },
+      "gpu": [
+        {
+          "name": "NVIDIA GeForce RTX 4090",
+          "memory_total_mib": 49140,
+          "memory_used_mib": 47989,
+          "utilization_pct": 99
+        },
+        {
+          "name": "NVIDIA GeForce RTX 2080 Ti",
+          "memory_total_mib": 11264,
+          "memory_used_mib": 1066,
+          "utilization_pct": 1
+        }
+      ]
+    },
+    "dispatch_activity": {
+      "scope": "local_host",
+      "observed_at": 1797489612602,
+      "ordinary": {
+        "occupied": 1,
+        "complete": true,
+        "by_app": [
+          {
+            "app": "codex",
+            "occupied": 1,
+            "seat_sources": {
+              "other_tasks": 1
+            }
+          }
+        ]
+      },
+      "fusion_main": {
+        "occupied": 0,
+        "complete": true
+      },
+      "fusion_workers": {
+        "occupied": 0,
+        "complete": true
+      },
+      "historical": {
+        "stale_held": 0,
+        "expired_unconfirmed": 0,
+        "source": "cached_task_ledger",
+        "verification_required": true
+      },
+      "partial": false
+    },
+    "agents": [
+      {
+        "app": "opencode",
+        "state": "ready",
+        "dispatchable": true,
+        "can_create_task": true,
+        "scoped_execution": true,
+        "in_use": 0,
+        "available": 2,
+        "limit": 2,
+        "caller_in_use": 0,
+        "capacity_scope": "host_app",
+        "limit_scope": "device_app",
+        "fusion_workers": {
+          "limit": 3,
+          "in_use": 0,
+          "remaining_slots": 3,
+          "complete": true,
+          "capacity_scope": "host_app"
+        }
+      },
+      {
+        "app": "codex",
+        "state": "ready",
+        "dispatchable": true,
+        "can_create_task": true,
+        "in_use": 1,
+        "available": 1,
+        "limit": 2,
+        "caller_in_use": 0,
+        "device_in_use": 1,
+        "seat_sources": {
+          "other_tasks": 1
+        },
+        "capacity_scope": "host_app",
+        "limit_scope": "device_app",
+        "fusion_workers": {
+          "limit": 3,
+          "in_use": 0,
+          "remaining_slots": 3,
+          "complete": true,
+          "capacity_scope": "host_app"
+        }
+      },
+      {
+        "app": "cursor",
+        "state": "ready",
+        "dispatchable": true,
+        "can_create_task": true,
+        "in_use": 0,
+        "available": 2,
+        "limit": 2,
+        "caller_in_use": 0,
+        "capacity_scope": "host_app",
+        "limit_scope": "device_app",
+        "fusion_workers": {
+          "limit": 3,
+          "in_use": 0,
+          "remaining_slots": 3,
+          "complete": true,
+          "capacity_scope": "host_app"
+        }
+      },
+      {
+        "app": "devin",
+        "state": "ready",
+        "dispatchable": true,
+        "can_create_task": true,
+        "in_use": 0,
+        "available": 2,
+        "limit": 2,
+        "caller_in_use": 0,
+        "capacity_scope": "host_app",
+        "limit_scope": "device_app",
+        "fusion_workers": {
+          "limit": 3,
+          "in_use": 0,
+          "remaining_slots": 3,
+          "complete": true,
+          "capacity_scope": "host_app"
+        }
+      }
+    ],
+    "unavailable_agent_count": 2,
+    "sessions": {
+      "active": 1,
+      "waiting": 0,
+      "partial": false
+    }
+  },
+  "sysu-network-check": {
+    "operation_id": "redacted-operation-08",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "A0 {'rc': 0, 'output': ''}\nA1 {'rc': 0, 'output': ''}\nA2 {'rc': 0, 'output': 'usage: cap.py search [-h] [--input INPUT] [--output OUTPUT] [--k K]\\n                     [--callable-only]\\n                     need\\n\\npositional arguments:\\n  need\\n\\noptions:\\n  -h, --help       show this help message and exit\\n  --input INPUT\\n  --output OUTPUT\\n  --k K\\n  --callable-only\\n'}\npilot_wrapper_offline_neutral {'rc': 23, 'output': ''}\nCONNECT github.com 443\nproxy_error ValueError: destination is outside public Internet\nCONNECT github.com 443\nproxy_error ValueError: destination is outside public Internet\nCONNECT github.com 443\nproxy_error ValueError: destination is outside public Internet\n",
+      "stderr": "",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 9648,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  },
+  "seed.tar.gz-status": {
+    "operation_id": "redacted-operation-01",
+    "operation": "transfer_file",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "current_transfer": {
+      "state": "COMPLETED",
+      "offset": 385941,
+      "total": 385941,
+      "sha256": "67b64fcee5cb17702154998b7e560f1107989b95a1eb2b2aafaa9cc4c798f99a"
+    }
+  },
+  "python-transfer-verified": {
+    "operation_id": "redacted-operation-03",
+    "operation": "transfer_file",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "current_transfer": {
+      "state": "COMPLETED",
+      "offset": 27176978,
+      "total": 27176978,
+      "sha256": "1c21c701ad8f06066bf63a66784598f99cf2c63e35ae16b25c4c6f5c62e64cbf"
+    },
+    "version": "df230c34ae6c4718d1894f27c6af6e2f8984b439d2fe5ef9607615624366e894"
+  },
+  "materialize": {
+    "operation_id": "redacted-operation-09",
+    "operation": "run_command",
+    "state_source": "operation_receipt",
+    "state": "SUCCEEDED",
+    "computer_id": "redacted-device-01",
+    "result": {
+      "tracking_scope": "shell",
+      "stdout": "seed.tar.gz: OK\npython-runtime.tar.gz: OK\n3.11.15 OpenSSL 3.5.7 9 Jun 2026\ntemplates/A0:\n.\n..\nTASK.txt\n\ntemplates/A1:\n.\n..\nMETA_SKILL.md\nTASK.txt\n\ntemplates/A2:\n.\n..\nAGENTS.md\nartifact-cache\nartifact_store\ncap\nCAPABILITY_INDEX.md\nenv.sh\nevidence\nMETA_SKILL.md\nskills\nTASK.txt\nwork\n118\n",
+      "stderr": "",
+      "exit_code": 0,
+      "exit_signal": null,
+      "timed_out": false,
+      "shell_exit_observed": true,
+      "termination_reason": "exit",
+      "duration_ms": 784,
+      "stdout_truncated": false,
+      "stderr_truncated": false,
+      "process_state": "succeeded"
+    }
+  }
+}

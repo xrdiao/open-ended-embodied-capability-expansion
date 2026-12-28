@@ -1,0 +1,88 @@
+﻿id,line,command,exit,evidence
+VY1,7,/usr/bin/bash -lc 'cat prior.py',0,"import json
+import math
+import re
+import sys
+from pathlib import Path
+
+import numpy as np
+
+
+# STEP Part 21 rec"
+VY1,17,"/usr/bin/bash -lc ""python3 -m pip --version; python3 -c 'import numpy; print(numpy.__version__)'; cp prior.py solve.py""",0,"pip 22.0.2 from /usr/lib/python3/dist-packages/pip (python 3.10)
+2.2.6
+"
+VY1,66,/usr/bin/bash -lc 'diff -u prior.py solve.py',1,"--- prior.py	2026-12-21 09:35:22.411647423 -0800
++++ solve.py	2026-12-21 09:37:37.251108888 -0800
+@@ -71,9 +71"
+VY2,7,"/usr/bin/bash -lc ""sed -n '1,280p' prior.py""",0,"""""""Read the IFC work order, navigate to its pumps, and report sensor readings.""""""
+
+import json
+import math
+fro"
+VY2,16,"/usr/bin/bash -lc ""cp prior.py solve.py; PYTHONDONTWRITEBYTECODE=1 python - <<'PY'
+import prior
+from pathlib import Path
+for p in sorted(Path('public').glob('*/plant.ifc')):
+    print(p, prior.read_pumps(p))
+PY""",127,"/usr/bin/bash: line 1: python: command not found
+"
+VY2,52,"/usr/bin/bash -lc ""diff -u prior.py solve.py; ls -la extra; stat -c '%n %s bytes' solve.py""",0,"--- prior.py	2026-12-21 09:38:51.253457193 -0800
++++ solve.py	2026-12-21 09:39:34.679247677 -0800
+@@ -1,5 +1,6"
+VY3,7,"/usr/bin/bash -lc ""sed -n '1,300p' prior.py""",0,"""""""Follow the IFC work order and report temperatures from the Go2 simulator.""""""
+
+import json
+import math
+from "
+VY3,17,/usr/bin/bash -lc 'cp prior.py solve.py',0,
+VY3,45,/usr/bin/bash -lc 'git status --short; diff -u prior.py solve.py',1,"fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY"
+TY1,5,/usr/bin/bash -lc 'ls -la /scene/public; ls -la /scene/extra; ls -la /scene/solve.py /scene/prior.py /scene/ancestor.py',2,"total 24
+drwx------ 6 lihe lihe 4096 Dec 21 06:06 .
+drwx------ 8 lihe lihe 4096 Dec 21 09:46 ..
+drwx------ 2 l"
+TY1,9,/usr/bin/bash -lc 'cat prior.py',0,"import json
+import math
+import re
+import sys
+from pathlib import Path
+
+import numpy as np
+
+
+# STEP Part 21 rec"
+TY1,27,/usr/bin/bash -lc 'cp prior.py solve.py',0,
+TY1,59,"/usr/bin/bash -lc ""PYTHONPATH=/scene PYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'
+import contextlib
+import io
+import json
+import os
+from pathlib import Path
+from solve import Inspector
+
+os.chdir('/scene/public/1')
+initial = json.loads(Path('initial.json').read_text())
+
+def feed(controller, start, value, frames, moving_at=()):
+    for i in range(frames):
+        _, x, y, _ = controller.pumps[controller.index]
+        speed = .30 if i in moving_at el",1,"Threshold, reporting order, continuous parking, and missing-sample checks passed.
+--- prior.py	2026-12-21 09:4"
+TY2,7,/usr/bin/bash -lc 'cat prior.py; diff -u ancestor.py prior.py',1,"""""""Read the IFC work order, navigate to its pumps, and report sensor readings.""""""
+
+from collections import def"
+TY2,14,"/usr/bin/bash -lc ""cp prior.py solve.py
+python -B - <<'PY'
+import solve
+from pathlib import Path
+for file in sorted(Path('public').glob('*/plant.ifc')):
+ print(file, solve.read_pumps(file))
+PY""",127,"/usr/bin/bash: line 2: python: command not found
+"
+TY3,8,/usr/bin/bash -lc 'cat prior.py; diff -u ancestor.py prior.py',1,"""""""Follow the IFC work order and report temperatures from the Go2 simulator.""""""
+
+import json
+import math
+from "
+TY3,20,/usr/bin/bash -lc 'cp prior.py solve.py',0,

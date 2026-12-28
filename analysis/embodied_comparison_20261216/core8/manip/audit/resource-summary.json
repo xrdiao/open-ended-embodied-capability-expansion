@@ -1,0 +1,153 @@
+{
+  "A05/L1": {
+    "training_wall_seconds": 135.791,
+    "trained_checkpoint_sha256": "bfd0180ffc6b0f4c97b05973f92797586ce7c2880bbe6647e86f6b7a4c24c7d2",
+    "training_metadata": {
+      "method": "L1",
+      "act_commit": "742c753c0d4a5d87076c8f69e5628c79a8cc5488",
+      "seed": 810051,
+      "steps": 1000,
+      "batch_size": 8,
+      "chunk": 100,
+      "image_shape": [
+        120,
+        160,
+        3
+      ],
+      "camera": "overhead_cam",
+      "control_hz": 20,
+      "demonstration_rgb_stride": 18,
+      "demonstration_shadow_map": 512,
+      "formal_camera_preprocess": "frozen public overhead RGB resized bilinearly to 160\u00d7120",
+      "demo_steps": [
+        841,
+        841,
+        841,
+        841,
+        841,
+        841
+      ],
+      "demo_files": [
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L1-demos/A05-1205/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L1-demos/A05-1206/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L1-demos/A05-1207/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L1-demos/A05-1209/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L1-demos/A05-1210/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L1-demos/A05-1211/demo.npz"
+      ]
+    },
+    "cases_wall_seconds": {
+      "A05-0": 57.159,
+      "A05-1": 57.981,
+      "A05-2": 56.794,
+      "A05-3": 57.183,
+      "A05-4": 56.861
+    },
+    "device_peak_sample_mib": 3731,
+    "gpu_sample_count": 141,
+    "sample_logs": [
+      "upstream/logs/L1-A05-gpu.csv"
+    ]
+  },
+  "X02/L2": {
+    "training_wall_seconds": 64.289,
+    "trained_checkpoint_sha256": "a8b729b9301112fc0745bf654514c926e7d4b3a2828680d010d54ceb58a56bb0",
+    "training_metadata": {
+      "method": "L2",
+      "task": "X02",
+      "commit": "5ba07ac6661db573af695b419a7947ecb704690f",
+      "seed": 20261216,
+      "updates": 1000,
+      "batch": 8,
+      "camera": "overhead",
+      "image_size": 96,
+      "horizon": 16,
+      "n_action_steps": 8,
+      "denoiser_steps": 100,
+      "demo_rgb_stride": 8,
+      "demo_shadow_map": 512,
+      "demonstrations": [
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2200/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2202/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2203/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2204/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2205/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2206/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-X02-demos/X02-2209/demo.npz"
+      ],
+      "x02_report": "Four task report channels learned with actuator actions; latest chunk mean threshold 0.5."
+    },
+    "cases_wall_seconds": {
+      "X02-0": 226.682,
+      "X02-1": 229.946,
+      "X02-2": 226.87,
+      "X02-3": 228.976,
+      "X02-4": 226.943
+    },
+    "device_peak_sample_mib": 2180,
+    "gpu_sample_count": 402,
+    "sample_logs": [
+      "upstream/logs/L2-X02-gpu.csv"
+    ]
+  },
+  "P08/L2": {
+    "training_wall_seconds": 65.815,
+    "trained_checkpoint_sha256": "344be8ffe49926f84860c1d8631cae7ce6de73bd535df2413f76629d51f83df3",
+    "training_metadata": {
+      "method": "L2",
+      "task": "P08",
+      "commit": "5ba07ac6661db573af695b419a7947ecb704690f",
+      "seed": 20261216,
+      "updates": 1000,
+      "batch": 8,
+      "camera": "overhead",
+      "image_size": 96,
+      "horizon": 16,
+      "n_action_steps": 8,
+      "denoiser_steps": 100,
+      "demo_rgb_stride": 8,
+      "demo_shadow_map": 512,
+      "demonstrations": [
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-P08-demos/P08-2201/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-P08-demos/P08-2206/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-P08-demos/P08-2214/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-P08-demos/P08-2223/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-P08-demos/P08-2258/demo.npz",
+        "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/manip/dev/L2-P08-demos/P08-2270/demo.npz"
+      ],
+      "x02_report": "Four task report channels learned with actuator actions; latest chunk mean threshold 0.5."
+    },
+    "cases_wall_seconds": {
+      "P08-0": 164.652,
+      "P08-1": 186.973,
+      "P08-2": 166.254,
+      "P08-3": 168.551,
+      "P08-4": 173.35
+    },
+    "device_peak_sample_mib": 2559,
+    "gpu_sample_count": 310,
+    "sample_logs": [
+      "upstream/logs/L2-P08-gpu.csv"
+    ]
+  },
+  "A05/V9": {
+    "checkpoint_revision": "27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f",
+    "loaded_checkpoint_sha256": "6fe4fbeb8d5f9c5bf4a865c2d2385f67364816b197683757e580bc66a52aa7a2",
+    "cases_wall_seconds": {
+      "A05-0": 118.427,
+      "A05-1": 120.402,
+      "A05-2": 119.973,
+      "A05-3": 120.127,
+      "A05-4": 120.953
+    },
+    "resource_scope": "Device samples during A05-0..3. A05-4 has only start/end readings.",
+    "device_peak_sample_mib": 2295,
+    "gpu_sample_count": 242,
+    "sample_logs": [
+      "upstream/logs/v9-retry-A05-0-gpu.csv",
+      "upstream/logs/v9-retry-A05-1-gpu.csv",
+      "upstream/logs/v9-retry-A05-2-gpu.csv",
+      "upstream/logs/v9-retry-A05-3-gpu.csv"
+    ]
+  }
+}

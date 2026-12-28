@@ -1,0 +1,68 @@
+{
+  "motion": {
+    "body": "person",
+    "points": [
+      [
+        2.5,
+        -0.18
+      ],
+      [
+        3.55,
+        -0.18
+      ],
+      [
+        4.55,
+        0.8600000000000001
+      ],
+      [
+        5.68,
+        0.8600000000000001
+      ],
+      [
+        6.39,
+        -0.10999999999999999
+      ],
+      [
+        7.24,
+        0.06
+      ],
+      [
+        8.35,
+        1.26
+      ],
+      [
+        9.5,
+        1.52
+      ]
+    ],
+    "activation_distance_m": 10.0,
+    "activation_hold_s": 5.0,
+    "speed_mps": 0.34,
+    "pause_fraction": 0.49,
+    "pause_s": 3.5
+  },
+  "rules": {
+    "tracking_radius_m": 2.75,
+    "minimum_distance_coverage": 0.8,
+    "terminal_radius_m": 2.4,
+    "terminal_hold_s": 2.5,
+    "stable_seconds": 1.0,
+    "max_linear_speed": 0.08,
+    "max_angular_speed": 0.15,
+    "max_tilt_deg": 15
+  },
+  "ground_geoms": [
+    "floor"
+  ],
+  "forbidden_collision_geoms": [
+    "person_contact",
+    "e4_utility_box"
+  ],
+  "task": 2,
+  "robot": "go2",
+  "initial": "standing",
+  "observer": "standing_recovery",
+  "yaw": 0,
+  "model": "scene/t2_2.xml",
+  "model_sha256": "b795486388864b86f396dda052db5928aade6ae52761fb0f3b03bf1394d42523"
+}

@@ -1,0 +1,144 @@
+{
+  "M1": {
+    "source": {
+      "rosclaw": {
+        "repository": "https://github.com/ROSClaw/rosclaw",
+        "commit": "d09cf11190e85b241e97f2aec1ca3518e2859c8b"
+      },
+      "rosclaw-ros2": {
+        "repository": "https://github.com/ROSClaw/rosclaw-ros2",
+        "commit": "735c5abb315c798e3f7c678b4ed8d3fb9c030d9f"
+      },
+      "rosclaw-plugin": {
+        "repository": "https://github.com/ROSClaw/rosclaw-plugin",
+        "commit": "21d69a7dce3498a77688e730ff1863ce0649516c"
+      }
+    },
+    "paper": "https://arxiv.org/abs/2603.26997",
+    "paper_artifact_http_status": 401,
+    "source_identity_evidence": "The paper lists Marcus Anthony Arnett. The ROS2 repo commit is authored by Marcus Arnett; its stack names OpenDive links, ROSClaw OpenClaw plugin, and TurtleBot3/Go2/G1 profiles.",
+    "source_sha256": {
+      "baselines/upstream/m1_arxiv": "4098019eb67c1cd9aa9198cfb0cd5e8859dfb74a783639b8f2acfcb8ba10d490",
+      "baselines/src/m1-ros2/rosclaw_bringup/config/turtlebot3/perception.yaml": "9b23c7dd706dc8ac656b1b0a01a30a89e7fe20fcc3b33d2aa60b51d7bb8b0759",
+      "baselines/src/m1-ros2/rosclaw_bringup/config/go2/perception.yaml": "c364535e93f3f7da01c5cb1c5fb9e8fc56274f2e7c210b42b3b2d16be4d79c48",
+      "baselines/src/m1-ros2/rosclaw_bringup/config/go2/safety_policy.yaml": "49b378797e22414ec8e7b06003b152d7d259d2dc6988c6546b37a522ace22fd7",
+      "baselines/src/m1-plugin/src/tools/ros2-publish.ts": "e09d7892496e0110760bba053fa5b39896029518b3314383938bb312917a2296",
+      "baselines/src/m1-plugin/src/tools/ros2-service.ts": "4cb34698257da97d83b01bfb312b369bee1d445feead30a718262ba797e45efc",
+      "baselines/src/m1-plugin/src/tools/ros2-camera.ts": "9fd042492cf9f6ab79ad749b7f4c7072529dcaa322c22d1199ba706db7301827"
+    },
+    "backend_requirement": "OpenClaw model gateway and an authorized enrolled provider; paper parity uses GPT-5.2.",
+    "runtime_observed": {
+      "openclaw_in_path": false,
+      "colcon_in_path": false,
+      "rosbridge_importable": false,
+      "rclpy_importable": true,
+      "provider_env_names_present": {
+        "OPENAI_API_KEY": false,
+        "ANTHROPIC_API_KEY": false,
+        "GEMINI_API_KEY": false,
+        "GOOGLE_API_KEY": false
+      }
+    },
+    "closures": 0,
+    "trained_weights": "None separately furnished by ROSClaw; decisions require the provider model.",
+    "T03": {
+      "native_source_profile": "TurtleBot3. Stock docs explicitly distinguish Burger without camera and Waffle.",
+      "compatible_raw_inputs": "LaserScan, odometry and ROS 2 introspection.",
+      "needed_adaptation": "Keep native drive enable as a service and pass fresh stamped base-frame velocity through the original publish API; verify plugin safety validation for TwistStamped. No added camera, navigation skill or default enable.",
+      "blocker": "No authorized OpenClaw decision backend in the task-scoped sysu environment; source-only ROS discovery does not qualify as a formal method rollout."
+    },
+    "Q03": {
+      "native_source_profile": "Go2 ROS profile expects a ROS CompressedImage topic and a ROS cmd_vel transport.",
+      "observed_simulation_interface": "Original Go2 EDU simulator exposes SDK2-only front RGB JPEG and SportClient/DDS. Its public API does not provide the profile's depth-image stream.",
+      "needed_adaptation": "A verified SDK2-to-ROS bridge for the same RGB JPEG, proprioception and movement; record changing the profile to RGB. Recheck original model gateway and vision service. No synthetic depth, QR decoder or task logic in the shim.",
+      "blocker": "ROSClaw OpenClaw model access is unprovisioned, and no verified same-scene SDK2-to-ROS profile was deployed. Stock Go2 profile cannot consume the task simulator's native streams."
+    }
+  },
+  "V8": {
+    "checkpoint": "https://huggingface.co/nvidia/GN1x-Tuned-Arena-G1-Loco-Manipulation",
+    "revision": "629479fedb1cf97c2f11ddc49eed951c5b750139",
+    "weights": {
+      "model-00001-of-00002.safetensors": {
+        "bytes": 4999367032,
+        "provider_sha256": "6df39ff02e5287c67699c3fb251994fca404805ae11b7f9b06b5a8d7fa36df92"
+      },
+      "model-00002-of-00002.safetensors": {
+        "bytes": 2586705312,
+        "provider_sha256": "0496aee159747f5ce42136b0a866c158c08df16d3aa43d6724b4944a35142b70"
+      }
+    },
+    "processor": "Official GR00T N1.6/T5; no inference was started.",
+    "training": "NVIDIA Isaac Lab Arena G1 locomanipulation demonstration dataset.",
+    "input_check": {
+      "head_rgb": true,
+      "reference_r5_recipe_matching_joint_names": 31,
+      "hf_current_embodiment_tag": "new_embodiment",
+      "hf_current_state_groups": [
+        "left_leg",
+        "right_leg",
+        "waist",
+        "left_arm",
+        "left_hand",
+        "right_arm",
+        "right_hand",
+        "left_wrist_pose",
+        "right_wrist_pose"
+      ],
+      "hf_current_action_groups": [
+        "left_leg",
+        "right_leg",
+        "waist",
+        "left_arm",
+        "left_hand",
+        "right_arm",
+        "right_hand",
+        "left_wrist_pose",
+        "right_wrist_pose",
+        "base_height_command",
+        "navigate_command",
+        "torso_orientation_rpy_command"
+      ]
+    },
+    "checkpoint_config": {
+      "action_horizon": 16,
+      "config_sha256": "6713ae6e9ee07ebf30f18a231bedcf9c06f8c64595d62529b6eb175498ef0526",
+      "metadata_sha256": "6e85d4437013bb1cd91a0d0f062b919d616a52f2d577cf4bafcea5d040fd339f"
+    },
+    "output_check": "H07 has no synchronized 50 Hz 28 upper-body joints + planar velocity + continuously commanded ground-relative pelvis height on its existing WBC. The high/low control modes are exclusive, and Boolean crouch inhibits nonzero velocity.",
+    "source_sha256": {
+      "h07_plant": "ccc3bc3665006ffa6afde9dfc50bbadb0e35251365fbc584b001d33895006532",
+      "arena_profile": "47e87d13e5ba99c82965316bbb087c208db537ad2179167433d726e5e780de34",
+      "arena_action_binding": "f72eb90a24ac7bcb1f57f2f78228035dcd32af6bc365eda070b0b76115d63ab3"
+    },
+    "blocker": "Frozen weights cannot be executed with an equivalent physical action interface. Requires a validated compatible whole-body adapter or training for the frozen H07 interface.",
+    "weights_downloaded": false,
+    "gpu_started": false
+  },
+  "R5": {
+    "source": "https://github.com/Open-RUA/uni-robot-agent",
+    "commit": "53510a3b6ce9e2c442d29a1ece912801032e3d95",
+    "arena_commit": "aad4f25f44cc439c363c2b60f1fd170dfd10d2a5",
+    "gr00t_n1_6_commit": "9b37aa1ce69c73c6d165233fa88128283bba4508",
+    "weight_revision": "dfe74af855007f26093f362cd2d7a2f404b64b93",
+    "checkpoint_config": {
+      "action_horizon": 50,
+      "config_sha256": "acd7f0cd662a02641f191273ec887e5a9619d1b91148f4dcebc2bab675435772",
+      "metadata_sha256": "6e85d4437013bb1cd91a0d0f062b919d616a52f2d577cf4bafcea5d040fd339f"
+    },
+    "weights": {
+      "model-00001-of-00002.safetensors": {
+        "bytes": 4991091456,
+        "provider_sha256": "29d7dc38f4fada7e8c1265f6ac7a938a30209d8d3271b8760e973ec506bb2ef7"
+      },
+      "model-00002-of-00002.safetensors": {
+        "bytes": 1582283096,
+        "provider_sha256": "be6a1dc023b99a4e9b0562dbf1660a216298815177151ca42c8a18c75876fe63"
+      }
+    },
+    "planner_actor_separation": "Uni-Robot-Agent planner/optional reviewer call actor_act; GR00T predicts action chunks; native Homie V2 supplies balance, legs and waist.",
+    "contract": "Requires isaaclab_arena, g1_wbc_joint and Homie V2 at 50 Hz, head RGB, 31 joint observations and one coordinated assembly. It admits only the Arena shelf-to-bin task with native proximity predicate.",
+    "blocker": "Original R5 admits a different task and native coordinated WBC. Frozen H07 requires two tables, release and stable tray support on MuJoCo Dex3. The required native action and environment contract has no verified same-scene binding.",
+    "weights_downloaded": false,
+    "gpu_started": false
+  }
+}

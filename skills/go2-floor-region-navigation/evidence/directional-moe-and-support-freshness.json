@@ -1,0 +1,55 @@
+{
+  "task": "go2-navigation-dev-002",
+  "level": "ros",
+  "admission": "candidate",
+  "upstream_commit": "004304b8b77bf31461bc4910dc77e0432b492362",
+  "weights_sha256": "2206659a6a23886446dcfc05d86888d6cdc9b8a4e31f44cbbc4e2d17ba3d6ead",
+  "tested_method": "Existing velocity policy targets exposed through the local robot runtime. Screen observed footholds for a directional request, forecast tilt from measured body rate, then check two independent range frames and contact pose during the stable stop sequence.",
+  "model_only_screens": [
+    {
+      "experiment": "upstream-plane-screen",
+      "configurations": 96,
+      "passes_one_meter_and_quiet": 0,
+      "sha256": "69d9d9cb65819f3e8bdf30f1ea427226bf1458d4f9cba0dc35dc1c9a1a26ead8"
+    },
+    {
+      "experiment": "servo-factorial",
+      "configurations": 96,
+      "passes_one_meter_and_quiet": 1,
+      "sha256": "15f1f291183f29bd20c01b57892467539ca356e3fa6fcc3f90f75f98005188f4"
+    },
+    {
+      "experiment": "directional-screen",
+      "configurations": 84,
+      "passes_one_meter_and_quiet": 15,
+      "sha256": "12bfc9d1e6bb4f29d0c463ef463da2011223cd6d1a64250240796fc735e1e462"
+    }
+  ],
+  "live_policy_replay_frames": 1050,
+  "active_exact_echo_age_histogram_ms": {
+    "20.0": 848
+  },
+  "limited_practice": {
+    "stable_stops": 3,
+    "max_travel_contact_only_m": 1.0026322755042634,
+    "stable_post_stop_contact_m": 0.8099563866301105,
+    "stable_range_change_m": 0.8460986676078786,
+    "complete_meter_and_stop": false
+  },
+  "freshness_failure_and_fixture": {
+    "observed_blocked_age_ms": 660,
+    "configured_age_limit_ms": 650,
+    "synthetic_refresh_age_ms": 60,
+    "stepped_plane_rejected": true,
+    "independent_from_map_job": true,
+    "fit_median_wall_ms": 0.37319700641091913,
+    "live_revalidation": false
+  },
+  "recorded_trace_sha256": [
+    "b97519421cb4319f5407c3ab8325f24052c4a3d5b33308b9c4e3098623577869",
+    "95666273928b4dc3759cdead2a89236d79615651c3c074257f3da8a525f0d22a",
+    "2576015de380ea71c33219fe8f84b975e025993bf23a101b653b439886c191bb",
+    "6cb9939c1dcf68b77748751861aa4ed77f0abc7e6458da984864cdb8fc96c1df"
+  ],
+  "local_candidate_code_sha256": "def47b7371694c64914618afd7fa5fd552dd8763da0534c425986271714cf9d8"
+}

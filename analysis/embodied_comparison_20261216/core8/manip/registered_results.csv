@@ -1,0 +1,41 @@
+task,case_id,method,status,formal_opened,physical_closed_loop,success,steps,reason,evidence,trajectory,binding
+P08,P08-0,L2,completed,1,1,0,1400,l2_control_budget,results/L2/P08-0/result.json,results/L2/P08-0/trajectory.jsonl,results/L2/P08-0/binding.json
+P08,P08-0,C2,interface_blocked,1,0,,0,Candidate explicitly submitted at step 0 after its camera parser rejected canonical pose field names.,results/C2/P08-0/formal/result.json,results/C2/P08-0/formal/trajectory.jsonl,results/C2/P08-0/formal/binding.json
+P08,P08-0,C2-compat,completed,1,1,0,203,submitted,results/C2-compat/P08-0/formal/result.json,results/C2-compat/P08-0/formal/trajectory.jsonl,results/C2-compat/P08-0/formal/binding.json
+P08,P08-1,L2,completed,1,1,0,1400,l2_control_budget,results/L2/P08-1/result.json,results/L2/P08-1/trajectory.jsonl,results/L2/P08-1/binding.json
+P08,P08-1,C2,interface_blocked,1,0,,0,Candidate explicitly submitted at step 0 after its camera parser rejected canonical pose field names.,results/C2/P08-1/formal/result.json,results/C2/P08-1/formal/trajectory.jsonl,results/C2/P08-1/formal/binding.json
+P08,P08-1,C2-compat,completed,1,1,0,249,submitted,results/C2-compat/P08-1/formal/result.json,results/C2-compat/P08-1/formal/trajectory.jsonl,results/C2-compat/P08-1/formal/binding.json
+P08,P08-2,L2,completed,1,1,0,1400,l2_control_budget,results/L2/P08-2/result.json,results/L2/P08-2/trajectory.jsonl,results/L2/P08-2/binding.json
+P08,P08-2,C2,interface_blocked,1,0,,0,Candidate explicitly submitted at step 0 after its camera parser rejected canonical pose field names.,results/C2/P08-2/formal/result.json,results/C2/P08-2/formal/trajectory.jsonl,results/C2/P08-2/formal/binding.json
+P08,P08-2,C2-compat,completed,1,1,0,197,submitted,results/C2-compat/P08-2/formal/result.json,results/C2-compat/P08-2/formal/trajectory.jsonl,results/C2-compat/P08-2/formal/binding.json
+P08,P08-3,L2,completed,1,1,0,1400,l2_control_budget,results/L2/P08-3/result.json,results/L2/P08-3/trajectory.jsonl,results/L2/P08-3/binding.json
+P08,P08-3,C2,interface_blocked,1,0,,0,Candidate explicitly submitted at step 0 after its camera parser rejected canonical pose field names.,results/C2/P08-3/formal/result.json,results/C2/P08-3/formal/trajectory.jsonl,results/C2/P08-3/formal/binding.json
+P08,P08-3,C2-compat,completed,1,1,0,94,submitted,results/C2-compat/P08-3/formal/result.json,results/C2-compat/P08-3/formal/trajectory.jsonl,results/C2-compat/P08-3/formal/binding.json
+P08,P08-4,L2,completed,1,1,0,1400,l2_control_budget,results/L2/P08-4/result.json,results/L2/P08-4/trajectory.jsonl,results/L2/P08-4/binding.json
+P08,P08-4,C2,interface_blocked,1,0,,0,Candidate explicitly submitted at step 0 after its camera parser rejected canonical pose field names.,results/C2/P08-4/formal/result.json,results/C2/P08-4/formal/trajectory.jsonl,results/C2/P08-4/formal/binding.json
+P08,P08-4,C2-compat,completed,1,1,0,196,submitted,results/C2-compat/P08-4/formal/result.json,results/C2-compat/P08-4/formal/trajectory.jsonl,results/C2-compat/P08-4/formal/binding.json
+X02,X02-0,L2,completed,1,1,0,2000,l2_control_budget,results/L2/X02-0/result.json,results/L2/X02-0/trajectory.jsonl,results/L2/X02-0/binding.json
+X02,X02-0,C2,interface_blocked,0,0,,,The original controller expects camera position and rotation fields the canonical wrapper does not expose. The unchanged program is assigned to the prechecked C2-compat row.,c2/launch-camera-aliases/X02-generation.json,,
+X02,X02-0,C2-compat,completed,1,1,0,40,submitted,results/C2-compat/X02-0/formal/result.json,results/C2-compat/X02-0/formal/trajectory.jsonl,results/C2-compat/X02-0/formal/binding.json
+X02,X02-1,L2,completed,1,1,0,2000,l2_control_budget,results/L2/X02-1/result.json,results/L2/X02-1/trajectory.jsonl,results/L2/X02-1/binding.json
+X02,X02-1,C2,interface_blocked,0,0,,,The original controller expects camera position and rotation fields the canonical wrapper does not expose. The unchanged program is assigned to the prechecked C2-compat row.,c2/launch-camera-aliases/X02-generation.json,,
+X02,X02-1,C2-compat,submitted_without_control,1,0,,0,submitted,results/C2-compat/X02-1/formal/result.json,results/C2-compat/X02-1/formal/trajectory.jsonl,results/C2-compat/X02-1/formal/binding.json
+X02,X02-2,L2,completed,1,1,0,2000,l2_control_budget,results/L2/X02-2/result.json,results/L2/X02-2/trajectory.jsonl,results/L2/X02-2/binding.json
+X02,X02-2,C2,interface_blocked,0,0,,,The original controller expects camera position and rotation fields the canonical wrapper does not expose. The unchanged program is assigned to the prechecked C2-compat row.,c2/launch-camera-aliases/X02-generation.json,,
+X02,X02-2,C2-compat,submitted_without_control,1,0,,0,submitted,results/C2-compat/X02-2/formal/result.json,results/C2-compat/X02-2/formal/trajectory.jsonl,results/C2-compat/X02-2/formal/binding.json
+X02,X02-3,L2,completed,1,1,0,2000,l2_control_budget,results/L2/X02-3/result.json,results/L2/X02-3/trajectory.jsonl,results/L2/X02-3/binding.json
+X02,X02-3,C2,interface_blocked,0,0,,,The original controller expects camera position and rotation fields the canonical wrapper does not expose. The unchanged program is assigned to the prechecked C2-compat row.,c2/launch-camera-aliases/X02-generation.json,,
+X02,X02-3,C2-compat,submitted_without_control,1,0,,0,submitted,results/C2-compat/X02-3/formal/result.json,results/C2-compat/X02-3/formal/trajectory.jsonl,results/C2-compat/X02-3/formal/binding.json
+X02,X02-4,L2,completed,1,1,0,2000,l2_control_budget,results/L2/X02-4/result.json,results/L2/X02-4/trajectory.jsonl,results/L2/X02-4/binding.json
+X02,X02-4,C2,interface_blocked,0,0,,,The original controller expects camera position and rotation fields the canonical wrapper does not expose. The unchanged program is assigned to the prechecked C2-compat row.,c2/launch-camera-aliases/X02-generation.json,,
+X02,X02-4,C2-compat,submitted_without_control,1,0,,0,submitted,results/C2-compat/X02-4/formal/result.json,results/C2-compat/X02-4/formal/trajectory.jsonl,results/C2-compat/X02-4/formal/binding.json
+A05,A05-0,L1,completed,1,1,0,1800,l1_control_budget,results/L1/A05-0/result.json,results/L1/A05-0/trajectory.jsonl,results/L1/A05-0/binding.json
+A05,A05-0,V9,completed,1,1,0,1800,v9_control_budget,results/V9-retry/A05-0/result.json,results/V9-retry/A05-0/trajectory.jsonl,results/V9-retry/A05-0/binding.json
+A05,A05-1,L1,completed,1,1,0,1800,l1_control_budget,results/L1/A05-1/result.json,results/L1/A05-1/trajectory.jsonl,results/L1/A05-1/binding.json
+A05,A05-1,V9,completed,1,1,0,1800,v9_control_budget,results/V9-retry/A05-1/result.json,results/V9-retry/A05-1/trajectory.jsonl,results/V9-retry/A05-1/binding.json
+A05,A05-2,L1,completed,1,1,0,1800,l1_control_budget,results/L1/A05-2/result.json,results/L1/A05-2/trajectory.jsonl,results/L1/A05-2/binding.json
+A05,A05-2,V9,completed,1,1,0,1800,v9_control_budget,results/V9-retry/A05-2/result.json,results/V9-retry/A05-2/trajectory.jsonl,results/V9-retry/A05-2/binding.json
+A05,A05-3,L1,completed,1,1,0,1800,l1_control_budget,results/L1/A05-3/result.json,results/L1/A05-3/trajectory.jsonl,results/L1/A05-3/binding.json
+A05,A05-3,V9,completed,1,1,0,1800,v9_control_budget,results/V9-retry/A05-3/result.json,results/V9-retry/A05-3/trajectory.jsonl,results/V9-retry/A05-3/binding.json
+A05,A05-4,L1,completed,1,1,0,1800,l1_control_budget,results/L1/A05-4/result.json,results/L1/A05-4/trajectory.jsonl,results/L1/A05-4/binding.json
+A05,A05-4,V9,completed,1,1,0,1800,v9_control_budget,results/V9/A05-4/result.json,results/V9/A05-4/trajectory.jsonl,results/V9/A05-4/binding.json

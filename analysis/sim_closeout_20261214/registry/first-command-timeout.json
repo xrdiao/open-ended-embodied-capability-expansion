@@ -1,0 +1,9 @@
+{
+  "operation_id": "redacted-operation-06",
+  "client_request_id": "redacted-request-01",
+  "state": "timed_out",
+  "duration_ms": 60002,
+  "exit_signal": "SIGKILL",
+  "build_receipt_written": false,
+  "resolution": "existing collect/build/check/pack resumed in a detached local process; no solver or physics execution"
+}

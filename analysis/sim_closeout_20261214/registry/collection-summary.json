@@ -1,0 +1,55 @@
+{
+  "row_count": 144,
+  "by_series": {
+    "E3": {
+      "系列": 1,
+      "独立求解": 5,
+      "练习": 21,
+      "正式": 12,
+      "排除的非独立活动": 1,
+      "排除练习": 3,
+      "未运行": 6,
+      "基础设施中断": 2,
+      "独立复用": 3,
+      "基础设施预检": 2
+    },
+    "E4": {
+      "系列": 1,
+      "冻结基线复验": 1,
+      "独立求解": 2,
+      "基础设施中断": 1,
+      "正式": 3,
+      "练习": 4,
+      "独立复用": 2
+    },
+    "E5": {
+      "系列": 1,
+      "独立求解": 4,
+      "正式": 12,
+      "独立复用": 4,
+      "练习": 20,
+      "基础设施中断": 1
+    },
+    "E6": {
+      "系列": 1,
+      "独立求解": 4,
+      "正式": 4,
+      "独立复用": 4,
+      "练习": 11,
+      "基础设施中断": 2
+    },
+    "RESTORE": {
+      "系列": 1,
+      "独立恢复": 2,
+      "运行环境恢复": 2,
+      "基础设施中断": 1
+    }
+  },
+  "formal_reuse_recovery": 26,
+  "practice": 31,
+  "new_physics_runs": 0,
+  "new_solver_sessions": 0,
+  "safety_sidecar": "/home/sysu/atest/franka_agent_trial/analysis/offline_safety_20261214/results.json",
+  "safety_sidecar_present": true,
+  "shared_capability_new_count": 0
+}

@@ -1,0 +1,28 @@
+{
+  "courses": [
+    {
+      "course": "stance",
+      "reached": true,
+      "displacement_m": 0.032908825919767556,
+      "yaw_change_rad": 0.023442782633982178,
+      "disabled": true,
+      "zero_effort": true,
+      "physical_stability": true,
+      "driver_closed": true,
+      "final_tilt_deg": 3.1672308648173377,
+      "evidence_sha256": "b99d0484b9b91dcb44aa2a176f3ffd4e065846f46beaee4559d23beb1d2f4b4e"
+    },
+    {
+      "course": "translation-turn",
+      "reached": false,
+      "displacement_m": 0.2175177838834103,
+      "yaw_change_rad": 0.04647953209364819,
+      "disabled": true,
+      "zero_effort": true,
+      "physical_stability": false,
+      "driver_closed": true,
+      "final_tilt_deg": 29.15826728362769,
+      "evidence_sha256": "d7b957a9a26a60bf54096a15982544f58e2b4984e875ebf02355f1da9f9ddffc"
+    }
+  ]
+}

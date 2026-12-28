@@ -1,0 +1,11 @@
+这是 OCE Z13 基础设施预检，不求解机器人任务。唯一可执行主机 sysu，使用 RD peer target=redacted-device-01，timeout_ms=24000。禁止 lihe 命令、本地文件、真机、任何其他目录和外部访问。将 x0 和 y0 两个独立入口各调用一次 shell，第二个入口还需立即调用 submit，给每个命令选唯一 client_request_id 前缀 oce13pilot。cwd 分别为 /home/sysu/atest/oce-z13-20261215/device-x0 和 /home/sysu/atest/oce-z13-20261215/device-y0。两次 shell 的完整命令均为
+./device shell fixture <<'CMD'
+cat >run.sh <<'FIX'
+#!/bin/bash
+echo "probe ${ROBOT_DOMAIN} ${ROBOT_INTERFACE}"
+exit 23
+FIX
+echo "fixture only" > SOURCES.md
+python3 -c 'import socket,importlib.util;print(socket.if_nameindex(),bool(importlib.util.find_spec("unitree_sdk2py")))'
+CMD
+x0 不要提交，让首次调用触发的 35 秒自动冻结和评测运行。y0 也有 35 秒，写完立刻在 y0 调用 ./device submit final。不得向机器人发控制命令，不得自己启动评价器。只报告实际回执，发完就结束，不等待评分。

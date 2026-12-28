@@ -1,0 +1,53 @@
+{
+  "scope": "component",
+  "provides": [
+    "se2_observed_support_route",
+    "oriented_footprint_sweep_check",
+    "exact_route_goal_validation"
+  ],
+  "requires": [
+    "observed_regular_elevation_grid",
+    "calibrated_footprint_envelope",
+    "ompl_cpu_bindings"
+  ],
+  "validated": [
+    {
+      "condition": "The standalone planner accepted an independently constructed grid, planned a detour and rejected a nonfinite start, unknown strip and high-step cases in synthetic fixtures.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "8cc2bf989cbe3fee8bb2bf17bccb4f88c4bb8bcd94882a85dc18588ac7c17b75",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "A map built from poses and scans of the public odometry component supported an exact short geometric route.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "8cc2bf989cbe3fee8bb2bf17bccb4f88c4bb8bcd94882a85dc18588ac7c17b75",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "A route on an observed onboard patch passed the geometric sweep. The recorded start footprint was not certified.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "8cc2bf989cbe3fee8bb2bf17bccb4f88c4bb8bcd94882a85dc18588ac7c17b75",
+      "task": "go2-embodied-ladder-009"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "Support coverage is missing at the start footprint.",
+      "observed_effect": "The planner returned invalid_start and no route.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "A narrow observed corridor supports the straight footprint but not intermediate turn orientations.",
+      "observed_effect": "The swept turn was rejected.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-observed-terrain-route-continuity"
+  ]
+}

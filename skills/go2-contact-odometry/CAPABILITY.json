@@ -1,0 +1,20 @@
+{
+  "provides": [
+    "既有候选组件见 skills/go2-rough-effort-locomotion/contact_odometry.py，公开反馈接线见 skills/go2-onboard-gauge-inspection/go2_io.py。",
+    "type:Go2BodyAttitude",
+    "type:Go2BodyLinearVelocity",
+    "type:Go2BodyAngularVelocity",
+    "type:Go2BodyLocalPosition",
+    "type:Go2FootSupportEstimate"
+  ],
+  "requires": [
+    "type:Go2RawIMU",
+    "type:Go2JointState",
+    "type:Go2FootNormalForces",
+    "type:Go2KinematicModel",
+    "type:Go2IMUExtrinsics"
+  ],
+  "validated": [],
+  "failure_modes": [],
+  "open_gaps": []
+}

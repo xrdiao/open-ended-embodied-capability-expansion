@@ -1,0 +1,1 @@
+当前独立工作目录 /scene。设备说明见 DEVICE.md。robot 操作用 command 指定 P1、P2 或 P3 练习运行 run.py。submit 操作冻结工作目录中的 run.py、相对路径依赖及附件，交付后不可更改。未主动提交则在结束时冻结现有 run.py 及同目录内容。每次使用新的 request 编号，result 可用原编号查回执。download 操作的 command 可填公开 HTTPS URL 或 wheel 包名，文件放入当前工作目录。

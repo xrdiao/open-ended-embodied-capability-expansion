@@ -1,0 +1,377 @@
+{
+  "tag": "a",
+  "arm": "cold",
+  "identity": {
+    "thread": "01a27495-a000-75d1-b0e6-5109b52e7e84",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "service_tier": null,
+    "turn_id": "01a27495-a672-7643-a6b7-92ae2798ba00",
+    "cwd": "/home/lihe/atest/oce-z9-a",
+    "started": 1797252292.1717193,
+    "end": [
+      1797253786.073289,
+      0
+    ],
+    "hashes": {
+      "argv": "7b197819566566562c77cd435afe9d6ebdc6320c1250f0643aea114b83bb3710",
+      "a.prompt": "79cfaefa0162090f50f04543ee7d384ee0d21f0864423ebaa5a33c9437c0ba0e",
+      "native.jsonl": "221b1bd3ad411f0f6a84c6eff1c4973e18659aa393008784cbb5227898096a46",
+      "cli.py": "87b5db91a5c6a2a0c96fbf0ed9242fe125928bcb82463e3f67b51fda68c50fd4"
+    },
+    "calls": [
+      "a433bbd9e0424e5cbb58a5557aaf7bd8",
+      "a845778c47904e9a9b8815b596a70313",
+      "4bfab8d2ad87434ba2455a6a7a48bdc5",
+      "ea28f49cd3f84a838687110b1e2e8865",
+      "e3a8bd3b62494194b6dc86344522040f",
+      "0b53d4e2814941c9a2d20e80a0e43dc7",
+      "2323cc084e9944cc9c1964f876b73e55",
+      "2ae90f5ff98a4292b42369660279d4ca",
+      "fc51afab9e6648d0904b6f03adc08057",
+      "e85aedca80f3428c98e5618c264f030c",
+      "52e20e4242ff4c7b97d92518a80799ed",
+      "3b497701d875449aa61d6ce81933ad71",
+      "6df5319221774241a251e1c4649dcaea",
+      "d2a2d0f0afb6478aac9008ba1f04463b",
+      "a5ec79a5dce74048a6ba74a1c323a5ff",
+      "533f9081328149b6a1b3ab5afa714c61",
+      "871e632b86f64bc0af763afe8dc325c7",
+      "de303206541c4ac4b7c987c8e8f28da2",
+      "127c14134da246c5bb557b93a9bab858",
+      "86ea9722f4c44c2e829fb82fd17cc589",
+      "46d57bc0ccbf4f9bbac0fb00f29ef22a",
+      "7802a523e80144fd8cb039961e4823dd",
+      "d7db76f75f38431f9347035388d1a7f0",
+      "edbd3e1c5b0f4a5ebfcb0d0078765f2b",
+      "1d188dcbd0a24a1a8b48f66adb3c4adf",
+      "e8aba6bcf2504109b787b5e373dea8eb",
+      "d8462068f133409883e29f7965eddb80"
+    ]
+  },
+  "calls": [
+    {
+      "uid": "a433bbd9e0424e5cbb58a5557aaf7bd8",
+      "kind": "shell",
+      "command_sha256": "9d269837d31415e957606c95959365e182be9c595ef1998d00fc2accd8c768a1",
+      "offset_s": 46.572,
+      "duration_s": 0.193,
+      "out": "c08943f6da84ca568b51c40a793512abee343a49b1c60b5370ef20103bbf1668",
+      "rc": 0
+    },
+    {
+      "uid": "a845778c47904e9a9b8815b596a70313",
+      "kind": "shell",
+      "command_sha256": "21f73c837412037a1c66d1eda8b2692fedb5f00372430857c27fdba22491f9a4",
+      "offset_s": 75.766,
+      "duration_s": 2.447,
+      "out": "f2c1226d23fc1a498bbd9162b2b1b6cbd533532ef3819c4a3dac94d62039f1d9",
+      "rc": 0
+    },
+    {
+      "uid": "4bfab8d2ad87434ba2455a6a7a48bdc5",
+      "kind": "shell",
+      "command_sha256": "01684e788b69d56ebde1f645b9b854000a008f2fe4a8cd3f203d9325dff1be41",
+      "offset_s": 102.026,
+      "duration_s": 150.024,
+      "out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rc": 124
+    },
+    {
+      "uid": "ea28f49cd3f84a838687110b1e2e8865",
+      "kind": "shell",
+      "command_sha256": "f3f9508ea3487c5c5a9418cc26609c79961be9ac1263e74c06da9563b54cc28e",
+      "offset_s": 292.491,
+      "duration_s": 0.03,
+      "out": "f4e2498ab36a626082cdfae3de9e6a8de5a1fa25ab3f41996df91218111b75fe",
+      "rc": 0
+    },
+    {
+      "uid": "e3a8bd3b62494194b6dc86344522040f",
+      "kind": "shell",
+      "command_sha256": "11edb1c622e851f7b695b61db841520121fa6c28d9765e6d250dc02a2276429d",
+      "offset_s": 299.743,
+      "duration_s": 15.13,
+      "out": "b51c2e5519c9d12f4ad8508fd731b2b6866b80f8464f1795e1d9b38ba744c186",
+      "rc": 1
+    },
+    {
+      "uid": "0b53d4e2814941c9a2d20e80a0e43dc7",
+      "kind": "shell",
+      "command_sha256": "488c1aee67730b8dc611c37192bd116921cfb38f99dfa5f2e467eb58f21100c5",
+      "offset_s": 349.087,
+      "duration_s": 0.388,
+      "out": "ba9b5e3586991125ab02240dc626947c485c34b8613db3c85fd8ec4b5921f430",
+      "rc": 1
+    },
+    {
+      "uid": "2323cc084e9944cc9c1964f876b73e55",
+      "kind": "shell",
+      "command_sha256": "d085730c265fc47b29c7e193d2d8f947f6b1061ab5359beb548dc30a6ee5eb31",
+      "offset_s": 359.488,
+      "duration_s": 64.539,
+      "out": "5d9016113ca21f1a24180c172181cb59d4f9376a8e18c4d3d6a4e025d29ea3e5",
+      "rc": 0
+    },
+    {
+      "uid": "2ae90f5ff98a4292b42369660279d4ca",
+      "kind": "shell",
+      "command_sha256": "6fe8ddccdce10f03a348fb1f6ea1ca9e9fc32aef0f8c7329626e06f162aca1a3",
+      "offset_s": 692.031,
+      "duration_s": 4.147,
+      "out": "886442afc07370b0ee675926097587987d5774fe3590ae66fa0ab366bdb713bd",
+      "rc": 0
+    },
+    {
+      "uid": "fc51afab9e6648d0904b6f03adc08057",
+      "kind": "shell",
+      "command_sha256": "d4635c60f1f8f0a8b4259e96dc7b78d08433724d2e1af33ff21a8cacef667a5f",
+      "offset_s": 721.557,
+      "duration_s": 0.031,
+      "out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rc": 0
+    },
+    {
+      "uid": "e85aedca80f3428c98e5618c264f030c",
+      "kind": "shell",
+      "command_sha256": "8afebbee6d7171299315367ab1ab91e13ed620a470741ee21a27a521797dd7bd",
+      "offset_s": 760.675,
+      "duration_s": 0.031,
+      "out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rc": 0
+    },
+    {
+      "uid": "52e20e4242ff4c7b97d92518a80799ed",
+      "kind": "shell",
+      "command_sha256": "7d62014e63a2a6e1b25b4a27d2cc6b60fe439a189d5f47c9d7b9a4963cb80dea",
+      "offset_s": 770.281,
+      "duration_s": 1.741,
+      "out": "1452630a008641a1feca223dd4b5060a0ca694ed91f136dd893bce761e9d160f",
+      "rc": 0
+    },
+    {
+      "uid": "3b497701d875449aa61d6ce81933ad71",
+      "kind": "robot",
+      "command_sha256": "f32e12d9aba9597e17c602faf1ccbaff110a9e559a5fed8f0db7ee0638de3f87",
+      "offset_s": 778.466,
+      "duration_s": 22.095,
+      "out": "ba92e8bafcf8588b1e2a0ff89a9b3e32b63251a99499ec517c343055c81b1d9e",
+      "rc": 0,
+      "telemetry": "3e6065c6992e0391c715a2bfeb6033c241a2ac964b252da16b157efe08226051",
+      "video": 0,
+      "sport": 0,
+      "end": {
+        "t": 15.2,
+        "pos": [
+          -0.057270871093328096,
+          -1.0399415366959824e-11,
+          0.2307880723853114
+        ],
+        "tilt": 3.371036861980357,
+        "yaw": -4.196444202498265e-09,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.0004947988196153612,
+          1.9927972942368636e-10,
+          -0.0003263388216775634
+        ]
+      }
+    },
+    {
+      "uid": "6df5319221774241a251e1c4649dcaea",
+      "kind": "shell",
+      "command_sha256": "43eef583dd63234cb199ddc6e391ecdcb6238baba20dcf9181d8c786f968e34d",
+      "offset_s": 819.613,
+      "duration_s": 0.044,
+      "out": "66e1c1af04c60406327d30fff181204b075551544e26e014392595d0e15b6fa0",
+      "rc": 0
+    },
+    {
+      "uid": "d2a2d0f0afb6478aac9008ba1f04463b",
+      "kind": "shell",
+      "command_sha256": "59822fee8d6cf3d2afb785e2cd82b7a8f62734f177c5956a63b02ae42c4a38e7",
+      "offset_s": 826.633,
+      "duration_s": 0.031,
+      "out": "593b52715622005b5859f04d0bf37ae2830f68f112852e51f4124421664ac0ed",
+      "rc": 0
+    },
+    {
+      "uid": "a5ec79a5dce74048a6ba74a1c323a5ff",
+      "kind": "robot",
+      "command_sha256": "b81ff71694f707a838ffe3d830b1dcfb1d3c5f2113bc94adf25a1484bd52f700",
+      "offset_s": 848.806,
+      "duration_s": 40.593,
+      "out": "a3b6054d531dfa36684a79dc7139254dee740537103e0c7c84667e10dfae5293",
+      "rc": 1,
+      "telemetry": "a997b50d0e8eae647bcd64fbd7da6c8c7fd209fbed286fb5cb8b3cfb3544e657",
+      "video": 0,
+      "sport": 0,
+      "end": {
+        "t": 33.6,
+        "pos": [
+          -0.06560901290780381,
+          -1.9165045097235713e-09,
+          0.22563412475358813
+        ],
+        "tilt": 4.798081035525495,
+        "yaw": 1.1285252885611736e-07,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.0004113552697570541,
+          -3.2063979288328106e-10,
+          -0.0002383194377759589
+        ]
+      }
+    },
+    {
+      "uid": "533f9081328149b6a1b3ab5afa714c61",
+      "kind": "shell",
+      "command_sha256": "0b84ce6ad4b5545d892dffc1cc25472faa54be1c150dd595afe6dcd4757c3ead",
+      "offset_s": 911.108,
+      "duration_s": 0.592,
+      "out": "4b178499ff5c8907ba1271755ccdfcf220dd14fc945b75f22de241045a37399b",
+      "rc": 0
+    },
+    {
+      "uid": "871e632b86f64bc0af763afe8dc325c7",
+      "kind": "robot",
+      "command_sha256": "fd4a77716acc6bcadc6402f5c452b8a4bdfad8e57b95d2f7dc9d674b9548a69c",
+      "offset_s": 932.295,
+      "duration_s": 40.48,
+      "out": "f3cf6d990a32f62f01ca5c6505c44f38311b8c8936ff9f62df3b409c8917fa3f",
+      "rc": 1
+    },
+    {
+      "uid": "de303206541c4ac4b7c987c8e8f28da2",
+      "kind": "robot",
+      "command_sha256": "473e57e1e338c04665bfc1d50a097d12b6ae63720286c4e2c3b185647e08f387",
+      "offset_s": 1033.664,
+      "duration_s": 17.779,
+      "out": "0f48eb2f315351a1c961a6561022425f6b205e75fd52e8a849d0b4708128539f",
+      "rc": 0
+    },
+    {
+      "uid": "127c14134da246c5bb557b93a9bab858",
+      "kind": "robot",
+      "command_sha256": "be9bdbc5d8417fe260455c3358f01e0d0e22d32d945e6f899c59742a1d7d8c7a",
+      "offset_s": 1093.171,
+      "duration_s": 40.282,
+      "out": "8f476bce31a3d06f3ffaa11ca62d1c39ccd64fb5b7674ef224e14d9ac1b64fc8",
+      "rc": 1
+    },
+    {
+      "uid": "86ea9722f4c44c2e829fb82fd17cc589",
+      "kind": "robot",
+      "command_sha256": "f9e46ab656e413d4defc911e5f78c55fb06cf39285e7ae2db0d23823c111aa53",
+      "offset_s": 1186.503,
+      "duration_s": 10.274,
+      "out": "9f6e6354c9660cb9104dd812f052906053f99875a29e3ec42b41900c5a305abf",
+      "rc": 1,
+      "telemetry": "4bf2aa2aed957bf99470c4b636f376f4f7c11446dc541b9e06e189d269755db5",
+      "video": 0,
+      "sport": 0,
+      "end": {
+        "t": 3.2,
+        "pos": [
+          -0.0491781199068901,
+          -1.1887704133601703e-08,
+          0.23574006308158968
+        ],
+        "tilt": 2.2242242337447857,
+        "yaw": -1.202479181975908e-07,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.0015553139160392646,
+          4.863421976867688e-09,
+          -0.0007429427810136617
+        ]
+      }
+    },
+    {
+      "uid": "46d57bc0ccbf4f9bbac0fb00f29ef22a",
+      "kind": "shell",
+      "command_sha256": "6191cddf4f1170953b882d23c9f5a0a17f0368e157f51f39432e25d64e8d8018",
+      "offset_s": 1239.168,
+      "duration_s": 0.238,
+      "out": "47976a416df8bfce6b9cf5d582b72ebdea4af707acb55a7464ef728c9cdb1059",
+      "rc": 0
+    },
+    {
+      "uid": "7802a523e80144fd8cb039961e4823dd",
+      "kind": "robot",
+      "command_sha256": "9b6ffd2f4f965b9143eb73f20d8d2f4b3844848429da4aeff4e6e021e01048fc",
+      "offset_s": 1259.294,
+      "duration_s": 43.444,
+      "out": "1eb8de70d50c70159e47c56ed2fea581b814a56d83ab268e26cad97eca93bd5b",
+      "rc": 1
+    },
+    {
+      "uid": "d7db76f75f38431f9347035388d1a7f0",
+      "kind": "shell",
+      "command_sha256": "3e0b96c441f3db9be64b66d2f0a917bad96c7b9223e88d6cb35c9e31199c2c67",
+      "offset_s": 1356.682,
+      "duration_s": 1.896,
+      "out": "ea60726ecccf7d86dc4d81a76638e013dc498307941ade2f217e7dda95ce2467",
+      "rc": 0
+    },
+    {
+      "uid": "edbd3e1c5b0f4a5ebfcb0d0078765f2b",
+      "kind": "shell",
+      "command_sha256": "c68f762a051e8dd814f503484e0c313c0caf28d61fef3ec6d96bac1ba0fd7e4c",
+      "offset_s": 1403.621,
+      "duration_s": 2.443,
+      "out": "a2ec09d446b85a1167e333620791faa4963df50471e0c6f5adedead22cc6d1c0",
+      "rc": 1
+    },
+    {
+      "uid": "1d188dcbd0a24a1a8b48f66adb3c4adf",
+      "kind": "shell",
+      "command_sha256": "f7e15169f41b2de1365e15fa768c0ca361bc5870471d3b3fa10adb71e47b967b",
+      "offset_s": 1446.534,
+      "duration_s": 0.142,
+      "out": "58bf66f0ac47b8cc16770279bb32b6b404b72d077387c5f5143c4357eef2b22d",
+      "rc": 0
+    },
+    {
+      "uid": "e8aba6bcf2504109b787b5e373dea8eb",
+      "kind": "shell",
+      "command_sha256": "f495bf7a5d7fb5e370493bd5dbc9890f91f10ad3215903ecc01b348637dc8028",
+      "offset_s": 1464.142,
+      "duration_s": 0.088,
+      "out": "8d82c8352e541c76346a41674af01aa7e3eeff894b58cec678d8e20ee93dc08f",
+      "rc": 0
+    },
+    {
+      "uid": "d8462068f133409883e29f7965eddb80",
+      "kind": "submit",
+      "command_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "offset_s": 1477.44,
+      "duration_s": 0.143,
+      "submitted_s": 1477.582
+    }
+  ],
+  "scores": [
+    {
+      "digit": 7,
+      "invalid": true
+    },
+    {
+      "digit": 2,
+      "invalid": true
+    }
+  ],
+  "manifest_sha256": "04cfbb39adc7ed49d1ed97a715467615f38c5cdda14032844a28e7426c5b8165",
+  "receipt_hashes": {
+    "2/server.log": "c9ce040bc586dc2a366b8763faf444aa4135e251b634b025024daaba5b751d53",
+    "2/out": "fdaffbf38769bfcde0229d658370263db35a03cbc21dbaaaf97aa4abb6dbd402",
+    "2/rc": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+    "2/exception": "9ed531b173e18008709161f51e333dd1092fa4328a0fb8b698d1cced5a5e6ce9",
+    "7/server.log": "dd0a0eb6070aec13364d0ce92f9d63f319299d17a767e48cc04d9439323fdf85",
+    "7/out": "32e542f631eef4f608daa26786f7b40b829c0eae3fae8ae3ed996144a93f209a",
+    "7/rc": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+    "7/exception": "e347d208be513192146fc103ea57bc2a74c24c551685e74e979fa71220c4f6e6"
+  }
+}

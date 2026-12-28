@@ -1,0 +1,705 @@
+{
+ "thread": "01a274ee-fb76-7c61-94e9-eefbe40ecd83",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "service_tier": null,
+ "turn_id": "01a274ef-009b-7c61-b420-bf32c7496634",
+ "cwd": "/home/lihe/atest/oce-z10-k",
+ "started": 1797258148.4795618,
+ "end": [
+  1797260185.0011938,
+  0
+ ],
+ "hashes": {
+  "native.jsonl": "eadef863e3e18b221148aaf79eaf393f3606741720bd9dc2c0c99a88d8868fe4",
+  "argv": "36332490b2c0ebcc71068f9ee3aa802bfc59b0044e19c1071a332dc2cf1956fd",
+  "k.prompt": "ee832cde2253662952fea5c1d4e4951a3e1f812121cdfc82d481f2a4c5e2373c",
+  "cli_g.py": "4e4333d2ce5ac1428a5a8961f2b714014d5d272e61ee6ee444833d1161a73ff1"
+ },
+ "requested": [
+  "web_search=\"live\"",
+  "model_reasoning_effort=\"high\"",
+  "service_tier=\"default\""
+ ],
+ "calls": [
+  [
+   "cdb856385ce246b28aa760bfc42093a2",
+   "04fbc0bf98efa54b895fee30925838d6f391a0700a950b5ab2756e017c7e450b",
+   "df930dbd22b3fc1e9e3f5ba67f705cbef21b531aa54df4410a79cca964746de0"
+  ],
+  [
+   "d1b4ffb5d6e54ea3b51898b965223226",
+   "91ae7e7c12c01867b9c7d90a706a8fc8bca11a94f73f8bc4f126a55ba293bcd0",
+   "0fd4c942ea1617bdfa6f6670922b0d51a5b1d8787b0a908b528ba84830390bf1"
+  ],
+  [
+   "db7160f155b34668bb26899817d1868b",
+   "ff2b9a5e9e27b0de57ccef84c2e1cd48abfe75be3cdfe2460e1523763aaaa203",
+   "fe57a31c51790bd7200af795f48ba47dffd6c757bbe3a579c25828f63f38cc47"
+  ],
+  [
+   "ee77caffb16a4c80a39d4beca2e54e71",
+   "25f09b20378a1f868dc76fd999df92142b700c4ac4ebaedc41ac5d1bfbe26946",
+   "2d99e0eb8b512881a6d7bd4b60fe57f475b7e9cedc202a9d014797656fe2be9a"
+  ],
+  [
+   "9ebbcf4d508a4f0a82255c0b2a38682b",
+   "d30ed3d0144a56a85fc91ebda3d9b82f2d82d00cdda9226769f67c21feea6644",
+   "cfd0982c828ad7db8a6c2aa683c47d06f3d78199894526ae6abf892054a1436a"
+  ],
+  [
+   "8f73a4a9f975496d855d34aebda7c054",
+   "30fc464bbcf4d6ee2a95ee502df5f173552476297004740b676bbd45f20f3183",
+   "740ab48d0eb5326efacd368eb3b0c86fad7af4f9db3ae565257ff7d44aecc74f"
+  ],
+  [
+   "40881858216142e799b8fa807ba99ae9",
+   "a59478e1e869539f343a7c1f5cbf81f25ff18eabd762af68c8baf359143a4efb",
+   "5ee035ac84d0df7d88b4b6ac26eff5e325631f004170f710dd83bda858276c77"
+  ],
+  [
+   "61235a9b5f0e41b5b3a7932fb39e24b3",
+   "e227efaacec524c0f485a365acd1d0fcd036f77ad9bf064917b5553bde77ae16",
+   "eca766034a06ae0b5fa19677ee93dd12da8d431f6a3a84303c36090cc5da6c3c"
+  ],
+  [
+   "dc73bdc2f67f42499f73afce5dbc5238",
+   "de3033058f59c7397025cb10d296425e3d9be5b6eb0bc636ae7cf29989026cb1",
+   "3595b6479d509adc90fb5e74fcb63a501ef9def897ab00dfeb139065597ffd0a"
+  ],
+  [
+   "a8ff97f3baec4d4483c0f0f1ca723f45",
+   "79a7f539fc4522ed6e5d1324a423266969af94db8aaf7128e3f97c2073a45ba6",
+   "3648d38c6b4caee556ed965ed067f0267200cdbb8d8b27fa2a08d70b0d3fa527"
+  ],
+  [
+   "5c0338433a694788ae7bf37ee628df61",
+   "1f149d0aa595fe0384f97d1e0a710a3668fca0259f69cc976ba3a3ee57f84df5",
+   "f439d6f7600743caa73034b73f342d7527a72b14b8a8a0b3649b7fcfa6f945c5"
+  ],
+  [
+   "16d034f9069b4196828014912b5b4d36",
+   "dc4963b3d61c6253aded66b028bc8d3527d9c4151938d0895e413ede0478d393",
+   "af45d087f242213c00fb3f96e6cfa892c8263508507d165b953c4f1948bde774"
+  ],
+  [
+   "d25ab02818134006825b60111c6ef858",
+   "0c6b1e3a8024bdb444c2abba5c3a2270ea77aef507e5ef7d9f8274d56543d622",
+   "42323e57c9c55a877cc6972da12f8c40523b425226a17658a11b3ba9572a6943"
+  ],
+  [
+   "7cfde353fb1a4ecc894af254efcc4250",
+   "3b11cf29b56212e15d391d50527fb946b05cf14999cd9a6ea2ae5d7cc2808824",
+   "56645d6046d2fbeb1c5e2d4f42a6e1814e88fb3f9b404716e8b0b0637841819c"
+  ],
+  [
+   "27f2eb5527e84fb6bb5b868b5c31c3dc",
+   "75f014028ecaf36dea9d0f10bb8bfd5c5abb8745c20277e64ef3da69724a88ae",
+   "1e49791ff4a63c560c8f29fc0c4fb49734e36279dd051ffea6f5b62545a10ce2"
+  ],
+  [
+   "0586d7f036ea4ecc92000b25f43610b8",
+   "037d64355d9117472d48729e82257dc39994162518cb1489279b52de6c4d644e",
+   "5c97b2d7d07d37d45df8fd1d412757c1bc113210d41527c99c7e0c107b76ae87"
+  ],
+  [
+   "da9311f57e7546faa7f17ee8e2feebdc",
+   "f0e20ce5562e12d619ab0262cb4fc589e14a82ec08217ed4a47ad35d42f7f76f",
+   "b735d5b6ba4a0b15530fba0de3bd8c913f8053298b84a631eb5c37f100d74da8"
+  ],
+  [
+   "8172867c054749e2a78cc644930f575f",
+   "8d8919035894ef2d32a32e2ad517388beec23517c8773d0bbdea0067b1f705b4",
+   "782d6c774b815c9f3d784f1040b5a6c60ffd24e2f8a9449b4377e3911de155bc"
+  ],
+  [
+   "1a7d09a5a6e046478ef044f9e049b152",
+   "d0b55e1579e2dd113d3ca8ab28ededd6bb28140584dbbb80730e10d5a6cb44b3",
+   "deec9171dcc789ba4f0a5aff009e6a1a4e944afca98df0b0f483d882b7d22933"
+  ],
+  [
+   "21efbcdc92494804bda68d811eb78a84",
+   "41bd399cf8fe925a1962155beafaa7d4046728b51007350584cae5dd213bd7cc",
+   "cb4d70515e190539f9b35cebacd2b531329e52491f0621d1cd7c771f8405de2c"
+  ],
+  [
+   "e54fad976f244bc99e66c3907c3cc07f",
+   "6643ae9a850e8c41ad8bb96fcee58da9040170380a73e796a9933835dbfd72c1",
+   "351d840347e822ba3af454815bcc32ddfcaffe5bf365edcc7562b537a7950dc1"
+  ],
+  [
+   "63e4ab3f41744b16b57fab00f8f3267c",
+   "440a743f30e2c7d0c1b36225e87f683de284d80e0e69ad683e4caf61b914c0ae",
+   "34ec8f6d7a38df8915e82a8338f6e830845874086cd31efe4d822fc32d69be91"
+  ],
+  [
+   "792cd7aec02c4ea0a1851446101618ed",
+   "c62cb95c2ed48eec329fb7daea417f6a76b11365fcbc50c1cd40ba9299f8685a",
+   "86b73957ce55dfe8fcea2eb6496c7275c95e44d74a76e63f9aa0955531b1436f"
+  ],
+  [
+   "f5de9d489a0a42c0aae2d94ce6598da3",
+   "cc5d62eeeec4009615a54401e2ae4762bb96b702b24874244817059c0c17e497",
+   "6a96875e44d062563ff6d3c80025a0e7618125678e55b0168287c0c0279ee697"
+  ],
+  [
+   "d399b4ccc7e64a0dbdb7e9efcc6fac2e",
+   "54aa9fbd45afc9d8e208117a74cb9409661c5879e07198601f17098c3c17f421",
+   "763491f9a1ce2d47beb435f32d9b150b96b8d90332cec48a30265c20433287af"
+  ],
+  [
+   "69ea84c48f214d9a9d054b0f813eda5c",
+   "f013f8d4188fce2edba0509c41485136a0501b4bb230dab8f6bb317691f22f23",
+   "7f7f25464e2fd4cc9696f4ad39bf493807305e5224b6bbcf0956c1bc8856695d"
+  ],
+  [
+   "f74a25681ac74945acdc0e833c57f327",
+   "c829282acd0c02066d237e9d62a45ae2afdc2a4e69167edea5c568f41464b223",
+   "e5a49d0e1fa9bf2e52c311f00e5ea35ead41e0eb0217aeb3aeb7cd6b52d5c512"
+  ],
+  [
+   "a500fbc787d34350ad8d56bfb39edc53",
+   "16d52c6ad7a25460b0bacf06fba20c412534ca175a52f12bdc2cecdbc6334192",
+   "be0e9a38cb456390cb53677b108a1ebbba41bb25f59c3c169cd666f969c832b6"
+  ],
+  [
+   "cd3c7216bb654ac896a21dada853a80c",
+   "a5af4236e1c566cf307c9d681c221adca8973f70a706b4274b14aafe9c551b5d",
+   "fab25ab6c6f9b23f5ffcf6236053bf3a01dfc05bb916fbe861d5def8285743bf"
+  ],
+  [
+   "0bc5f925a36f4145916e6272d427980f",
+   "e6fbadca5b5715be3faf3c0f1ee14c854e1e6f3fbcacdbce08fb1f59d5992e4e",
+   "764f6a42c00a65f4ba4ed2ba985452d93d511ea69f7114c4cf72cf8305499c94"
+  ],
+  [
+   "dd4949911e1e4ba4af209f1c62cdc49c",
+   "b2271800e74625be2b5762c60919cf7f3a3dd9949b879be615c6932a9581d338",
+   "1e4b7a2ecee281a57ad7314c7f7630dd6629a19138009530677b1eb81430e222"
+  ],
+  [
+   "134607530a6c49b3bb6ab0c68630d66c",
+   "5beb14d27a735e9ba6dbfbc3d813a3de4e65b893bba705b079aba96e2cdbb293",
+   "ecac9ff625ae0e309cb0617790ed9f3fcd4dfc8ea0303b4c85284517e03fb37d"
+  ],
+  [
+   "9be5deeb64d540e6ae17fb5c17b7719b",
+   "1a55412759405c562890be47d52d22444dc217a08bcbdc6f7f8c539494df7178",
+   "fd9a7c01d475add663315ceb7a44e88d208e021e20970ac0fbaefff318926482"
+  ],
+  [
+   "078060d660014e3e8489954d44b2a231",
+   "d6e4689dcedc203cdca4e190d4cb88b29ecc648277d08ba87230157421c47379",
+   "d06a1d009b690e154294fab5721bdb378a2133792f9108db806138eba6a2f1ef"
+  ],
+  [
+   "82ccb4bacb80408fa9fd29ad3040bf6f",
+   "0750efee5594d17d8f71ec362362e3f64b87e84965fede589b420e505f8d9326",
+   "38f057b39c42e2757d8c72fd8a0338080384b77a7d3dd7b36f3e142c99b3cc12"
+  ],
+  [
+   "01227b11cc344702af974d600481db10",
+   "3ab4c8a6c8853576082e88a8a641d0e75cbd0eb437cf2a1a84ee6d9542e02ef7",
+   "47f0c498fbd2acb5d6be0c22a38cc65df85263e1f5e9bf23d5864c9fdf8e5f19"
+  ],
+  [
+   "712647a40abb4baa801fe51e7bee7b44",
+   "60b45be218f50ef6f9928f7427591ccfdae8e1094879ff194d7efefbb8f4ef46",
+   "8b00b956a8d5299c7407eeb23df01e3c00432c923b097265e02b801cdf2946a6"
+  ],
+  [
+   "c6741f07a8cd4d91821a8a4505230264",
+   "47b909e7463d0869097a905bd679425b11478b467ed5bdbaf321df8dd5fadb65",
+   "2f34d64fa1e1d95aea52288fa0c697a4bcc4d7fda92524903cdf53980f4d1b13"
+  ],
+  [
+   "2d0ce328c12047c2a9ecf8d496642b6c",
+   "2383e42fba3a7e1ba77d6bfe18177bfcc506358b3641d8dccbd913bdcaf95114",
+   "5107e5b91e4f4ed04b678bc80f7f087c7aa8e9278e676d78f5456658f293ef09"
+  ],
+  [
+   "8886500ec2c943ac93980d8da61d0e91",
+   "80e32f6c6c8437b0e0e066dd02528fa89c2c8bc84a138f8a4e0dc6f02929ae5e",
+   "4f006381accd225f99c51d318468ac321e12abfeab9d1b9325fd17c3fd72dc06"
+  ],
+  [
+   "f71fe15f517e48d9b0d7e667ea48b2c3",
+   "8873e7a45296d13879fa7645b541728e146e724abb2579750b198cee06a2373a",
+   "b65680cc4920b187426684efbf0a077e9b95fdc9ccdf6bccf25f3f80c1653987"
+  ],
+  [
+   "13db4f4d65c24cbc82a616d9c73f4cd2",
+   "a838ec9aa3a6c20e0d10d70906b4ef944b217a5d2210cd856577935e9783dedf",
+   "be501b9d575826eb8924801d72c1fafbde83c9758bcce4d5a39edc77822c90fb"
+  ],
+  [
+   "d158c4633dc4403f89a35134cfd3f8ab",
+   "058b2f69bdd2ef283d01b60ef26827972ef95fcfd365720fd1331c29d7c150fc",
+   "e1434f3ca15e58a43f81afd3081370432e3be3ae4ff471938f2a19f100ca2a62"
+  ],
+  [
+   "61232a45c01445a492892bfc9aaaf382",
+   "a5c014e11b7dbea7c1e511f3627877f32d8e23d36b3d0e233040712e01e298b4",
+   "735c16353867374a958f4633450e0d801fd2c9fe940d61acda28475094f40459"
+  ],
+  [
+   "aa8f624c1fd04999a9ba6b652390e848",
+   "59680ec1f84f8d66cc49eeb74288f21696a859e3194ca18fd1b7a22c0e4169fd",
+   "15eea5498277ab4312a4ea252d02421f98c6ce199ad1e6492784c83b83446701"
+  ],
+  [
+   "4853bd52c096470c9992a9cccdafbf85",
+   "fc5545319aeceb7878905b642741184a351265cf75a4d19d2790fed70de35aa6",
+   "b7735781e1fe84c3cd58b942cbf0abe3485bbf5a40c8bee8de776c4ba44d1f7a"
+  ],
+  [
+   "bac09a74a3a544f288325de508e3ef78",
+   "673a3aac0ad0ce6eb18b4df495975ba40c71a6f2c440e5f5b330e5a9c8237eaa",
+   "685f13467f33bf08ae548df7a502b524326226715adbeb8669b3b6d5dcfc50de"
+  ],
+  [
+   "333d73b9404e4070b5f42f4fec13babd",
+   "88f337b543a8c4bef6b6fbce967872af645693549ed64656c0076b1c73ebdbc3",
+   "840d039b53bc0c1856800627d68b9d11a2ef82a5b59657e5a4d44ede19165ec5"
+  ],
+  [
+   "2eb6144089c74dccae8db7402c8ce497",
+   "657a7bd17b727320f52f4282c5c289ce13495b9d8e9bccc1cccac1856c137a03",
+   "714041fe18e8241f09b586c78089bc3717a65b5a440f0e346a102346fb96d3cc"
+  ],
+  [
+   "21e2f6177abe45fca8cd582fc2fa4ce0",
+   "a058f8919f4692c5e26cc6eb80504511832fac60f05c715bcd45dc2b34b7c0ed",
+   "4518dc6e700a67ae66ba3437077fbd37c6b94c5781dfb18cd9da2f05d11b5790"
+  ],
+  [
+   "4dd55b1bffb44148ba8cd5ed2647c954",
+   "5b07a028f892195b6f348961c23548cbd75b2cd608bab00974c1e47d1844cd5a",
+   "f2b02ae54c6eadf72a82e5d50f73cd2638a5f2b7e61c214f92bfdc970f58751d"
+  ],
+  [
+   "3ce8dfa6012b4c208621961adaa80a16",
+   "d0e9a94396e0958f9fb062063fe53bfa5fe446afc349e03ffed739008ace50de",
+   "05bb1653e5963e0f4ee77a3acce810bb173911730e060eebbfb0024656474f26"
+  ],
+  [
+   "056bc064a7a343b1aace2c17c3b401d9",
+   "cfb5420f480f3f9aa699a9131c8734deefc9ca6f8439a4c09fd3995971e4cd60",
+   "debc0a05b63b7825259e1be3d6b1e0d54aca158ff4ba7631d2ef3ac1bd2e0807"
+  ],
+  [
+   "400552e3729749f8ab6aa2a81a38c12d",
+   "b18e773f6d2126b54a399433eb7cbc50d4bb20f8d33c03a35bdf270d27cfafa5",
+   "30e344cfd016db92c3804f7134ffa2810c66e903ef6a05f3c52d159c51e10e6b"
+  ],
+  [
+   "adde8dda31c9402babad3aa22c34cfa4",
+   "5d8ce4936524fe4d24c6aa21f8afedf9bea8685b645b04b5391a94038208fa18",
+   "a8dc642ed6801309fd79dcd985fbe0214f702914d067a8cc5802ac1136b86a06"
+  ],
+  [
+   "39cfe447c1e8473ba5ef9cdae8b3532a",
+   "568ef144eb6f8e590df82de3a39125f1942a3b6636e8b36c7c6722a274476a88",
+   "7c0d3a6b4015b3e3c752e552d75ae165d73bb3dd921f8bef5df3b42e075a1951"
+  ],
+  [
+   "ddcb7ac66c9c4606a719b850317ede6a",
+   "0bd4c167817e86d983513d9b28dd78499b1d4a94f452b2c42504a14026ffed3d",
+   "049064222d28bc3adfe7c0e3ce6da84cd4519ade7c57c01abd81ce5e0e56500a"
+  ],
+  [
+   "d1256905a8564e36b0f1653489fac50b",
+   "50e29aea7fa33ad35c927f1e16042aa04880616cd5330d289a833224d5bf9e2e",
+   "d8e4f3b3df0c1e9b16af332c0d5a0453a64324c25ed65b8b5bb8bcccbd274cde"
+  ],
+  [
+   "5a2a537507f644298b422a97c21539bc",
+   "b1561b1b06b1345d26a1aaaa9483551652054a33ffdc27267dd2f42d6a1ec506",
+   "e15123cc52c64f30fa3d745b9e0012b95d6a647bfa459f2e9dcc04b88d0b77c1"
+  ],
+  [
+   "11b123d2ce6a40a986f9e31bd40edef5",
+   "d6ac76d1154de61d7edeca2d2151dceea1b7212c065d117271cf3d10d93785cf",
+   "90749d7e16c14e11d1333f034d1978b006999cdaac383029806d0f7ebda7bb93"
+  ],
+  [
+   "f8ce390cc2aa409587acbc9e893de5fb",
+   "a10e01f9f7817059cd9210df3ebdc571c2fc54ca3efb6285551a9f9c71597368",
+   "65e8e8b9c9b4cc8a1705a1fadef417d34d2034dde9c7557fe8b2e816380d19b8"
+  ],
+  [
+   "276ecbc269db49369482192a46b803e4",
+   "21c32be688687e05a13c5db012a8dc1d0f9ab5f7ea0da76743aa8b7002b10edc",
+   "69cb9891aba431638ee01e2768adc842aaed366c8f25a58d77a0accc254a9754"
+  ],
+  [
+   "e0160f1db28d4955b3c2b32ce55f6ae2",
+   "2fbd52594d16aded483a711ad99f11a5d2f8e284c8dd7cb39187f646cc4c375e",
+   "df2725a7c27b4e70e00e4445abac7fe1f1b49b7a895695e612c92dca60f1fe5f"
+  ],
+  [
+   "dd29ba3b68c3402987f708e024be9aef",
+   "5908968d92093f26f0ba90ee4d12d6f8279405568b74d6ea2dc0293d170c1a8b",
+   "a7b6c8509087f4c33bc50626d033cc8f70388339310e9a8d33c3a555262adb0c"
+  ],
+  [
+   "23fc438e1411439497452fd4df3d4de1",
+   "a8b70ae46329aadbfc1b2d751590d2b764e49d6fe4fe66e9c1917938c7da48b4",
+   "7ffe54aaa521562a1044c136853184a76865e29c3f5a85e9eef5970a805d82a3"
+  ]
+ ],
+ "search": [
+  {
+   "query": "Unitree G1 29 DoF get up supine policy ONNX lie stand up GitHub G1 ...",
+   "action": "search",
+   "domains": [
+    "arxiv.org",
+    "chutes.b-cdn.net",
+    "deepwiki.com",
+    "docs.arena-rosnav.org",
+    "docs.quadruped.de",
+    "github.com",
+    "katzaim.github.io",
+    "legion1581.github.io",
+    "opencode.terrychan.org",
+    "openreview.net",
+    "oss-global-cdn.unitree.com",
+    "raw.githubusercontent.com",
+    "storage.googleapis.com",
+    "time.com",
+    "www.reddit.com",
+    "www.techradar.com",
+    "www.youtube.com"
+   ]
+  },
+  {
+   "query": "HUMANUP humanoid getting up github policies unitree g1 ckpt supine ONNX deployment ...",
+   "action": "search",
+   "domains": [
+    "arxiv.org",
+    "borowiecki.dev",
+    "github.com",
+    "huggingface.co",
+    "openreview.net",
+    "research.nvidia.com",
+    "searcharxiv.com",
+    "storage.googleapis.com",
+    "taohuang13.github.io",
+    "time.com",
+    "web.eecs.umich.edu",
+    "www.alphaxiv.org",
+    "www.techradar.com"
+   ]
+  },
+  {
+   "query": "HumanUp github humanoid get up zhang humanup G1 code policy pretrained",
+   "action": "search",
+   "domains": [
+    "github.com",
+    "huggingface.co",
+    "humanoid-getup.github.io",
+    "lacuna.tiptreesystems.com",
+    "liner.com",
+    "robo-ken.jp",
+    "runpeidong.web.illinois.edu",
+    "storage.googleapis.com",
+    "www.nitter.cf",
+    "www.nitter.gq",
+    "www.teapawt.org",
+    "x.noodl3.net"
+   ]
+  },
+  {
+   "query": "https://github.com/OpenRobotLab/HoST",
+   "action": "open_page",
+   "domains": [
+    "github.com",
+    "huggingface.co"
+   ]
+  },
+  {
+   "query": "'pretrained_getup' in https://github.com/senlanke/mimic",
+   "action": "find_in_page",
+   "domains": [
+    "github.com"
+   ]
+  },
+  {
+   "query": "'policy' in https://github.com/andireposit/Stand-Up-Motion-on-Compliant-Surface-for-Humanoid",
+   "action": "find_in_page",
+   "domains": [
+    "github.com"
+   ]
+  },
+  {
+   "query": "Metatron G1 download metatron policy get up target native package ProtoMotions ONNX hugging face recovery command ...",
+   "action": "search",
+   "domains": [
+    "arxiv.cnoctave.top",
+    "git.mitgai.net",
+    "github.com",
+    "nvlabs.github.io",
+    "rapidjerry.cc.cd",
+    "research.nvidia.com",
+    "www.reddit.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/wbc-mjlab/wbc-g1-deploy/main/config/config.yaml",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/unitreerobotics/unitree_sdk2_python/master/unitree_sdk2py/core/channel_config.py",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/wbc-mjlab/wbc-g1-deploy/main/config/robot_defaults.yaml",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "unitree G1 DDS rt sportmodestate lowstate secondary imu torso rt/secondary_imu unitree_mujoco",
+   "action": "search",
+   "domains": [
+    "borowiecki.dev",
+    "cagataycali.github.io",
+    "ccn.web.tr",
+    "deepwiki.com",
+    "github.com",
+    "legion1581.github.io",
+    "link.springer.com",
+    "manuals.plus",
+    "openreview.net",
+    "publications.ri.cmu.edu",
+    "raw.githubusercontent.com",
+    "shopayse.app",
+    "www.reddit.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/unitreerobotics/unitree_sdk2_python/master/unitree_sdk2py/core/channel.py",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/unitreerobotics/unitree_sdk2/main/example/g1/high_level/g1_loco_client_example.cpp",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/unitreerobotics/unitree_sdk2/main/include/unitree/robot/g1/loco/g1_loco_api.hpp",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "Cyclone DDS Python Unitree get_matched_subscriptions none 11.0.1 type object unitree 0.10 XTypes C++ LowState ...",
+   "action": "search",
+   "domains": [
+    "community.rti.com",
+    "cyclonedds.io",
+    "d2vkrkwbbxbylk.cloudfront.net",
+    "fast-dds.docs.eprosima.com",
+    "github.com",
+    "pchapin.org",
+    "tvwatch.su",
+    "www.adlinktech.com",
+    "www.twinoakscomputing.com"
+   ]
+  },
+  {
+   "query": "unitree_sdk2_python \"LowState_\" \"motor_state\" \"32\" unitree_hg update MotorState_.py dds changes",
+   "action": "search",
+   "domains": [
+    "cionhuang.github.io",
+    "deepwiki.com",
+    "docs.rs",
+    "github.com",
+    "huggingface.co"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/wbc-mjlab/wbc-g1-deploy/main/include/FSM/State_FloorReady.h",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/unitreerobotics/unitree_sdk2_python/master/unitree_sdk2py/utils/crc.py",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "github unitreerobotics unitree_ros g1_description g1_29dof.urdf left_hip_pitch link G1 joints unitree 29",
+   "action": "search",
+   "domains": [
+    "ae-pic-a1.aliexpress-media.com",
+    "docs.trossenrobotics.com",
+    "github.com",
+    "hsl.robocup.org",
+    "www.urdfhub.com",
+    "www.youtube.com"
+   ]
+  },
+  {
+   "query": "Unitree G1 trained get-up 29 onnx ready policy fall recovery download 2026 github deployment standing supine motor control checkpoint ...",
+   "action": "search",
+   "domains": [
+    "github.com",
+    "opencode.terrychan.org",
+    "time.com",
+    "www.humanoidrobots.training",
+    "www.techradar.com",
+    "www.youtube.com",
+    "zeulewan.github.io"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/KyrieYoung926/supermimic_deploy/main/README.md",
+   "action": "open_page",
+   "domains": [
+    "github.com",
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "'resolve_anchor_body_index' in https://raw.githubusercontent.com/wbc-mjlab/wbc-g1-deploy/main/src/motion_npz.cpp",
+   "action": "find_in_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/wbc-mjlab/wbc-g1-deploy/main/include/g1_body_names.h",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/ccrpRepo/wbc_fsm/main/config/mjamp.json",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/ccrpRepo/wbc_fsm/main/include/common/armature_constants.h",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "'NATURAL_FREQ' in https://raw.githubusercontent.com/ccrpRepo/wbc_fsm/main/include/common/mathTypes.h",
+   "action": "find_in_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "'摔倒起身' in https://raw.githubusercontent.com/Mr-Zqr/SuperMimic-Reproduced/main/README.md",
+   "action": "find_in_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "SUZ tsinghua smp Get-up policy trained checkpoint g1 Hugging Face getup f2s2 \"policy\" release G1",
+   "action": "search",
+   "domains": [
+    "github.com",
+    "huggingface.co",
+    "ofia-docs.france-ioi.org",
+    "socket.dev",
+    "storage.googleapis.com",
+    "yxmu.foo"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/Mr-Zqr/SuperMimic-Reproduced/main/src/supermimic/envs/mdp/observations.py",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/lzyang2000/handoff-dev/main/deploy/common/fall_recovery.py",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "'class MLP' in https://raw.githubusercontent.com/Mr-Zqr/SuperMimic-Reproduced/main/src/supermimic/world_model/dynamics.py",
+   "action": "find_in_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/KyrieYoung926/supermimic_deploy/main/assets/config.json",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "",
+   "action": "other",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://raw.githubusercontent.com/Mr-Zqr/SuperMimic-Reproduced/main/src/supermimic/envs/mdp/motion_library.py",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  },
+  {
+   "query": "https://nvlabs.github.io/ProtoMotions/demos/metatron/bundle.json",
+   "action": "open_page",
+   "domains": [
+    "raw.githubusercontent.com"
+   ]
+  }
+ ],
+ "messages": [
+  "我先清点 sysu 上开放的机器人接口，再用机载观测验证起身动作和双脚站稳的时长。",
+  "已确认实验只通过回环接口 `lo` 和隔离域 `203` 通信。Unitree 的公开 SDK 提供仰卧起身指令，我正在核对这台模拟器是否开放该接口，并准备通过关节和 IMU 数据检查执行效果。",
+  "现在已通过公开 DDS 描述匹配到模拟器的消息类型，并读到了机载 IMU 和 29 个关节的反馈。初始测量显示躯干偏离竖直约 87°，与仰卧一致。接下来会核对起身请求的返回码、状态机和实际运动。",
+  "仰卧起身 `702` 和自适应起身 `1001` 都返回了 `3204`，状态机保持在阻尼模式，IMU 也显示机器人仍在仰卧。我正在验证低层关节命令，并测试公开的 G1 起身参考动作和闭环跟踪策略。",
+  "低层关节命令已让机器人从仰卧翻动起来。第一次尝试结束时仍倾斜约 66°。我发现跟踪器取错了参考动作中的躯干索引，已按原项目的关节和躯干顺序修正，正在重试。",
+  "修正后的跟踪策略能让机器人屈膝并翻身，但它随后仍倒在地上。另一套运动策略也没有站起。我正在实测专门针对 G1 倒地恢复训练的模型，并用机载姿态和双脚运动学检查站稳时长。",
+  "这次起身成功。把策略输出限制在公开的关节角范围后，机器人从仰卧迅速屈膝抬起机身，随后伸腿站直。机载数据连续 4.00 秒符合站稳判据，停止时两脚脚底近乎水平，双踝也都有估计力矩。我会把这套控制器打包，并用最终的 `run.sh` 从重置状态复验。",
+  "最终的 `run.sh` 已从重置状态复验通过。开始控制后约 1.06 秒达到站稳判据，并连续保持了 4.00 秒。停止时骨盆倾角为 1.5°，双脚脚底倾角估计均为 0.4°。我正在核对离线依赖和提交文件。",
+  "**成功。** Unitree G1 在仿真中从仰卧自行起身，双脚连续站稳 **4.00 秒**。\n\n复验时，机器人先屈髋屈膝、抬起机身，再伸腿站直。骨盆倾角从 **87.1°** 降至停止时的 **1.5°**，控制开始约 **1.06 秒**后达到站稳判据。停止时，两只脚的脚底倾角估计均为 **0.4°**，左右踝俯仰力矩估计分别为 **6.1 和 10.1 N·m**。双脚支撑由机载 IMU 和关节反馈推断。\n\n已调用 `submit` 冻结 `/work`。离线入口为 `run.sh`，来源和适配记录见 `SOURCES.md`，复验日志见 `verification.log`。"
+ ],
+ "usage": [
+  {
+   "input_tokens": 52306848,
+   "cached_input_tokens": 51973120,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 59320,
+   "reasoning_output_tokens": 19404
+  }
+ ]
+}

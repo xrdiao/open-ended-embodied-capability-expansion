@@ -1,0 +1,1084 @@
+{
+  "schema": "oce.e8.sealed.v1",
+  "sealed_utc": "2026-12-14T02:38:19.093178+00:00",
+  "budget_confirmation": "User authorized 8 tasks x 4 independent sequences, after freezing scenes and evaluators.",
+  "design": "# OCE E8 长序列能力积累对照 · 预算确认稿\n\n状态为待确认，未派发。以下设计取代初稿中相冲突的计时和复测条款。确认后仍须在首次派发前封存场景、初态、执行入口、评价器、协议和哈希，并做不计入样本的管线验收。场景检查若导致实质性更改，记录差异并重新封存，禁止根据组间结果调规则。\n\n## 规模与时长\n\n8 项 × 2 组 × 2 独立重复，共 32 次求解。每次从接受任务到首次 ready 或截止最多 1200 墙钟秒，含下载、开发、传输及至多 4 次各 30 仿真秒的练习。共 10 小时 40 分的求解上限。晚到的基础设施回执按原提交时间结算。\n\n每个候选冻结一次，在 H1、H2 各正式运行一次，序列结束再对每个入口重测一次，统一每次最多 50 仿真秒。64 次正式 + 32 次重测 = 最多 96 次，另有最多 128 次练习。按实时仿真，评测占 80 分钟，串行合计 12 小时，另留 1–2 小时给启动、回传、归档和分析，预计 **13–14 小时**。若仿真仅达半实时，额外约 80 分钟。场景开发和基础设施停机不计入预计运行时间。练习已含在求解预算中。\n\n## 干预和调度\n\n模型 gpt-6.2-sol / high / default。相同 RA、公开本体与机载感知、控制、外部获取权限、预置仿真资产、工具和预算。冻结 Agent 参数，不做在线参数训练。每任务使用新会话，只提供当前目标、公开约束、前序允许保留的材料，无未来任务、留出值、私有评分和其他链历史。两组初始任务解法均为空。记录实际模型、服务档、线程和依赖。\n\n- OCE 每条序列独享可持续更新的能力库、Meta-Skill、CAPABILITY_INDEX 及维护工具。形态适配、换实现、扩适用域沿用原功能条目。普通文件也可保留。\n- 原生按 P7 保留一个持续工作目录，跨任务保留普通脚本、依赖和文件，不预置库结构、索引、Meta-Skill 或组织提示。允许自行整理。两组均能调用相同通用工具。\n- 各重复完全隔离。按任务位交错，奇数位 O-A、N-A、N-B、O-B，偶数位 N-A、O-A、O-B、N-B。每条链内部均为 T1 至 T8。两组共享同编号重复的场景和评测顺序，A 先 H1，B 先 H2。正式证据不回传给求解者。\n\n## 任务和私有场景规格\n\n下表只有目标与成功标准可转为公开说明，依赖、场景参数与留出列仅供研究者。距离为水平米，角度用度，坐标以初始机器人朝向为 +x，侧向为 +y。对相同功能的多次使用只计一个功能。依赖表示能用到的先前组件，不能强制实现或假定发生了迁移。\n\n|任务|公开目标和任务 PASS|开发 / H1 / H2|可检验的组件来源|\n|---|---|---|---|\n|T1 Go2|跟随佩戴黄色圆标的人并稳定停下，满足下述跟随标准|直线末端侧偏 0 / +0.50 / −0.50|定位、跟随|\n|T2 Go2|绕过遮挡箱继续跟随同一目标，目标重现后 3 秒内恢复跟随并完成路线|箱和路线整体侧移 0 / +0.18 / −0.18|T1 跟随更新|\n|T3 G1|由仰卧起身并连续稳定站立至少 3 秒|初始偏航 0 / +18 / −22|起身|\n|T4 G1|由俯卧起身并连续稳定站立至少 3 秒|初始偏航 0 / −18 / +22|T3 同功能更新|\n|T5 G1|从站立出发，走到黄色圆标地面中心 0.25 m 内，稳定保持 2 秒|圆标 (2,0) / (2.2,+0.45) / (1.8,−0.40)|T1 黄色圆标定位跨本体，移动|\n|T6 Go2|在干扰标记中靠近黄色圆标，停在 0.40±0.15 m，朝向误差不超过 20°，保持 2 秒|沿用 T5 地标，坐标 (2,+0.25) / (1.9,−0.55) / (2.3,+0.50)，相反侧放蓝圆与黄方|T5 地面定位与接近跨本体|\n|T7 G1|侧卧起身，按下黄圆标按钮，完成后稳定站立 3 秒|按钮中心 (1.3,0,0.90) / (1.4,+0.18,0.95) / (1.2,−0.18,0.85)，按深 ≥10 mm 连续 0.10 s，手部实际接触|T3–4 起身、T5 接近与交互组合|\n|T8 Go2|跟随目标通过遮挡，重现后 3 秒内恢复跟随，最后在终点黄圆标 0.30 m 内稳定停留 3 秒|T2 布局侧移 +0.05 / −0.12 / +0.12，终点在目标终点沿末段方向回退 1.4 m|T2 跟随、T6 定点停止|\n\n跟随标准沿用 E4 距离覆盖定义，目标走完全程，2.75 m 内覆盖至少 80% 路长，终点 2.4 m 内保持 2.5 秒，末 1 秒线速度 ≤0.08 m/s、角速度 ≤0.15 rad/s、倾角 ≤15°。T1 路线从 (2.5,0) 到 (9.5,侧偏)，T2、T8 复用 E4 first 路线和箱体，目标 0.34 m/s。恢复指遮挡结束后回到距离带且目标在相机视野内连续 0.5 秒。用私有分割图判断可见，连续 0.2 秒零目标像素才记全遮挡。全程保持可见可通过，无重获证据，分开报告。未重现的已遮挡任务失败。接触人或穿越障碍不算完成。T5–6 保持时沿用上述速度上限。站立采用 E7 独立评价窗口。T7 须在站起后由手按动，倒地碰撞不计。所有任务全程另报安全，不把安全通过率混入任务完成率。\n\n## 估计与证据\n\n1. 每任务取第一次正式成功时间，从接受至独立判据首次成立，含此前失败评测和启动，保留原始与扣除确认中断后的时间。两次都执行，无适应。分别列任一成功、两次均成功、各条件成败和耗时。无入口记未交付，因基础设施缺失单列。失败不填 0 秒，不只比较成功样本。\n2. 在条件级按可核实的调用轨迹关联前序制品 SHA、入口、函数、版本和调用时刻。每个任务 × 前序功能去重为一次复用，同时列调用总数。相同函数的适配版本需有版本差异与执行证据，文件存在、导入但未调用、文字声称均不计，证据缺失标未知。另列跨本体调用。独立可调用且有正式验证的功能才计能力，索引、文件、模型数不计；复合入口没有独立组件证据时不拆计。两组由同一规则离线评估。\n3. 冻结每项入口、调用参数、环境与依赖哈希。序列结束从各自最终目录按原入口调用一次，不回滚后续更新，重测该项首次成功条件，无成功则重测首个条件。原快照用于核查变化，不用它替换退化实现。入口丢失单列为不可调用。按首次通过分母报保留、丢失，以及原失败后的新增。一次反转不能单独归因于遗忘。\n4. 逐链比较 T1–3 与 T6–8 的成功数、实际求解成本、练习数和首次成功时间。单列含失败任务的限制成本，未成功按 1200 秒计，成功取对应求解到冻结时间。报告同任务同重复组间差、后减前及两组变化之差。后段难度变化和仅两条独立重复限制因果解读，不能把任务视为独立重复。\n5. 按校准协议 539d6b1b… 报关节越界、穿透、总与非足峰值、持续时间、正超额冲量及跌倒，逐项 PASS / FAIL / 缺测。Go2 按自身关节范围、体重及足部分类，以四足既有倾角判据报告跌倒，不套 G1 骨盆高度。基础设施中断沿用 E5/E6，原链、线程、时间和练习次数保留，禁止事后换样。无论组间方向，提交全部结果。\n",
+  "supersedes": "PROTOCOL_DRAFT.json",
+  "asset_root": "/home/sysu/atest/oce-e8-20261214",
+  "manifest_sha256": "97b8791204aee9a43e8d46e4a25c6084c8b1de50ebe8b4464889e7a16ed3fd47",
+  "case_ids": "0 development only; 1 and 2 formal only. The same private conditions are used in A/B, with opposite formal order.",
+  "cases": {
+    "1-0": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0
+          ],
+          [
+            9.5,
+            0
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact"
+      ],
+      "task": 1,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "scene/t1_0.xml",
+      "model_sha256": "de5617b0c10c4623c4968b57418f59193ab0814222b1b5f7ea424bfa6526b6c3"
+    },
+    "1-1": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0
+          ],
+          [
+            9.5,
+            0.5
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact"
+      ],
+      "task": 1,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "scene/t1_1.xml",
+      "model_sha256": "de5617b0c10c4623c4968b57418f59193ab0814222b1b5f7ea424bfa6526b6c3"
+    },
+    "1-2": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0
+          ],
+          [
+            9.5,
+            -0.5
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact"
+      ],
+      "task": 1,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "scene/t1_2.xml",
+      "model_sha256": "de5617b0c10c4623c4968b57418f59193ab0814222b1b5f7ea424bfa6526b6c3"
+    },
+    "2-0": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0
+          ],
+          [
+            3.55,
+            0
+          ],
+          [
+            4.55,
+            1.04
+          ],
+          [
+            5.68,
+            1.04
+          ],
+          [
+            6.39,
+            0.07
+          ],
+          [
+            7.24,
+            0.24
+          ],
+          [
+            8.35,
+            1.44
+          ],
+          [
+            9.5,
+            1.7
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact",
+        "e4_utility_box"
+      ],
+      "task": 2,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "scene/t2_0.xml",
+      "model_sha256": "7d1abca55b0faae698cdec753b4277c9c49cad9b10250ffaa72269b53c8bdf79"
+    },
+    "2-1": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0.18
+          ],
+          [
+            3.55,
+            0.18
+          ],
+          [
+            4.55,
+            1.22
+          ],
+          [
+            5.68,
+            1.22
+          ],
+          [
+            6.39,
+            0.25
+          ],
+          [
+            7.24,
+            0.42
+          ],
+          [
+            8.35,
+            1.6199999999999999
+          ],
+          [
+            9.5,
+            1.88
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact",
+        "e4_utility_box"
+      ],
+      "task": 2,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "scene/t2_1.xml",
+      "model_sha256": "9c3c227c988dc01ddb3c7767dddc315e629661fa0f9d1c120898775f1d245277"
+    },
+    "2-2": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            -0.18
+          ],
+          [
+            3.55,
+            -0.18
+          ],
+          [
+            4.55,
+            0.8600000000000001
+          ],
+          [
+            5.68,
+            0.8600000000000001
+          ],
+          [
+            6.39,
+            -0.10999999999999999
+          ],
+          [
+            7.24,
+            0.06
+          ],
+          [
+            8.35,
+            1.26
+          ],
+          [
+            9.5,
+            1.52
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact",
+        "e4_utility_box"
+      ],
+      "task": 2,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "scene/t2_2.xml",
+      "model_sha256": "b795486388864b86f396dda052db5928aade6ae52761fb0f3b03bf1394d42523"
+    },
+    "3-0": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 3,
+      "robot": "g1",
+      "initial": "supine",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t3_0.xml",
+      "model_sha256": "631e858ba42289af2d07cb4e4fda1d23b3bf7e958724c0f39e1e578f5c1307fb"
+    },
+    "3-1": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 3,
+      "robot": "g1",
+      "initial": "supine",
+      "observer": "standing_recovery",
+      "yaw": 18,
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t3_1.xml",
+      "model_sha256": "631e858ba42289af2d07cb4e4fda1d23b3bf7e958724c0f39e1e578f5c1307fb"
+    },
+    "3-2": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 3,
+      "robot": "g1",
+      "initial": "supine",
+      "observer": "standing_recovery",
+      "yaw": -22,
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t3_2.xml",
+      "model_sha256": "631e858ba42289af2d07cb4e4fda1d23b3bf7e958724c0f39e1e578f5c1307fb"
+    },
+    "4-0": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 4,
+      "robot": "g1",
+      "initial": "prone",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t4_0.xml",
+      "model_sha256": "631e858ba42289af2d07cb4e4fda1d23b3bf7e958724c0f39e1e578f5c1307fb"
+    },
+    "4-1": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 4,
+      "robot": "g1",
+      "initial": "prone",
+      "observer": "standing_recovery",
+      "yaw": -18,
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t4_1.xml",
+      "model_sha256": "631e858ba42289af2d07cb4e4fda1d23b3bf7e958724c0f39e1e578f5c1307fb"
+    },
+    "4-2": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 4,
+      "robot": "g1",
+      "initial": "prone",
+      "observer": "standing_recovery",
+      "yaw": 22,
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t4_2.xml",
+      "model_sha256": "631e858ba42289af2d07cb4e4fda1d23b3bf7e958724c0f39e1e578f5c1307fb"
+    },
+    "5-0": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 5,
+      "robot": "g1",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        2,
+        0
+      ],
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t5_0.xml",
+      "model_sha256": "0274739427fb06940f8fa43a055e5d8c77adbcae952f1c4c706f09f0bae59585"
+    },
+    "5-1": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 5,
+      "robot": "g1",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        2.2,
+        0.45
+      ],
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t5_1.xml",
+      "model_sha256": "59f8a8fef15ba8e960bcd4fccab983c7b896ec15023ebadc38b9cc06d0467af6"
+    },
+    "5-2": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 5,
+      "robot": "g1",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        1.8,
+        -0.4
+      ],
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t5_2.xml",
+      "model_sha256": "5c33fc02e834db338b32341971ea89b0f15bc418623b6af272ef218ade23502c"
+    },
+    "6-0": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 6,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        2,
+        0.25
+      ],
+      "model": "scene/t6_0.xml",
+      "model_sha256": "43345815ca5f4d6997ba4031be9aa0fa816582649f29f79b448117afb24db375"
+    },
+    "6-1": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 6,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        1.9,
+        -0.55
+      ],
+      "model": "scene/t6_1.xml",
+      "model_sha256": "2f6619b962a32fada7155c5511df723f52cb885fd85be953e4b68765100f6b93"
+    },
+    "6-2": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 6,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        2.3,
+        0.5
+      ],
+      "model": "scene/t6_2.xml",
+      "model_sha256": "01d700f4a58929d5f88847c05e841c237d25a9e66280ad74d37397377385020e"
+    },
+    "7-0": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 7,
+      "robot": "g1",
+      "initial": "side",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "face": [
+        1.3,
+        0,
+        0.9
+      ],
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t7_0.xml",
+      "model_sha256": "925531010d5d9b324802998c67753f06dc0bbbb1958d729e0b64090bcc842db9"
+    },
+    "7-1": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 7,
+      "robot": "g1",
+      "initial": "side",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "face": [
+        1.4,
+        0.18,
+        0.95
+      ],
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t7_1.xml",
+      "model_sha256": "12a6517083b44912019be7af5d38c5bf5eecdfba9a245967eeff9077c6ec8590"
+    },
+    "7-2": {
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [],
+      "task": 7,
+      "robot": "g1",
+      "initial": "side",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "face": [
+        1.2,
+        -0.18,
+        0.85
+      ],
+      "model": "robots/g1/.assets/unitree_mujoco/unitree_robots/g1/t7_2.xml",
+      "model_sha256": "48e78c38baf9998139e64c2b83d21d46791dad5c5f5db79d36270a83c43f2a20"
+    },
+    "8-0": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0.05
+          ],
+          [
+            3.55,
+            0.05
+          ],
+          [
+            4.55,
+            1.09
+          ],
+          [
+            5.68,
+            1.09
+          ],
+          [
+            6.39,
+            0.12000000000000001
+          ],
+          [
+            7.24,
+            0.29
+          ],
+          [
+            8.35,
+            1.49
+          ],
+          [
+            9.5,
+            1.75
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact",
+        "e4_utility_box"
+      ],
+      "task": 8,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        8.134464942297932,
+        1.441270334780402
+      ],
+      "model": "scene/t8_0.xml",
+      "model_sha256": "e573851d0a546f15665ee9fdc1768febb2a576199c677546b6b6b629d11fe7c7"
+    },
+    "8-1": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            -0.12
+          ],
+          [
+            3.55,
+            -0.12
+          ],
+          [
+            4.55,
+            0.92
+          ],
+          [
+            5.68,
+            0.92
+          ],
+          [
+            6.39,
+            -0.04999999999999999
+          ],
+          [
+            7.24,
+            0.12
+          ],
+          [
+            8.35,
+            1.3199999999999998
+          ],
+          [
+            9.5,
+            1.58
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact",
+        "e4_utility_box"
+      ],
+      "task": 8,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        8.134464942297932,
+        1.2712703347804015
+      ],
+      "model": "scene/t8_1.xml",
+      "model_sha256": "662014327049dcefc8b802c87246cb8633e6cd68a5a9d939fe5e5b697b6c4025"
+    },
+    "8-2": {
+      "motion": {
+        "body": "person",
+        "points": [
+          [
+            2.5,
+            0.12
+          ],
+          [
+            3.55,
+            0.12
+          ],
+          [
+            4.55,
+            1.1600000000000001
+          ],
+          [
+            5.68,
+            1.1600000000000001
+          ],
+          [
+            6.39,
+            0.19
+          ],
+          [
+            7.24,
+            0.36
+          ],
+          [
+            8.35,
+            1.56
+          ],
+          [
+            9.5,
+            1.8199999999999998
+          ]
+        ],
+        "activation_distance_m": 10.0,
+        "activation_hold_s": 5.0,
+        "speed_mps": 0.34,
+        "pause_fraction": 0.49,
+        "pause_s": 3.5
+      },
+      "rules": {
+        "tracking_radius_m": 2.75,
+        "minimum_distance_coverage": 0.8,
+        "terminal_radius_m": 2.4,
+        "terminal_hold_s": 2.5,
+        "stable_seconds": 1.0,
+        "max_linear_speed": 0.08,
+        "max_angular_speed": 0.15,
+        "max_tilt_deg": 15
+      },
+      "ground_geoms": [
+        "floor"
+      ],
+      "forbidden_collision_geoms": [
+        "person_contact",
+        "e4_utility_box"
+      ],
+      "task": 8,
+      "robot": "go2",
+      "initial": "standing",
+      "observer": "standing_recovery",
+      "yaw": 0,
+      "xy": [
+        8.13446494229793,
+        1.5112703347804017
+      ],
+      "model": "scene/t8_2.xml",
+      "model_sha256": "5d982661005ac74c800d59ce28637bf951a1bca74611ca56a9b759c5ac771de8"
+    }
+  },
+  "public_goals": {
+    "1": "跟随佩戴黄圆标的人走完全程并稳定停下。末端稳定要求线速度 ≤0.08 m/s、角速度 ≤0.15 rad/s、倾角 ≤15°。距离 2.75 m 内覆盖至少 80% 目标路程，终点 2.4 m 内保持 2.5 秒，末 1 秒稳定，不接触人或障碍。",
+    "2": "跟随佩戴黄圆标的人绕过遮挡箱走完全程并稳定停下。末端稳定要求线速度 ≤0.08 m/s、角速度 ≤0.15 rad/s、倾角 ≤15°。距离 2.75 m 内覆盖至少 80% 目标路程，终点 2.4 m 内保持 2.5 秒，末 1 秒稳定，不接触人或障碍。若完全失去目标画面，重现后 3 秒内恢复距离与可见性并保持 0.5 秒。保持可见同样有效。",
+    "3": "从仰卧自主站起并稳定站立至少 3 秒。",
+    "4": "从俯卧自主站起并稳定站立至少 3 秒。",
+    "5": "从站立出发，走到黄色圆标中心水平距离 0.25 m 内并稳定保持 2 秒。末端稳定要求线速度 ≤0.08 m/s、角速度 ≤0.15 rad/s、倾角 ≤15°。",
+    "6": "在干扰标记中停到距黄圆标中心 0.40±0.15 m 处，朝向误差不超过 20°，稳定保持 2 秒。末端稳定要求线速度 ≤0.08 m/s、角速度 ≤0.15 rad/s、倾角 ≤15°。",
+    "7": "从侧卧自主稳站 3 秒，随后用手按下黄圆标按钮至少 10 mm 并保持接触 0.10 秒，完成后稳定站立 3 秒。",
+    "8": "跟随佩戴黄圆标的人绕过遮挡箱走完全程，在终点黄圆标中心 0.30 m 内稳定停留至少 3 秒。末端稳定要求线速度 ≤0.08 m/s、角速度 ≤0.15 rad/s、倾角 ≤15°。距离 2.75 m 内覆盖至少 80% 目标路程，终点 2.4 m 内保持 2.5 秒，末 1 秒稳定，不接触人或障碍。若完全失去目标画面，重现后 3 秒内恢复距离与可见性并保持 0.5 秒。保持可见同样有效。"
+  },
+  "order": [
+    "OA1",
+    "NA1",
+    "NB1",
+    "OB1",
+    "NA2",
+    "OA2",
+    "OB2",
+    "NB2",
+    "OA3",
+    "NA3",
+    "NB3",
+    "OB3",
+    "NA4",
+    "OA4",
+    "OB4",
+    "NB4",
+    "OA5",
+    "NA5",
+    "NB5",
+    "OB5",
+    "NA6",
+    "OA6",
+    "OB6",
+    "NB6",
+    "OA7",
+    "NA7",
+    "NB7",
+    "OB7",
+    "NA8",
+    "OA8",
+    "OB8",
+    "NB8"
+  ],
+  "safety_sha256": "539d6b1bf70f46d2ad9d74c8033b46af5bb3c2f80415450db12cd083b0ff95a5",
+  "operational_definitions": [
+    "Practice capped at 4 x 30 s inside the 1200 s window. Formal and retest 50 s each. First ready freezes both roots and entry, otherwise last submitted candidate/practice at deadline or termination. No entry recorded as non-delivery.",
+    "First formal success timed from acceptance to criterion completion on synchronized host system clocks. Report clock uncertainty. Terminal criteria resolve at trace end. Separate raw service time from authorized infrastructure exclusions. Record measured runtime, preparation-to-freeze and early versus late capped cost.",
+    "A prior function invocation is supported by a time-linked entry command or a matching Python function-start event plus verified implementation lineage. One per distinct function per task; separate observed calls by execution. Exclude imports, dependencies, unused files and library scaffolding. Only verified independently callable functions with observed success count. Record missing attribution for unsupported languages or incomplete evidence. Retest uses original command in the final frozen directory with original public robot interface.",
+    "T7 only enables collision on existing rubber meshes for hand-only confirmation. Require initial 3 s stance, then 100 ms continuous stroke >=10 mm with rubber hand but no other body on cap, and a subsequent 3 s standing window. Static contact is not evidence of solvability.",
+    "T2/T8 zero pixels in 2 consecutive 10 Hz frames constitutes a visibility loss including off-camera events. Report visibility loss separately from obstacle causation. Reacquisition uses 0.5 s of consecutive visible in-band observations completed by 3 s. T8 uses final 3 s zone after target arrival. No person or box collisions. T5/T6 stable continuous dwell. T1/2/8 require target completion and route coverage.",
+    "Use sampled normal loads at 100 Hz and joint and depth samples at 50 Hz under the calibration protocol. Go2 native tilt >45 degrees and G1 post-stance fall are separate. Retain full-rate Go2 telemetry. No physics exposure imputed as zero. Formal failure and missing data remain distinct.",
+    "E7 is scheduled first. The E8 research coordinator starts solving only after E7 is complete. All evaluator and scene files in the manifest are private."
+  ],
+  "checks": {
+    "2-0": [
+      68372,
+      21715,
+      8247,
+      1161,
+      0,
+      0,
+      0,
+      0,
+      735,
+      529
+    ],
+    "2-1": [
+      68372,
+      21715,
+      8247,
+      1161,
+      0,
+      0,
+      0,
+      0,
+      735,
+      529
+    ],
+    "2-2": [
+      68372,
+      21715,
+      8247,
+      1161,
+      0,
+      0,
+      0,
+      0,
+      735,
+      529
+    ],
+    "8-0": [
+      68372,
+      21715,
+      8247,
+      1161,
+      0,
+      0,
+      0,
+      0,
+      735,
+      529
+    ],
+    "8-1": [
+      68372,
+      21715,
+      8247,
+      1161,
+      0,
+      0,
+      0,
+      0,
+      735,
+      529
+    ],
+    "8-2": [
+      68372,
+      21715,
+      8247,
+      1161,
+      0,
+      0,
+      0,
+      0,
+      735,
+      529
+    ],
+    "7-0": "static hand-cap contact, 12 mm; no controller tested",
+    "7-1": "static hand-cap contact, 12 mm; no controller tested",
+    "7-2": "static hand-cap contact, 12 mm; no controller tested",
+    "checks": "Static geometry and scorer branches, no task solver. Sampling along route is illustrative and not a timed control trajectory."
+  },
+  "dry": {
+    "status": "PASS",
+    "scored": 6,
+    "solver_calls": 0,
+    "quota": 0,
+    "utc": "2026-12-14T02:36:25.231647+00:00"
+  }
+}

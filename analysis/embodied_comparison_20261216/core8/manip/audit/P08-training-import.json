@@ -1,0 +1,92 @@
+[
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2201",
+    "seed": 2201,
+    "successful": true,
+    "steps": 879,
+    "stable_steps": 51,
+    "rgb_samples": 110,
+    "source_sha256": {
+      "result.json": "679e25a78111d8019084ee59bd99cf53df63de9f8529d83a923a90d7f6dbb19d",
+      "initial.json": "ab10719483169019217b1029971e26a4cbdbc61affa65d2ac70f88b57ecce5c9",
+      "model.xml": "58ff42221244f24b3034faa9c3cdb958d1f34352ec58cbddafc08b315a8f5202",
+      "trajectory.jsonl": "1728af0053a60189e4f16e801be4c2ddf830873d1fa7536a06b7b5cbf7b9104b",
+      "demo.npz": "c1bc065db7d7f5e39cf17e8d23ad89d675a033f883016790abd32a5e8a8495c6"
+    }
+  },
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2206",
+    "seed": 2206,
+    "successful": true,
+    "steps": 1093,
+    "stable_steps": 72,
+    "rgb_samples": 137,
+    "source_sha256": {
+      "result.json": "128e3b118f86c211189b7783523d458f2d9f306c6b42ab3f96d2294100dcb14c",
+      "initial.json": "e6d4e09b9598c98fd12f77715de073ddd083a8d6b46d3cec3891af501d5fc919",
+      "model.xml": "63792c93596b8e8c15682578b7d8a5a107004fcea82811d64b194610a3e40e82",
+      "trajectory.jsonl": "83cc70e53468228822cb2ab8d358ea5ef437f6254f4da412a01df6666ae9578d",
+      "demo.npz": "cd48418164396c30b1fcd41581ebd4190198ca791e1c0720feb02aeb46ad10de"
+    }
+  },
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2214",
+    "seed": 2214,
+    "successful": true,
+    "steps": 1093,
+    "stable_steps": 72,
+    "rgb_samples": 137,
+    "source_sha256": {
+      "result.json": "128e3b118f86c211189b7783523d458f2d9f306c6b42ab3f96d2294100dcb14c",
+      "initial.json": "a7609dde42370842c49b96a4ebb89f7b951f26054bb44b69336658bb9a8043c7",
+      "model.xml": "8991d6f5d30772d29916d24a691c6346c1a12bdecc4f624bd2874bd5d01ecf4a",
+      "trajectory.jsonl": "a26ee6ab79cb6bbb13d63c81233b7747e644545b830c1adb046d8f4b6030e6e8",
+      "demo.npz": "efac3976292f9a028a7417cc269687c019604c71ee92adb0ddcaee8b6d9f0fba"
+    }
+  },
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2223",
+    "seed": 2223,
+    "successful": true,
+    "steps": 879,
+    "stable_steps": 41,
+    "rgb_samples": 110,
+    "source_sha256": {
+      "result.json": "3e276d8daf01caa76c6eebaadffb92a70cce237c4f10f1d565333a7aa5976d81",
+      "initial.json": "1897cb6ca98ff82ad0c9a43a03fc6e5a27ae55721f27b953a3f2dd5ee348c0f2",
+      "model.xml": "d2f1bead5d777b9b0305cf4269fc5e14a4ad505914558a4b5d2e08d7cf0a64e6",
+      "trajectory.jsonl": "30229f94d1f19e970877a8f2de22331e0ec7f954538fbbc1a31a036e39ddc44f",
+      "demo.npz": "688f55beb876ebf8bdcb0eb368cd0a07cd6a798984154b39d46bf79ca97830d7"
+    }
+  },
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2258",
+    "seed": 2258,
+    "successful": true,
+    "steps": 921,
+    "stable_steps": 72,
+    "rgb_samples": 116,
+    "source_sha256": {
+      "result.json": "2748c88a69fdc5505f6eae3ade1039e3669869f27890c5d8d7624269ab5ddc82",
+      "initial.json": "66f55c716dc73bb46c9f4be5c5d89293e60132e8ef4a7eb6f5a4658294379d9d",
+      "model.xml": "41e1eb0dc67f96b208523657294020455c8b4fbcea80f13469fdbfcaf35e1120",
+      "trajectory.jsonl": "67c0a4476c201bb0a3daf1a0c962aa8fc9ae3bd0eb1ebc47ba1f7042ab3307aa",
+      "demo.npz": "c6142be3933f141cdf806b9309f764045203efe58d1fe7b087bacfcde911b3b3"
+    }
+  },
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2270",
+    "seed": 2270,
+    "successful": true,
+    "steps": 1084,
+    "stable_steps": 73,
+    "rgb_samples": 136,
+    "source_sha256": {
+      "result.json": "a73665dd2b09cac21504b72ee352580417ea763262011fe15cbef9156958e513",
+      "initial.json": "322b4389908c5362f9d674961cb3624a7a4b7277d2607308e1e1e18f87e41777",
+      "model.xml": "17c7c66fe36f5687276b7ab6298b931553c6f9e7d89871bfaac5193408af7c1d",
+      "trajectory.jsonl": "f112fa07982efa6c946e5d255916fcbc62d4a4a838c917146d9b6a56b86ffd56",
+      "demo.npz": "07f3e44f2e08113d9dd372d038f0935579f4669418f767cc64b8379475960ecd"
+    }
+  }
+]

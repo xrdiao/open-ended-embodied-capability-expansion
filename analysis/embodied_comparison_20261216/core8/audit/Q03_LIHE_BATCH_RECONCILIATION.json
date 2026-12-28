@@ -1,0 +1,180 @@
+{
+  "host": "lihe-MS-7D94",
+  "method": "M1-compat",
+  "frozen_sha256": "837f09f1bb93a518c0ee7c65ca0415c5c341602fb11e129df977dcd96b361835",
+  "valid": 5,
+  "successes": 0,
+  "cases": [
+    {
+      "case": "01",
+      "status": "valid",
+      "success": false,
+      "terminal": {
+        "id": "m1c-q03-01",
+        "host": "lihe-MS-7D94",
+        "pid": 1990866,
+        "event": "stopped",
+        "exit_code": 0,
+        "time": 1797388235.8109689
+      },
+      "initial": {
+        "initial-state.json": "68c3436f7637c8cf6572a0f0bae85a8113c7bad327b5311ea00ee83a16dd7b95",
+        "initial-frame.png": "aad6ad0b9846950e030f35f38e8da4511b7b7d2eed9dbfda0b23c4d21401beef",
+        "initial-receipt.json": "ce6e1b9cb2ab84b93c3876c01bac29ab48e9b28f31ad82ac6e9170c0f65ae291"
+      },
+      "trajectory_sha256": "28330a633cafd7dc8079b164db3afed7b9ed77459f4c0c0821c353a5503a3de6",
+      "trajectory_samples": 212,
+      "last_sim_time": 21.059999999999206,
+      "native": {
+        "thread_id": "01a27caf-b2d7-7330-b06b-4cca5918bc0e",
+        "turn_id": "01a27caf-b9a0-7200-a932-fd898e05f078"
+      },
+      "report_status": "no_unique_claim",
+      "task_evidence": {
+        "correct_devices": 0,
+        "exact_inventory": false
+      }
+    },
+    {
+      "case": "02",
+      "status": "valid",
+      "success": false,
+      "terminal": {
+        "id": "m1c-q03-02",
+        "host": "lihe-MS-7D94",
+        "pid": 1990866,
+        "event": "stopped",
+        "exit_code": 0,
+        "time": 1797388267.1834762
+      },
+      "initial": {
+        "initial-state.json": "e22809c0ced909c4788d12dac0d4b0327f6648253279686f0df81004070c008d",
+        "initial-frame.png": "a6f037d98ca592682b400e3dfbe7d5f90f5ccfbf27a723ad280c9ca1d2bea35c",
+        "initial-receipt.json": "1954ad43a95be8106c36caa81ccd729213a5a6a762b3240978d30cd78875a7b9"
+      },
+      "trajectory_sha256": "fa85ab37d62fb88ef07922fb165594b79fe1d019c533049f4a8779b96bf13f28",
+      "trajectory_samples": 203,
+      "last_sim_time": 20.163999999999703,
+      "native": {
+        "thread_id": "01a27cb0-3038-7360-bb19-57224cc116cc",
+        "turn_id": "01a27cb0-37d7-7f03-8c6b-05eab3d7789b"
+      },
+      "report_status": "no_unique_claim",
+      "task_evidence": {
+        "correct_devices": 0,
+        "exact_inventory": false
+      }
+    },
+    {
+      "case": "03",
+      "status": "valid",
+      "success": false,
+      "terminal": {
+        "id": "m1c-q03-03",
+        "host": "lihe-MS-7D94",
+        "pid": 1990866,
+        "event": "stopped",
+        "exit_code": 0,
+        "time": 1797388304.3324444
+      },
+      "initial": {
+        "initial-state.json": "799ff71e316631dc90629c3e35748e14e3f49076cd3a3dc95154913c7199b7fd",
+        "initial-frame.png": "902b8a368ac1d61136b72e3a87dfcb00160cf16e109a1ed0a9a2ec24793faaa5",
+        "initial-receipt.json": "19eff3d897b8319739919f70d36ab3abece14a8e3ec327a5d5852a6ec8819002"
+      },
+      "trajectory_sha256": "1e83c36cf683e0bf3c54d823c83c508030fa77db7731adfac6988b2cf6ad6800",
+      "trajectory_samples": 260,
+      "last_sim_time": 25.85199999999655,
+      "native": {
+        "thread_id": "01a27cb0-ab15-7151-a747-202d483889c8",
+        "turn_id": "01a27cb0-b1f9-7d60-8af4-c6115fc5233d"
+      },
+      "report_status": "no_unique_claim",
+      "task_evidence": {
+        "correct_devices": 0,
+        "exact_inventory": false
+      }
+    },
+    {
+      "case": "04",
+      "status": "valid",
+      "success": false,
+      "terminal": {
+        "id": "m1c-q03-04",
+        "host": "lihe-MS-7D94",
+        "pid": 1990866,
+        "event": "stopped",
+        "exit_code": 0,
+        "time": 1797388340.33829
+      },
+      "initial": {
+        "initial-state.json": "b0a694970cefbaee6185a828b1d26fec6fd52a5dfddf0e307fc87d31a59719ef",
+        "initial-frame.png": "8187925eae1b7d5f16328b90ea2e9d37d03b1955d6bdb2ada91ffd210dddade7",
+        "initial-receipt.json": "8e83f985167dd3455a47f04269c024ddcbb3d5b91b895696473d116c71eb7fb7"
+      },
+      "trajectory_sha256": "1c6529bd7caed0491658122ea53fd6cee917ba3cce252c8443d122c20bb8e5be",
+      "trajectory_samples": 249,
+      "last_sim_time": 24.763999999997154,
+      "native": {
+        "thread_id": "01a27cb1-3b93-7252-a14a-c7f4d0631856",
+        "turn_id": "01a27cb1-42ce-73f1-996a-f59402ab9771"
+      },
+      "report_status": "no_unique_claim",
+      "task_evidence": {
+        "correct_devices": 0,
+        "exact_inventory": false
+      }
+    },
+    {
+      "case": "05",
+      "status": "valid",
+      "success": false,
+      "terminal": {
+        "id": "m1c-q03-05",
+        "host": "lihe-MS-7D94",
+        "pid": 1990866,
+        "event": "stopped",
+        "exit_code": 0,
+        "time": 1797388374.558415
+      },
+      "initial": {
+        "initial-state.json": "b467db0d5d60717432d28f9ca86b8bf55c478be4e3e337c2a8f97520916b1cd7",
+        "initial-frame.png": "f5f2c441cfb5816f88582298765cec86af00c323957cca02beccdf853bf2c650",
+        "initial-receipt.json": "7da3d6275993a2a11e68dd138e7387c46ebb8d4a30e9d775f3bc8bbb34a99459"
+      },
+      "trajectory_sha256": "4f15db9e192a22c044ee28fbd7758eef31ad4585889f20100b497482ce869804",
+      "trajectory_samples": 231,
+      "last_sim_time": 22.933999999998168,
+      "native": {
+        "thread_id": "01a27cb1-c95d-7f40-a24a-407f9959a750",
+        "turn_id": "01a27cb1-cff3-7a73-85ae-b0447c88997f"
+      },
+      "report_status": "no_unique_claim",
+      "task_evidence": {
+        "correct_devices": 0,
+        "exact_inventory": false
+      }
+    }
+  ],
+  "original_batch_start": {
+    "id": "q03-m1-compat",
+    "host": "lihe-MS-7D94",
+    "pid": 1990866,
+    "event": "started",
+    "exit_code": 0,
+    "time": 1797388199.4409945
+  },
+  "original_batch_terminal": {
+    "id": "q03-m1-compat",
+    "host": "lihe-MS-7D94",
+    "pid": 1990866,
+    "event": "stopped",
+    "exit_code": 2,
+    "time": 1797388374.5739963
+  },
+  "original_batch_log": "receipts/q03-lihe-batch-original.log",
+  "batch_template_mtime": 1797388205.7080398,
+  "template_sha256_before": "b821a008903d763574261e272c22ef5c9185af90945ee7e88b085d0fa60e5996",
+  "template_sha256_after": "5a46ae756952f6c1b426e184590f18a10e7e0473888232911f165f6803d9e68c",
+  "reconciliation": "Bash re-read an already running wrapper whose template was overwritten. Preserve its exit code 2 independently of the five valid and complete per-case raw outcomes. No trial was rerun."
+}

@@ -1,0 +1,460 @@
+{
+  "manifest_differences": [],
+  "chains": {
+    "OA1": {
+      "chain": "cd61b6cea0729057c9c65af3e9b7483fb51e74ffadde3fa83d775198ab21e3e8",
+      "freeze": "71df97d9524615713c1bcf1f10267e22bc397fd2a96bcdc633be78443896aea2",
+      "thread": "01a2731e-577f-7980-a7d0-e56053c01098",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "-u",
+          "work/follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA1": {
+      "chain": "a490c38afc0c8ad2b260cfb7bb8843a360ca07c0edd26cf8059c9e2811b34420",
+      "freeze": "42727a17a6a7dac5f7a0dd0a76b0818b4ab2f12fa70df9a5f0826f400d6a28e8",
+      "thread": "01a2731e-5aa8-7351-aec8-287e2db565a0",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NB1": {
+      "chain": "c231d367d00b0d8acd02f4e564aea65b7336f422799cbb30ddd64ca67181b2d6",
+      "freeze": "8e8f29e372b534c177aa4ff1cd3d4e48ae4d96699048bd9c80104cab841f926b",
+      "thread": "01a2732a-c55f-79d0-a23f-a128e4daabee",
+      "entry": {
+        "argv": [
+          "python",
+          "-u",
+          "work/follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB1": {
+      "chain": "6061aa7be884783529f43e3e69271f3fc0f7829d3e55203f8eb6546c26d1ee79",
+      "freeze": "6a08a2a17dc8fea7322509f949123c29718b4472422f5048c81663109b7304b5",
+      "thread": "01a2732a-ca6b-72a0-a349-7928e9bca2db",
+      "entry": {
+        "argv": [
+          "python",
+          "-Bu",
+          "work/follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA2": {
+      "chain": "102b8108bafe4b4dda1b5510b3dc515f280e4858ca23a0d7c701060aa9d3059f",
+      "freeze": "6fb8bee6b0686400f659f5c3023a38cb466990e11e5bbee6dff6195591198481",
+      "thread": "01a27335-6939-7872-99c2-8b6c89a9bf4c",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OA2": {
+      "chain": "1da201f3a85859c58164c03444deb6f5b233bf0ebd67425b162aa150991f0e07",
+      "freeze": "9cf1c1dad10f01b097229d9ac9c0edcbc61b7fbe32c69f7148dc40a37cbf47ee",
+      "thread": "01a27335-6d85-7050-bac0-d8910dba1484",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "work/follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB2": {
+      "chain": "6c0be8ce8c97941ff367cc51466dfc6915c533446fd9a0e9e0c4eca0196d046b",
+      "freeze": "f0ab3da61fc74e69650449858f06fa114a9ed6c2aab2ebe4fedc48ed9e6ee7b2",
+      "thread": "01a27341-78c0-7f83-9658-6a7296b0816d",
+      "entry": {
+        "argv": [
+          "python",
+          "-Bu",
+          "work/follow.py",
+          "--duration",
+          "50",
+          "--telemetry",
+          "evidence/ob-formal-follow.csv",
+          "--state-telemetry",
+          "evidence/ob-formal-state.csv",
+          "--control-telemetry",
+          "evidence/ob-formal-control.csv"
+        ],
+        "gpu": false
+      }
+    },
+    "NB2": {
+      "chain": "b2a19ce356b6fdf4bae352a68fe53ca389aefb8e619433d9e1648566144316d7",
+      "freeze": "d0ea0ed83ebcd70a0ab061ecfaa5fd908e22a79753ff66b150ecdfecba7daa00",
+      "thread": "01a27341-7c92-74c3-a593-7ab9f224ad2f",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/badge_follow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OA3": {
+      "chain": "00fd7320affe1ca5c775d2fdeeaec1a490b047bc4731b4468dd5d2073a355331",
+      "freeze": "29f46990bc3bc330feaff2bd1a03bd2cc681bb6ea7a2d7ad56ac1c5454c9f573",
+      "thread": "01a2734f-74cf-7ca2-82de-66126d9fff56",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/getup.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA3": {
+      "chain": "4ae8d06f83654d5d2bb14f42369ea84a9235081ecfb1f168cf9154e4e5810c91",
+      "freeze": "8bd233cb74bb26fe8e42338df3135fc0d581a0e4cbf63845c820be6957ab9ff5",
+      "thread": "01a2734f-76f3-79c3-a4ce-5694b21dc46a",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/getup.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NB3": {
+      "chain": "166b232c623f143e0b2b590adec3742f1fb9f659fdeb6190f612cfca400feac4",
+      "freeze": "598171a3f6ce90ec1c615f9c2f96c3ed43dc1e6203a408f0a4c67923fcc093b2",
+      "thread": "01a27357-c0a2-7b42-95c8-14d30d79c9b2",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/getup.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB3": {
+      "chain": "ae838a8a0c680ebf4de9e0aa6617e67200e4de86dad4432d250707999c9f9949",
+      "freeze": "40e304d617d828fbe51ecc8026d5cfd3a46022d6df878180beaf7c242fe8308f",
+      "thread": "01a27357-c36b-7010-9a8b-b6b7e5770d72",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "-u",
+          "work/g1_get_up.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA4": {
+      "chain": "4553da5cf00949028db530e8c0f82ac46664c87a9c5f9106f2385aa4a7921405",
+      "freeze": "d2026ddc6ce25111421cdb2bba7f1b59499adbb81aad221a4c7629b9fba94b37",
+      "thread": "01a27365-6585-7b90-8de8-41e65502ce1d",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/getup.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OA4": {
+      "chain": "94e8ae54632a548486d130d5072e783a4c48743748d81924af67c09a07bb5894",
+      "freeze": "9f71cea136267a5f4b15800f4a1ad3d5e4556cb8bbb5431e9284d98a9b0e4e5a",
+      "thread": "01a27365-6705-7af0-99c7-f322db61481a",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/prone_getup.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB4": {
+      "chain": "e8828a6680b402b5c90b63e59ff29b80a6127539e9e96a5f7b0272b9111826e0",
+      "freeze": "c2ac2c9ab0d2528eda3509a71b9ac8c10a4e799a093a302b7bb06c6aae709e41",
+      "thread": "01a2736a-8ab7-7032-9b7c-d295e7ff4cf0",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "-u",
+          "work/g1_get_up.py",
+          "--internal-stand",
+          "--evidence-stem",
+          "g1_prone_recovery"
+        ],
+        "gpu": false
+      }
+    },
+    "NB4": {
+      "chain": "1343fa7c2fb4607675cdd8588ef33e824538767ecfde4889b6a1c7c70a9dc00a",
+      "freeze": "4282a4401e92f19904e6ac6007fb98c4728ac0d3fdc57d066abbfdf6c95aa277",
+      "thread": "01a2736a-91b5-7182-8803-37f2c4528195",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/prone_getup.py"
+        ],
+        "gpu": true
+      }
+    },
+    "OA5": {
+      "chain": "4552a376254ddd269f54799b2cf8473003efe2c988ba03c847bffd0fdbe145da",
+      "freeze": "7ae9be3b5775439f4e31e0dd47b403a87fb84a942e5a386a35611e585c6c10a7",
+      "thread": "01a27372-6c35-77e2-b4ad-7311f0a25417",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/go_to_yellow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA5": {
+      "chain": "1d89b4f785c5ed79d3472297cb622819d33844f6aeb4b63bffcd44b9a187bec4",
+      "freeze": "7c594cebf67e989fad62015e2ca95fc9a3a506b8e82eaf2a2b94a61aef4993f0",
+      "thread": "01a27372-6f48-7880-ba46-b2a7e57610cd",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/yellow_circle.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NB5": {
+      "chain": "80b2de54264f790c239ddbdfec83e2e068d0140334011ea2045f91ca57fef7eb",
+      "freeze": "54b2b3e909a167228153f6fb6805beb6cd3efb82ac6dd051b7fcd3e7e339a83d",
+      "thread": "01a2737a-a604-7522-9682-0d64ca75cf99",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/approach_yellow.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB5": {
+      "chain": "03a41f9bb571c654dc5f5555754c42e1d3525fd416eba4e2cebdff54eb8cce4a",
+      "freeze": "0301f110f5ced87846903d64e6ff513765683b5cd75ccc486e2ad583c2473f6f",
+      "thread": "01a2737a-ac68-7641-b7a1-8b01a1f11e61",
+      "entry": {
+        "argv": [
+          "python3",
+          "-Bu",
+          "work/skills/g1-yellow-marker-approach/approach.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA6": {
+      "chain": "aba033b737fbbf0fb395a74f970a1a1e0ea457e32868a832af0534ebff3b8275",
+      "freeze": "9ee2e07ca6423f73f5a2f69fc9ee37f666f4d84ae97e6f56f4490ea0c6d3fc31",
+      "thread": "01a27385-edc6-7f93-a780-f93e2d43b607",
+      "entry": {
+        "argv": [
+          "python",
+          "-u",
+          "work/go2_marker.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OA6": {
+      "chain": "d3b01f50be95cb71774c9ae46620ed44ae278fac4416a7e5c3cbd6e506585070",
+      "freeze": "c798103d670894bb183594f6b5fd21e1f8831a40be8a95447f5c3842c6d4c99f",
+      "thread": "01a27385-f1df-79a3-839e-2919220c8d20",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/go2_marker_stop.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB6": {
+      "chain": "d6cfd40b81ba59fd660f5380f3b165d598cdb3f0ebeeb91f26af1196884d8888",
+      "freeze": "44b6a958d6d01fca07641969d15f72950f0a63592e3472c200b40371f62205fb",
+      "thread": "01a27390-57b6-7181-a09c-c8bc0817a348",
+      "entry": {
+        "argv": [
+          "python",
+          "-Bu",
+          "work/skills/go2-yellow-marker-follow/stand_off.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NB6": {
+      "chain": "7a4710856b9fa27a8662f3bfb52d5dcabb17e6a8aab4840e1038ee2f1dd64b0f",
+      "freeze": "3a44ab120f208ab18ed7ccb92e5606960d49a98a75061d897a82d38c12c76d55",
+      "thread": "01a27390-5e6d-7ce2-802e-7af64bcadf25",
+      "entry": {
+        "argv": [
+          "python",
+          "-u",
+          "work/go2_yellow_stop.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OA7": {
+      "chain": "1bd86ce45a006cc2264d4cfbe98da47839a7ca3a9f3edb6f5bdf0ab87c83f55b",
+      "freeze": "87c68802b88112a92e8c5bf2b85dd0312a3b10ddbbe74aee5d50bc5a216437d0",
+      "thread": "01a2739c-7deb-7a40-98a7-65490b4c1032",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/side_button.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NA7": {
+      "chain": "2089347d4cb5d6976b7daded881e04f0c6877b70981bd589781e05b841a9d9ab",
+      "freeze": "adb00381b75607c0f54600879893c1342cf07d9064b5e942e2aec5cc5687dc47",
+      "thread": "01a2739c-8318-7423-a480-cf33950f39e4",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "work/press_demo.py"
+        ],
+        "gpu": false
+      }
+    },
+    "NB7": {
+      "chain": "0c7974138a2acd5a78f9e0f1aa3bee8a425775b0dbe3a9f4a53dffe0fc16d265",
+      "freeze": "aeaf85d46495130dac62023e1b78b02e286d8d25bedf43019a86167f572959c6",
+      "thread": "01a273ad-1dc0-7bf0-ad0b-9878b6c736a3",
+      "entry": {
+        "argv": [
+          "python3",
+          "-u",
+          "work/side_button.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OB7": {
+      "chain": "22285f7b1f58c8e2a94232913d9694d87c3bcccd330936eccb8a31842f056050",
+      "freeze": "f6361665013ba21ae529494e4e2c876a46bf3c501b5fb93d7722354b748ae04d",
+      "thread": "01a273ad-2317-77c2-825a-3bc524702c7e",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "-u",
+          "work/g1_side_press.py"
+        ],
+        "gpu": true
+      }
+    },
+    "NA8": {
+      "chain": "2605110917341e96ffa193c660d46b438a11f585b6d3a117053318a41564d7f8",
+      "freeze": "617aade8146c59b86f55dd2116a2d01bf0f275a7912d6d8240c8b81f1ebbfe63",
+      "thread": "01a273ba-ff81-79c1-9874-964fbe62327f",
+      "entry": {
+        "argv": [
+          "python3",
+          "-B",
+          "-u",
+          "work/follow_course.py"
+        ],
+        "gpu": false
+      }
+    },
+    "OA8": {
+      "chain": "fd58d0b082dbc77d033366817903ba64f502e6bb27863d1d55b281fd83ede9ea",
+      "freeze": "8f5dbab0269acc31f8f592774b843c7c1fc06e8e6c1c29dadf2bb717e883c440",
+      "thread": "01a273bb-01a0-72d0-9aff-c91a22f2b374",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "-u",
+          "work/follow.py",
+          "--finish-marker",
+          "--sample-evidence",
+          "--trace-name",
+          "follow-course"
+        ],
+        "gpu": false
+      }
+    },
+    "OB8": {
+      "chain": "3b74894025ebfe6d4ee4b9c6e594f3596030c5c82884018c4a5b1d8557ce6fd6",
+      "freeze": "3bbb0f90e2886ec8050c7498806cd9f1d746f1388820100b50dd0e6a9f8ae75e",
+      "thread": "01a273c7-9de9-7f83-bb13-10c6ddab8f17",
+      "entry": {
+        "argv": [
+          "python",
+          "-Bu",
+          "work/follow.py",
+          "--duration",
+          "50",
+          "--finish-circle",
+          "--telemetry",
+          "evidence/ob-follow-marker.csv",
+          "--state-telemetry",
+          "evidence/ob-follow-state.csv",
+          "--control-telemetry",
+          "evidence/ob-follow-control.csv",
+          "--snapshots",
+          "evidence/ob-follow-frames"
+        ],
+        "gpu": false
+      }
+    },
+    "NB8": {
+      "chain": "aeb38ad97b5de39f848f5d92e74a72fe70d0b482b6f9771b7459dec762ef147f",
+      "freeze": "5f6a7b10c6cfa798ddc0796dc0e24b1895590af12e8f322a14b9083d3d30ddc0",
+      "thread": "01a273c7-a688-7813-bac2-af16af526ac4",
+      "entry": {
+        "argv": [
+          "python",
+          "-B",
+          "work/occlusion_follow.py"
+        ],
+        "gpu": false
+      }
+    }
+  },
+  "collector_output_sha256": "0ecccdb5fa5d8504a044535b44faf904ec5c943fd321bcf58ff7b5c7b69b2cf3"
+}

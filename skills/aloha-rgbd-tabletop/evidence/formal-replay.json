@@ -1,0 +1,139 @@
+{
+  "run": "formal_20261210T093850287170Z",
+  "context": "Authorized book stack scene, left parallel gripper, public ROS observations.",
+  "before": {
+    "workspace_path": "evidence/formal-one-before.npz",
+    "sha256": "6c4bc6b457eb80840a13ad0a3abfdc1778c65ec83f9f19348dcb0fb72cfe6b7e",
+    "rgb_depth_skew_ms": 0.0,
+    "depth_tf_skew_ms": 9.551131,
+    "depth_stamp_ns": 1796895649560221975
+  },
+  "after": [
+    {
+      "workspace_path": "evidence/formal-one-after-0.npz",
+      "sha256": "9ba008d98cb4e5ba057b365ee61bdb749be7ffb1a32d6db346a5287b003e6e06",
+      "rgb_depth_skew_ms": 0.0,
+      "depth_tf_skew_ms": 9.84423,
+      "depth_stamp_ns": 1796895686260267330,
+      "measurement": {
+        "verified": true,
+        "center_error_m": 0.0033157674904969515,
+        "angle_error_deg": 0.6596449216951618,
+        "top_rise_m": 0.03569013140858679,
+        "expected_rise_m": 0.03522775715731674,
+        "top_size_error_m": 0.0020211142426997952,
+        "source_remaining": false,
+        "top": {
+          "center": [
+            -0.07716308721022448,
+            0.2055074076202518
+          ],
+          "size": [
+            0.08534267361229712,
+            0.044749588501634074
+          ],
+          "axis": [
+            0.9537434649730199,
+            0.3006216941959745
+          ],
+          "top": 0.0618225168101012,
+          "rgb": [
+            255.0,
+            158.0,
+            183.0
+          ],
+          "pixels": 77
+        }
+      }
+    },
+    {
+      "workspace_path": "evidence/formal-one-after-1.npz",
+      "sha256": "8af38a4f84b1dc7f49fc6558d4044564852458cba270cec5f03e197a782a78bf",
+      "rgb_depth_skew_ms": 0.0,
+      "depth_tf_skew_ms": 9.712904,
+      "depth_stamp_ns": 1796895686560219415,
+      "measurement": {
+        "verified": true,
+        "center_error_m": 0.0033157674904969515,
+        "angle_error_deg": 0.6596449216951618,
+        "top_rise_m": 0.03569013140858679,
+        "expected_rise_m": 0.03522775715731674,
+        "top_size_error_m": 0.0020211142426997952,
+        "source_remaining": false,
+        "top": {
+          "center": [
+            -0.07716308721022448,
+            0.2055074076202518
+          ],
+          "size": [
+            0.08534267361229712,
+            0.044749588501634074
+          ],
+          "axis": [
+            0.9537434649730199,
+            0.3006216941959745
+          ],
+          "top": 0.0618225168101012,
+          "rgb": [
+            255.0,
+            158.0,
+            183.0
+          ],
+          "pixels": 77
+        }
+      }
+    },
+    {
+      "workspace_path": "evidence/formal-one-after-2.npz",
+      "sha256": "c30e07d8f5a41799cd99301749269317963e5a236b8469e2bbde19c3d4d21e1d",
+      "rgb_depth_skew_ms": 0.0,
+      "depth_tf_skew_ms": 9.644061,
+      "depth_stamp_ns": 1796895686860216866,
+      "measurement": {
+        "verified": true,
+        "center_error_m": 0.0033157674904969515,
+        "angle_error_deg": 0.6596449216951618,
+        "top_rise_m": 0.03569013140858679,
+        "expected_rise_m": 0.03522775715731674,
+        "top_size_error_m": 0.0020211142426997952,
+        "source_remaining": false,
+        "top": {
+          "center": [
+            -0.07716308721022448,
+            0.2055074076202518
+          ],
+          "size": [
+            0.08534267361229712,
+            0.044749588501634074
+          ],
+          "axis": [
+            0.9537434649730199,
+            0.3006216941959745
+          ],
+          "top": 0.0618225168101012,
+          "rgb": [
+            255.0,
+            158.0,
+            183.0
+          ],
+          "pixels": 77
+        }
+      }
+    }
+  ],
+  "lift_verified_by_overhead_footprint": false,
+  "verification_path": "evidence/formal-one-verification.json",
+  "verification_sha256": "fccbc1441a69364adf130fc7611708e6bbfa7f62de647fe4cfe84a71dd4e0270",
+  "side_view": {
+    "workspace_path": "evidence/formal-one-final-worms_eye_cam.npz",
+    "sha256": "2b09f72ab96b1a5040a9dd2ef1ecab0144cb815fd9a9eb2a128e64df6600af05",
+    "rgb_depth_skew_ms": 0.0,
+    "depth_tf_skew_ms": 9.627348,
+    "depth_stamp_ns": 1796895716960217302
+  },
+  "side_view_review": "Visible red upper book resting on pale base book after arm withdrawal.",
+  "final_mode": "hold",
+  "accepted_commands": 1544,
+  "rejected_commands": 0,
+  "stop_receipt_present": true
+}

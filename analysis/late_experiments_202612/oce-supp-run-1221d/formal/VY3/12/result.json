@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 15.32, "steps": 766, "status": "done", "events": [], "reported": {"tag": "P-T35XC", "readings": [73]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 0.8225606000050902}

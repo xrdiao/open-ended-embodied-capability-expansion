@@ -1,0 +1,93 @@
+{
+ "session": "y",
+ "thread": "01a274d8-128c-73f3-b1fa-2b5725b7b54c",
+ "native_exit": 0,
+ "web_actions": 0,
+ "frozen_s": 273.31,
+ "elapsed_s": 288.88,
+ "budget_s": 1800,
+ "events": [
+  {
+   "id": "fbffdae47d724ec284cb76b8460d40c2",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256685.6509984,
+   "elapsed": 0.035,
+   "output_sha": null
+  },
+  {
+   "id": "c22ba2a412744b21871103a25f827a2f",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256693.5436258,
+   "elapsed": 0.034,
+   "output_sha": null
+  },
+  {
+   "id": "c945f3f1ffc64182afe8c7b123feb4f0",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256701.6997824,
+   "elapsed": 0.033,
+   "output_sha": null
+  },
+  {
+   "id": "a9a3117eaec544f389de1d881da7f4a3",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256722.5121367,
+   "elapsed": 0.035,
+   "output_sha": null
+  },
+  {
+   "id": "5fa0c3792b6d4b93b2d01887aefa8d3a",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256749.2694318,
+   "elapsed": 0.045,
+   "output_sha": null
+  },
+  {
+   "id": "7e3a7fbb3bca48e4b5ad1f2d1904aee2",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256784.3276913,
+   "elapsed": 0.034,
+   "output_sha": null
+  },
+  {
+   "id": "47da9e173b7445db8d576bfa99ef7714",
+   "tool": "shell",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256899.9619794,
+   "elapsed": 0.176,
+   "output_sha": null
+  },
+  {
+   "id": "1b953920bcdd403dba0c7d478a1fdcc7",
+   "tool": "submit",
+   "return_delivered": true,
+   "rc": null,
+   "infra": false,
+   "start": 1797256920.2980118,
+   "elapsed": 0.071,
+   "output_sha": null
+  }
+ ],
+ "runs": [],
+ "motion_pair": false
+}

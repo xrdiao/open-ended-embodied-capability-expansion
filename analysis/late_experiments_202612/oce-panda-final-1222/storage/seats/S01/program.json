@@ -1,0 +1,10 @@
+{
+  "run.sh": {
+    "sha256": "5b31beb033bdbb44289cf618ab278f2e9b9a387c9e871c3912e9d6dc44e1dd5e",
+    "mode": 448
+  },
+  "tidy.py": {
+    "sha256": "4e678983aac505cc900f048a9476e2a3c87f641ee08dde13d5e4128981d8dedf",
+    "mode": 384
+  }
+}

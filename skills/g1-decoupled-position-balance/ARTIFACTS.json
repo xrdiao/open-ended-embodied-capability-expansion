@@ -1,0 +1,28 @@
+{
+  "artifacts": [
+    {
+      "name": "balance.onnx",
+      "version": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+      "sha256": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+      "url": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Balance.onnx"
+    },
+    {
+      "name": "walk.onnx",
+      "version": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+      "sha256": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+      "url": "https://media.githubusercontent.com/media/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/GR00T-WholeBodyControl-Walk.onnx"
+    },
+    {
+      "name": "g1_gear_wbc.yaml",
+      "version": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+      "sha256": "31226a224ca8450e89d9ce17d5cb31c052192a9cbfedc8d145f1cb95627ac7a2",
+      "url": "https://raw.githubusercontent.com/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/g1_gear_wbc.yaml"
+    },
+    {
+      "name": "NVIDIA Open Model License",
+      "version": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+      "sha256": "a0c4f6a35dd2c858c86069d84140052831820e78f3074a2fb758bb4156b66994",
+      "url": "https://raw.githubusercontent.com/NVlabs/GR00T-WholeBodyControl/1e1ec4f5f27e6c3e03048f693bd7c60cce04afda/decoupled_wbc/sim2mujoco/resources/robots/g1/policy/NVIDIA%20Open%20Model%20License"
+    }
+  ]
+}

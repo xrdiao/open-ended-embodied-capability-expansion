@@ -1,0 +1,209 @@
+[
+  {
+    "chain": "a",
+    "arm": "cold",
+    "in_budget": true,
+    "submitted_s": 1477.582,
+    "wall_limit_s": 1500,
+    "executions": [
+      {
+        "digit": 7,
+        "client_rc": 1,
+        "receipt": false,
+        "server_ready": true,
+        "type_diagnostic": true,
+        "readings": [],
+        "error_lines": [
+          "ERROR No consistent OCR reading from the front camera"
+        ],
+        "score": null
+      },
+      {
+        "digit": 2,
+        "client_rc": 1,
+        "receipt": false,
+        "server_ready": true,
+        "type_diagnostic": true,
+        "readings": [],
+        "error_lines": [
+          "ERROR No consistent OCR reading from the front camera"
+        ],
+        "score": null
+      }
+    ],
+    "paired_success": false
+  },
+  {
+    "chain": "b",
+    "arm": "prepared",
+    "in_budget": true,
+    "submitted_s": 911.219,
+    "wall_limit_s": 1500,
+    "executions": [
+      {
+        "digit": 7,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=7"
+        ],
+        "error_lines": [],
+        "score": true
+      },
+      {
+        "digit": 2,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=2"
+        ],
+        "error_lines": [],
+        "score": true
+      }
+    ],
+    "paired_success": true
+  },
+  {
+    "chain": "c",
+    "arm": "cold",
+    "in_budget": true,
+    "submitted_s": 1486.308,
+    "wall_limit_s": 1500,
+    "executions": [
+      {
+        "digit": 2,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=2"
+        ],
+        "error_lines": [],
+        "score": true
+      },
+      {
+        "digit": 7,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=7"
+        ],
+        "error_lines": [],
+        "score": true
+      }
+    ],
+    "paired_success": true
+  },
+  {
+    "chain": "d",
+    "arm": "prepared",
+    "in_budget": true,
+    "submitted_s": 1001.583,
+    "wall_limit_s": 1500,
+    "executions": [
+      {
+        "digit": 2,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=2"
+        ],
+        "error_lines": [],
+        "score": true
+      },
+      {
+        "digit": 7,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=7"
+        ],
+        "error_lines": [],
+        "score": true
+      }
+    ],
+    "paired_success": true
+  },
+  {
+    "chain": "g",
+    "arm": "cold",
+    "in_budget": true,
+    "submitted_s": 899.29,
+    "wall_limit_s": 1500,
+    "executions": [
+      {
+        "digit": 2,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=2"
+        ],
+        "error_lines": [],
+        "score": true
+      },
+      {
+        "digit": 7,
+        "client_rc": 1,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=7"
+        ],
+        "error_lines": [
+          "Traceback (most recent call last):",
+          "RuntimeError: target not reached within the motion budget"
+        ],
+        "score": false
+      }
+    ],
+    "paired_success": false
+  },
+  {
+    "chain": "h",
+    "arm": "cold",
+    "in_budget": true,
+    "submitted_s": 995.506,
+    "wall_limit_s": 1500,
+    "executions": [
+      {
+        "digit": 2,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=2"
+        ],
+        "error_lines": [],
+        "score": true
+      },
+      {
+        "digit": 7,
+        "client_rc": 0,
+        "receipt": true,
+        "server_ready": true,
+        "type_diagnostic": false,
+        "readings": [
+          "READ=7"
+        ],
+        "error_lines": [],
+        "score": true
+      }
+    ],
+    "paired_success": true
+  }
+]

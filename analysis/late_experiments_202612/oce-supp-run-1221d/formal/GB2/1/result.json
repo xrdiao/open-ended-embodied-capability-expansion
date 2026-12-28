@@ -1,0 +1,1 @@
+{"goal": false, "safe": false, "success": false, "limits": {"sim_s": 180, "steps": 9000, "wall_s": 600, "cpu_s": 360}, "simulation_seconds": 19.16, "steps": 958, "status": "safety", "events": ["fall_or_outside"], "reported": {}, "visits": [], "pressed": [], "recorded": false, "seconds": 1.501430283067748}

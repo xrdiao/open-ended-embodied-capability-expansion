@@ -1,0 +1,11 @@
+{
+  "source_sha256": "37b10fdad4df1f4203d829de878fa7c5e1d25dffe84ab2fe24e2d43973395fe4",
+  "checks": [
+    "Opening beside the body is rejected by the supplied collision predicate.",
+    "Transit retains measured finger configuration.",
+    "Opening is permitted only at the separately checked approach pose.",
+    "Invalid limits and arm/finger index overlap are rejected."
+  ],
+  "level": "offline",
+  "requirements": "NumPy and OMPL 2.0.1; supplied interval checks for discrete segments."
+}

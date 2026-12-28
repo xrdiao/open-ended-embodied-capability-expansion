@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "work_id": "6f306453-05a1-4f97-9296-ce96e5e33e70",
+  "request": "e37a85ad-faa6-4abb-89bb-b45f723b2d8d",
+  "scope": [
+    "O1",
+    "O2"
+  ],
+  "hard_limit": 4,
+  "formal_continuation": "held_pending_cross_turn_RD_approval",
+  "cross_turn_new_request_approval_verified": false,
+  "auto_approval_enforced": true,
+  "never_resend_refused_packet": true,
+  "route_held_approval": [
+    "p01",
+    "p02",
+    "h07"
+  ],
+  "practice_accepted": [
+    "p08"
+  ],
+  "eligible_for_new_formal": [],
+  "reason": "Detached sysu simulation and accepted RD one-step practice were verified. No supported background client has been identified that can request new per-packet RD approvals after the controlling turn is cancelled.",
+  "frozen_trials_not_started": true,
+  "recorded_utc": "2026-12-16T06:55:02.254Z"
+}

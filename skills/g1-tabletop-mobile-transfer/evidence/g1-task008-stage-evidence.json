@@ -1,0 +1,31 @@
+{
+  "robot": "Unitree G1 with Dex3 and public named position and scalar tactile bridge",
+  "task_class": "Observed upright-cylinder tabletop mobile transfer",
+  "validated": {
+    "ros": "The selected near-table approach was rejected by the observed footprint. A second sensed footprint candidate reached the work surface, which enabled refreshed RGB-D and arm planning.",
+    "ros_practice": "A shared staged pickup reached opposing contact and three-digit preload. The thumb then loaded while the opposing digits unloaded, and contact expired during lift.",
+    "offline": "Ruckig preserved the sampled straight joint segment under scalar retiming. A friction-cone linear program distinguished a feasible symmetric lift from one-sided support and replayed a compatible measured grasp candidate.",
+    "replay": "Current public Dex3 geometry preserved the original feasible geometric preload split when friction scoring was added. The wrench margin is a planning estimate."
+  },
+  "observed_limits": {
+    "navigation": "Below the effective steering command envelope, the decoupled walking policy can stall a perception scan.",
+    "grasp": "A reached tabletop stance and multiple reachable wrist endpoints can still yield no timely, admissible staged pickup.",
+    "hold": "Neither off-support pickup nor loaded locomotion was verified.",
+    "shutdown": "A feedback epoch discontinuity prevented one standing and lock confirmation. Service acknowledgement and driver closure were separately verified."
+  },
+  "source_versions": {
+    "GR00T_WholeBodyControl": "1e1ec4f5f27e6c3e03048f693bd7c60cce04afda",
+    "xr_teleoperate_reviewed_source_sha256": "34a898cddedf39bd9bbf7739c8c2548e42d7766a7c74e773a402ed929188c7d8",
+    "Ruckig": "0.12.2",
+    "OMPL": "2.0.1",
+    "wrench_formulation": "Lynch and Park, Modern Robotics, Section 12.2.3"
+  },
+  "code_sha256": {
+    "execute.py": "d3eb5168868f8de7c720d487403531141f62911a5c66ae10bb65c7ce4a407b95",
+    "arm.py": "0992f38980aac545bd0ad6682eb58656792e88c753fafdb97e2cab8d8e33b593",
+    "grasp_wrench.py": "288288e957db0ae31008c65b7475eb5b51f3bec0181e0873165f902b2428665b",
+    "nav.py": "bfec16f34afbff7cf761ff1f8892c9774681813eec1b37c545e1562be5cc6685",
+    "grip_load.py": "51295d1d92ecc38b6b49311d44cf6c477d8b9aa6883237fb9bbfad62f67ed230",
+    "transfer.py": "b5e9aedd27ab61d01817af748115b0f51bf5111d1dfc92a994b4875202838956"
+  }
+}

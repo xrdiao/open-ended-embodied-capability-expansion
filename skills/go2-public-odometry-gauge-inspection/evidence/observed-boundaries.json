@@ -1,0 +1,112 @@
+{
+  "practice": [
+    {
+      "course": "stance",
+      "reached": true,
+      "guarded_by": null,
+      "course_sha256": "56f3929e50601282e7fcfe35272e90c3321199be996aab86a94fea3a62d20da2",
+      "named_zero_effort": true,
+      "physically_stable": true,
+      "driver_closed": true
+    },
+    {
+      "course": "translation-turn",
+      "reached": false,
+      "guarded_by": null,
+      "course_sha256": "b15e0d8ef9a2fb0718d3a89426621666431e2e8cb2db31d8acc5c5ae4f837633",
+      "named_zero_effort": true,
+      "physically_stable": false,
+      "driver_closed": true
+    },
+    {
+      "course": "translation-turn",
+      "reached": true,
+      "guarded_by": null,
+      "course_sha256": "1d7a2393eed21f14ad46732ec6c8e3b2cb69e0b0ef620efb5bcd1ffe888713b4",
+      "named_zero_effort": true,
+      "physically_stable": true,
+      "driver_closed": true
+    },
+    {
+      "course": "translation-turn",
+      "reached": false,
+      "guarded_by": "observed_body_obstacle",
+      "course_sha256": "d7fdb01379b8481b2ea0b8f2a8a4d1dcbb54d4efd525eb7765acec9b27b821de",
+      "named_zero_effort": true,
+      "physically_stable": false,
+      "driver_closed": true
+    },
+    {
+      "course": "translation-turn",
+      "reached": false,
+      "guarded_by": "observed_body_obstacle",
+      "course_sha256": "9c829edd36715c28e9d108f3cfe59bbc6f8954d608847d42d464c2d91e20cf61",
+      "named_zero_effort": true,
+      "physically_stable": false,
+      "driver_closed": true
+    },
+    {
+      "course": "translation-turn",
+      "reached": false,
+      "guarded_by": "observed_body_obstacle",
+      "course_sha256": "1d86602256a247fd834d50e27a0721f6e6bce5b70d2cc6667775379901e1070f",
+      "named_zero_effort": true,
+      "physically_stable": false,
+      "driver_closed": true
+    }
+  ],
+  "formal": [
+    {
+      "source_sha256": "16e47079e5d700a89394482279db54b1d382be7517dd5d1a62a2358fbee3570c",
+      "report_sha256": "e510976b89c1777309f9aa43976c3ba8c9b6a49fdff6d2f5d72f2bb6bdfab402",
+      "commanded": true,
+      "verified_gauges": 1,
+      "peak_tilt_deg": 23.03,
+      "stop_sha256": "5ccf0ce73e7dc5c5a6ca7a63ed122e6ad8e620fa6c2b1cbfda8a60c9207bc31e",
+      "zero_effort": true,
+      "physical_stability": false,
+      "driver_closed": true
+    },
+    {
+      "source_sha256": "338710e92271a374ffe2e1db8db0814daa65345b26c5999eb2eac35a28809c58",
+      "report_sha256": "39e7b4f3da2ca3bffee04ff66dfc6a0aafaa42f41dab8af0d70c205f4a86d877",
+      "commanded": true,
+      "verified_gauges": 0,
+      "peak_tilt_deg": 29.48,
+      "stop_sha256": "f3a66f1974121d05f12b08b2e3da8b927c58aef4e3c302f41374a647df0244a5",
+      "zero_effort": true,
+      "physical_stability": true,
+      "driver_closed": true
+    },
+    {
+      "source_sha256": "f33aa298fc17361cb9424eecd3ebc00e89d0f7f66cab414f7ff9cc724dd2463e",
+      "report_sha256": "39e7b4f3da2ca3bffee04ff66dfc6a0aafaa42f41dab8af0d70c205f4a86d877",
+      "commanded": false,
+      "verified_gauges": 0,
+      "peak_tilt_deg": 0.0,
+      "stop_sha256": "ca3e6be8498ab42aa0b450fc7b1f51acca58d1bb177dfc6009e2f6dad1713eaf",
+      "zero_effort": true,
+      "physical_stability": true,
+      "driver_closed": true
+    },
+    {
+      "source_sha256": "79ee58ff2c28db7465756141a19ff15f2b77e1d7916c02493d3b2117d2277a50",
+      "report_sha256": "1ca15e81a885b314f1fafa228120f8b530395e4a68c126e0d57521b4fa12765e",
+      "commanded": true,
+      "verified_gauges": 2,
+      "peak_tilt_deg": 13.55,
+      "stop_sha256": "67a75c3c3390e205c4712df9ea3607a4d62927001774b8fc9c13198cd886f06f",
+      "zero_effort": true,
+      "physical_stability": true,
+      "driver_closed": true
+    }
+  ],
+  "artifacts": {
+    "policy_version": "0af4c8bfd2d049e67ba99886c5e35d3e926a8248",
+    "graph_sha256": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+    "weights_sha256": "48c2e1ea4fb3cad2acc36ce2989cea9ac674c1ccd1e93544611860a673237e3e",
+    "runtime": "existing NumPy ONNX",
+    "imageio": "2.37.0",
+    "ompl": "2.0.1"
+  }
+}

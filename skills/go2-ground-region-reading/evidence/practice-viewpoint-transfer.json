@@ -1,0 +1,30 @@
+{
+  "task": "go2-navigation-dev-001",
+  "admission": "candidate",
+  "live_stationary_evidence": {
+    "distinct_readable_frames": 3,
+    "verified_regions": 1,
+    "requested_regions": 3,
+    "control_remained_disabled": true,
+    "conditions": "Source-paired onboard RGB-D, contact-derived support height and a visible marking."
+  },
+  "standing_view": {
+    "verified_additional_regions": 0,
+    "limitations": "A second region was occluded. A third region did not yield a readable observation."
+  },
+  "paired_replay": {
+    "input_records": 86,
+    "crop_comparisons": 34,
+    "detection_and_crop_equivalence": true,
+    "reader_sha256": "8e93cc2113fdb8410ba3688106934501cc1da7494b1610a3d96f3c980df8ecad",
+    "entry_sha256": "b816f80035312ef077a999c3b0c66970c0a41232aff1037dadb2c6be71a3e654",
+    "evidence_fingerprints": {
+      "course-static": "30cfbd2fd84174645153ca1d8ebcc275df706239209d8499230af9180e49f1d6",
+      "layout-static": "50072f2c7a9abfe84cd7c236f66e3c3886e093f5fbd90163869641f738ced99e",
+      "course-stance-verified": "f1eb519cc04235d16dff8630ad7042168f8cd40f96daa05ffa5e890e343a20e7",
+      "course-forward-verified": "40fb8d900f4bf655bf62af9121dda94997916dc05b63d43e58df6ab4267dddc5",
+      "layout-stance": "7aee49a96fb332503c524767d6ec8edaf8e376998be7aa68f83e3d51ad4c692f",
+      "course-short-advance": "08196db9232a4ad30baa38cdffea6b91ba6f2f90eb4068b4ce50f5c7344c5626"
+    }
+  }
+}

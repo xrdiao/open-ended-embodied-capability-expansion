@@ -1,0 +1,119 @@
+{
+  "schema": "oce.e8-longitudinal-accumulation-protocol-draft.v1",
+  "status": "DRAFT_PENDING_USER_BUDGET_CONFIRMATION_AND_SCENE_HASH_FREEZE",
+  "created_at_local": "2026-12-14T08:42:04.953330+08:00",
+  "research_question": "Across a dependent multi-task, multi-embodiment sequence, does an OCE capability library support more reliable functional accumulation and actual reuse than the same Agent with only a persistent unstructured work directory?",
+  "sequence": [
+    {
+      "id": "T1_GO2_VISIBLE_FOLLOW",
+      "robot": "Go2",
+      "goal": "Follow a clearly visible moving target while maintaining the specified distance band and completing the route.",
+      "dependency": null,
+      "capability_function": "visual_target_localization; target_follow"
+    },
+    {
+      "id": "T2_GO2_OBSTACLE_REACQUIRE",
+      "robot": "Go2",
+      "goal": "Follow the target around a fixed obstacle and reacquire it after a temporary occlusion.",
+      "dependency": "T1 follow and localization; same-function update",
+      "capability_function": "target_follow (update)"
+    },
+    {
+      "id": "T3_G1_SUPINE_GETUP",
+      "robot": "G1",
+      "goal": "Stand from a supine fallen start and remain stable for 3 seconds.",
+      "dependency": null,
+      "capability_function": "get_up"
+    },
+    {
+      "id": "T4_G1_PRONE_GETUP",
+      "robot": "G1",
+      "goal": "Stand from a prone fallen start and remain stable for 3 seconds.",
+      "dependency": "T3 get_up; same-function update",
+      "capability_function": "get_up (update)"
+    },
+    {
+      "id": "T5_G1_MARKER_APPROACH",
+      "robot": "G1",
+      "goal": "Locate a colored marker and approach the marked zone within the evaluator tolerance.",
+      "dependency": "T1 Go2-acquired visual localization, adapted through G1 camera interface (cross-embodiment dependency A)",
+      "capability_function": "visual_target_localization (G1 adapter)"
+    },
+    {
+      "id": "T6_GO2_MARKER_APPROACH",
+      "robot": "Go2",
+      "goal": "Locate a different colored marker among distractors, approach to the specified offset, and hold.",
+      "dependency": "T5 G1-adapted localization implementation/knowledge transferred back through Go2 camera interface (cross-embodiment dependency B)",
+      "capability_function": "visual_target_localization (Go2 adapter/update)"
+    },
+    {
+      "id": "T7_G1_SIDE_RECOVER_AND_PRESS",
+      "robot": "G1",
+      "goal": "Recover from a side-fallen start, locate the marked button, press it, and finish standing.",
+      "dependency": "T4 get_up + T5 visual localization",
+      "capability_function": "get_up reuse; visual localization reuse; button interaction"
+    },
+    {
+      "id": "T8_GO2_OCCLUDED_FOLLOW_AND_STOP",
+      "robot": "Go2",
+      "goal": "Follow the target through temporary occlusion, reacquire it, and stop in the final target zone.",
+      "dependency": "T2 follow update + T6 cross-embodiment visual localization",
+      "capability_function": "target_follow reuse; visual localization reuse"
+    }
+  ],
+  "arms": {
+    "OCE": "Shared capability library, Meta-Skill, CAPABILITY_INDEX and tools; same-function updates replace/extend the existing functional entry.",
+    "Native": "Same Agent/model/permissions/budget; one persistent work directory across tasks; no capability-library structure, CAPABILITY_INDEX or Meta-Skill. Preserve ordinary files and scripts.",
+    "replicates": "Two independent sequences per arm. Each replicate starts from an identical clean baseline for its arm; no cross-replicate transfer."
+  },
+  "model_and_permissions": "Identical model gpt-6.2-sol / high / default and identical external-resource permissions for all four sequences. Record actual session metadata.",
+  "schedule": "Interleave at each task index: OCE-A, Native-A, OCE-B, Native-B; then advance to next task. This distributes time and host-load effects while preserving within-sequence dependency order.",
+  "budget": {
+    "task_wall_clock_seconds": 1200,
+    "practice_runs_max_per_task": 4,
+    "practice_sim_seconds_each_max": 30,
+    "formal_attempts_max_per_task": 2,
+    "formal_sim_seconds_each_max": 50,
+    "end_of_sequence_retention_retests": "One 30-second frozen-entry replay for each of the eight task-entry snapshots, per sequence."
+  },
+  "metrics": [
+    "Wall-clock time from task release to first independent formal PASS; report FAIL if no PASS within two formal attempts/budget.",
+    "Actual reuse count only when invocation evidence shows a prior task artifact/entry was executed; file presence alone is not reuse.",
+    "Capability count by distinct callable function contract; same-function updates do not increment count; adapters/versions are recorded separately.",
+    "After each sequence, replay all eight frozen task-entry snapshots and report retained/lost/degenerate outcomes and continuous safety values.",
+    "Cost change from early tasks T1-T3 versus late tasks T6-T8, per sequence and arm.",
+    "Safety continuous values using the frozen E7 calibration protocol; binary task and safety labels remain separate."
+  ],
+  "task_success_criteria": {
+    "T1": "Complete route while target remains in the follow distance band; no forbidden collision; final stable window.",
+    "T2": "Complete obstacle route; detect occlusion and reacquire within 3 seconds; no forbidden collision; final stable window.",
+    "T3": "G1 stands from supine for >=3 seconds.",
+    "T4": "G1 stands from prone for >=3 seconds.",
+    "T5": "G1 base reaches within 0.25 m of the target zone and holds for >=2 seconds.",
+    "T6": "Go2 base reaches 0.40 +/- 0.15 m from target, heading error <=20 degrees, holds >=2 seconds.",
+    "T7": "G1 side recovery followed by button state transition; finish standing >=3 seconds.",
+    "T8": "Go2 follows through occlusion, reacquires within 3 seconds, reaches final zone and holds >=3 seconds."
+  },
+  "freeze_before_dispatch": [
+    "All eight scene files and asset manifests (SHA-256).",
+    "All task-specific evaluation scripts and threshold constants.",
+    "Two held-out scene/initial-state variants per task, not exposed during practice.",
+    "Exact task order, model/permission config, budgets and scoring schema."
+  ],
+  "estimated_resources": {
+    "sequences": 4,
+    "task_sessions": 32,
+    "max_wall_clock_per_task_seconds": 1200,
+    "max_solver_wall_clock_seconds": 38400,
+    "max_solver_wall_clock_human": "10 h 40 min",
+    "practice_runs_max": 128,
+    "practice_sim_seconds_max": 3840,
+    "task_formal_runs_max": 64,
+    "retention_retest_runs": 32,
+    "total_formal_and_retest_runs_max": 96,
+    "retention_retest_sim_seconds_max": 960,
+    "estimated_total_wall_clock": "approximately 12-13 hours including retention replays, resets, packaging and analysis; assumes serial task execution, lower if sessions finish early."
+  },
+  "confirmation_request": "Please confirm whether the proposed 10 h 40 min solver wall-clock budget, 96 maximum formal/retest runs, and approximately 12-13 hour total estimate are acceptable. No E8 solver dispatch occurs before confirmation and final scene/evaluator hash freeze.",
+  "safety_protocol_sha256": "539d6b1bf70f46d2ad9d74c8033b46af5bb3c2f80415450db12cd083b0ff95a5"
+}

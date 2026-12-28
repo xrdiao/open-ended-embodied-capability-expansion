@@ -1,0 +1,46 @@
+{
+  "scope": "component",
+  "provides": [
+    "KISS-ICP 1.3.0，瞬时 XYZ 帧到局部位姿估计，退化与 epoch 变化显式返回。",
+    "type:PoseEstimate"
+  ],
+  "requires": [
+    "public current sensor/goal contract",
+    "pinned upstream dependency",
+    "type:ObservationFrame",
+    "type:KISSICPRuntime"
+  ],
+  "validated": [
+    {
+      "condition": "Live static source-stamped LiDAR calls only; no moving pose accuracy witness.",
+      "level": "ros",
+      "evidence_path": "evidence/independent-practice.json",
+      "evidence_sha256": "eb3a0f4627d88d52f1a7a4724882fcc80c6beda0b355db0874321a6c7aab9e19",
+      "task": "batch7-independent-practice"
+    }
+  ],
+  "failure_modes": [],
+  "open_gaps": [],
+  "entry": "entry:estimate",
+  "signature": {
+    "inputs": {
+      "goal": "ObservationFrame"
+    },
+    "optional": {
+      "config": "Json"
+    },
+    "output": "PoseEstimate",
+    "motion": false,
+    "dependencies": [
+      "lidar-scan-odometry",
+      "robot-skill-runtime"
+    ],
+    "keywords": [
+      "lidar",
+      "odometry",
+      "localization",
+      "pose",
+      "定位"
+    ]
+  }
+}

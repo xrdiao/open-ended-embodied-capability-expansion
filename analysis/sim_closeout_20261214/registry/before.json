@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-12-13T23:26:57.163267+00:00",
+  "git_repository": false,
+  "files": {
+    "collect.py": {
+      "sha256": "d35999f76388aca138ca05b3a67b441615a6241cf6ba5587fa4abfe008bb1dd4",
+      "bytes": 43603
+    },
+    "build.py": {
+      "sha256": "acf5ad62711f9337dc0041c54fb3b8c2c39aa9de635dd898ca345f43420c1a09",
+      "bytes": 5076
+    },
+    "curated.py": {
+      "sha256": "bacaaa3f0a50bb5ad64b76e7c581ad86675401c64de480c006b542de7159f3d6",
+      "bytes": 12811
+    },
+    "html_registry.py": {
+      "sha256": "e34939e4e2f619ba682f5c859fb0d91044cef39ed1abe58e0c1e2d94b40b9dfa",
+      "bytes": 707
+    },
+    "pack_offline.py": {
+      "sha256": "9a6d76c22a22d6710fc6c260d8a9150958500afe1be09369e3c1f3cd6d10e3eb",
+      "bytes": 1752
+    },
+    "additions.json": {
+      "sha256": "829b1c823b27edd20ad763c0ad8f4ab362ed4eae03e27cff5166c8ad60736281",
+      "bytes": 38525
+    },
+    "questions.tsv": {
+      "sha256": "4e4eb2409625922f2b640999e267b90613e22ee822a9e80ba98a19036c7a987c",
+      "bytes": 7510
+    }
+  }
+}

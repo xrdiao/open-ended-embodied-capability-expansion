@@ -1,0 +1,23 @@
+23a10c40b8ceaa8b17078a18cf27d4e92f641ad0419268ff878ca34da71efae2  frozen-a4/control.py
+1936505faaafe67165d972c39203fc2dcb57bc2d126f4d80da46dc928ee63cc3  frozen-a4/getup.py
+ce4981a9a17fb25f8183295a1a7e9323cc985b8593a2824f14b582832dc51c5b  frozen-a4/rt.py
+4e9457b0d9f4ae454a7fc212831ec9199ef6c963fcd37e0b970dc1074fbd136f  frozen-b4/g1-control
+5d88f44c6df4f868050698647a9e9114c5f57d8b209e393e67278c2658ff7301  frozen-b4/control.cpp
+5ace236fd75212be6ed82cbfadec8e5fc6ace2fe20024d6e1f37f2fac9c93a18  frozen-b4/motion.txt
+88217daee1298cd8a5e6604d1941073cedbc69e43ed18f3a403f4e52a6e300cc  frozen-c4/control.py
+7e564dd3ce67f31438a172ba0cb8665c44073e880c80c4712952f028474bea55  frozen-c4/g1.py
+a1c3e0ebc31265437c94833287950b35350a528b0f0776aa6057abcc907c53a8  frozen-c4/wbc.py
+32dcbb982351e17bfd8a2bdb8a2affe1d41f538bb0eeea20f2b28c05807ec79f  frozen-c4/getup.npz
+63a444122d85d2868045e08ff51c3fe711edbabc2d8c96a1a241d4c59e98bb34  frozen-c4/getup.onnx
+C3-C4: identical ONNX
+C3-C4: identical reference
+frozen-c4/control.py:11:DRIVE = 1.25
+frozen-c4/control.py:12:PLAYBACK = 0.95
+frozen-c4/control.py:74:    status = client.SetFsmId(500)
+frozen-c4/control.py:75:    print(f"request robot-native balance FSM 500, code={status}",flush=True)
+frozen-c4/control.py:77:    fsm = client.GetFsmId()
+frozen-c4/control.py:78:    print("native FSM readback",fsm,flush=True)
+frozen-c4/control.py:79:    if status != 0 or fsm != (0,500):
+frozen-c4/control.py:107:    print("initial FSM",client.GetFsmId(),flush=True)
+frozen-c4/wbc.py:24:        self.session = ort.InferenceSession(str(p/"getup.onnx"), options, providers=["CPUExecutionProvider"])
+frozen-c4/wbc.py:40:        self.action = self.session.run(None, {"obs":obs})[0][0]

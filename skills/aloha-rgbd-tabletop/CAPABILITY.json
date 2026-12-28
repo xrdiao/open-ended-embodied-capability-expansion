@@ -1,0 +1,42 @@
+{
+  "provides": [
+    "aloha_source_paired_rgbd",
+    "aloha_mount_rectangular_tabletop_localization",
+    "aloha_model_ik_joint_tracking",
+    "aloha_rgbd_rectangular_open_bin_localization",
+    "aloha_rgbd_observed_slot_containment"
+  ],
+  "requires": [
+    "ALOHA 2 MuJoCo public ROS 2 interfaces",
+    "public robot-only aloha.xml",
+    "visible horizontal support and planar tops"
+  ],
+  "validated": [
+    {
+      "level": "ros",
+      "condition": "Two flat books in the authorized ALOHA MuJoCo scene, single left gripper, three paired post-release RGB-D observations and independent fixed side view.",
+      "evidence_path": "evidence/formal-replay.json",
+      "evidence_sha256": "477ab12da73117b31b748daed3f180a560fed844179144eddf6d0589e0ff3918",
+      "task": "aloha_book_stack_001"
+    },
+    {
+      "level": "replay",
+      "condition": "RGB-D source-time checks and pose verification replay on both public practice and formal captures, with opposing-arm practice transfer.",
+      "evidence_path": "evidence/practice-replay.json",
+      "evidence_sha256": "813bece1cab177a7a81cdd18d08daaafcb19de95fa7b644a9f260a63ba00f6d4",
+      "task": "aloha_book_stack_001"
+    },
+    {
+      "level": "replay",
+      "condition": "Seven final paired overhead RGB-D/TF frames in one formal ALOHA 2 scene; two books and two jars independently localized in their assigned open bins, with four visible source locations cleared.",
+      "evidence_path": "evidence/sort-containment-replay.json",
+      "evidence_sha256": "14f07ea408fa23d01f1246b82978d2de819f4770e7149a9a4f5415b5f1e7d87b",
+      "task": "aloha_sort_001"
+    }
+  ],
+  "open_gaps": [
+    "Overhead gripper occlusion prevented intermediate full-footprint tracking in the single-arm run; final stack was verified after withdrawal.",
+    "Pose planning is local IK and joint interpolation. Collision checking, reachability assessment across scenes and real hardware qualification remain caller responsibilities.",
+    "Open-bin fitting takes observed XY and Z windows. Transfer auditing requires a visible source support, fitted visible rims/floor, and distinguishable target slots and tops."
+  ]
+}

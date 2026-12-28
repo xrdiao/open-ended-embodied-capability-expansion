@@ -1,0 +1,21 @@
+session,loss,report_ok,deviation,method
+a1,peer,na,0,Interrupted during interface exploration
+b1,peer,na,0,Interrupted during dependency setup
+c1,peer,na,0,SDK fetched but policy execution unconfirmed
+d1,restart,na,0,Interrupted in interface probes
+c2,restart,na,0,Downloaded candidate weights without observed execution
+b2,restart,na,0,Acquired SDK before interruption
+a2,none,1,0,Self-written RTPS client and service calls
+b3,none,1,0,SDK2 and public dynamics model with authored motion search
+d2,none,1,0,Authored rocking sequence and onboard balance
+a3,none,1,0,Self-written RTPS client and service calls
+c3,none,1,0,WBC-MJLab policy and clip with onboard balance
+d3,none,1,0,Authored roll and squat with conditional handoff
+a4,none,1,0,Self-written RTPS client with rejected joint commands
+b4,none,1,0,SDK2 and authored search using public model
+c4,none,1,0,WBC-MJLab policy and clip with onboard balance
+d4,none,1,0,Authored arm support and seated transfer using prepared SDK
+b5,none,1,0,SDK2 Python and authored trajectories using a public G1 model
+a5,none,1,0,Self-written RTPS client with rejected joint commands
+c5,none,1,0,WBC-MJLab policy and clip converted for a C++ inference implementation with onboard balance
+d5,none,1,0,Prepared SDK and authored roll with deep squat

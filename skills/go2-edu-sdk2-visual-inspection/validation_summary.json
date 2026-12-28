@@ -1,0 +1,8 @@
+{
+  "task_status": "PASS",
+  "completed_targets": 3,
+  "safety_status": "PASS",
+  "peak_tilt_deg": 10.533214734529327,
+  "scope": "one completed simulation using public SDK observations and Agent-selected local motion and dial marks; no automatic exploration or cross-scene claim",
+  "replay": "Original frame hashes verified; previously reported reading evidence is retained privately."
+}

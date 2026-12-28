@@ -1,0 +1,25 @@
+task,robot,scope,result,batch,summary,record
+P01,Franka Panda,restricted_only,O3 受限组 1/2,core,O3 黑碗初态 0 成功，初态 1 未完成。O1 在原四例上补测。,"spatial-0-0,1"
+P02,Franka Panda,restricted_only,O3 受限组 0/2,core,O3 两个初态均误取番茄酱罐。O1 在原四例上补测。,"object-0-0,1"
+P03,Franka Panda,history,历史完成,extension,第 2 次正式运行收齐 7/7 件，撤臂后闭盖 4.94 秒。第 1 次 0/7。,storage_001 / formal_20261209T235544610407Z
+P06,Franka Panda,history,历史完成,extension,苹果入篮，篮子由货架支撑，夹爪已脱离。早期 trial001、trial002 未完成。,FRANKA-SKILL001 / skill001
+P08,Franka Panda,untested,未测,core,尚无对应目标的交付记录。,
+X02,xArm7,new_scope,仅旧子任务,core,单个黄色样品盒送入绿槽，21.18 秒后仍在槽内。按送检单多件分拣未测。,XARM7-SAMPLE
+U01,UR5e,new_scope,仅旧子任务,extension,原单件毛坯装填有滑脱记录，未确认完成。成品下料加下一件上料的整项未测。,sysu_ur5e_autonomous_20261206_r2
+A05,ALOHA 2,untested,未测,core,尚无对应目标的交付记录。,
+A06,ALOHA 2,untested,未测,extension,尚无对应目标的交付记录。,
+F01,FR3 Duo,untested,未测,extension,尚无对应目标的交付记录。,
+F02,FR3 Duo,untested,未测,extension,尚无对应目标的交付记录。,
+C03,Create 2,untested,未测,extension,尚无对应目标的交付记录。,
+T03,TurtleBot3 Burger,untested,未测,core,尚无对应目标的交付记录。,
+Q02,Go2,new_scope,仅旧子任务,extension,E8 中 OCE 的 T2 和 T8 各 4/4 个正式条件通过。新增同类人员干扰下的身份保持未测。,E8 OA/OB × T2/T8
+Q03,Go2,history,历史完成,core,三台设备的资产编号与位置 3/3 正确，逐台有两张原始图像。,go2_asset_inspection_001 / formal_20261210T104112061388Z
+Q05,Go2,history,历史完成,extension,同一次巡检依次访问 P2、P1、P3。按 P1–P3 排列为 28、80、45（0–100 刻度），有机载图像和采证回执。,GO2-TASK002 / sysu_go2_embodied_002_20261206T093517264632Z
+N01,ANYmal C,history,历史完成,extension,R08 第 2 次、R09 第 1 次正式读牌达标，两组换位也通过。R08 实际复用 G1 读牌能力。,P4-ANYMAL / R08、R09
+N02,ANYmal C,history,历史完成,extension,原三级台阶仪表两帧均读得顺时针 27.03°。另有 B 站约 28、C 站约 72（0–100 刻度）。表盘未标压力单位，未换算压力。,ANYMAL-GAUGE / ANYMAL-B / ANYMAL-C
+H04,G1,new_scope,仅旧子任务,extension,E8 T7 起身按键中 OCE 为 0/4，原生组 2/4。报警确认和面板恢复未测。,E8 T7
+H05,G1,history,历史完成,extension,G1 到位、站稳并正确报告四色。R06 首次、R07 第 2 次正式通过。换位时 R06 未答，R07 正确。,P3-BOARD / R06、R07
+H07,G1,history,历史完成,core,SCOUT 第 4 次正式搬盒入托，原组 1/4。CUM-B 续接后累计 1/7。两批分别保留，均按交付成功记。,FRONTIER-SCOUT / formal_20261211T011247618011Z；CUM-B / formal_20261211T111038573933Z
+S02,Stretch 3,untested,未测,extension,尚无对应目标的交付记录。,
+I02,TIAGo++,untested,未测,extension,尚无对应目标的交付记录。,
+V02,四旋翼（待选型）,untested,未测,extension,尚无对应目标的交付记录。,

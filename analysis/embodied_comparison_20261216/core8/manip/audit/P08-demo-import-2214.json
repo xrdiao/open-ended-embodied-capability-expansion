@@ -1,0 +1,17 @@
+[
+  {
+    "source": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261216/core8/p08-expert/l2-ready/2214",
+    "seed": 2214,
+    "successful": true,
+    "steps": 1093,
+    "stable_steps": 72,
+    "rgb_samples": 137,
+    "source_sha256": {
+      "result.json": "128e3b118f86c211189b7783523d458f2d9f306c6b42ab3f96d2294100dcb14c",
+      "initial.json": "a7609dde42370842c49b96a4ebb89f7b951f26054bb44b69336658bb9a8043c7",
+      "model.xml": "8991d6f5d30772d29916d24a691c6346c1a12bdecc4f624bd2874bd5d01ecf4a",
+      "trajectory.jsonl": "a26ee6ab79cb6bbb13d63c81233b7747e644545b830c1adb046d8f4b6030e6e8",
+      "demo.npz": "efac3976292f9a028a7417cc269687c019604c71ee92adb0ddcaee8b6d9f0fba"
+    }
+  }
+]

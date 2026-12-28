@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 90, "steps": 4500, "wall_s": 330, "cpu_s": 180}, "simulation_seconds": 11.68, "steps": 584, "status": "done", "events": [], "reported": {"button": "K27", "touch": [0], "status": "pressed_and_released", "hand_z": 0.3245030712113303}, "visits": [], "pressed": [0], "recorded": false, "seconds": 0.38485608191695064}

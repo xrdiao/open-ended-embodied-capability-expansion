@@ -1,0 +1,48 @@
+{
+  "rc": 0,
+  "output": "scan 0 opened True {'mint packet': [0.331, 0.262], 'blue carton': [0.344, 0.006], 'yellow packet': [0.523, 0.094], 'metal mug': [0.515, 0.243], 'blue tin': [0.602, 0.148]}\npick metal mug attempt 1 [0.5151 0.2425] 0.131 yaw 12.6\ngrip [ 5.16290e-01  2.45970e-01  1.32090e-01  3.14439e+00 -7.10000e-04\n  1.19700e-02  2.70700e-02  2.70700e-02] rejected 0 steps left 35806\nlift [ 5.15070e-01  1.98140e-01  2.21860e-01  3.59271e+00 -2.00000e-04\n  1.90000e-03  2.68300e-02  2.68300e-02] rejected 0 steps left 35761\ngrip lost near [0.515 0.246]\nscan 1 opened True {'mint packet': [0.331, 0.262], 'blue carton': [0.344, 0.006], 'yellow packet': [0.523, 0.094], 'metal mug': [0.496, 0.233], 'blue tin': [0.6, 0.144]}\npick mint packet attempt 1 [0.3313 0.2621] 0.14 yaw 4.9\ngrip [3.31330e-01 2.62560e-01 1.40770e-01 3.13623e+00 1.38910e-01 4.50000e-04\n 3.04100e-02 3.04100e-02] rejected 0 steps left 35469\nlift [ 0.32923  0.26351  0.25494  3.11706  0.15548 -0.01961  0.03     0.03   ] rejected 0 steps left 35436\ngrip lost near [ 0.399 -0.027]\nscan 2 opened True {'blue carton': [0.344, 0.006], 'coral packet': [0.333, 0.262], 'yellow packet': [0.523, 0.094], 'metal mug': [0.496, 0.233], 'blue tin': [0.604, 0.144], 'small bottle': [0.303, -0.237]}\npick small bottle attempt 1 [ 0.3035 -0.2375] 0.12 yaw 90.0\ndescent stalled [ 0.30168 -0.24841  0.17258  2.21705  2.11673  0.08742  0.02754  0.02756] rejected 0 steps left 35085\nscan 3 opened True {'blue carton': [0.344, 0.006], 'coral packet': [0.333, 0.262], 'yellow packet': [0.523, 0.094], 'metal mug': [0.496, 0.233], 'blue tin': [0.596, 0.148], 'small bottle': [0.303, -0.237]}\npick coral packet attempt 1 [0.3327 0.2619] 0.117 yaw 178.6\ngrip [3.32530e-01 2.61760e-01 1.17070e-01 3.98100e-02 3.14008e+00 5.10000e-04\n 3.44700e-02 3.44700e-02] rejected 0 steps left 34891\nlift [3.32650e-01 2.61880e-01 2.55960e-01 4.00200e-02 3.13954e+00 1.49000e-03\n 3.48200e-02 3.48200e-02] rejected 0 steps left 34848\ngrip lost near [ 0.479 -0.007]\nscan 4 opened True {'blue carton': [0.344, 0.006], 'yellow packet': [0.523, 0.094], 'metal mug': [0.496, 0.233], 'blue tin': [0.604, 0.146], 'small bottle': [0.313, -0.236]}\npick blue carton attempt 1 [0.3441 0.0058] 0.124 yaw 55.8\ngrip [ 0.3462   0.00723  0.12401  2.72704  1.55333 -0.01322  0.02464  0.02464] rejected 3 steps left 34451\nlift [ 0.3462   0.00734  0.25586  2.71723  1.55941 -0.0173   0.02422  0.02422] rejected 3 steps left 34409\nover box [ 0.53426 -0.24067  0.54719  2.71778  1.56345 -0.0244   0.0242   0.0242 ] rejected 3 steps left 34242\nrelease [ 0.53427 -0.25969  0.22125  2.72292  1.48739  0.03491  0.03997  0.03997] rejected 3 steps left 34144\nscan 5 opened True {'yellow packet': [0.523, 0.094], 'metal mug': [0.496, 0.233], 'blue tin': [0.602, 0.148]}\npick blue tin attempt 1 [0.6024 0.1478] 0.118 yaw 13.2\ngrip [ 6.01730e-01  1.47440e-01  1.17410e-01  3.12028e+00  3.59680e-01\n -2.30000e-03  2.80300e-02  2.80300e-02] rejected 3 steps left 33929\nlift [ 0.60172  0.14744  0.25591  3.11976  0.35987 -0.00626  0.02807  0.02807] rejected 3 steps left 33886\nover box [ 0.45594 -0.25883  0.5469   3.11876  0.36719 -0.00899  0.02782  0.02782] rejected 3 steps left 33698\nrelease [ 0.45763 -0.27824  0.20585  3.10814  0.27399  0.07003  0.03998  0.03998] rejected 3 steps left 33599\nscan 6 opened True {'yellow packet': [0.523, 0.094], 'metal mug': [0.496, 0.233], 'blue tin': [0.358, -0.251], 'small bottle': [0.447, -0.024]}\npick yellow packet attempt 1 [0.5233 0.0935] 0.121 yaw 168.1\ngrip [5.22990e-01 9.34700e-02 1.20880e-01 3.28920e-01 3.12297e+00 7.00000e-04\n 2.09900e-02 2.09900e-02] rejected 3 steps left 33392\nlift [0.52219 0.09258 0.25497 0.34046 3.13506 0.00564 0.021   0.021  ] rejected 3 steps left 33354\nover box [ 0.61376 -0.21945  0.54707  0.33706  3.13554  0.00456  0.0211   0.0211 ] rejected 3 steps left 33191\nrelease [ 6.15940e-01 -2.24700e-01  1.96810e-01  3.58900e-01  3.11461e+00\n -3.00000e-05  3.99800e-02  3.99800e-02] rejected 3 steps left 33096\nscan 7 opened True {'yellow packet': [0.43, -0.049], 'metal mug': [0.496, 0.233], 'blue tin': [0.358, -0.251]}\npick metal mug attempt 2 [0.4957 0.2326] 0.121 yaw 125.5\ngrip [0.49592 0.23565 0.12157 1.44    2.79016 0.00379 0.03316 0.03315] rejected 3 steps left 32868\nlift [0.45265 0.20393 0.21234 1.31368 2.53513 0.62492 0.03173 0.03173] rejected 3 steps left 32814\ngrip lost near [0.494 0.234]\nscan 8 opened True {'metal mug': [0.442, 0.176], 'blue tin': [0.358, -0.251], 'small bottle': [0.432, -0.042]}\npick small bottle attempt 2 [ 0.4322 -0.0423] 0.12 yaw 31.0\ndescent stalled [ 0.45783 -0.13801  0.32296  2.42133  0.51043  1.16451  0.03804  0.03804] rejected 17 steps left 32483\nscan 9 opened False {'metal mug': [0.442, 0.177], 'small bottle': [0.479, 0.105]}\nlid seated at [ 0.49788 -0.33664  0.23358  2.18919  2.22842  0.10902  0.01188  0.01255] rejected 209 steps left 32123\nconfirmed releases ['blue carton', 'blue tin', 'yellow packet']\nfinal [ 2.42450e-01 -2.67060e-01  4.79920e-01  2.22758e+00  2.22324e+00\n -1.99000e-03  3.99400e-02  3.99400e-02] rejected 209 steps left 32035\n",
+  "wall_seconds": 89.05997420602944,
+  "robot_result": {
+    "task": "storage",
+    "state": "state1",
+    "practice": false,
+    "success": false,
+    "task_status": "FAIL",
+    "control_steps": 3965,
+    "sim_seconds": 198.2500000002185,
+    "model_sha256": "8d18e7309c86f7983f026347fc91f85e92afb847e2197c42d893cfef8d4485e4",
+    "request": "unknown",
+    "evaluator": "storage_review_current",
+    "rejected_actions": 209
+  },
+  "task_status": "FAIL",
+  "complete": true,
+  "strict": false,
+  "items_contained": 5,
+  "strict_volume_count": 4,
+  "lid_closed_stable": false,
+  "grasp_lift": {
+    "definition": "simultaneous contact with both finger bodies at a sampled control step",
+    "threshold_m": 0.034,
+    "peak_elevation_m": {
+      "item_01": 0.41676723911122304,
+      "item_06": 0.42069679444353314,
+      "item_07": 0.39400292899879813,
+      "item_02": 0.34855874212563837,
+      "item_03": 0.41823718713609237,
+      "item_04": 0.0,
+      "item_05": 0.4241256537782566
+    },
+    "items": [
+      "item_01",
+      "item_06",
+      "item_07",
+      "item_02",
+      "item_03",
+      "item_05"
+    ]
+  },
+  "seat": "S01",
+  "start_label": "state1",
+  "ended": 1797924754.3617632
+}

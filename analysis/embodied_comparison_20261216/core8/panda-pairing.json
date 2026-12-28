@@ -1,0 +1,636 @@
+{
+  "frozen_cases": {
+    "spatial-0-0": {
+      "method": "snapshot",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init_index": 0,
+      "seed": 20261215,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "physical_budget": 220,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "64480591014488d5a37553f68b81e63b01af97acc2c2712feb49c4a360fed04e",
+          "png_sha256": "1f0983be94f8145d143e4d3a922d2b6df1f6f28ec58539f324a62470fbef9279"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "9e080ec93c28fe8024cc005eff6e70af1c8394facb4216328ad5c1b3e53a72b7",
+          "png_sha256": "f5557b51fbc67578639fccee23910df5248ee56a927125848a08b2653de374e3"
+        }
+      },
+      "init_file_state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "fixed_state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "start_state_sha256": "795c456432924c9c03ea0c427b672a6922d0693a5e729d42fe00d3821559bbe1",
+      "initial_robot_state": [
+        -0.21124163269996643,
+        -0.011090601794421673,
+        1.174249529838562,
+        3.140895366668701,
+        -0.00284781982190907,
+        -0.08773931115865707,
+        0.03872336447238922,
+        -0.0387222021818161
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 9.873176252935082,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2018960
+    },
+    "spatial-0-1": {
+      "method": "snapshot",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init_index": 1,
+      "seed": 20261216,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "physical_budget": 220,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "21480d0185628bddb7218a27b7ad0ccacaa321a76a7b0d7b75b9c6c34a8fba4d",
+          "png_sha256": "cb73912c0e711de260c0209ec6ee43bebf719f0458a231f0b3449448e6c4b682"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "c45d03b3b94af03ab142d81184145b71f497d632613e33e25eacba1bf2c202ac",
+          "png_sha256": "1a4155a32bdfea78b35d8f45e2f87736606191d5502d9a98dfc39171f3f1b0cf"
+        }
+      },
+      "init_file_state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8",
+      "fixed_state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8",
+      "start_state_sha256": "3fa9c227c97759bc5c4296a789d989a884aca76de1a2b577ee27437932f249b9",
+      "initial_robot_state": [
+        -0.20685085654258728,
+        -0.0223248191177845,
+        1.1739813089370728,
+        3.140514373779297,
+        -0.002738884650170803,
+        -0.08981528133153915,
+        0.03872203081846237,
+        -0.03872346878051758
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.7676445540273562,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2062576
+    },
+    "object-0-0": {
+      "method": "snapshot",
+      "suite": "libero_object",
+      "task": 0,
+      "init_index": 0,
+      "seed": 20261215,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the alphabet soup and place it in the basket",
+      "physical_budget": 280,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "7770e1f7a3ea7abc2a7e98de79b03dbeded236d7bd1ac00b78306875dd9c0d17",
+          "png_sha256": "e2a313d643371378d575e0108b695f32b84b17b98adccba99fb5192e1b45a8aa"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "b8a551b30bc745d0b7bf179bd156d7999c10f40a0110b52493c820a10143704a",
+          "png_sha256": "1fd1fbf2f4d4b4c98068893858c12a544275497f8bd5d367bbf6dcdc17a328bd"
+        }
+      },
+      "init_file_state_sha256": "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e",
+      "fixed_state_sha256": "6cd4976519943bdc84677396a6e2942e9816ae87e56fc72943914e147f9b6e1e",
+      "start_state_sha256": "b5834ee9c537ed691ee98e0cd89eca7c4d6b6ae562024259ba98d9b2e73131dc",
+      "initial_robot_state": [
+        -0.15255247056484222,
+        -0.006276726257055998,
+        0.24844755232334137,
+        3.1405670642852783,
+        -0.0015462430892512202,
+        -0.09139984846115112,
+        0.03872339427471161,
+        -0.03872217610478401
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 2.8489728230051696,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2419552
+    },
+    "object-0-1": {
+      "method": "snapshot",
+      "suite": "libero_object",
+      "task": 0,
+      "init_index": 1,
+      "seed": 20261216,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the alphabet soup and place it in the basket",
+      "physical_budget": 280,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "871e89b34dee6a026c37e99d0ba3aec5cda09cd799d265546a8820afb849e7ed",
+          "png_sha256": "b10396535a207c2e0352c0fa4eb7da9f983291a3506e85b604879b933978b511"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "abb774655aa4a14bc3d2ef2af7057148c43c723f0b4d0b5a5e3e2dbb170bf17e",
+          "png_sha256": "f7bd0b2e3a3e44cc1cc345f4271b4beecd75e67b363e053580f2227d16b2f88b"
+        }
+      },
+      "init_file_state_sha256": "2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc",
+      "fixed_state_sha256": "2fe669827623c130cb212d851d2ac5189aa22d888856b2c056ee744b2b698bcc",
+      "start_state_sha256": "31a985984c87c921f4541c29850844b7c31098f2dcfe7150136d4f8917e25557",
+      "initial_robot_state": [
+        -0.14927588403224945,
+        -0.00318047939799726,
+        0.2605879008769989,
+        3.1400253772735596,
+        0.0026139039546251297,
+        -0.0911649614572525,
+        0.03872204199433327,
+        -0.03872354328632355
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.6747290829662234,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2441768
+    },
+    "spatial-0-2": {
+      "method": "snapshot",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init_index": 2,
+      "seed": 20261217,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "physical_budget": 220,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "b21808288662da312dcad4870894451f063fe6410b7fe0184a4ba4816732fe84",
+          "png_sha256": "ad20dc05ec8901637a314e3b458099cef6dd50394cf9445aa3804ccc7e24335d"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "cf31a243c162ac2944872988f7e15524de1682f2490824ec72500ef4f5502b16",
+          "png_sha256": "9c7e7a95d2557b125f1b5ace216f84353c7200c377aaee6688b3c67054b41720"
+        }
+      },
+      "init_file_state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0",
+      "fixed_state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0",
+      "start_state_sha256": "37765325d6e4cbe4d214749aa5c7eccddf38e6b0232572e0e90659ac52169599",
+      "initial_robot_state": [
+        -0.20050133764743805,
+        -0.003268494037911296,
+        1.187241792678833,
+        3.1415317058563232,
+        -0.004455361049622297,
+        -0.08624181151390076,
+        0.038726069033145905,
+        -0.03871957212686539
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.7414918669965118,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2527272
+    },
+    "spatial-0-3": {
+      "method": "snapshot",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init_index": 3,
+      "seed": 20261218,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "physical_budget": 220,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "a6df578536e81a8a400a07d7bee2a06ee66f130c438b5a2087d61abe4a7b69f6",
+          "png_sha256": "6bbb8ea16a6c328fd70baea7cce7e0f88d5bf6aeb373ef927f31ccc74d0678d3"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "b70dcc2580bb5f734118ef1bd70418ae02584b183f96262289cc17f1c47fbdff",
+          "png_sha256": "880ed63a7991bb27f7ab52255f4334bedddddb40518b999d3498c28cef333192"
+        }
+      },
+      "init_file_state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588",
+      "fixed_state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588",
+      "start_state_sha256": "929b1ca3011d4676ae84acd54294b84031b0a73050dfa479078f754124f34c4c",
+      "initial_robot_state": [
+        -0.2163240760564804,
+        -0.011194121092557907,
+        1.166517972946167,
+        3.1406567096710205,
+        0.001781271304935217,
+        -0.09198799729347229,
+        0.038722723722457886,
+        -0.03872283175587654
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.7526583339786157,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2527272
+    },
+    "spatial-0-4": {
+      "method": "snapshot",
+      "suite": "libero_spatial",
+      "task": 0,
+      "init_index": 4,
+      "seed": 20261219,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "physical_budget": 220,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "b4dfcaf1834fbbe50b56492fcd6ad90b6bc81c16e277d51f686c61a17a6bc40a",
+          "png_sha256": "5822f43fdf1868d3218042ce12d1dfb17f47f552e6d3bd0b859c945314adf95c"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "00f043d8ed3d82ecf9fc914f71c7e836d19406ba0886e07d277617e0e26e8624",
+          "png_sha256": "f5f5c02e24082e71c7620f31e02abe45ca35411594f0dae5bf3b4cb749b52a6f"
+        }
+      },
+      "init_file_state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536",
+      "fixed_state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536",
+      "start_state_sha256": "ce75f6a48565e9db62ed12e521243a1c44b23d0867e911c4864663ea781029d9",
+      "initial_robot_state": [
+        -0.20834693312644958,
+        0.002468888182193041,
+        1.164408564567566,
+        3.139695882797241,
+        -2.1858582840650342e-05,
+        -0.09092704951763153,
+        0.038722019642591476,
+        -0.03872356936335564
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.7345914229517803,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2527272
+    },
+    "object-0-2": {
+      "method": "snapshot",
+      "suite": "libero_object",
+      "task": 0,
+      "init_index": 2,
+      "seed": 20261217,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the alphabet soup and place it in the basket",
+      "physical_budget": 280,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "e65f14b28beacd9c4affed6470252a0f0e77a092a7ab54892991af79441ee4fd",
+          "png_sha256": "466fbab87b04387b793b96ea449b4004861085bac0b1580fc453881fbc215a08"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "b9b1aa67072c9dc68b45249214585c658a9dc077fff3a23f1594e045b31edafc",
+          "png_sha256": "3b72e9c1d06d62f956f75c6535c5f02400d83d3280bac9e5979e4d197f5c495c"
+        }
+      },
+      "init_file_state_sha256": "062dc4b945081bf31237b402969b8503a99fda3500b396d3fe98449c8872dfd4",
+      "fixed_state_sha256": "062dc4b945081bf31237b402969b8503a99fda3500b396d3fe98449c8872dfd4",
+      "start_state_sha256": "f2b02c3a83f6e1c48f4b859f7dc7d565fa7c246a79c85a9b00153e7c964084d2",
+      "initial_robot_state": [
+        -0.14862202107906342,
+        -9.322119876742363e-05,
+        0.2662618160247803,
+        3.1409711837768555,
+        0.0016803035978227854,
+        -0.08734313398599625,
+        0.038723643869161606,
+        -0.03872194513678551
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.731246275943704,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2527272
+    },
+    "object-0-3": {
+      "method": "snapshot",
+      "suite": "libero_object",
+      "task": 0,
+      "init_index": 3,
+      "seed": 20261218,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the alphabet soup and place it in the basket",
+      "physical_budget": 280,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "1ea2ad9a5cb6fa26164d20294d41b491e8a6198a7073150637ad59fea55bd04f",
+          "png_sha256": "1663f4fa801d74af281caf864df15a82485dc813d7ebae1e18831040c0f26c3a"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "8055f8375f78095421b61e8600258b2cbe5ad0bc2593b086de68887e6edc5bc5",
+          "png_sha256": "df87496ea844a59bd74c557def007c2def2d7309271776d69f7016ab7906a150"
+        }
+      },
+      "init_file_state_sha256": "01cbc7824b55a08fadaa6fb0397f43a3baf0ebdb90f25ec7d1d3db51313c4e94",
+      "fixed_state_sha256": "01cbc7824b55a08fadaa6fb0397f43a3baf0ebdb90f25ec7d1d3db51313c4e94",
+      "start_state_sha256": "9183a3e4314cd9106610ecab3790967eb568f378fa6e4a1f8e690c57fe2bd480",
+      "initial_robot_state": [
+        -0.15576112270355225,
+        0.014070041477680206,
+        0.24939043819904327,
+        3.140798807144165,
+        0.002743509830906987,
+        -0.09200769662857056,
+        0.03872418776154518,
+        -0.038721341639757156
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.7326994539471343,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2527272
+    },
+    "object-0-4": {
+      "method": "snapshot",
+      "suite": "libero_object",
+      "task": 0,
+      "init_index": 4,
+      "seed": 20261219,
+      "planned": true,
+      "smoke": false,
+      "host": "sysu-System-Product-Name",
+      "decision_budget": null,
+      "wall_budget_s": 900,
+      "model_setup_seconds": null,
+      "success": null,
+      "status": "snapshot_verified",
+      "language": "Pick the alphabet soup and place it in the basket",
+      "physical_budget": 280,
+      "initial_images": {
+        "agentview": {
+          "rgb_sha256": "68ee66ba3a38e6d74d7bd9fd5a98fae940408f0e5e4e343a737a634b29a592bc",
+          "png_sha256": "39dbbdafee13554fb7b272db153afda65c6c9ac5eb036aec74e94e185eb25cc3"
+        },
+        "robot0_eye_in_hand": {
+          "rgb_sha256": "d6475d717f382d1f7ff67ae812148ea75eb3de865051017d09a49ed1d012aaed",
+          "png_sha256": "6442a8a0177ec76a35f61505f8ec20554e412de0df9140646179ba558d8d1fad"
+        }
+      },
+      "init_file_state_sha256": "ccf1b9956a832c5ba7e57eed974483435a70a1e7ab668b172a5555c75933abfe",
+      "fixed_state_sha256": "ccf1b9956a832c5ba7e57eed974483435a70a1e7ab668b172a5555c75933abfe",
+      "start_state_sha256": "b48750fefd9edde096e0dcc39a788c8760640df2599342d72020cf06ed14a98f",
+      "initial_robot_state": [
+        -0.14260676503181458,
+        -0.00023579639673698694,
+        0.2757728099822998,
+        3.139951705932617,
+        8.75203750183573e-06,
+        -0.08636035025119781,
+        0.03872200474143028,
+        -0.03872358426451683
+      ],
+      "physics": {
+        "control_hz": 20,
+        "mujoco_timestep_s": 0.002,
+        "controller": "OSC_POSE",
+        "warmup_steps": 10
+      },
+      "physical_steps": 0,
+      "wall_seconds": 1.7165999499848112,
+      "decisions": 0,
+      "policy_wait_seconds": 0.0,
+      "peak_process_rss_kib": 2527272
+    }
+  },
+  "reused": [
+    {
+      "case_id": "spatial-0-0",
+      "config": "V1",
+      "success": true,
+      "reason": "success",
+      "result_path": "analysis/embodied_comparison_20261215/results/vla/libero_spatial-0-0/result.json",
+      "result_sha256": "41c0613faaa3fdf7b1ea27de2622932a02135e8fd0bd6b64d910178633d4d85e",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "spatial-0-0",
+      "config": "R0",
+      "success": false,
+      "reason": "physical_budget",
+      "result_path": "analysis/embodied_comparison_20261215/results/rua/libero_spatial-0-0/result.json",
+      "result_sha256": "c67aa92cfce925205eeb91474e6997e4156143487b2b1309e0fe63f414e038bb",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "spatial-0-0",
+      "config": "O3",
+      "success": true,
+      "reason": "success",
+      "result_path": "analysis/embodied_comparison_20261215/results/peer-corrected/libero_spatial-0-0/result.json",
+      "result_sha256": "affcc0b69bcd5affce1054aac7a1e7d0b04f2b169501e312966e4df39f4e7f57",
+      "status": "verified_reusable",
+      "primary_table": false
+    },
+    {
+      "case_id": "spatial-0-1",
+      "config": "V1",
+      "success": true,
+      "reason": "success",
+      "result_path": "analysis/embodied_comparison_20261215/results/vla/libero_spatial-0-1/result.json",
+      "result_sha256": "dc1c497293ef53ecd79e19a1391520a844b094b77158c133dea338cd95d38e8c",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "spatial-0-1",
+      "config": "R0",
+      "success": false,
+      "reason": "solver_done",
+      "result_path": "analysis/embodied_comparison_20261215/results/rua/libero_spatial-0-1/result.json",
+      "result_sha256": "ae16e884de7624d27360876709cf3ec94f9f3ea29c7d44b446a030ac90a8a7db",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "spatial-0-1",
+      "config": "O3",
+      "success": false,
+      "reason": "decision_budget",
+      "result_path": "analysis/embodied_comparison_20261215/results/peer-corrected/libero_spatial-0-1/result.json",
+      "result_sha256": "d3d9fd6fdc302388b19fe9a5205ec6764fd95d5b5652207f01f1373311529709",
+      "status": "verified_reusable",
+      "primary_table": false
+    },
+    {
+      "case_id": "object-0-0",
+      "config": "V1",
+      "success": true,
+      "reason": "success",
+      "result_path": "analysis/embodied_comparison_20261215/results/vla/libero_object-0-0/result.json",
+      "result_sha256": "9c9e9bad58f5737b9885c6b771cab384ac1711ba85784ab7b826cffe6dbe728c",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "object-0-0",
+      "config": "R0",
+      "success": false,
+      "reason": "solver_done",
+      "result_path": "analysis/embodied_comparison_20261215/results/rua/libero_object-0-0/result.json",
+      "result_sha256": "6cffb5054502ead9c83628e966b3646b4f1b43e2236ac1f8024868d34d7469fb",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "object-0-0",
+      "config": "O3",
+      "success": false,
+      "reason": "solver_done",
+      "result_path": "analysis/embodied_comparison_20261215/results/peer-corrected/libero_object-0-0/result.json",
+      "result_sha256": "c8fcfb604bfca5c07f0658c040cb7145c98e1cc8f6d99fb8c09817efd3c7c6f9",
+      "status": "verified_reusable",
+      "primary_table": false
+    },
+    {
+      "case_id": "object-0-1",
+      "config": "V1",
+      "success": true,
+      "reason": "success",
+      "result_path": "analysis/embodied_comparison_20261215/results/vla/libero_object-0-1/result.json",
+      "result_sha256": "421cb1d77d071305e94de0103fbed2949d8a0f6348629fb3f16bf75f69fa63bd",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "object-0-1",
+      "config": "R0",
+      "success": false,
+      "reason": "solver_done",
+      "result_path": "analysis/embodied_comparison_20261215/results/rua/libero_object-0-1/result.json",
+      "result_sha256": "a556161b106f17b11f4b68033893b143a8a09a639dd0860166dae2f9c0955d1c",
+      "status": "verified_reusable",
+      "primary_table": true
+    },
+    {
+      "case_id": "object-0-1",
+      "config": "O3",
+      "success": false,
+      "reason": "solver_done",
+      "result_path": "analysis/embodied_comparison_20261215/results/peer-corrected/libero_object-0-1/result.json",
+      "result_sha256": "89fdf2a9c1315b9ab703ebb205d610c009d3a1847e48a3904992ad92f7c7b1cc",
+      "status": "verified_reusable",
+      "primary_table": false
+    }
+  ]
+}

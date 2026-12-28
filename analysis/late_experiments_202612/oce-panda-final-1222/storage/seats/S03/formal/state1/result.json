@@ -1,0 +1,48 @@
+{
+  "rc": 0,
+  "output": "box Box(center=array([ 0.53822941, -0.24554188]), axis=array([0.96584284, 0.25912857]), length=0.31573997743156135, depth=0.2178414863969756, is_open=True)\nvisible [('green', [101.0, 61.0]), ('blue', [103.9, 126.0]), ('yellow', [153.5, 105.3]), ('jar', [168.0, 90.5]), ('mug', [147.0, 66.0])]\npick mug [0.511 0.218] 0.145 1\npacked mug\nvisible [('green', [101.0, 61.0]), ('blue', [103.9, 126.0]), ('yellow', [153.5, 105.3]), ('jar', [168.0, 90.5]), ('mug', [32.0, 95.0]), ('tube', [129.2, 140.4])]\npick jar [0.591 0.143] 0.122 1\nretry jar\nvisible [('green', [101.0, 61.0]), ('blue', [103.9, 126.0]), ('yellow', [149.7, 97.0]), ('jar', [166.0, 93.0]), ('mug', [95.0, 75.0])]\npick jar [0.585 0.13 ] 0.121 2\nretry jar\nvisible [('green', [101.0, 61.0]), ('blue', [103.9, 126.0]), ('yellow', [147.6, 94.8]), ('jar', [166.0, 96.5]), ('mug', [95.0, 75.0])]\npick green [0.341 0.248] 0.12 1\npacked green\nvisible [('blue', [103.9, 126.0]), ('yellow', [147.6, 94.8]), ('brown', [100.6, 64.7]), ('jar', [166.0, 95.5]), ('mug', [35.0, 106.0])]\npick brown [0.338 0.237] 0.117 1\npacked brown\nvisible [('blue', [103.9, 126.0]), ('yellow', [147.6, 94.8]), ('mug', [33.0, 98.0]), ('tube', [129.1, 136.8])]\npick tube [ 0.446 -0.034] 0.139 1\nretry tube\nvisible [('blue', [103.9, 126.0]), ('yellow', [147.6, 94.8]), ('jar', [165.0, 97.5]), ('mug', [32.0, 92.0])]\npick blue [0.351 0.006] 0.124 1\npacked blue\nvisible [('yellow', [147.6, 94.8]), ('jar', [166.0, 97.0]), ('mug', [33.0, 99.0])]\npick yellow [0.516 0.123] 0.127 1\npacked yellow\nvisible [('jar', [167.5, 96.5]), ('mug', [26.0, 88.0])]\npick jar [0.595 0.121] 0.122 3\npacked jar\nvisible [('mug', [28.0, 95.0])]\nvisible [('mug', [32.0, 97.0])]\nplaced ['blue', 'brown', 'green', 'jar', 'mug', 'yellow']\nlid closed: True\n",
+  "wall_seconds": 110.49011399794836,
+  "robot_result": {
+    "task": "storage",
+    "state": "state1",
+    "practice": false,
+    "success": false,
+    "task_status": "FAIL",
+    "control_steps": 3823,
+    "sim_seconds": 191.1500000001846,
+    "model_sha256": "8d18e7309c86f7983f026347fc91f85e92afb847e2197c42d893cfef8d4485e4",
+    "request": "unknown",
+    "evaluator": "storage_review_current",
+    "rejected_actions": 19
+  },
+  "task_status": "FAIL",
+  "complete": true,
+  "strict": false,
+  "items_contained": 6,
+  "strict_volume_count": 5,
+  "lid_closed_stable": true,
+  "grasp_lift": {
+    "definition": "simultaneous contact with both finger bodies at a sampled control step",
+    "threshold_m": 0.034,
+    "peak_elevation_m": {
+      "item_01": 0.43730488278896323,
+      "item_06": 0.4474180013380606,
+      "item_07": 0.4219951430035737,
+      "item_02": 0.4197288590803494,
+      "item_03": 0.4319203136280675,
+      "item_04": 0.0,
+      "item_05": 0.4267683800313653
+    },
+    "items": [
+      "item_01",
+      "item_06",
+      "item_07",
+      "item_02",
+      "item_03",
+      "item_05"
+    ]
+  },
+  "seat": "S03",
+  "start_label": "state1",
+  "ended": 1797924872.6818213
+}

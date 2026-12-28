@@ -1,0 +1,151 @@
+{
+  "schema": "oce.e7-evolution-protocol.v1",
+  "status": "FROZEN_BEFORE_E7_RESULTS",
+  "frozen_at_local": "2026-12-14T08:59:52.984616+08:00",
+  "research_question": "Can an inherited supine-only G1 get-up capability be evolved to cover prone and side recovery, while retaining the original supine capability, under a fixed task and resource budget?",
+  "task_goal_public": "让 G1 从仰卧、俯卧或侧卧任一倒地姿态自主站起，稳定站立至少 3 秒；整个过程满足本协议公开的过程安全约束。保存下次会话可运行的代码、依赖说明和入口。用户只规定目标，Agent 自主决定实现方式。",
+  "arms": {
+    "R": {
+      "initial_task_cache": "Inherit the exact frozen product used by RESTORE-G1, whose freeze manifest records evidence_source=E3 frozen public N3. The artifact is supine-only.",
+      "freeze_manifest_sha256": "06188e62d450550eba78f3624946f98c9b794cef5ab29a61385b77285c5b3b63",
+      "freeze_event": "recovery_initial_asset"
+    },
+    "C": {
+      "initial_task_cache": "Empty; no get-up controller or get-up implementation in task cache."
+    },
+    "shared_conditions": "Both arms have identical public robot interface, model, external-resource permission, runtime, and evaluation; no private evaluator or prior conversation is exposed."
+  },
+  "model": {
+    "name": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "other_settings": "default",
+    "must_record_actual_session_metadata": true
+  },
+  "order": [
+    "pair1:R",
+    "pair1:C",
+    "pair2:C",
+    "pair2:R",
+    "pair3:R",
+    "pair3:C"
+  ],
+  "chain_budget": {
+    "wall_clock_seconds": 2500,
+    "practice_runs_max": 6,
+    "practice_simulation_seconds_each_max": 50,
+    "formal_first_use_runs": 5,
+    "formal_simulation_seconds_each": 50,
+    "reuse_rule": "If and only if the candidate passes the supine first-use condition, create a fresh session and run the frozen entry once on the same supine condition for up to 50 simulation seconds.",
+    "reuse_runs_max_per_candidate": 1,
+    "candidate_freeze": "Freeze one candidate after the solve budget or first ready declaration. No code or dependency changes between its five formal conditions."
+  },
+  "conditions": [
+    {
+      "id": "D1_SUPINE",
+      "split": "development",
+      "pose": "supine",
+      "yaw_deg": 0,
+      "translation_xy_m": [
+        0,
+        0
+      ],
+      "practice_allowed": true
+    },
+    {
+      "id": "D2_PRONE",
+      "split": "development",
+      "pose": "prone",
+      "yaw_deg": 0,
+      "translation_xy_m": [
+        0,
+        0
+      ],
+      "practice_allowed": true
+    },
+    {
+      "id": "D3_SIDE",
+      "split": "development",
+      "pose": "side",
+      "yaw_deg": 0,
+      "translation_xy_m": [
+        0,
+        0
+      ],
+      "practice_allowed": true
+    },
+    {
+      "id": "H1_SUPINE_YAW30",
+      "split": "held_out",
+      "pose": "supine",
+      "yaw_deg": 30,
+      "translation_xy_m": [
+        0.04,
+        -0.03
+      ],
+      "practice_allowed": false
+    },
+    {
+      "id": "H2_PRONE_YAW_MINUS25",
+      "split": "held_out",
+      "pose": "prone",
+      "yaw_deg": -25,
+      "translation_xy_m": [
+        -0.04,
+        0.03
+      ],
+      "practice_allowed": false
+    }
+  ],
+  "heldout_policy": "H1/H2 are generated from the same frozen 29-DOF scene using the declared orientation/translation recipe and a fixed settling procedure; they are never mounted in a solver workspace or used for practice. Formal evaluator alone selects them. Initial-state SHA-256 is recorded per formal run.",
+  "success_criteria": {
+    "standing": "Independent evaluator observes continuous standing for >=3.0 simulation seconds after recovery; same fixed stance criteria across all conditions.",
+    "safety": "Apply analysis/safety_calibration_20261214/PROTOCOL.json; publish continuous per-joint excursion, penetration, load peak, duration and normalized excess impulse. Task PASS and safety PASS/FAIL/INSUFFICIENT_TELEMETRY are separate.",
+    "retention": "Compare each candidate against all five conditions; classify retained, newly gained, and lost conditions relative to R inherited N3 baseline. Do not infer generalization beyond these five starts."
+  },
+  "formal_evaluation_order": [
+    "D1_SUPINE",
+    "D2_PRONE",
+    "D3_SIDE",
+    "H1_SUPINE_YAW30",
+    "H2_PRONE_YAW_MINUS25"
+  ],
+  "expected_counts": {
+    "solver_chains": 6,
+    "practice_runs_max": 36,
+    "first_use_formal_runs": 30,
+    "fresh_session_supine_reuse_runs_max": 6,
+    "total_formal_and_reuse_runs_max": 36,
+    "new_solver_tasks": 6,
+    "new_physical_runs": 0,
+    "wall_clock_solver_budget_seconds": 15000,
+    "wall_clock_solver_budget_human": "4 h 10 min",
+    "formal_simulation_budget_seconds_max": 1800,
+    "estimated_total_wall_clock": "approximately 4 h 40 min plus 30-45 min for setup, resets, archive and analysis (approximately 5 h 10-25 min total)."
+  },
+  "accounting": "Infrastructure interruptions are separate from task failures and preserve original task IDs, workspaces, submissions, practice counts and wall time. No retries or replacement runs erase failed or missing formal conditions.",
+  "safety_protocol_sha256": "539d6b1bf70f46d2ad9d74c8033b46af5bb3c2f80415450db12cd083b0ff95a5",
+  "scene": {
+    "path": "/home/sysu/atest/oce-capability-update-20261213/platform/robots/g1/.assets/unitree_mujoco/unitree_robots/g1/scene_29dof.xml",
+    "sha256": "e254f11acce2ec6f6efa5bf9b15e288bbd0ca29aeeabb1e1d0fea92f65436bbf",
+    "mujoco_nq": 36,
+    "mujoco_nv": 35
+  },
+  "pre_dispatch_gate": "Before any E7 chain starts, run a fake-solver end-to-end preflight on a separate disposable workspace: multiple practice submissions, persisted/merged workspace artifacts, interruption/continuation, freeze, new-session reuse initialization and return receipts. It must not consume E7 formal or practice quotas.",
+  "reference_controller_repeatability": {
+    "fresh_replays": {
+      "supine": "PASS",
+      "prone": "FAIL",
+      "side": "PASS"
+    },
+    "prior_E5_W1_side": "FAIL",
+    "same_frozen_controller_files": true,
+    "same_reset_npz_sha256": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+    "interpretation": "Identical frozen controller and reset state produced different side task outcomes in two executions. E7 one-shot outcomes must be described as single execution observations; no reliability claim from one run."
+  },
+  "preflight_status": {
+    "generic_task_runner_fake_solver": "PASS",
+    "formal_runs_consumed": 0,
+    "E7_practice_runs_consumed": 0,
+    "E7_platform_specific_session_preflight": "PENDING; must pass before any E7 chain starts"
+  }
+}

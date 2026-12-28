@@ -1,0 +1,35 @@
+{
+  "task": "go2-navigation-dev-002",
+  "level": "ros",
+  "method": "Keep source-aligned callbacks and the effort loop on the calling thread. A single background worker rebuilds mapping and camera observations over immutable public snapshots. Transfer only completed maps and guard applied effort with fresh named echoes.",
+  "quiet_stance_probe": {
+    "worker_median_wall_ms": 220.73589751380496,
+    "control_median_wall_ms": 19.992393004940823,
+    "exact_applied_delay_ms": 20
+  },
+  "live_gait_matches_ms": {
+    "40.0": 2,
+    "20.0": 854
+  },
+  "replay_frames": {
+    "rough": 593,
+    "wty": 285
+  },
+  "bounded_stable_stops": 8,
+  "practice_limits": {
+    "attempts": 10,
+    "one_meter_and_stable_confirmed": false,
+    "independent_admission": false
+  },
+  "live_trace_fingerprints": [
+    "897eb456bc7dda523ca6cbabc012cf0a261473c38f750a4779787d16d3f593f2",
+    "1821f0f416c78030c6e993ba089e53b2fb5d3ec5c4e1de2d09460b2c6e68d9ce",
+    "b80f4cf484399b6e57b4f3b3d45ff30dd566f671470917d737a846c8025fc4b7",
+    "af0811b497b1674abb4cc524b8bf505d622aa68a9b7f46d38c3a1a48aceb9966",
+    "089a5a4178ab28afcc6ad439da1b558994f2206bdf492d7d85047ff3ccbe984e",
+    "a71c43aec48e9a4d191aee541001dfcdb850a0b7dcb136190605579501ef9de7",
+    "4b1e1e1df90758132130927e588109dbd202fa2fc848b9da733c1dcea3525e9e",
+    "417c74d9930f5f0b3f2b59424aa272da94ef22bc0d65d1b4766bdbda514df274"
+  ],
+  "scope_limit": "Fresh delivery is verified on the exercised live practice transitions. Stable repeated foot placement and a fully observed reverse route remain open."
+}

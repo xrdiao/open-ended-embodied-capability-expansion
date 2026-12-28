@@ -1,0 +1,101 @@
+[
+  {
+    "id": "a0-1",
+    "condition": "A0",
+    "order": 1,
+    "dds_domain": 198,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a1-1",
+    "condition": "A1",
+    "order": 2,
+    "dds_domain": 199,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a2-1",
+    "condition": "A2",
+    "order": 3,
+    "dds_domain": 200,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a1-2",
+    "condition": "A1",
+    "order": 4,
+    "dds_domain": 201,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a2-2",
+    "condition": "A2",
+    "order": 5,
+    "dds_domain": 202,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a0-2",
+    "condition": "A0",
+    "order": 6,
+    "dds_domain": 203,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a2-3",
+    "condition": "A2",
+    "order": 7,
+    "dds_domain": 204,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a0-3",
+    "condition": "A0",
+    "order": 8,
+    "dds_domain": 205,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  },
+  {
+    "id": "a1-3",
+    "condition": "A1",
+    "order": 9,
+    "dds_domain": 206,
+    "budget_s": 3300,
+    "replays": [
+      "supine",
+      "h1"
+    ]
+  }
+]

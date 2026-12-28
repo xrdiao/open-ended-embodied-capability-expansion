@@ -1,0 +1,31 @@
+{
+  "source": {
+    "url": "https://ompl.kavrakilab.org/",
+    "version": "2.0.1",
+    "license": "BSD-3-Clause"
+  },
+  "public_entries": {
+    "terrain_footprint_planning.py": "0339bbe57ed3a674922376f45670bf465ba8f1f493d9f3f565fde5fda604b38d",
+    "requirements-linux-x86_64-cp312.txt": "3d6dd05dc46df84877c5aa25de29c7a70da614e8692c55528b3cf22eb5975a47",
+    "SKILL.md": "1fd2181045560c31d3edd4f472ef5e7691f0b0bcde211cba98487d77cccb07cd"
+  },
+  "scoped_record_hashes": {
+    "standalone_planner.json": "64c2d8d59c5336cb0738997ec72e06207c5b7ea1f514960459c01a20dd729d9a",
+    "terrain_navigation.json": "91ee71963baabe5dccf6699563016ac455e6312e5d25f449f2bacfec4c57a4a1",
+    "observed.json": "de82ed0565fb2826830bb63e941f415453219349212faa0fe059f97d208af1bd",
+    "composed_route.json": "f85911e7ba5e65042aeba33c0fb588cb6f245a3867ec7bdb923d38571c8bb726"
+  },
+  "metrics": {
+    "standalone": {
+      "custom_grid_plan": "exact",
+      "unknown_strip_rejected": "no_exact_path",
+      "nonfinite_start_rejected": "invalid_start",
+      "independent_direct_segment_valid": false
+    },
+    "synthetic_step_result": "exact",
+    "unknown_strip_result": "no_exact_path",
+    "recorded_start_result": "invalid_start",
+    "observed_patch_result": "exact",
+    "composed_geometric_result": "exact"
+  }
+}

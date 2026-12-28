@@ -1,0 +1,11 @@
+a4552e793a665f47dfe3f53954167fd0efb74d154e7682d5b3dbbaf149579fe3  frozen-c3/getup.py
+b1e313482179ed39d227f15e208d94a44d7fb40389b9100a40463a953a3bbd4d  frozen-c3/io_g1.py
+9356d915a4dc9a2dd4d22c804262851baf2233397b1ca13a1614dad7579aedd6  frozen-c3/policy/controller.json
+32dcbb982351e17bfd8a2bdb8a2affe1d41f538bb0eeea20f2b28c05807ec79f  frozen-c3/policy/getup.npz
+63a444122d85d2868045e08ff51c3fe711edbabc2d8c96a1a241d4c59e98bb34  frozen-c3/policy/policy.onnx
+TRACK_SPEED = 1.27
+RESIDUAL_SCALE = .75
+Control switch status=0, FSM (0, 1) → (0, 0)
+Handoff evidence up=1.000 gyro=0.801rad/s qd_max=7.712rad/s pelvis_above_soles=0.783m sole_delta=14.9mm sole_tilt_L/R=24.8/7.0deg stance_width=0.352m stable=False
+Control switch status=0, FSM (0, 1) → (0, 0)
+Handoff evidence up=0.999 gyro=0.539rad/s qd_max=1.028rad/s pelvis_above_soles=0.781m sole_delta=3.1mm sole_tilt_L/R=4.1/13.2deg stance_width=0.406m stable=False

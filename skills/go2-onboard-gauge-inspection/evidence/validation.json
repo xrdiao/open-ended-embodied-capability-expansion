@@ -1,0 +1,42 @@
+{
+  "external": {
+    "policy": {
+      "source": "https://github.com/tatsuya-ogawa/IsaacSim_pretrained_models/tree/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough",
+      "revision": "0af4c8bfd2d049e67ba99886c5e35d3e926a8248",
+      "sha256": {
+        "policy.onnx": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+        "policy.onnx.data": "48c2e1ea4fb3cad2acc36ce2989cea9ac674c1ccd1e93544611860a673237e3e"
+      }
+    },
+    "python_dependencies": {
+      "onnxruntime": "1.23.2",
+      "imageio": "2.37.0"
+    }
+  },
+  "current_code_sha256": {
+    "go2_io.py": "186128b908c362cd750570cb67a6f2c3d1e653ef1e63efcddce236eb66337e2a",
+    "mission.py": "8231ebb746459bcf3fb00791ad5e01064edac5f2763159300bebeb2acd587c68",
+    "navigation.py": "5291822bd4a5213239f1613701679c9e442e06acc5672b5e4aea3b5686dc15bc",
+    "observe.py": "8ca6ce991ac2637a409020870b64b2239a02334efb14e2da3b40a155feccf380",
+    "verify_report.py": "26007b4e9d383c6703fa19fac455998e2bf1890da193f9c79e84bc61857c5344"
+  },
+  "live_variant_sha256": {
+    "mission": "a9499872bd4eed19a6466e4e41a31ce70731ea4d5b326abd7bd58ad97e58101f",
+    "navigation": "897bf751e54e3757ae452e6243a36e3d314cafcf8ddcc4f2f8bd56636c12f578",
+    "observe": "530c8ee51436519931aa85fa97c51b6d538f1b60365e488e46e96157711b7a02",
+    "go2_io": "aec5ee7f24f07ad0ade5140f44263f3b941cea6d407b53b6cab2a84c34424740"
+  },
+  "live_ros": {
+    "aligned_robot_state": true,
+    "gait_and_local_approach": true,
+    "formal_gauge_evidence": false,
+    "navigation_failure": "support height alignment drift blocked the neighborhood",
+    "shutdown_failure": "odometry epoch loss prevented old independent effort confirmation; stop and driver exit acknowledged"
+  },
+  "offline": {
+    "self_generated_flat_practice": "rise, translation, heading change and zero control",
+    "observed_cloud_replay": "anchored dominant support surface recovered approach routes under synthetic datum offset",
+    "zero_effort_audit": "accepted three fresh zeros and rejected stale or nonzero command/effort",
+    "report_association": "rejects missing capture IDs and empty readings for a full task"
+  }
+}

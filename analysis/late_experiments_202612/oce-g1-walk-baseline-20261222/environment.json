@@ -1,0 +1,8 @@
+{
+  "Python": "3.10.12 (main, Nov  4 2025, 08:48:33) [GCC 11.4.0]",
+  "versions": {
+    "mujoco": "3.3.7",
+    "numpy": "2.2.6",
+    "onnxruntime": "1.23.2"
+  }
+}

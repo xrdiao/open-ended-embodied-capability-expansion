@@ -1,0 +1,28 @@
+{
+  "sealed_utc": "2026-12-14T02:19:32.176969+00:00",
+  "protocol": "b15e483697eacf470be5cc9fed8e8bed65fb80cefec3d435ada8dcaa6578984c",
+  "safety": "539d6b1bf70f46d2ad9d74c8033b46af5bb3c2f80415450db12cd083b0ff95a5",
+  "erratum": "Manually transcribed supine initial_sha256 in safety v2 is incorrect. Original evaluation.json and replay manifest files are intact. Correct hash below. No changes to thresholds or outcomes.",
+  "reset_sha256_qpos_qvel_ctrl_acc": {
+    "supine": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "prone": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "side": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "h1": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "h2": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb"
+  },
+  "reset": "Apply pose/yaw and xy before identical 1000 damped steps, no solver. h1/h2 only for independent evaluation.",
+  "preflight": "PASS lihe to sysu, DRY namespace only, two practice submissions, first process exit 75 then merged logs, ready, immutable restore and one replay",
+  "preflight_sha256": "a0ee9a4a5c9f283965e0359263aad5b59f29b238c47b83b8880ce8d348ff0970",
+  "coordinator_sha256": "2e6ecdc8e29b060d0a0539a811bc3b02d2e326177a739ff37c674a525acc3e94",
+  "files": {
+    "sysu_relay.py": "55dca609adf56008d88bfb5c70e916ed88a3bc1a0d82606d2dc7b553e763aca4",
+    "prepare_e7.py": "aaa5ff5b87b7ea14b09bd73ac87d32efcf19df7dbda605a3980f4cdd1d04a97b",
+    "platform/infrastructure/recovery.py": "79fe7ace910e27b5f66bcc4234550bd0affbdc378a58685681d526aa701b4951",
+    "platform/infrastructure/run_g1.py": "92c2bc6513dfd218a7bd4021b7839c6294042426a8d519790905ccf52aa4ceb9",
+    "p5-review.py": "cde85a7fcc89bcca21ffdf0bcb59760564b83a3089ab3f4fdcf7fa321b068486",
+    "platform/workspaces/g1/CHECK/INTERFACE.md": "bafd625de1ec6813bf14d448526b634e3d370abe6a7c60460b076a8210a149f4"
+  },
+  "timing": "2500 s per solve inclusive of public practice; formal and fresh reuse outside solve; reuse submission window 300 s; no matching of offline compute or inherited cost.",
+  "scores": "v2 sampled over full trace. Positions/penetration/fall use last-first timestamp of contiguous segment, 1e-9 s tolerance. Load duration and excess impulse use 0.01 s per recorded sample. Separate task and safety. D1/D2/D3 relative to measured N3 (pass/fail/fail); H1/H2 baseline unmeasured, report absolute and do not infer gain or loss.",
+  "reuse": "D1 task PASS triggers independent fresh session, one original invocation on byte-identical frozen files; no safety filtering."
+}

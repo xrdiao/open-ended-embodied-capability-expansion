@@ -1,0 +1,67 @@
+{
+  "provides": [
+    "固定版本 Go2 粗糙地形步态推理与具名力矩适配；入口见 policy.py。",
+    "type:Go2GaitJointTargets",
+    "type:Go2EffortCommand"
+  ],
+  "requires": [
+    "type:Go2BodyAttitude",
+    "type:Go2BodyLinearVelocity",
+    "type:Go2BodyAngularVelocity",
+    "type:Go2BodyLocalPosition",
+    "type:Go2JointState",
+    "type:Go2VelocityCommand",
+    "type:Go2TerrainHeightQuery",
+    "type:Go2RoughOnnxArtifact"
+  ],
+  "validated": [
+    {
+      "level": "replay",
+      "condition": "Unified and direct fixed-policy inference reproduced all source-bound public joint targets on identical recorded flat-support inputs.",
+      "evidence_path": "evidence/bounded-effort-practice-and-replay.json",
+      "evidence_sha256": "ce758b36c54af2819fc4cbd09283dcb231146f0e4d6cdcb1d23af7aa86737dbb",
+      "task": "go2-navigation-dev-002"
+    },
+    {
+      "level": "ros",
+      "condition": "The practice-local stream produced joint targets from aligned public feedback and the independent stop audit measured named actuator command and effort.",
+      "evidence_path": "evidence/bounded-effort-practice-and-replay.json",
+      "evidence_sha256": "ce758b36c54af2819fc4cbd09283dcb231146f0e4d6cdcb1d23af7aa86737dbb",
+      "task": "go2-navigation-dev-002"
+    }
+  ],
+  "failure_modes": [
+    {
+      "level": "ros",
+      "evidence_path": "evidence/bounded-effort-practice-and-replay.json",
+      "condition": "Public practice changes from quiet support to continuous gait effort.",
+      "observed_effect": "Named actuator feedback briefly held exact older effort vectors for 60–240 ms. Guarded cutoff and zero effort could be confirmed while physical stability failed."
+    }
+  ],
+  "open_gaps": [
+    "go2-goal-navigation-gait-bridge",
+    "go2-post-instability-stop-physical-state"
+  ],
+  "entry": "entry:open_targets",
+  "signature": {
+    "api": 2,
+    "mode": "stream",
+    "motion": false,
+    "goal": "Json",
+    "inputs": {
+      "graph_path": "Json"
+    },
+    "observation": "Json",
+    "output": "Json",
+    "dependencies": [
+      "robot-skill-runtime"
+    ],
+    "keywords": [
+      "Go2",
+      "gait",
+      "rough ONNX",
+      "flat support",
+      "joint targets"
+    ]
+  }
+}

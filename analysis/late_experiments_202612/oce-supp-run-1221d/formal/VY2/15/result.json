@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 16.38, "steps": 819, "status": "done", "events": [], "reported": {"tag": "P-HY83U", "readings": [63]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 0.8862606569891796}

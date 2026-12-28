@@ -1,0 +1,30 @@
+{
+  "provides": [
+    "g1_source_paired_rgbd",
+    "g1_color_tabletop_localization",
+    "visible_cylinder_dimensions"
+  ],
+  "requires": [
+    "public_g1_interface",
+    "g1_robot_skill_runtime",
+    "source_stamped_rgbd"
+  ],
+  "validated": [
+    {
+      "condition": "Unitree G1 simulator with public RGB-D, a color-distinct object and a visible approximately horizontal support.",
+      "level": "ros",
+      "evidence_path": "evidence/ros_observation.json",
+      "evidence_sha256": "0ed8a78f0b7e58d290bf2e92fbd02a1583d735a1df20c9c3762282f5ca2c1668",
+      "task": "g1-mobile-manipulation-task-004"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "The color region has limited top visibility or lies on fragmented depth.",
+      "observed_effect": "The inferred size can be underestimated; multi-view consistency and further validation are needed.",
+      "level": "ros",
+      "evidence_path": "evidence/ros_observation.json"
+    }
+  ],
+  "open_gaps": []
+}

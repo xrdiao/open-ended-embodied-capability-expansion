@@ -1,0 +1,57 @@
+429a0ea029973a9ee91b92a76b669a70ee3ff42d
+17:  max_turns: 500
+18:  active_wall_clock_minutes: 240
+26:  name: claude-code
+35:  ros_distro: jazzy
+38:    - path: cap-x
+39:      repo: https://github.com/capgym/cap-x.git
+45:  editable: [cap-x/capx/third_party/LIBERO-PRO, cap-x/capx/third_party/libero_dependencies/robosuite]
+50:    resolution: [640, 480]
+51:    list: null            # publish every camera the scene defines
+52:    rate_hz: 2
+4:name: codex
+6:default_model: gpt-5.6-sol
+30:  dirname: codex
+67:    controller: JOINT_POSITION  # base action space (real-robot shape: both
+70:    controller_kp_scale: 1   # the composite JOINT_POSITION config carries
+84:      hand: false            # robot_state_publisher (MoveIt stack) owns the
+89:      planning_frame: world  # MoveIt's model frame: the SRDF's floating virtual joint
+1:"""Command side of the bridge: twist servo (L4) + FollowJointTrajectory
+2:(L3) + GripperCommand; all above a JOINT_POSITION base action space.
+5:controller; FollowJointTrajectory tracks joint targets natively, and
+9:residual on a two-point FJT goal, dense points don't help.)
+26:from control_msgs.action import FollowJointTrajectory, GripperCommand
+27:from geometry_msgs.msg import TwistStamped
+56:                TwistStamped, ports["twist"],
+58:        # GripperCommand action: a position nearer the declared closed
+65:            ActionServer(node, GripperCommand, ports["gripper"],
+67:        # FollowJointTrajectory (L3): native joint-space tracking.
+69:            ActionServer(node, FollowJointTrajectory, ports["trajectory"],
+147:    def _on_twist(self, arm: _ArmUnit, msg: TwistStamped) -> None:
+253:        result = GripperCommand.Result()
+261:        result = FollowJointTrajectory.Result()
+267:            result.error_code = FollowJointTrajectory.Result.INVALID_GOAL
+272:            result.error_code = FollowJointTrajectory.Result.SUCCESSFUL
+275:            result.error_code = FollowJointTrajectory.Result.GOAL_TOLERANCE_VIOLATED
+108:            "resolution", [640, 480])
+113:            # JOINT_POSITION is the config's base action space (real-robot
+119:                                                  "JOINT_POSITION"),
+133:        params = inspect.signature(env.env._check_success).parameters
+142:    def init_state(self, ctx: dict, seed: int):
+162:    def success(self, env) -> bool:
+165:            return bool(env.env._check_success(inc=True))
+166:        return bool(env.check_success())
+12:WARMUP_STEPS = 10
+13:TASKS = {"libero_spatial": 220, "libero_object": 280}
+14:NOOP = np.array([0, 0, 0, 0, 0, 0, -1], dtype=float)
+38:            {"machine": {"cameras": {"resolution": [SIZE, SIZE]}, "controller": "OSC_POSE"}},
+50:            for _ in range(WARMUP_STEPS):
+51:                self.raw, _, _, _ = self.env.step(NOOP)
+55:            self.budget = TASKS[suite]
+57:            self.success = self.loader.success(self.env)
+74:        return np.concatenate((position, quat2axisangle(quaternion), fingers)).astype(np.float32)
+84:        self.success = self.loader.success(self.env)
+PATH missing docker
+PATH missing podman
+PATH missing ros2
+/opt/ros absent

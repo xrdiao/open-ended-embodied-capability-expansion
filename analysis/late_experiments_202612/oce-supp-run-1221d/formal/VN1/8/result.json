@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 18.12, "steps": 906, "status": "done", "events": [], "reported": {"tag": "P-YK2FA", "readings": [68]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 0.8739933100296184}

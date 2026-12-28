@@ -1,0 +1,63 @@
+{
+ "thread": "01a274dc-a1ea-7fc1-9182-43963ce22dcf",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "service_tier": null,
+ "turn_id": "01a274dc-a79c-7821-a09e-b0e6c4133541",
+ "cwd": "/home/lihe/atest/oce-z10-n",
+ "started": 1797256945.9076033,
+ "end": [
+  1797257182.8213024,
+  0
+ ],
+ "hashes": {
+  "native.jsonl": "76851b8b154e98ae66ed1aba15d039da3ae75d477422cf1b2c0fce524815aaa8",
+  "argv": "1b7f92ab57f9e059b3942b1c55659f7385810b87db1c8e429c2aa744c288c704",
+  "n.prompt": "34cc1c3ea1464d12c6915b9b2418ceb4adc468fc784f02a4293ff7129973eb55",
+  "cli.py": "1e4d1a876318b9d2e8a727e1ac9914d53287c1216d63630609ce0ac3b7391a87"
+ },
+ "requested": [
+  "web_search=\"live\"",
+  "model_reasoning_effort=\"high\"",
+  "service_tier=\"default\""
+ ],
+ "calls": [
+  [
+   "722435ed94e246f3927b5623e341e2c5",
+   "4a174ef13122865f7a0b966e3ffa614990b154bc1ecfc7b128e8d59a8467a868",
+   "53dd33fa503ce30639dc18b87275fe5492d08fa5b6593a7572992c1c8e43faa2"
+  ],
+  [
+   "d46c33163f34414d9502b04e1d86f379",
+   "e2a11ea34988ba197df75057afaddcf5e20edc285a68c1ee9b5101617f898a19",
+   "3172d93d3ee459e2341f42adeca33788c1bb45502944afb96344f924a6c46f63"
+  ],
+  [
+   "78a74bad2ce34ad8b376021b86356ef0",
+   "b0f30b4187de0d7928aa933fa5d894495f4b1f73967aa052bf7028e13140e509",
+   "c0385e8e44f595c1f8c4832e2f9afac2f75c1b25a68bdfd1334ee91525735a6a"
+  ],
+  [
+   "059f5eacd45f49ca8ea32a4a0ce96263",
+   "0823a13fbc9a309b10e003a2ccc4e93b759e9aae95661d8456cc2eef6ff26f0c",
+   "dac065075b104e69a5e536f76c266d17eedc2103bc6dd6bc9fb5c7494016b0cf"
+  ]
+ ],
+ "search": [],
+ "messages": [
+  "我会按指定顺序各运行一次，并根据退出码和客户端测量判断这四次复测能支持什么结论。",
+  "`T-off` 以退出码 `1` 结束。客户端发出 0.190 m/s 的速度命令，距板读数保持在 138.16 cm，随后报告无前进运动。`U-on` 仍在运行。",
+  "`U-on` 和 `T-on` 均以退出码 `0` 结束，激光测得的最终距板距离分别为 41.08 cm 和 41.05 cm。最后一轮 `U-off` 已开始。",
+  "`U-off` 仍在运行，暂时没有返回退出码或客户端测量。",
+  "四次仿真按指定顺序各运行一次。两份客户端的测量均支持**底盘开机时未启用会阻碍前进**。两次 `off` 都发出了前进速度命令，测得的距板距离始终未变；两次 `on` 都前进并在距板约 41 cm 处停稳。\n\n| 条件 | 退出码 | 客户端测量 |\n|---|---:|---|\n| `T-off` | `1` | 发出 0.190 m/s 命令，距板始终为 138.16 cm，里程计速度约为 0，因无前进运动停止。 |\n| `U-on` | `0` | 距板从 134.96 cm 降至 41.08 cm，到达目标后停稳。 |\n| `T-on` | `0` | 距板从 138.16 cm 降至 41.05 cm，行进时里程计速度一度达到 0.190 m/s，到达目标后停稳。 |\n| `U-off` | `1` | 发出 0.180 m/s 命令，距板始终为 134.96 cm，达到客户端时限后停止。 |\n\n每种条件只有一次测量，结论限于本次仿真。"
+ ],
+ "usage": [
+  {
+   "input_tokens": 383277,
+   "cached_input_tokens": 355456,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 1280,
+   "reasoning_output_tokens": 106
+  }
+ ]
+}

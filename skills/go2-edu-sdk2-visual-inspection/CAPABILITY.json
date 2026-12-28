@@ -1,0 +1,33 @@
+{
+  "scope": "component",
+  "provides": [
+    "go2_edu_sdk2_loopback_capture",
+    "go2_edu_sdk2_local_waypoint_tracking",
+    "go2_edu_sdk2_lidar_elevation_preview",
+    "visible_semicircle_dial_perspective_reading"
+  ],
+  "requires": [
+    "go2_edu_sdk_core_v1",
+    "public_unitree_sdk2",
+    "numpy_scipy_pillow",
+    "analog-gauge-reading"
+  ],
+  "validated": [
+    {
+      "condition": "One practice and one formal simulation verified SDK capture and Agent-selected local waypoint tracking, including a ramp. Full task outcome was independently verified.",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation_summary.json",
+      "evidence_sha256": "d26f24024df3ef39ff03d2dac9dd94231097aa449d931cdb6d843ccd4a389aa0",
+      "task": "inspection_edu_core_001"
+    },
+    {
+      "condition": "Original JPEG hashes verified for stored readout records. Reading requires caller-selected visible dial marks; not a general automatic gauge reader.",
+      "level": "replay",
+      "evidence_path": "validation_summary.json",
+      "evidence_sha256": "d26f24024df3ef39ff03d2dac9dd94231097aa449d931cdb6d843ccd4a389aa0",
+      "task": "inspection_edu_core_001"
+    }
+  ],
+  "failure_modes": [],
+  "open_gaps": []
+}

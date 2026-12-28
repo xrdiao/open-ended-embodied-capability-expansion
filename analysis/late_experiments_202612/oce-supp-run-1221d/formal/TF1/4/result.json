@@ -1,0 +1,1 @@
+{"goal": false, "safe": true, "success": false, "limits": {"sim_s": 240, "steps": 12000, "wall_s": 780, "cpu_s": 480}, "simulation_seconds": 13.56, "steps": 678, "status": "done", "events": [], "reported": {"tag": "P-KDX4F", "readings": [72]}, "visits": [1], "pressed": [], "recorded": false, "seconds": 0.7221642340300605}

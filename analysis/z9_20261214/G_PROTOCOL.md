@@ -1,0 +1,4 @@
+## G — exploratory natural request (not a third matched pair)
+
+Added after B passed and A reported failed discovery. Remove the pretrained perception request and use stock Ubuntu Python 3.10 with pip and system Pillow, no SDK, DDS client, interface notes, task code, model or supplied NumPy. The upstream SDK pins cyclonedds 0.10.2, for which PyPI lists a CPython 3.10 Linux wheel. We selected this common runtime deliberately. The agent receives no package or version hint. It may use any visual approach. This changes more than one variable. Do not infer a version effect, pool with Z9 or count an algorithmic reader as model acquisition.
+One new native session, same tool scope, budget and criteria on sign 2 then sign 7. Same seed, observer, robot, server and scoring. Preserve failures. Independent of paired trials.

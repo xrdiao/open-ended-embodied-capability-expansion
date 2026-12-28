@@ -1,0 +1,10 @@
+[
+  {
+    "path": "l2-ready/2201",
+    "seed": 2201,
+    "controls": 879,
+    "frames": 110,
+    "first_stable": 848,
+    "stable_steps": 51
+  }
+]

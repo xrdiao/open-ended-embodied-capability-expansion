@@ -1,0 +1,540 @@
+{
+  "P08/L2": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "results": [
+      {
+        "case": "P08-0",
+        "steps": 1400,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "03c88046ea41910d0b883d80ab3bdc3b84a9f7b9bf4eca419a62a812046d8b8a",
+        "result_sha256": "bcd734d276464d0cb94f8c3980440421e4c813f0f4d556c061a40ebc866ea34e"
+      },
+      {
+        "case": "P08-1",
+        "steps": 1400,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "246ee4f2cb04dbdf8e135cfb3a30c97026feb93def3f2339979b6a5b241c7a18",
+        "result_sha256": "110c9d3653c8d0a10073d82236b318901406980d2ade607097f352f7f29b9633"
+      },
+      {
+        "case": "P08-2",
+        "steps": 1400,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "fc554d7415963b7ce5f3be5238e997d0f12afb92503ac1c6934a73d197b6328e",
+        "result_sha256": "110c9d3653c8d0a10073d82236b318901406980d2ade607097f352f7f29b9633"
+      },
+      {
+        "case": "P08-3",
+        "steps": 1400,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "ad467b1fbb62bdf28325baaadb432c9667816f439195e43a28fc86743585297a",
+        "result_sha256": "ce4744a40eb6fbbbfc0350573c5226a707cc08278bdf42da2cb577d1b1580177"
+      },
+      {
+        "case": "P08-4",
+        "steps": 1400,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "bea3cbd99f8a129a5b0cbc4ff6803fca10d7f91bcc857acf8ba2e008ceaed9df",
+        "result_sha256": "110c9d3653c8d0a10073d82236b318901406980d2ade607097f352f7f29b9633"
+      }
+    ]
+  },
+  "P08/C2": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 0,
+    "successes": 0,
+    "results": [
+      {
+        "case": "P08-0",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "interface_blocked",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "3a5560caf634b4edd8790e931b167e5d31ff6fc9b340169ce57af91285841037",
+        "result_sha256": "320f8fe14b59d85eef8ca375ab84bbbf121a93db96d4d247bed36293476e5247"
+      },
+      {
+        "case": "P08-1",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "interface_blocked",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "eef796f4d0e800e20866f5fce6225803c3310a08b1e31a3b23f2a27d9bab9f82",
+        "result_sha256": "ba79eb826da86a6bed8fedcfa618c6479e0eccc9bb0c668de06e95462d341f59"
+      },
+      {
+        "case": "P08-2",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "interface_blocked",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "14ed02d9f78d80119d27829db696e1d5e60af66f46db8e1c97d10c9419b3b53e",
+        "result_sha256": "ba79eb826da86a6bed8fedcfa618c6479e0eccc9bb0c668de06e95462d341f59"
+      },
+      {
+        "case": "P08-3",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "interface_blocked",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "f20f41af77947395a75179f8e22b17aa5aea88bceeef2394859a4ac7374cab99",
+        "result_sha256": "94b10a92429087445f6b5bef1cda54ce787ea7550b294c50a55a43d87fee2bf3"
+      },
+      {
+        "case": "P08-4",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "interface_blocked",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "840929d289a6a3895068bf3c2f89ce438ae09d06ae70b8c80d1957c487a57dc3",
+        "result_sha256": "ba79eb826da86a6bed8fedcfa618c6479e0eccc9bb0c668de06e95462d341f59"
+      }
+    ]
+  },
+  "P08/C2-compat": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "results": [
+      {
+        "case": "P08-0",
+        "steps": 203,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "e9941385a7003f5369d1213699a5a4110c0d615fdaac42086d2fe1ffbed58b24",
+        "result_sha256": "de433f5b67440656bfa7e05217551e95030c4dc821e60f5b7dd30cc6df547504"
+      },
+      {
+        "case": "P08-1",
+        "steps": 249,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "da2cb534b00d16bc7614e9d5e34b3152699ffe7ecb856b0c790fcbe68a987f06",
+        "result_sha256": "98aa18cafd3f4a22d4131976ef34d7662ee697989001c26f90139b937c52a1fa"
+      },
+      {
+        "case": "P08-2",
+        "steps": 197,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "5110146b30aa547645cbd4cf28d7ad5d3beec1b147b64f856fcdb45acc058eb3",
+        "result_sha256": "1167a3513947b8c2d81ed544803e61cda1801467f49d40bfb811e1b9fc257929"
+      },
+      {
+        "case": "P08-3",
+        "steps": 94,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "326cbe9236ab928f2fe2638b71996183094f86ad68dbe3c54ada36789a5bcfe8",
+        "result_sha256": "4f68ea91ea21752ab5f13edb518490e5ab18e957f9edd571dbd28f2064b9d323"
+      },
+      {
+        "case": "P08-4",
+        "steps": 196,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "c11f8295d852415805919197a5eb78c499516bbfb411dc4965cc548d64d49081",
+        "result_sha256": "21e0b1e2ab408ad70e890aa997b46ec934c3c6d11dc709e0607686659583e6dc"
+      }
+    ]
+  },
+  "X02/L2": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "results": [
+      {
+        "case": "X02-0",
+        "steps": 2000,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "fdab76e60578b5a511bcf6ae932523f0b164fc51df5beb51ebfefb8e2cf459be",
+        "result_sha256": "bc462495811b9dfac1422a1a4dca8670a650f27989c9c2c1865f3b8875a11169"
+      },
+      {
+        "case": "X02-1",
+        "steps": 2000,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "f8c4a3744b7506ee998c1931c206a0b1d1202726d3ed0199521cfd6efbcc95bc",
+        "result_sha256": "428f5e0e3932e8e19189ea6a177fa17a55496b02338d10c55d5ec227c21cc3dd"
+      },
+      {
+        "case": "X02-2",
+        "steps": 2000,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "eaa82c100f8f13fba9b2391018f1d5fb86327155f7c867a6c07b0840989073b1",
+        "result_sha256": "faedf26b42d438c29bc80c6eae83623945928f73c2c5685e56781a3e77a3d361"
+      },
+      {
+        "case": "X02-3",
+        "steps": 2000,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "cb43e106d74800c0041c48e259ea1ef5f4999392d90e954c7fcab4b9f87ae11a",
+        "result_sha256": "0f443a418502aab46c1f3e0d54a97300c27e500df83db3d79f79c3e4d859a591"
+      },
+      {
+        "case": "X02-4",
+        "steps": 2000,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "bae88b94f9e8bf9f61fa959a47b2bcda372d85b5b656bd930b5a002fc1000862",
+        "result_sha256": "8dbfe893966a463dfb874682fa705e9937dbbf9f8c70b1b14f4cf0623985e87d"
+      }
+    ]
+  },
+  "X02/C2": {
+    "registered": 5,
+    "opened": 0,
+    "observed": 0,
+    "successes": 0,
+    "results": []
+  },
+  "X02/C2-compat": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 1,
+    "successes": 0,
+    "results": [
+      {
+        "case": "X02-0",
+        "steps": 40,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "6a9001bf8f3a3656152c2dfed6b51052e75cd17e60702534f13690e23c3318e0",
+        "result_sha256": "2efb66a74219e14f1c72c442002bf11f2116ef75ea7a9ec1a1734abe624da354"
+      },
+      {
+        "case": "X02-1",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "submitted_without_control",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "39844a8c2f1b467b15f106574f31bcf069fe1e581a0d927f13dad6145818faf3",
+        "result_sha256": "84965b900c29bd21db3178ae56d504938e2834d149f834debdbae19204dc44e8"
+      },
+      {
+        "case": "X02-2",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "submitted_without_control",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "7ce99284e6568344693c479ca1f64b952eb60251c05a65e3854b524fd561730c",
+        "result_sha256": "e1a57777ac25476276b67627368b126ba18d112c4697ed9cb9fac9075b40eecd"
+      },
+      {
+        "case": "X02-3",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "submitted_without_control",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "852bd909fe01b3bcb4c460b5131233f46076aa00584061cd075331ac0b19da40",
+        "result_sha256": "fc6a412c416c80230d10d10d214cb7e437e21ea9312f0ca71c6b6b830c5447aa"
+      },
+      {
+        "case": "X02-4",
+        "steps": 0,
+        "success": false,
+        "actuators_changed": false,
+        "registered_status": "submitted_without_control",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "cb2beaf6d3e9719b73afdeff8164766f685439a30f2527eafa94d275a590b51f",
+        "result_sha256": "8b56b665fdeb2cee319893b7e9fb45b97b54f4756d17189ccf7a9828bc907123"
+      }
+    ]
+  },
+  "A05/L1": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "results": [
+      {
+        "case": "A05-0",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [
+          {
+            "event": "left_carries",
+            "step": 165
+          }
+        ],
+        "trace_sha256": "393d5b636c70d1d472fd50f6a308fe7cd6e7dea11ad1d0052fd8239a21a50b44",
+        "result_sha256": "8b01324557091376aa9ca6bcd05ed5bd51da67454fc5f520354a9fc28ed8930e"
+      },
+      {
+        "case": "A05-1",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [
+          {
+            "event": "left_carries",
+            "step": 178
+          }
+        ],
+        "trace_sha256": "744dadfb53c0d9d97c019c2f42c6132c2afc37843f0daac8998688083972d56e",
+        "result_sha256": "5dbde7c4369f80c2a4d8a93ee614152ee7a2a3790632ced46195f823b55b9f30"
+      },
+      {
+        "case": "A05-2",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [
+          {
+            "event": "left_carries",
+            "step": 161
+          }
+        ],
+        "trace_sha256": "d191fe809406478c7709c6e2dbfea132cd907da1bb9ea098adfdfc8d1c557b28",
+        "result_sha256": "a396789404c4e33b288353b40891d8a8b0527fc5e0eac483f34f93ae470ac968"
+      },
+      {
+        "case": "A05-3",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [
+          {
+            "event": "left_carries",
+            "step": 105
+          }
+        ],
+        "trace_sha256": "2a83aba9661745332882c262289ab64fdf2512e13571f3343ecafdb7f44991c6",
+        "result_sha256": "1c0c3142d17e637d779fc72b97f93d47e1a554a66b0680ae3ab87191413f7693"
+      },
+      {
+        "case": "A05-4",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "30dfaa559460f0d29cd41b42fb84257b815eb12d29c60dc02887273af018dd93",
+        "result_sha256": "c64e6232e78586751f92302787fc5f2c6b327c3da2999114f6b9477520a20aea"
+      }
+    ]
+  },
+  "A05/V9": {
+    "registered": 5,
+    "opened": 5,
+    "observed": 5,
+    "successes": 0,
+    "results": [
+      {
+        "case": "A05-0",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "d5ce243166525fd76c13c076b08912c91a138c92ea2e62ceeb718caa3674f399",
+        "result_sha256": "18a8e1f0bc1898bfeaf7f999981c4dd6cf7312c0957cfd4bc6946e9f9302a364"
+      },
+      {
+        "case": "A05-1",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "1074c625b27ec0082002259b68619a9705256a60136ac9ba7fb1a51da1e69110",
+        "result_sha256": "b040396fd7544c30b368a5c734fc00266cd5c46145e4fc52fc98250b7d6ecd0f"
+      },
+      {
+        "case": "A05-2",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "033b76ec58cc7c1b0c5645ec2ce670ee7edefacc0d61fca40e1a6cebfc691fab",
+        "result_sha256": "5f582da6f33a9bc762b02e5944fff47e25cc88b204977eba43e19d8738727a88"
+      },
+      {
+        "case": "A05-3",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "632d9be299fedb52b8a89fbf04ef35c46335333200d005d6f9b774f59e1459c8",
+        "result_sha256": "5f582da6f33a9bc762b02e5944fff47e25cc88b204977eba43e19d8738727a88"
+      },
+      {
+        "case": "A05-4",
+        "steps": 1800,
+        "success": false,
+        "actuators_changed": true,
+        "registered_status": "completed",
+        "max_stable_delivery_steps": 0,
+        "stable_steps_at_finish": 0,
+        "physical_delivery_at_finish": false,
+        "handoff_events": [],
+        "trace_sha256": "653634c267b3dcbad39cf36e945a563392c725217e12b095d95d076966f65190",
+        "result_sha256": "892ae74089cecc426a329b2b5581adf7c20232b4b1c1edcb6da9e934ed878506"
+      }
+    ]
+  }
+}

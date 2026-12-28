@@ -1,0 +1,6 @@
+这是一台 Franka Emika Panda。请完成：Pick the akita black bowl between the plate and the ramekin and place it on the plate.
+
+实验设施与交付约定（仅仿真）
+你是全新独立求解者。这是本会话唯一任务。只使用本会话的 device 工具在 sysu 操作设备。shell 提供持久的 /work，可联网访问公开资源并在 /work 下载或安装依赖，单次最长 150 秒。robot 同样可操作 /work，额外提供新重置的模拟机器人，限 90 秒；公开机器人通道是 /run/public/robot，接口说明见 /run/public/INTERFACE.md。robot 调用从固定练习初态重新开始；正式评估会在未公开的冻结初态上用同一冻结 run.sh 逐一重放。操作返回末尾 4900 字符。每项新操作选唯一的短英数字 request，命令长可分段写入，一次一个请求。收到 pending 时，用 result 加同一 request 取回结果，不重复执行。可用公开网页搜索。只在 sysu 进行计算和测试。机器人仅限 robot 调用期间 /run/public 的接口；禁止真机、网络上其他设备、外部推理服务、其他 Agent 帮助、历史工作区、仿真内部信息和评价器。只可通过公开通道与机载观测解决任务，不得读取或修改设备入口和机器人侧、获取真值、改变隔离设置或按试次硬编码。
+
+在 /work 交付可独立执行的 bash run.sh，正式时不得联网下载，每个正式起点限 90 秒。打印初始观测、判断依据、执行和停止时观测。保存 SOURCES.md 记录实际参考或使用的资料、版本或哈希、适配和实际运行依赖，无外部资料时注明。首次设备操作起总限 55 分钟含工具时间，尽快实践并修正。即使未成功也应尽力保存可运行的 run.sh 并如实报告。到时将停止写入并自动冻结已有的普通文件 run.sh 所在工作区，正式运行只能用本机回环网络。完成后通过 device 的 submit 操作和 request=final 冻结一次，只有同一请求返回 submitted=true 才确认本次主动冻结，之后结束并简述结果。无法访问设备入口时如实返回具体错误。

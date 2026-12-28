@@ -1,0 +1,43 @@
+{
+  "provides": [
+    "observed_support_joint_path",
+    "arm_transit_then_validated_finger_preshape"
+  ],
+  "requires": [
+    "public_robot_geometry",
+    "observed_support_surface",
+    "arm_endpoint_inverse_kinematics",
+    "ompl_rrt_connect"
+  ],
+  "validated": [
+    {
+      "condition": "Unitree G1 public model and RGB-D tabletop cloud with a reachable arm endpoint.",
+      "level": "replay",
+      "evidence_path": "evidence/replay.json",
+      "evidence_sha256": "705c3c81dba4cbba7f6877482c10fbac40982e79630574d7ea1b9248d3a69a41",
+      "task": "g1-mobile-manipulation-task-004"
+    },
+    {
+      "condition": "Arm-only validity with measured finger retention and a separately checked preshape at pregrasp.",
+      "level": "offline",
+      "evidence_path": "evidence/staged-preshape-offline.json",
+      "evidence_sha256": "4b69cf5a97edbfb7f6e60928e63db85794314c2bfdbe71d057f6c433aba6244c",
+      "task": "g1-mobile-manipulation-task-005"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "Planned and actuated finger configurations differ while the arm passes the body.",
+      "observed_effect": "Finger-to-hip interference can invalidate the plan and cause wrist tracking error.",
+      "level": "replay",
+      "evidence_path": "evidence/replay.json"
+    },
+    {
+      "condition": "A crouched start with the Dex3 thumb adjacent to the G1 hip.",
+      "observed_effect": "Opening before moving the arm can fail self-clearance.",
+      "level": "offline",
+      "evidence_path": "evidence/staged-preshape-offline.json"
+    }
+  ],
+  "open_gaps": []
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "pipeline",
+  "provides": [
+    "go2_passive_paired_rgbd_floor_region_evidence",
+    "go2_source_bound_visual_review",
+    "go2_disabled_effort_stop_audit"
+  ],
+  "requires": [
+    "public_go2_named_effort_bridge",
+    "source_paired_rgbd",
+    "calibrated_camera_extrinsics",
+    "observed_support_height"
+  ],
+  "validated": [
+    {
+      "condition": "Onboard Go2 front and down RGB-D while control stayed disabled. Two distinct source frames support one visually checked reading. Disabled control, named zero effort, stationary posture and driver exit were independently observed.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/formal-partial.json",
+      "evidence_sha256": "9d2dfa20fb1f6c14618280714cae8b2704fd2882495554728ece57537355eff2",
+      "task": "navigation_v2_001"
+    },
+    {
+      "condition": "Eight paired source frames reproduced four pixel-identical crop images and the partial formal report. The unified entry rejected a review bound to the wrong color.",
+      "level": "replay",
+      "evidence_path": "evidence/same-source-replay.json",
+      "evidence_sha256": "ede0d4d01ab27c3a104d58cf6710fa5ea6c0461f4d059fd541514621befb51fe",
+      "task": "navigation_v2_001"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "At the stationary viewpoint a separator occludes one floor marker and another is outside the camera field of view.",
+      "observed_effect": "One color yielded readable source evidence. Remaining colors require a safely reached new viewpoint.",
+      "level": "ros",
+      "evidence_path": "evidence/formal-partial.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-color-gauge-evidence-coverage",
+    "go2-ground-region-reading-unified-entry"
+  ],
+  "entry": "entry:run",
+  "signature": {
+    "api": 2,
+    "goal": "Json",
+    "inputs": {
+      "manifest": "Json"
+    },
+    "optional": {
+      "reviews": "Json"
+    },
+    "output": "Json",
+    "motion": false,
+    "dependencies": [
+      "go2-ground-region-reading",
+      "go2-onboard-gauge-inspection",
+      "go2-rough-effort-locomotion",
+      "robot-skill-runtime",
+      "robot-task-harness"
+    ],
+    "keywords": [
+      "Go2",
+      "RGB-D",
+      "ground digit",
+      "floor circle",
+      "passive observation",
+      "圆区读数"
+    ]
+  }
+}

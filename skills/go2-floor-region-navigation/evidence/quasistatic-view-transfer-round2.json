@@ -1,0 +1,33 @@
+{
+  "task": "go2-navigation-dev-001",
+  "status": "candidate",
+  "verified_effects": {
+    "tripod_transfer_margin_m": 0.0669,
+    "measured_single_foot_placement_m": 0.0772,
+    "verified_planted_view_practices": 3,
+    "final_planted_view_heading_change_degrees": 14.07,
+    "stable_terminal_state_for_effective_streams": true,
+    "planted_view_model_cases": 12,
+    "maximum_injected_model_delay_ms": 40
+  },
+  "implementation_sha256": "036b12953fce7032cedfb54b7cedb837e76859556890f79d1cab38bb25e7937b",
+  "component_sha256": {
+    "crawl.py": "16ff26f06930eecba5f90cf9be8af40bb7a604c5fdc4cf15cdaf51f78c5ae4ee",
+    "entry.py": "df04a0906eed36e8dbb25bb6096a1672b54a590ef74993729ed0b52e64321cde",
+    "crawl_practice.py": "658444055f38da4e451ab76dac7203441c220d9d71683c956ade23173cf3337b"
+  },
+  "runtime_component_sha256": "99566ccbd5f9613f481648107dcc3619c527567e3ed21b75a442c9ffc167fbeb",
+  "evidence_fingerprints": {
+    "shift-light-survey": "e9da6b6ea5cbf30140ea4a692dbd4d89c3fe98de425f9930004c0482936c6d73",
+    "single-foot-verified": "c5a4b44acda6a7eb3cb14d99e2ae39cf864ac6de1c934a99888526ab0e9df47c",
+    "course-view": "a46961d680bde60ef3fa9e10276ece5dbd9ebdad8c1f5c603b56733cbd977c6d",
+    "layout-blue-view": "c92817171776d1376cdabec6fa6786f24a6a3836f1aa8a04519067c7c60fc6d2",
+    "layout-blue-right": "578768ee5aa20160630a05e79e3fc81f0e0692f3000c520d50ab73f3962838f3"
+  },
+  "external_reference": {
+    "url": "https://github.com/tatsuya-ogawa/IsaacSim_pretrained_models/blob/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough/params/env.yaml",
+    "sha256": "e8716ee14cc348e26e24172ee69f431ac6e613ac936bd2cc7d47b045f6e1b4a7",
+    "verified": "The release describes 25 Nm/rad stiffness and 0.5 Nm*s/rad damping. In the existing runtime, flat-model forward and lateral comparisons with both gain sets triggered protection."
+  },
+  "limits": "The candidate demonstrated bounded foot placement and planted viewpoint changes on observed approximately flat support. Continuous translation, unknown terrain and independent admission remain open."
+}

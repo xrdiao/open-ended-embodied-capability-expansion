@@ -1,0 +1,70 @@
+{
+  "scope": "pipeline",
+  "provides": [
+    "基于机载黄色标识的搜索、跟随和持续停留判定",
+    "基于 RGB-D 按钮面、局部里程计和腕端运动学的静止按压",
+    "从按压期间连续绿色指示灯观测确认动作，随后撤臂和停止仿真"
+  ],
+  "requires": [
+    "G1 29 DoF 原始关节仿真、公开本体模型、同步 RGB-D 和 TF",
+    "经校验的 Unitree 速度步态、授权跟随组件及腕端可达的单个红色按钮",
+    "平坦且有净空的站位、可区分的按钮指示灯"
+  ],
+  "validated": [
+    {
+      "condition": "公开平地按钮练习中完成视觉对位、按压、绿灯确认、撤臂和停止",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation.json",
+      "evidence_sha256": "4f79cdd18aefd377f8358e1704e94f85ad79625db8d4c51f8472031e3d110ff3",
+      "task": "follow_compose_001"
+    },
+    {
+      "condition": "公开组合练习中跟随带转弯和途中停顿的黄色标识，完成终点停留判定和红色按钮闭环按压",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation.json",
+      "task": "follow_compose_001",
+      "evidence_sha256": "4f79cdd18aefd377f8358e1704e94f85ad79625db8d4c51f8472031e3d110ff3"
+    },
+    {
+      "condition": "实测跟随遥测回放中识别持续异常后退并触发重新稳姿的条件",
+      "level": "replay",
+      "evidence_path": "validation.json",
+      "task": "follow_compose_001",
+      "evidence_sha256": "4f79cdd18aefd377f8358e1704e94f85ad79625db8d4c51f8472031e3d110ff3"
+    },
+    {
+      "condition": "跨公开练习与有边界的正式仿真验证黄色标识跟随、终点停留判定、局部按钮对位、腕部按压、绿灯确认、撤臂及停机",
+      "level": "cross_scene",
+      "evidence_path": "validation.json",
+      "task": "follow_compose_001",
+      "evidence_sha256": "4f79cdd18aefd377f8358e1704e94f85ad79625db8d4c51f8472031e3d110ff3"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "精细站位使用低于速度策略死区的连续速度指令",
+      "observed_effect": "移动停滞且无法进入腕端可达范围",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation.json"
+    },
+    {
+      "condition": "站位偏远或腕端静态跟踪误差过大",
+      "observed_effect": "机器人保持站立但按压未得到指示灯确认",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation.json"
+    },
+    {
+      "condition": "远距离按钮接近时同时用较高幅度前进、横移和转向",
+      "observed_effect": "一次实测在对位阶段触发倾角保护，停止后改用分阶段单轴接近",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation.json"
+    },
+    {
+      "condition": "近距画面只显示部分按钮，持续使用残缺红色区域更新表面朝向",
+      "observed_effect": "按钮定位可用，但朝向估计跨越停稳阈值并反复进入对位",
+      "level": "physical_closed_loop",
+      "evidence_path": "validation.json"
+    }
+  ],
+  "open_gaps": []
+}

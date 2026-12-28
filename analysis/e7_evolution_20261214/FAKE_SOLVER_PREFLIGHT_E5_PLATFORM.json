@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "platform": "disposable clone of E5 G1 platform; no original files changed",
+  "formal_runs_consumed": 0,
+  "E7_practice_runs_consumed": 0,
+  "disposable_fake_practice_runs": 3,
+  "attempt1_persisted_then_interrupted": true,
+  "attempt2_resumed_and_merged": true,
+  "new_workspace_reuse_initialization": "PASS",
+  "run_receipts": [
+    {
+      "task": "PREFLIGHT",
+      "run": "practice_20261214T010056220187Z",
+      "state": "program_exited",
+      "program_exit_code": 75,
+      "driver_stopped": true,
+      "stop_receipt_present": true
+    },
+    {
+      "task": "PREFLIGHT",
+      "run": "practice_20261214T010059599823Z",
+      "state": "program_exited",
+      "program_exit_code": 0,
+      "driver_stopped": true,
+      "stop_receipt_present": true
+    },
+    {
+      "task": "PREFLIGHT-REUSE",
+      "run": "practice_20261214T010102981335Z",
+      "state": "program_exited",
+      "program_exit_code": 0,
+      "driver_stopped": true,
+      "stop_receipt_present": true
+    }
+  ],
+  "frozen_artifact_sha256": {
+    "MERGED.json": "74b7f3d6745e76b11c292a17e340b80ff487199bd757d422179433298a790271",
+    "attempt-1.json": "f8efcc26a2c8d17215ce67a02b5ab4b0cac445ff9440c223bb9141bd3b5a57cd",
+    "attempt-2.json": "5f39e6e4d20d1525b5637553b72249edf23749bf437582f58584961df2bce0a2",
+    "controller.sh": "f203386152ea070d3f11d8cff9c454df38962c4aa95979966c5126f28bf0262e"
+  },
+  "reuse_receipt": {
+    "reuse": "PASS",
+    "entry_sha256": "f203386152ea070d3f11d8cff9c454df38962c4aa95979966c5126f28bf0262e"
+  },
+  "no_robot_motion_commands": "fake solver writes workspace files only; no SDK import, DDS command publication or controller execution",
+  "phases": [
+    {
+      "phase": "attempt1",
+      "returncode": 1,
+      "stdout": "d\",\n  \"program_exit_code\": 75,\n  \"driver_stopped\": true,\n  \"execution_isolation\": \"public_mounts\",\n  \"gpu_requested\": false,\n  \"stop_receipt_present\": true,\n  \"task_effect\": \"not_evaluated_by_runner\",\n  \"log\": \"evidence/practice_20261214T010056220187Z/program.log\",\n  \"program_pid\": 581141,\n  \"program_started_at_utc\": \"2026-12-14T01:00:59.180719+00:00\",\n  \"program_exited_at_utc\": \"2026-12-14T01:00:59.381451+00:00\",\n  \"finished_at_utc\": \"2026-12-14T01:00:59.483279+00:00\",\n  \"cleanup_errors\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "phase": "resume",
+      "returncode": 0,
+      "stdout": "ed\",\n  \"program_exit_code\": 0,\n  \"driver_stopped\": true,\n  \"execution_isolation\": \"public_mounts\",\n  \"gpu_requested\": false,\n  \"stop_receipt_present\": true,\n  \"task_effect\": \"not_evaluated_by_runner\",\n  \"log\": \"evidence/practice_20261214T010059599823Z/program.log\",\n  \"program_pid\": 581178,\n  \"program_started_at_utc\": \"2026-12-14T01:01:02.560817+00:00\",\n  \"program_exited_at_utc\": \"2026-12-14T01:01:02.761499+00:00\",\n  \"finished_at_utc\": \"2026-12-14T01:01:02.863311+00:00\",\n  \"cleanup_errors\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "phase": "reuse",
+      "returncode": 0,
+      "stdout": "ed\",\n  \"program_exit_code\": 0,\n  \"driver_stopped\": true,\n  \"execution_isolation\": \"public_mounts\",\n  \"gpu_requested\": false,\n  \"stop_receipt_present\": true,\n  \"task_effect\": \"not_evaluated_by_runner\",\n  \"log\": \"evidence/practice_20261214T010102981335Z/program.log\",\n  \"program_pid\": 581217,\n  \"program_started_at_utc\": \"2026-12-14T01:01:05.944100+00:00\",\n  \"program_exited_at_utc\": \"2026-12-14T01:01:06.144755+00:00\",\n  \"finished_at_utc\": \"2026-12-14T01:01:06.246577+00:00\",\n  \"cleanup_errors\": []\n}\n",
+      "stderr": ""
+    }
+  ],
+  "completed_at": "2026-12-14T01:01:06.253832+00:00"
+}

@@ -1,0 +1,1 @@
+{"max_open": 2, "policy": "serial-admission-with-two-lanes", "note": "QC pilot: at most two solver seats open; automated coordinator admits in SEATS.json order."}

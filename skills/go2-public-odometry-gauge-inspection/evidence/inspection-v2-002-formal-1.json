@@ -1,0 +1,19 @@
+{
+  "schema": "formal_pipeline_evidence_v1",
+  "run_sha256": "070445bd7b06429cd527b1e7fb04ed8eb9d8a39ba392b51a0ce2e45c97102bc6",
+  "main_flow_sha256": "79ee58ff2c28db7465756141a19ff15f2b77e1d7916c02493d3b2117d2277a50",
+  "main_flow_path": "main_flow.py",
+  "core_controller_sha256": "79ee58ff2c28db7465756141a19ff15f2b77e1d7916c02493d3b2117d2277a50",
+  "launch_entry_sha256": "f926791e612269e01f24cdf7173aee35dcb404d0a9721498489c50e50d2e9ddb",
+  "report_sha256": "8badf2f275d42850053cfb68f36eabb1dfdacd906f7a8258e17b826b66c02123",
+  "report_verified": true,
+  "readable_gauge_count": 1,
+  "source_conditioned_supplemental_capture": false,
+  "control_disabled": true,
+  "zero_effort_confirmed": true,
+  "physical_stability_confirmed": false,
+  "driver_closed": true,
+  "fresh_named_effort_samples": 35,
+  "audit_sha256": "b2ed10be80b7c4750ab4c4fc74d0f12393e8cc938018dce71dd4634e2d195e96",
+  "closure_sha256": "196fdc77f0462965df98c598882745c2e2cf3646c647271394a679f37d2cfaec"
+}

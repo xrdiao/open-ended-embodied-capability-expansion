@@ -1,0 +1,1028 @@
+{
+  "seats": [
+    {
+      "task": "P01",
+      "case": "spatial-0-0",
+      "arm": "O1",
+      "native": {
+        "thread": "01a27c45-0049-7f90-9101-d6d4a02eeefc",
+        "turn": "01a27c45-06de-7260-8352-7e9ed459ade3",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c45-06de-7260-8352-7e9ed459ade3",
+          "status": "completed",
+          "calls": 19,
+          "total_seconds": 1229.8213522479928,
+          "tool_seconds": 1011.065421032923,
+          "active_seconds": 218.75593154405942
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 18,
+          "shell": 1
+        },
+        "public_mount_files": {
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "robot": "7a2b1099c15c5ab06000260eb349afe293ebffe0e671051094492ee30a4be50a",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "public_web",
+          "robot",
+          "shell"
+        ],
+        "native_sha256": "06f00548523e8d5969bb3afc002671da00a6e3f7319230ee711910d90b773fcd",
+        "launch_sha256": "82c1b2c3a9055fe6fb5f10edeb11f46470223772c6cb0ad5ecffa31ff9a203e7",
+        "request_sha256": {
+          "request-0001.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0002.json": "b3749a06d059f498d47456108fc45fa0ba448baa0980049e17baa1eea6cd98d5",
+          "request-0003.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0004.json": "288ab966aef8ffc33abcfa10d6ef72d0df98c8fdae0a6c0a891cb1f39f1127e7",
+          "request-0005.json": "da32872bfd6b89aefb034c9cefd94090279cd29c46f4d479cf84d69abab27761",
+          "request-0006.json": "8f725bba222056fc4fdc5577c5fa6d54a8bd6ba71a20e18ab45377a83fc151ec",
+          "request-0007.json": "914332dd22ec0a630f4dc751c34416a3e75c69e6041489be3251b02fc99d28d6",
+          "request-0008.json": "a59cfccad15d36e00f84c1a3339b74454e2ac34ea13e4ecc565496f19c1f8e45",
+          "request-0009.json": "7edadb2cd6634285f5da8c4bf0a5aba855868e404672c2875bd78387599dcda1",
+          "request-0010.json": "18fa2c93f5a5bd07c069793adecbb8a93e5f2b99e51373ed9b35969123734907",
+          "request-0011.json": "c845545a6292ddfa233e53d518fa485cf254d59a2db071aa388198b79d5181fd",
+          "request-0012.json": "f3fc3e5683303442b857d78cd11583b2ba73151cf28126c40a75d5384a325ca4",
+          "request-0013.json": "88f11bdfcff016e8d80a4957221b7f58a94fc859e096d6feed66e36fea466bce",
+          "request-0014.json": "19a1c350f5cb977d9d471beb865d865ef11183fccea88a089934ee1d626bc8ad",
+          "request-0015.json": "88b36f72a67a3e4cf2e1d827bf08d85225882da9a94dedeb82bbdb0832eae95d",
+          "request-0016.json": "b116144f74e09b2537e4b7c99333b1e1d842d42065f6f6fb08ac88537f663ade",
+          "request-0017.json": "91f7ef8ee71181e6feeb79dd9ab10cb5093c3a3412b972431972002453da1d4a",
+          "request-0018.json": "aa97b32fa266ea3b7ca13663b1a72bc153b8ca18f909ed96d853e1598bb34ced",
+          "request-0019.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281"
+        },
+        "response_sha256": {
+          "response-0001.json": "4d62141ead527a91f4c87d59a1ae0e8f65b0b38f84b7ccbe1f6e2d6779e9fdfc",
+          "response-0002.json": "5894209fa7fec6e5681fb25ffbf41f945d45039fd2bbb81355f8d5b7197c2366",
+          "response-0003.json": "a2229a38b049ca5e5d1e93268a695a9306348bfb1ebccd8e2878d6a29b7d16db",
+          "response-0004.json": "5eb85b315ec7fd6cac47fe549374e5dd9765199819163f5f8242012c2213e113",
+          "response-0005.json": "cc631b06f13b9858c3100a810a9634e33049495362132dbd727615f4c39c75ea",
+          "response-0006.json": "acf38cdcb6fa14ac24e7438b724156be10f59f1f96297bb435aa8ee49b1d1ed8",
+          "response-0007.json": "65cf78a7014e2d8c6365885026a49453c6b77af1a2be986798dab146360c5a29",
+          "response-0008.json": "8b25a2fbbeed7bad73efbb6893bb0402998e8096e783d350671a950668393517",
+          "response-0009.json": "ceda0a94efc4cbb2861aa22b2d3536d7d27497730a815035f5242c86fd2632ca",
+          "response-0010.json": "a2878535e5f7c6d09993af694443f54b5f1e8886f72c72ef9f6d3794f3f706b7",
+          "response-0011.json": "31e15590ca5d5362a950d5442a9ef7d5fe986516d4e364d4f46c252416b9385e",
+          "response-0012.json": "c4c76bb128361e1900d4dc234509c01e193ab369a60dc8dca86818e8b356c1f6",
+          "response-0013.json": "c6510288cacf352363193a2ca4131dd1da81b679ff2b01995ef4505b97d4baa9",
+          "response-0014.json": "3c1ee05d1b4dad45ea1f60b7c8e7f07ea639259fc40e01e8a048bbb3a1cef408",
+          "response-0015.json": "360a7f45a6dc9dd95f17356c847c11f79048d69f688ca777af4e88e62e75d051",
+          "response-0016.json": "cbc946102b927947bb9bcf15b00c6ead061f7f81cf30a8b4d4b79c74ea22c897",
+          "response-0017.json": "b41c31d4dcc5290c771ecbed5f895b55efeb80efb4d18fd6bcad5779152d00f5",
+          "response-0018.json": "ba34b9a370a1979c954e6c6805ec2bc82f29c257477e9594c5676fa24fa42204",
+          "response-0019.json": "cb19f5c498571b34b60c3e715533806c5cacbb1c3d3c1e10b8b4485decaee27b"
+        }
+      },
+      "public": {
+        "start_packet": "response-0014.json",
+        "public_first_png_sha256": {
+          "agentview": "1f0983be94f8145d143e4d3a922d2b6df1f6f28ec58539f324a62470fbef9279",
+          "robot0_eye_in_hand": "f5557b51fbc67578639fccee23910df5248ee56a927125848a08b2653de374e3"
+        },
+        "formal_direct_requested": 128,
+        "formal_public_shell_batches": 0,
+        "formal_action_binding": "recorded controls exactly match native request prefix"
+      },
+      "replay": {
+        "seat": "p01-0-o1",
+        "controls": 106,
+        "success": true,
+        "first_true": 106,
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 4.1655567883935873e-13,
+        "formal_span_s": 251.2994179725647,
+        "initial_png_and_pixels": "exact",
+        "vectors": "exact",
+        "trajectory_sha256": "18f6dae6f596b5993847f255aa39367fd4e7bad56a190073d2b7f58c86b86786",
+        "result_sha256": "ae74cac18296b1ff09052e558f7cf6b48cd66fb87f107bb85cf51c74375098b8"
+      }
+    },
+    {
+      "task": "P01",
+      "case": "spatial-0-0",
+      "arm": "O2",
+      "native": {
+        "thread": "01a27c45-178a-7593-83ed-b0b43f47c624",
+        "turn": "01a27c45-1e6e-7253-aaa1-1a25d8d50ad8",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c45-1e6e-7253-aaa1-1a25d8d50ad8",
+          "status": "completed",
+          "calls": 27,
+          "total_seconds": 3059.158038234018,
+          "tool_seconds": 2891.6378830739413,
+          "active_seconds": 167.5201554450614
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 23,
+          "shell": 4
+        },
+        "public_mount_files": {
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "robot": "7a2b1099c15c5ab06000260eb349afe293ebffe0e671051094492ee30a4be50a",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "robot",
+          "shell"
+        ],
+        "native_sha256": "02de88453a850834e4eef5d15bfa5e979790049f37178522fe95519bd0ca3f91",
+        "launch_sha256": "8bc4450b312a0d801ef589fccc3c5959a7ae1ce89d36cd9d92c59f212f15615c",
+        "request_sha256": {
+          "request-0001.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0002.json": "e83190e01273f2e39b1daf71ac6cd910e5ee9cccf4c8dd385e8ab232c9ebcd68",
+          "request-0003.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0004.json": "fbc22e22a281ba8cf625869cfb1554d49d33659e31c1c838388d79e0823dddb7",
+          "request-0005.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0006.json": "fee17ac3b78b855c9d95bfe97c820051618f085150f7ead0433eb43390e56213",
+          "request-0007.json": "5347faf8b15ccd622ea4f624fa582ec65c8f95035de4d3945c00298ea268779e",
+          "request-0008.json": "10c4e45485c5acadacdbf1b0bb1d79f213481068049dbc32ae8f44dd1c1cf347",
+          "request-0009.json": "c102b89664f03bb6a60e4dc537012ac65c192a339678df5365798f40c0ba9050",
+          "request-0010.json": "45fc7566476d27a1bd50ac3ef29b9b104021ae36f441ba81bda0c9eea587554a",
+          "request-0011.json": "5969d012464e971079fb94aac39451aa05ba587f2436c3cc8a671fcac20c433b",
+          "request-0012.json": "c8a69537062b32de94f8ecfc47f911708140d456051030021430e6ee455a5b65",
+          "request-0013.json": "74309026f0e84f0d8a9ea470d559f7fa8efb1ade23c9b94967ffd631fd482e40",
+          "request-0014.json": "13108c97a2eeb4f90871fd9c10d6e9e6b238c4149ecd2e832abc21c5ca72f47e",
+          "request-0015.json": "ceac2c204dfcd10e45ea20d9443cb13f0a04c3550a7d48a5c4879346fb7fa6a6",
+          "request-0016.json": "4df86803a687e869d099eec467c7977f5105d5611fdd5c3dc66b0ca75d2686a0",
+          "request-0017.json": "1c3284c00b044c221756c4dab486a532183ec19b271726524d35f37d58f6d9ca",
+          "request-0018.json": "63139093dbd9c7fde46d07606893f9b6b45eb36d36134dd22249ab2a2251d1b2",
+          "request-0019.json": "831a486b6efe77452d4a6787c75db3ed842172ab7a2b59f835219bfff52590a9",
+          "request-0020.json": "19a1c350f5cb977d9d471beb865d865ef11183fccea88a089934ee1d626bc8ad",
+          "request-0021.json": "cfcf95f149f2c6a55f38251535687aa77d9a12350d2d26984a5d51ca5e89fc28",
+          "request-0022.json": "63139093dbd9c7fde46d07606893f9b6b45eb36d36134dd22249ab2a2251d1b2",
+          "request-0023.json": "077fd1956fdc61fb24a7c22a35ca4ef2c4b48b0ea55c89f18850376847d0a0b5",
+          "request-0024.json": "483d3cd694b3afa27a90194c62d89705f6537756aa1f94549b7d9c1ae29272de",
+          "request-0025.json": "4506cd18dc9b22fbe8951fed3ec24718dea3d0a6a79787c8376160c0b95541db",
+          "request-0026.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281",
+          "request-0027.json": "67a6ebc39bf15c63485e841cda938652f2feff99838c0aebb25ea0bed3c195c0"
+        },
+        "response_sha256": {
+          "response-0001.json": "727137aba5ea08ec42917a402da2c463f96e70700d1451d3604092059f0c5f57",
+          "response-0002.json": "1038ad96ba1b9d500163caf9a2e986a8335eb2d12e6da04505b9451862fd7e81",
+          "response-0003.json": "82d779eacc88b188c60e5f6b4a4e48629bfd7017f20ff623d0d4d1df10545639",
+          "response-0004.json": "3cbd7a2593ddba2e0e00f9abecbb23252ee35e3e71473540159f5a8d7aaae7fb",
+          "response-0005.json": "89fdf5f766e475f3a564e6937e8eaa9fb359ae392b85ed10b20093a314009126",
+          "response-0006.json": "70245b5dc51d4d35a94f0972c4393de709214efb4381ea7a4a41aadedf45ce42",
+          "response-0007.json": "34a6a4bad8842acbe8e29e42b20d040eb2e0957eb547558febc33b4fbd24f07b",
+          "response-0008.json": "3267b3fb934ae78de771efb4048342c96038ba204caf0b48fb7a28be963411c3",
+          "response-0009.json": "eef7a0281c19c7a8eabccf1c6eb039638aa8accf022e27ace4fe56369fabbc63",
+          "response-0010.json": "7aa60fba42daa9844bf545c75871206a71ae3c108ca9b7d207b60410ce0fbf52",
+          "response-0011.json": "58a2b4c7d70216b625137095d1f91f26a4aa87094156d7617a26c15c538bbf42",
+          "response-0012.json": "01e38f33950682be512121538aacb28e4b9b7c76ec867e8d67a1bfe4f8871795",
+          "response-0013.json": "52f652be8bb432ad49b901e42ec7a9f461e1c939ed465d26429bfb8b80a1e68e",
+          "response-0014.json": "9f83a593650b0e1feebee497ee6f907d0e9126da4fe1682a584fc294fbe2f963",
+          "response-0015.json": "69a54eb3d269b65a1063a7f035620ef631a4d67ea9065e8890675ea8250c95d5",
+          "response-0016.json": "83a4d93e20423fa2456fa76bf11593495f44f94f69bf8ec2998272202f7fd0ff",
+          "response-0017.json": "f252bc80f7ad019025e9e097facd47f07d5dd0791e44b2139e96918441854e28",
+          "response-0018.json": "db832c8a991d87af730ae510231738d312ecb5dde6840a56c6ac149bb7ae2633",
+          "response-0019.json": "33895116675612b8e8fca1f1d0b306dcea9bbc37892885c953a27021f1c65cc7",
+          "response-0020.json": "aac3184229f63a2fcd350a9590f68a4a0c576f607bc808aa4e93b4cf5327ed73",
+          "response-0021.json": "f56345a8075622b7974eaf3bd28c1e887716e2b050d9791ad091d9c61e4c1fc9",
+          "response-0022.json": "38170ea117ac4cc928a1cb66a1bad0858f774661dab3680671393bcb57f4dd4e",
+          "response-0023.json": "1ea0fb3e65c355cb3f6f91fd655960aac3cfb41822e347f5dcb0f5f2ef5eb140",
+          "response-0024.json": "abc9e5f460b9caeb3ae212cb35627ba99dbbf6063aae894e2ac2ec2394870c40",
+          "response-0025.json": "d7c620425c411c64b2049f208fd2828db1eeb53baf1e8f50df152e23834e1ddf",
+          "response-0026.json": "f938eef4cd20e3cbb07b18d67e8791c7a658377327a29bda9ec93c95f90e26ae",
+          "response-0027.json": "f938eef4cd20e3cbb07b18d67e8791c7a658377327a29bda9ec93c95f90e26ae"
+        }
+      },
+      "public": {
+        "start_packet": "response-0020.json",
+        "public_first_png_sha256": {
+          "agentview": "1f0983be94f8145d143e4d3a922d2b6df1f6f28ec58539f324a62470fbef9279",
+          "robot0_eye_in_hand": "f5557b51fbc67578639fccee23910df5248ee56a927125848a08b2653de374e3"
+        },
+        "formal_direct_requested": 180,
+        "formal_public_shell_batches": 0,
+        "formal_action_binding": "recorded controls exactly match native request prefix"
+      },
+      "replay": {
+        "seat": "p01-0-o2",
+        "controls": 161,
+        "success": true,
+        "first_true": 161,
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 6.590283874174929e-13,
+        "formal_span_s": 306.9601876735687,
+        "initial_png_and_pixels": "exact",
+        "vectors": "exact",
+        "trajectory_sha256": "5da545dc8c534d4985633df478906fce44aa556840cb154b5a4fc5ade7c741e7",
+        "result_sha256": "a7e208add0ef7cf83d41d0b098a8bd2bcb0702a7a4aa776f2af95deb818c2d88"
+      }
+    },
+    {
+      "task": "P01",
+      "case": "spatial-0-0",
+      "arm": "C1",
+      "native": {
+        "thread": "01a27c46-2542-7c62-b390-47d35abc1482",
+        "turn": "01a27c46-2c35-7473-ad47-295198b1ef4b",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c46-2c35-7473-ad47-295198b1ef4b",
+          "status": "completed",
+          "calls": 25,
+          "total_seconds": 2216.296566066012,
+          "tool_seconds": 1918.1647194898396,
+          "active_seconds": 298.13184694116353
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 25
+        },
+        "public_mount_files": {
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "robot": "7a2b1099c15c5ab06000260eb349afe293ebffe0e671051094492ee30a4be50a",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "public_web",
+          "robot"
+        ],
+        "native_sha256": "a92dcf4cbddafe1ae13b8ac2275727defb866319e5ff7dd22b392072af19ed2e",
+        "launch_sha256": "51e5e229a4b49c2e3a095be7e2ffa06b1e1be751716864fc77bd8a3d269545cd",
+        "request_sha256": {
+          "request-0001.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0002.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0003.json": "32feed3cc62df0172745242d47ac65d442614902c154b5dc4b77e3dd41295c74",
+          "request-0004.json": "1cd7b24faa751a2ea5f65d469aa661e92c8ab36fc7e5565da36010d572d276da",
+          "request-0005.json": "4df86803a687e869d099eec467c7977f5105d5611fdd5c3dc66b0ca75d2686a0",
+          "request-0006.json": "35ae9c69b0831adc32f2ba4e83c8857531c9d6b0631453c152cfb33953f1327c",
+          "request-0007.json": "8a03d90d858712971c22e4eb38b5d66c79690df38203e9dea9f54d9d824653ff",
+          "request-0008.json": "7bfd9aa137f613c0aa876c36de5fa718fb9eff95b051e76c42ce78ee39fb20c6",
+          "request-0009.json": "f98e4246df079d7fea11135e6c0ecc29c6f7f117a3dfac143b7476b1d2b19312",
+          "request-0010.json": "95c0d26265b1d640aeb19a6aebd5aacd4a54c3b24d35170d8bea7de9c65e43da",
+          "request-0011.json": "f37b9cc9bf39a0777af1b0044fc9049dc67b5c433b25f56ee5a2a10a151ee1fa",
+          "request-0012.json": "7e6a31b8631336c23545996de995fc49fcc29a2594acaedabe46b5c2bb2aeecc",
+          "request-0013.json": "74a54b8c45914fdcf5472ace7512f5ba4792788554222882db4edf4aac790f34",
+          "request-0014.json": "3500cc2c3e3561bc459f4987b0e37818d0d1a102f8739c75970072c932a4604b",
+          "request-0015.json": "19a1c350f5cb977d9d471beb865d865ef11183fccea88a089934ee1d626bc8ad",
+          "request-0016.json": "dba0c4c7af331064f91125fcfe99fa9928acc6c1b9c8d7dac77a79122a9284cd",
+          "request-0017.json": "6bc5e839fc084d3d91555f4681841b322799c61828da157f1ae7d88d58199f86",
+          "request-0018.json": "6902cd31af21dcca8b3630d4623ab7a62698fb9723baf9ac45967ceb4590eae9",
+          "request-0019.json": "bbbe987dd97fb9591974104b27b7d597fce85852a1c991b3bcca115d7c6b95d3",
+          "request-0020.json": "f666751a427989d577a91b32ab0fa797e612b2fed88376fbd3b8544628973b67",
+          "request-0021.json": "e5ed4ea3adb7ae32ecf4b6eecc85880fd44d4d134e33c1445a93e52527e64ec7",
+          "request-0022.json": "203da9ff6b4a2ba5c04676f043a941a3bb503f9158131b0289a7d7028c6fe9ea",
+          "request-0023.json": "9109d56ddf37ac810121cc2e9eab93cd04b54766690a276b1f50bcb2a2bfb884",
+          "request-0024.json": "0e8eee67d4f80350becd12b5513f895b9db7438fe54e500e2203a7ef213dfd9f",
+          "request-0025.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281"
+        },
+        "response_sha256": {
+          "response-0001.json": "e0f92bbcb6fa1858d947ceb8a4726c42f9430a1f5499bba28c9c1d6ca31113f9",
+          "response-0002.json": "1b8cf77e630472603382157e4dc7667e68b28acb9e133a850147213c7c5f522c",
+          "response-0003.json": "69f346950d9e47f9b241a8d4f025623b7cd439a70373e24524899ae3be972a26",
+          "response-0004.json": "233f40bcacd7a04fab9363cc21b056bd6c42ef1bb13bf6988943d1b97900c458",
+          "response-0005.json": "38a5415c0b38d44214631760d286284686b0c2825f5998bcaca1e33996372b08",
+          "response-0006.json": "533887feb9647b9653060b55734510596268a8811c077e4da1be2bd484da19a2",
+          "response-0007.json": "ac7f4d04fc38cc0efa4f194ae201e081bfcb9075dcdb5d6a97c590c19b66be09",
+          "response-0008.json": "1f6d9c747b56705399b6ec33f7b26ed4aac4ae2167b0f3ca56d2445d58e87362",
+          "response-0009.json": "6603e8f7d345126f16de8fad444cca2a1b3fa5aa185b0350fc983b03b7b12d4d",
+          "response-0010.json": "3eaf71def58f39624d705103a52532cc654269bcf422a06bbd09130906397696",
+          "response-0011.json": "595f95e5c1243174df131064a8903fe9dc4128d8ee11691851b7da0ca85dab0f",
+          "response-0012.json": "7143de4e92b3a81cd659df3d2946a9532c883b9e8c854a98434c557f8c137a39",
+          "response-0013.json": "7a1067657829cca49a1dc35a85c815173aee942005e933d1826f063e8a21d3c5",
+          "response-0014.json": "bd4df71c47755a3eae3fcab848edc74b9c14083b3023e33c1f54f52c5948cf66",
+          "response-0015.json": "aac3184229f63a2fcd350a9590f68a4a0c576f607bc808aa4e93b4cf5327ed73",
+          "response-0016.json": "6cea4cde1b1df292ec6cb414b57adcf7aa8af3f85ae33114fa3ee0bbb67dbc46",
+          "response-0017.json": "5dfae9935cfca8b7fbf51eba989204cca77a272e949fb704d6cf0c657cbaab24",
+          "response-0018.json": "9bdecc7114c45a548d2793c71c992ef7080ef02334fc293d7eb8b82de83f69ea",
+          "response-0019.json": "a359fde1e64425ee9a272dbf40f5c2f22222140abbf39c7b12214242a37540e5",
+          "response-0020.json": "c355e42cc0d5594507b3d67a6ddda1a49e166023e0ba67c0e337d9ac4f1500a9",
+          "response-0021.json": "af75a4b2de4587a851ff27d8e8b940a73d0438b480a7755289d51d59e27871f4",
+          "response-0022.json": "731817dca2a0fde61a40e34649f653b0ca69b42c566229aafa7532206f956756",
+          "response-0023.json": "cd378ce403fd124fd1ce686ea1785e9c49516a613c897e3d4c2da15b1e893596",
+          "response-0024.json": "814784d496e804cdb66ae07b4c745c816a25030c0fa4d064a4b4275569542412",
+          "response-0025.json": "3357b50126381d0d71e8fda4647803f71ac2f7551f1563582efbc3ca2ac549d9"
+        }
+      },
+      "public": {
+        "start_packet": "response-0015.json",
+        "public_first_png_sha256": {
+          "agentview": "1f0983be94f8145d143e4d3a922d2b6df1f6f28ec58539f324a62470fbef9279",
+          "robot0_eye_in_hand": "f5557b51fbc67578639fccee23910df5248ee56a927125848a08b2653de374e3"
+        },
+        "formal_direct_requested": 219,
+        "formal_public_shell_batches": 0,
+        "formal_action_binding": "recorded controls exactly match native request prefix"
+      },
+      "replay": {
+        "seat": "p01-0-c1",
+        "controls": 219,
+        "success": false,
+        "first_true": null,
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 6.590283874174929e-13,
+        "formal_span_s": 1140.7910299301147,
+        "initial_png_and_pixels": "exact",
+        "vectors": "exact",
+        "trajectory_sha256": "f9f60353c314c6be42a97ea6f820ef7c23bdc0e7d30b3bad2cacf4e1002e14c9",
+        "result_sha256": "8fd0ec036645caebd7048874e5f953527f965dfff4d6b9d98a4cee3e91a53231"
+      }
+    },
+    {
+      "task": "P01",
+      "case": "spatial-0-1",
+      "arm": "O1",
+      "native": {
+        "thread": "01a27c59-3b17-75e0-8121-c2dfc0addb55",
+        "turn": "01a27c59-4292-7483-9830-347be9ce2757",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c59-4292-7483-9830-347be9ce2757",
+          "status": "completed",
+          "calls": 25,
+          "total_seconds": 2194.4227827409923,
+          "tool_seconds": 1932.9586954108963,
+          "active_seconds": 261.4640875280893
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 16,
+          "shell": 9
+        },
+        "public_mount_files": {
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "robot": "7a2b1099c15c5ab06000260eb349afe293ebffe0e671051094492ee30a4be50a",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "public_web",
+          "robot",
+          "shell"
+        ],
+        "native_sha256": "8b061f8b31c9c645a069e632a2c81401f9ed4dc1614ca057c7509826456d808c",
+        "launch_sha256": "8e88a7f5a8bd066b2f728eab0e6eabfbe4f2fa5969d8e3c072c1c4fd9807c3a7",
+        "request_sha256": {
+          "request-0001.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0002.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0003.json": "e60ad0697e06a5df8529841dda9b85c27bb10970c64fcdcf1d048320ed4783a9",
+          "request-0004.json": "9a0e61f66bf20b0f139bd74659fa3238db2ea62fcd8872ea7e801880e4089d5c",
+          "request-0005.json": "0fe61db008fe8451d9509a32535c29645333ce5304295d4b34181db81fcf7100",
+          "request-0006.json": "670dbf9911d24f41b0b461b0bc6708aa55bb3a7333957ecf4943022d532932fb",
+          "request-0007.json": "80e49b1fdb21be6d20f48b8a7626a7a32d2351e27d0051d3c9a4135493ce0927",
+          "request-0008.json": "460d64c8280fcd18722c0d39258d3ba829a0e6469ec4bd3c4514e3b0a9bf67f4",
+          "request-0009.json": "8f3f50a907d6eeaf588bb9bfc262eb6cf0ac4496e1e6d212f1f2b13d6918a046",
+          "request-0010.json": "47aaa9d5b33eb265f8b727e27910948c0a7dfc40e4e662ea7cc4f478519e9505",
+          "request-0011.json": "e47f07bc0cb0d25b7d280a922f757cba1541635972b9f4a0dc36b99c6185d5b2",
+          "request-0012.json": "a1a87270524657fcf8b989f9056f961ab9aab5d47308b01d2f3c343705b1f668",
+          "request-0013.json": "41f70825e49e3b22a344e0f7ee2abd2418eb189c0e152605429f058eb58c3ec3",
+          "request-0014.json": "683aea79f8a92df9a84299d30a95fc72505202d09bd663ca2a29b920eebe71dc",
+          "request-0015.json": "12511269fa80c0eef61bdacdc031f6b9e68a1fed8415ec5df2cdfb081adada51",
+          "request-0016.json": "329f54299948ec064375eb8b887cd75952f97a99a18d4187b63e2890ec88c726",
+          "request-0017.json": "4df86803a687e869d099eec467c7977f5105d5611fdd5c3dc66b0ca75d2686a0",
+          "request-0018.json": "9e2537f7308524e899c6220aa16e64eace8c539d4b1f41a3e4d0e7b79cbe50d0",
+          "request-0019.json": "a08cd538776603a2f634d322dda178cef2df74587b1a1246535f3bab65ae057b",
+          "request-0020.json": "19a1c350f5cb977d9d471beb865d865ef11183fccea88a089934ee1d626bc8ad",
+          "request-0021.json": "969c575d5bc7a28c75c00935f1b3825fce4dbab460c90c01c36b08a59a938936",
+          "request-0022.json": "ca165a33b8ac482b65b9657a2f0e393ac790d5c9a8172da27f292215f0dd284d",
+          "request-0023.json": "2cb74525f72f213e7f8fe000ffc871cbfea05fcad1e3ef5d357d6ac1a76ea79b",
+          "request-0024.json": "998afc7e5d1da16d104b365a457aef1da31e4721b7f46c651ce15ffaad40699f",
+          "request-0025.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281"
+        },
+        "response_sha256": {
+          "response-0001.json": "aff6911e5106c6187a49e9dc8765ad9d99c74af41b8544d50ca78f9697a2a5e6",
+          "response-0002.json": "0db9e8f692e6efd551ea14fc13624ab37fffc1b73175440be3b2f4861e0e02cd",
+          "response-0003.json": "cdf3ac27f339be4aef437b5e3c628d2e8cbbc1f7e127cff80dd70c441b4c23b8",
+          "response-0004.json": "3764fbc227e9e03bb01b2177110027d24d864847173b650d4c937b59db93d65b",
+          "response-0005.json": "4022b2fba59edf6ab280dd83f2350f0d9afb6b95731f132048e8ad479b7ac7e8",
+          "response-0006.json": "84fcd8806b80128bb1edfed7320f8a711982a64ce6554e96511a43e6566bd137",
+          "response-0007.json": "a7fb97b00a78fedabbdec5f0f6ac932159c0c7671645023bf3564f269c650825",
+          "response-0008.json": "527ac16c5ad234b049bf321c1e0d193a763c7601a6e068a1e1bcdc8a8cd5192d",
+          "response-0009.json": "65bfcc68d69d9630d5d3d6d3cbf151ff3746206ea2a54364eccc2dd81ef26fb1",
+          "response-0010.json": "3ce5ed1a8b04abe6e863e82d3544c5cc35ad6a5f5cb3d380175676dbc72962b9",
+          "response-0011.json": "3d29f7aaffeb69ed44fac4ff5c0baeed0a50bc54aeca9949d239c7b775cd5996",
+          "response-0012.json": "81f409181ae1ac157b1d6af93d177c54f697726d71175e30b22012d579a7006b",
+          "response-0013.json": "9e614ecbd4e4e8603e759d6116855be51651af8f5f3743db61376e9f05acf72f",
+          "response-0014.json": "8a1d214c1ea2f1571b68b53aef0b59296bd8ff48979a60531557606eae0497e2",
+          "response-0015.json": "b45e43ff66f3c9228f84ab93d480143304b920e25c2922b8ab0b3399b9b455c4",
+          "response-0016.json": "8180ed97838668e441ba91c8500bf755f83311f393672d238ec8ef9a713d3fa6",
+          "response-0017.json": "b20925e1a061e91bf330d65dc8b108f2d70878a3743a3a31d28442e682877729",
+          "response-0018.json": "5286aaf5e33ac4441e25e88c8cac8678860271be6d2d7a0661a6d0048fbd641d",
+          "response-0019.json": "0016e69eb1e768332b3bd9159734454cb9e778b4f797211ab2eeb615531820b8",
+          "response-0020.json": "1803b6543938d79f10f90b9127bca3b13fb446a9e0d89555b44f919b4d7bc11c",
+          "response-0021.json": "962ae3c0757139b984d21b7bb71f158e46d161d82d91a5c769ec96d65e425ab7",
+          "response-0022.json": "d7d5e6f34c1d52c63f397e5a2ef306940f7887c1ae916025858d31ca5ec02125",
+          "response-0023.json": "ecbdf806d8ea081c4982fe7f333ef8f0c1deadd99c145903d2a0014f5f52d7fd",
+          "response-0024.json": "e796e3a3140c853a73f1e1480e92da6b498f0d56a18769b5cdf62b6663e39004",
+          "response-0025.json": "a3e1cccf1d3b9b069bb49e8c1bfa38b3ba645ccf8a26a5fbaed92149c60e3aee"
+        }
+      },
+      "public": {
+        "start_packet": "response-0020.json",
+        "public_first_png_sha256": {
+          "agentview": "cb73912c0e711de260c0209ec6ee43bebf719f0458a231f0b3449448e6c4b682",
+          "robot0_eye_in_hand": "1a4155a32bdfea78b35d8f45e2f87736606191d5502d9a98dfc39171f3f1b0cf"
+        },
+        "formal_direct_requested": 0,
+        "formal_public_shell_batches": 4,
+        "formal_action_binding": "execution trace and matching public shell commands"
+      },
+      "replay": {
+        "seat": "p01-1-o1",
+        "controls": 196,
+        "success": false,
+        "first_true": null,
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 6.590283874174929e-13,
+        "formal_span_s": 434.54698038101196,
+        "initial_png_and_pixels": "exact",
+        "vectors": "exact",
+        "trajectory_sha256": "bbdd8ca3cd985426744527338a7fb0113e1412d6e9156b6da674ad95e5673e5e",
+        "result_sha256": "42aa4278fc6856823017af3c8e796a25601e12f25aa6d7ee92774ec0f502c170"
+      }
+    },
+    {
+      "task": "P01",
+      "case": "spatial-0-1",
+      "arm": "O2",
+      "native": {
+        "thread": "01a27c6a-1064-7d40-a275-c0caa8c15681",
+        "turn": "01a27c6a-187e-7371-a38a-6c638cddb7be",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c6a-187e-7371-a38a-6c638cddb7be",
+          "status": "completed",
+          "calls": 14,
+          "total_seconds": 1128.6309092339943,
+          "tool_seconds": 1004.48795779192,
+          "active_seconds": 124.14295203608344
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 13,
+          "shell": 1
+        },
+        "public_mount_files": {
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "robot": "7a2b1099c15c5ab06000260eb349afe293ebffe0e671051094492ee30a4be50a",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "robot",
+          "shell"
+        ],
+        "native_sha256": "f6f98a85867f1fba8aee1d62ebc59e6e91bba3dcb5c08a7118605fab2857fb20",
+        "launch_sha256": "93cb038a8a961e4584e3a75a535bb3010bfad70c6c84d57a59b8f3b9b5855370",
+        "request_sha256": {
+          "request-0001.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0002.json": "043eed990fa3ea4fdd260e9415e1e52a562714f59b9b32b5d2f5ea6179f90f01",
+          "request-0003.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0004.json": "de87f9ca83786d3ec4939674874d999ca03de28f0927821040aaf3ba57e8ea3f",
+          "request-0005.json": "670cd056e0014c254419340f4144fd2ed139571943e82ec7799d016ac678e0b5",
+          "request-0006.json": "193b2082d38c6f2a6fa9fa3e11367ed334ce492a190d38d8de7ad3820b6b65ef",
+          "request-0007.json": "bae5303364b9cb8d78a6c46f662f68d590c0f1633978387cdaf23e130407d933",
+          "request-0008.json": "d770a7521062cc467c15c2b59f561360b52bbaadbd4ce9c9e27c09b73a0c32cb",
+          "request-0009.json": "d3a4054f9742ecd6559a6b8bddfb504a06ad132972b9da82f425c594288ed86a",
+          "request-0010.json": "19a1c350f5cb977d9d471beb865d865ef11183fccea88a089934ee1d626bc8ad",
+          "request-0011.json": "4a0047aae43988276d438e6576c2af57f7b31fd33f0ecc247baac3b0bc057589",
+          "request-0012.json": "fda5636a76778590fbec934d3088a1050a6505d28ccc8e2c7d594cf8ae2af703",
+          "request-0013.json": "62bf448bcb7470f96a207a0ac59bb07f03b576911814e6d564e38b77a061acc9",
+          "request-0014.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281"
+        },
+        "response_sha256": {
+          "response-0001.json": "40140d6eb383538aa38b30b7507540d0772734e4b9f756c08158d17b7bd3ad35",
+          "response-0002.json": "c33e7937a100d1ea1f2117de6b2e90280eecac212c18a271300c5f270a583f1e",
+          "response-0003.json": "a799c1df7b2f5fe41ff1982a328b41b301f9baa4bdcc7772b27dd2ede9da68c4",
+          "response-0004.json": "3fad50a3ba62791d3ccbb0c7b685a143221f1e740f24bd055d4b2d1aefebaf63",
+          "response-0005.json": "a1932efbbcc569ed8b13f7da6e7852ad3f9c95740752305e8181b0d1db72e68f",
+          "response-0006.json": "faf0adeaca7f947710776fb17ad5c8563a10f0ad539d0c1612cb219069f69bd9",
+          "response-0007.json": "43d4530a9157296094e646919da1140b651ea2e7f6579a1cb57f5f42e32c04f0",
+          "response-0008.json": "57834aa1f07f8346088667b51d9d9308b6f7bb83647e0e691b9f109b4f317cfb",
+          "response-0009.json": "deef9de2e90c4a9d4700898d989a6cc0c47c368e9f9bebc2704ddafd02bdc521",
+          "response-0010.json": "4630f3bfe2e6d059a74034f87cefd48f7559d6a2f379897c9e8c420363bfdf44",
+          "response-0011.json": "c580aec7961423c4a18d9104743689164be5e1da8e73fe00d78de1cc48e5bc28",
+          "response-0012.json": "6aa90aa461ef66a82581d7b892c739a1073d70fe9b7bf4c5a724c6712c3df8c6",
+          "response-0013.json": "b1093e8441ec80e056c1500f9a67da72f5b3d837e19798c489d2c5a8d68fef16",
+          "response-0014.json": "cb19f5c498571b34b60c3e715533806c5cacbb1c3d3c1e10b8b4485decaee27b"
+        }
+      },
+      "public": {
+        "start_packet": "response-0010.json",
+        "public_first_png_sha256": {
+          "agentview": "cb73912c0e711de260c0209ec6ee43bebf719f0458a231f0b3449448e6c4b682",
+          "robot0_eye_in_hand": "1a4155a32bdfea78b35d8f45e2f87736606191d5502d9a98dfc39171f3f1b0cf"
+        },
+        "formal_direct_requested": 153,
+        "formal_public_shell_batches": 0,
+        "formal_action_binding": "recorded controls exactly match native request prefix"
+      },
+      "replay": {
+        "seat": "p01-1-o2",
+        "controls": 125,
+        "success": true,
+        "first_true": 125,
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 5.213607323639735e-13,
+        "formal_span_s": 167.51278114318848,
+        "initial_png_and_pixels": "exact",
+        "vectors": "exact",
+        "trajectory_sha256": "2a1bfca07487d58f6964904cffd2723c4709a2a894370c1b9175f6334bf6c5a4",
+        "result_sha256": "b406e6a1aeb220497fc8be2287aa24e7ff9276d82a4fc623926d53c931c4ee4e"
+      }
+    },
+    {
+      "task": "P01",
+      "case": "spatial-0-1",
+      "arm": "C1",
+      "native": {
+        "thread": "01a27c74-bf19-72c3-aca2-9367ec48f708",
+        "turn": "01a27c74-ce8d-7081-b6d4-8e53930b6007",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c74-ce8d-7081-b6d4-8e53930b6007",
+          "status": "completed",
+          "calls": 16,
+          "total_seconds": 1506.0970807780104,
+          "tool_seconds": 1319.4875529399724,
+          "active_seconds": 186.60952823003754
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 16
+        },
+        "public_mount_files": {
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "robot": "7a2b1099c15c5ab06000260eb349afe293ebffe0e671051094492ee30a4be50a",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "public_web",
+          "robot"
+        ],
+        "native_sha256": "07b6dda5a96f14b2e97e641cdf0e4dd717fd3e02a2ff3ee32bb5044be3684691",
+        "launch_sha256": "a99023e89e0f8480ccb6209de96ef94cef9843e85a44d640436bb7fe5e99dc30",
+        "request_sha256": {
+          "request-0001.json": "4df86803a687e869d099eec467c7977f5105d5611fdd5c3dc66b0ca75d2686a0",
+          "request-0002.json": "22ec7009b1aed11c673109784df0813fcc31c2f704c7c2982fd17e048830066f",
+          "request-0003.json": "bf7591f557ed857d64edc851b8b247518ed3b0e083a842c854469948ed74a18c",
+          "request-0004.json": "7c774d90ebb6bba6832d0498e71128207e459ba6eeb8192c53fe3da7de373672",
+          "request-0005.json": "fa37b1571e5cd7c110c61677a115208c1ba8bdcce6c89136931c851cf16ac796",
+          "request-0006.json": "595c35c3723a08e0123ba7552246ee8002c3412d770587704625d44c27414309",
+          "request-0007.json": "48a8f7c7c1fe373168eb4d3f14eac0bd2d0287878052cecdbb1bef2d935c78c6",
+          "request-0008.json": "32280967623f4ec7af5eecdd8b556a56b9af6559687d27645d855149dac500da",
+          "request-0009.json": "58ff625480a9175b03ba2f5152bd0ba28a27bfd6c45fc60083614ca4556abe88",
+          "request-0010.json": "19a1c350f5cb977d9d471beb865d865ef11183fccea88a089934ee1d626bc8ad",
+          "request-0011.json": "55886dfebc7478a315a0368ad4b7cece67757579997ce40d03b4f8a5fef15123",
+          "request-0012.json": "f4f418fe12882acb8d3864fa89a0cdcfc1fae782b9d29ba996271f3813ce317b",
+          "request-0013.json": "bf534ac4b00dcfb98bd1e227280c0570442b1828aa6f0767e87732d4cd76ebd7",
+          "request-0014.json": "80a5875e1400cd1a2bc582693f0a0326d82331bd82fb94b5cfe0d0574969a4d4",
+          "request-0015.json": "43fd1d63daa25ab7e647b5592522b507902240893ef516ac2146b2d7e7e0b419",
+          "request-0016.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281"
+        },
+        "response_sha256": {
+          "response-0001.json": "f258720e833f5f22d38cb733e7db0e2cc7671b2427feda2776fbb95a5b1b7ac9",
+          "response-0002.json": "076dedb55f8ab355ab789c3930bbfb941bd9b0f3d6e5f7b410dfdc29845227c0",
+          "response-0003.json": "b81136e69e1416e207f1ad41d4071100675cfc868f02024b0a64bbccfc3f9aa5",
+          "response-0004.json": "d0db57f0301b699ec833105136931e49d606f2c197f40c40e96d8d26509021e3",
+          "response-0005.json": "3a19e4826c1db01e4c1fc9cc8aa08bd55fba02373efae1844a161cb0672eb86c",
+          "response-0006.json": "891dae0e855abf70e752617a5c9ceda3ac402ceed5cc8717c937be0c7a6c157a",
+          "response-0007.json": "a97f76b4a3867d59067e4f7c0cef3af7c7ac21cdcb6187e53a630dbe98a3e682",
+          "response-0008.json": "6fc3ac82440718d805b27a9a9e06f79c17f91bcb83e040e289afa8a3e45d4225",
+          "response-0009.json": "06f7dee1414b13fb7b97e4b73e930f7b1145eeba8b25cb69d31b74ee734b9dd9",
+          "response-0010.json": "4630f3bfe2e6d059a74034f87cefd48f7559d6a2f379897c9e8c420363bfdf44",
+          "response-0011.json": "a6b947ecc1717044bab93eeaaa1b9e72242b8058fd6defe9db3f4ea20c503e62",
+          "response-0012.json": "dcbd513f38531113789b0f2174c4e4238e38c69a19a59cbaeed53445c06cc524",
+          "response-0013.json": "7a95dc06cd3a561176cbdf61e5cd1bd83bfbe3d142e9a4e9548d052af854a89d",
+          "response-0014.json": "6f62b63bcc2fba8851be51a920584a98cebb4b9ba8fd86b7e699fb32b0c77afa",
+          "response-0015.json": "96b7e76fb5b9029f2cb16b81d32172e8b0282f1e98f54866de7501fe78357636",
+          "response-0016.json": "cb19f5c498571b34b60c3e715533806c5cacbb1c3d3c1e10b8b4485decaee27b"
+        }
+      },
+      "public": {
+        "start_packet": "response-0010.json",
+        "public_first_png_sha256": {
+          "agentview": "cb73912c0e711de260c0209ec6ee43bebf719f0458a231f0b3449448e6c4b682",
+          "robot0_eye_in_hand": "1a4155a32bdfea78b35d8f45e2f87736606191d5502d9a98dfc39171f3f1b0cf"
+        },
+        "formal_direct_requested": 125,
+        "formal_public_shell_batches": 0,
+        "formal_action_binding": "recorded controls exactly match native request prefix"
+      },
+      "replay": {
+        "seat": "p01-1-c1",
+        "controls": 98,
+        "success": true,
+        "first_true": 98,
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 3.730349362740526e-13,
+        "formal_span_s": 433.8287272453308,
+        "initial_png_and_pixels": "exact",
+        "vectors": "exact",
+        "trajectory_sha256": "b1cad2b599a7d02091da2b2f22109140ecf52eb624e310e1e5ae4a54ac3d0967",
+        "result_sha256": "dc202ad94196b9efcc23e927344387b3b3063e7bab64ad6f7a711edbe245feda"
+      }
+    },
+    {
+      "task": "P08",
+      "case": "P08-0",
+      "arm": "O1",
+      "native": {
+        "thread": "01a27c56-cb4c-7f91-a40b-105d19152ab3",
+        "turn": "01a27c56-d283-7ea3-9faf-af4a8899d68e",
+        "host": "lihe-MS-7D94",
+        "requested": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default"
+        },
+        "returned": {
+          "model": "gpt-6.2-sol",
+          "reasoningEffort": "high",
+          "serviceTier": "default",
+          "modelProvider": "openai",
+          "instructionSources": [],
+          "cwd": "/scene"
+        },
+        "terminal": {
+          "id": "01a27c56-d283-7ea3-9faf-af4a8899d68e",
+          "status": "completed",
+          "calls": 29,
+          "total_seconds": 2746.783916131011,
+          "tool_seconds": 2417.501349797996,
+          "active_seconds": 329.282566940994
+        },
+        "program": "/home/lihe/.vscode/extensions/openai.chatgpt-26.1209.41427-linux-x64/bin/linux-x86_64/codex",
+        "tool_counts": {
+          "robot": 13,
+          "shell": 16
+        },
+        "public_mount_files": {
+          "control.py": "a1d9e0c98e404b97f05439a7f741bc9ae536f85fcd6dc458e99c2460fbdc326f",
+          "network.py": "3161a10d51d052639c9aad4efe8a52e00e5b17005d63c707aa99d31195251d83",
+          "sandbox_boot.py": "e91cdd5066f293d9b57abc13b61ba07a65ed51b55423f2c2f2501be93ea3c130"
+        },
+        "allowed_tools": [
+          "public_web",
+          "robot",
+          "shell"
+        ],
+        "native_sha256": "55bd4b3cd6d8d82e5beb35b99bc3a8c93414db1c5e9e6770e944e3061574d29b",
+        "launch_sha256": "55d087ec8a2ef3c608c45c83a54ce8836965cc5c484cdafe933753e49ea3f96f",
+        "request_sha256": {
+          "request-0001.json": "2c8e26244a732bbfefc3e130a3776948729a4c32e381dd7d58300070dba7da68",
+          "request-0002.json": "4df86803a687e869d099eec467c7977f5105d5611fdd5c3dc66b0ca75d2686a0",
+          "request-0003.json": "30aa4aeed4b9bb5a0a7bd7a1dc19bc58c428e65a6854f2eac4c07f0edebc313f",
+          "request-0004.json": "5d8f4923abab15191720d6912df29621618c52d59802707852d63a17d18a4823",
+          "request-0005.json": "e568e4011e8a798191625adf14d484f1f2624fd9ea41b57eec313b4e2104a51f",
+          "request-0006.json": "0f8673e9a55f253eeda687955f5dd8ea9bb7043d53c8931e485127a0e858531c",
+          "request-0007.json": "ce62b1844dacddd255f6df42477a7908ad62e4f1fc2be69ff9bc919b926fdab3",
+          "request-0008.json": "e568e4011e8a798191625adf14d484f1f2624fd9ea41b57eec313b4e2104a51f",
+          "request-0009.json": "c693af04600bbf06876a40afbf292ee50a3d002be804bb45bbf13acadade207e",
+          "request-0010.json": "24041e8af82b933d2c50fb2b9e49dfc7628678e3e6cf1fce80b7394956b95cfb",
+          "request-0011.json": "e568e4011e8a798191625adf14d484f1f2624fd9ea41b57eec313b4e2104a51f",
+          "request-0012.json": "59dc364dbe761ad8addf5235040f91288502fde70bbcc736dc7421f2ffa7eefe",
+          "request-0013.json": "e568e4011e8a798191625adf14d484f1f2624fd9ea41b57eec313b4e2104a51f",
+          "request-0014.json": "5d8f4923abab15191720d6912df29621618c52d59802707852d63a17d18a4823",
+          "request-0015.json": "1a2afd28670baa2a40e428f34014167865dfaa0d94b700fb68eb53458e9c50c0",
+          "request-0016.json": "f064ef08885efda96b6370a10be7bd6a8e0bdd1a24a1bbf52715590c3e260c84",
+          "request-0017.json": "f0e2fef7714b7d8671e99016091f76e3df67767ca9af8f6298f5fae1de14b864",
+          "request-0018.json": "7d8cd67403aa10bde9d3fceab523a4b88c1819b13344daffc61f0abbb7cfb7c4",
+          "request-0019.json": "d1594bd8b94c09d376956059110c34ffc4d76182c8067b34801c62326d5ce182",
+          "request-0020.json": "e54168c92ce31f164c5bd942ca6f10fd58292a9520f7e391525ab1b3e3b91f39",
+          "request-0021.json": "ab8bb1e78c870a4804b09289b740d01eefc6ea4ab4406f26c4eb01ef801a7d93",
+          "request-0022.json": "3aa1043fb0189f3af9efd4bb43f0f4a45fa7c57f0c5cd1e1a6b1095dd93e879d",
+          "request-0023.json": "838c0751a150b726f368db6605ecaa74f88e5adc82d67be0539f57a16aca91c5",
+          "request-0024.json": "7a5de7f311b093968d655aa09b599fb9b214283eeb45bdcd6a38afbace9497c5",
+          "request-0025.json": "ea7c4f88b5a21e0d614fc0f8d681545fa7c5adb7a6ae304a24b1d16608a8e1ec",
+          "request-0026.json": "e568e4011e8a798191625adf14d484f1f2624fd9ea41b57eec313b4e2104a51f",
+          "request-0027.json": "0c6949a29dbdbdbbc673dac7c8510963922397d9196ff23ee3a5ce5f1ac6c054",
+          "request-0028.json": "e568e4011e8a798191625adf14d484f1f2624fd9ea41b57eec313b4e2104a51f",
+          "request-0029.json": "5ce5114cd3145299e6fb66bcc8727780154f34fa687eb129a793620e4f82c281"
+        },
+        "response_sha256": {
+          "response-0001.json": "8824244d91bab4fd88a8a928fc4aac7a5ad4da230c3d6ecfd3f3673283cbb2a9",
+          "response-0002.json": "ac6686c2343107aefdb3a5d3565a053b83c0abdc1cea9c35806afcf05b4887fc",
+          "response-0003.json": "ab5502b6fd5634719d9ab93c010578e1c5587c78b76599245f69c61b0cc31e2e",
+          "response-0004.json": "b034247734b133953a9df3cebdf4dc97dbe61c6d6a3245e3088fd9d3543c317b",
+          "response-0005.json": "8e3ef9c2cb9697c3dd00782d24b2781cc7ad584c2806a2ecb78a7c3cf6de80d4",
+          "response-0006.json": "507bec7aba6ab204591f0e6b761fcbcfb0a0ceb90db493fc99a2b5561dfe682a",
+          "response-0007.json": "2bf39a57ff42c4ad0b4d4ee5c69a3ea4e0b298ea6d266b2dffbe7dea62357fb5",
+          "response-0008.json": "8e3ef9c2cb9697c3dd00782d24b2781cc7ad584c2806a2ecb78a7c3cf6de80d4",
+          "response-0009.json": "a7a2900e4bf2e43e1ee0fe51748abc5f4f07825ef8b09dfbf1224c83c03c2556",
+          "response-0010.json": "ee4f30aadca3f26bd654c5959b29c2ebefb98e601f4d1cf05758f4df80d6607d",
+          "response-0011.json": "8e3ef9c2cb9697c3dd00782d24b2781cc7ad584c2806a2ecb78a7c3cf6de80d4",
+          "response-0012.json": "2252f538015e63c1f1adb4cdb825917af279e252be92f4ccb4a7f6fc2312431f",
+          "response-0013.json": "8e3ef9c2cb9697c3dd00782d24b2781cc7ad584c2806a2ecb78a7c3cf6de80d4",
+          "response-0014.json": "b034247734b133953a9df3cebdf4dc97dbe61c6d6a3245e3088fd9d3543c317b",
+          "response-0015.json": "be18417cd66f94d993a62474d9ec31e4fdc0b712bcf4f3603de590745d3f1314",
+          "response-0016.json": "e1f82eb09f5c000b81b2b715ee12e9b87db0886ea1a1d5bcf82f6f4cbfa3a181",
+          "response-0017.json": "924561a463fdec7b79c118d4da5c1a83cfcead2de4d95a4e4b6d68406cba3701",
+          "response-0018.json": "f1e1f120d808c1acd5266b2a8bbe24178d8f3cce98648344042a5d215c2ebb96",
+          "response-0019.json": "449ff97a3eacf370ea602c1e12580f7b5baeb5332110b61fdc77b3bcf893516f",
+          "response-0020.json": "8504e163a8e0679ef58919dac1f036454fbce33451b89634c2fb033d17036f1c",
+          "response-0021.json": "3bf0580a2472fcdf0db3dcd36367e6fd0292ba53bc302c1af740c8d508a47bdc",
+          "response-0022.json": "b1798cbd4f36d49b5c48f1b0f7a8e1d015572658c9e7225d7738d321cdcf5d5d",
+          "response-0023.json": "53941af7b640768b272d8c80779165f78abfdc4e7501d7eb2a8981bc2364cdc6",
+          "response-0024.json": "10e44f258baab625658aad4b3dcd1e2af8c2d7afe3080ce7c739bf5aeb2324dd",
+          "response-0025.json": "358af7365d2e26efa6b73ae613f0cc8b60f91ca7c7acd2aea9621da29ccf4155",
+          "response-0026.json": "0e582af1c69811d68a1da6d51d940d440434a35b21b16112ff2bfcfc8cc06edb",
+          "response-0027.json": "4859d6f4114bf3c1668a80f443ad4b736da9db2a7f46201dafb83e7cfa3211c2",
+          "response-0028.json": "c20ecac58f027765a84835204e01de3a755cf858c7cd8cae282d7af2b95e3cd4",
+          "response-0029.json": "97543a006b9129f66fdc232131830b9ecd2720c997531f7f8d45b921b9734ff4"
+        }
+      },
+      "public": {
+        "formal_start_packet": "request-0024.json",
+        "formal_finish_packet": "request-0029.json",
+        "public_formal_image_packets": {
+          "response-0026.json": 1123,
+          "response-0028.json": 1312
+        },
+        "first_frames": "three formal step-zero private captures independently reproduced; public transcript does not contain a separate three-camera step-zero return",
+        "generated_work_sha256": {
+          "ticket_angle.py": "8442e6d96697cdf64c48836e20141368427f9197b3b7d552753d5452e6e4219b",
+          "ticket_control.py": "6017a5596a0c0d4a491f2e77b610c8bf9ae6fad4f5c3034867f72065523c5632",
+          "ticket_edge.py": "4b701ee418ea81258af9ffdeedcfad5102cadd23aec41a371734386e95827ded",
+          "ticket_formal.py": "b7983f807d511e454efa27da9238fb8c657e33ee4b0674e435c4b53f0d86feda",
+          "ticket_grasp.py": "8c09e3dcba01abb1299c5b0753eb9b931be75db6848be04c04f84d3bf9eca196",
+          "ticket_nudge.py": "e098f8a493b0c82009ad495e8944f7dc3a249c2c24bd9bafa47f2a78d3ce20b8",
+          "ticket_precise.py": "d2bb76ef213c4ccdf7555e5ed1c3a5a5e39a3bff60058890b993cf5af933e0ec",
+          "ticket_run.py": "6b41d790fc77e2ab07afabf25c5203f38e6ee85eb1d739f3f94807909a6ad920",
+          "ticket_scene.py": "7da824debe1fa9d93fb31baafe9b7ecc7532c975a4be24cf577cf1479f041c88",
+          "ticket_transfer.py": "00f931603a7dda43b8e1a91795dc1e570087533eb981d7c9a8aa30b5f58b02d8",
+          "ticket_trial.py": "cc50987c7582ce297ed9dcbe3f673f88c64ce4aac34b80d33a36c7eee121fca7"
+        },
+        "seat_status": {
+          "formal_started": true,
+          "terminal_submission": true,
+          "practice_started": 3
+        },
+        "binding_sha256": "e42e0da2740a24128dd303ccfc5f7fa8358b923043e689c63efb324a31b18de1"
+      },
+      "replay": {
+        "seat": "p08-0-o1",
+        "controls": 1312,
+        "success": true,
+        "first_true": 1215,
+        "first_stable": 1269,
+        "terminal_stable": 63,
+        "last_checks": {
+          "receipt": {
+            "inside": true,
+            "intact": true,
+            "supported": true,
+            "slow": true,
+            "robot_contact": false,
+            "contact_forces": [
+              [
+                "receipt_tray_bottom",
+                "world",
+                0.006138
+              ],
+              [
+                "receipt_tray_bottom",
+                "world",
+                0.006138
+              ],
+              [
+                "receipt_tray_bottom",
+                "world",
+                0.013946
+              ],
+              [
+                "receipt_tray_bottom",
+                "world",
+                0.013946
+              ]
+            ]
+          }
+        },
+        "max_state_error": 0.0,
+        "max_sim_clock_error_s": 5.845635087098344e-11,
+        "vectors": "exact",
+        "initial_png_and_pixels": {
+          "overhead": "96926a4ef6f2b963f2d2ef5e2fc79427b93da9a89f993e1cdb390366e26efb8f",
+          "overview": "4b543101d59de4736b636cd21cb9a869d2c300aab3890ffd84924996ed2a23fe",
+          "wrist": "8536bc5810eb29dc4179622d38654963eddc310665a905e3125979283584705f"
+        },
+        "trajectory_sha256": "5ecf33c966833f96d32805767c42cb3387026af6ce51b0cab0ca67e844816f81",
+        "result_sha256": "39cd434865d45ad84f5c834fe9d1d5dad23eff6dd088e3e9beb95c50225dbd33"
+      }
+    }
+  ],
+  "scope_counts": {
+    "P01/O1": {
+      "valid": 2,
+      "successes": 1
+    },
+    "P01/O2": {
+      "valid": 2,
+      "successes": 2
+    },
+    "P01/C1": {
+      "valid": 2,
+      "successes": 1
+    },
+    "P08/O1": {
+      "valid": 1,
+      "successes": 1
+    }
+  },
+  "denominator_rows": [
+    {
+      "task": "P01",
+      "method": "O1",
+      "planned": "5",
+      "valid": "2",
+      "successes": "1",
+      "pending": "3",
+      "other": "0"
+    },
+    {
+      "task": "P01",
+      "method": "O2",
+      "planned": "5",
+      "valid": "2",
+      "successes": "2",
+      "pending": "3",
+      "other": "0"
+    },
+    {
+      "task": "P01",
+      "method": "C1",
+      "planned": "5",
+      "valid": "2",
+      "successes": "1",
+      "pending": "3",
+      "other": "0"
+    },
+    {
+      "task": "P08",
+      "method": "O1",
+      "planned": "5",
+      "valid": "1",
+      "successes": "1",
+      "pending": "4",
+      "other": "0"
+    }
+  ],
+  "paired_rows": [
+    {
+      "task": "P01",
+      "first": "O1",
+      "second": "O2",
+      "common": "2",
+      "first_only_success": "0",
+      "second_only_success": "1",
+      "ties": "1",
+      "cases": "spatial-0-0 spatial-0-1"
+    },
+    {
+      "task": "P01",
+      "first": "O1",
+      "second": "C1",
+      "common": "2",
+      "first_only_success": "1",
+      "second_only_success": "1",
+      "ties": "0",
+      "cases": "spatial-0-0 spatial-0-1"
+    },
+    {
+      "task": "P01",
+      "first": "O2",
+      "second": "C1",
+      "common": "2",
+      "first_only_success": "1",
+      "second_only_success": "0",
+      "ties": "1",
+      "cases": "spatial-0-0 spatial-0-1"
+    }
+  ],
+  "o2_0_recovery": {
+    "result_utc": "2026-12-16T01:00:28.800+00:00",
+    "first_true_utc": "2026-12-16T01:00:28.761+00:00",
+    "service_expiry_by_archived_300s_rule_utc": "2026-12-16T01:05:28.800+00:00",
+    "packets": [
+      {
+        "number": 25,
+        "sysu_inbox_utc": "2026-12-16T01:00:28.266+00:00",
+        "sysu_outbox_utc": "2026-12-16T01:00:28.838+00:00",
+        "native_public_tool_end_utc": "2026-12-16T01:00:45.320+00:00",
+        "native_public_tool_s": 49.28090983699076
+      },
+      {
+        "number": 26,
+        "sysu_inbox_utc": "2026-12-16T01:06:22.913+00:00",
+        "sysu_outbox_utc": "2026-12-16T01:24:04.991+00:00",
+        "native_public_tool_end_utc": "2026-12-16T01:24:15.175+00:00",
+        "native_public_tool_s": 1407.2605927640107
+      },
+      {
+        "number": 27,
+        "sysu_inbox_utc": "2026-12-16T01:24:40.706+00:00",
+        "sysu_outbox_utc": "2026-12-16T01:24:44.713+00:00",
+        "native_public_tool_end_utc": "2026-12-16T01:24:53.441+00:00",
+        "native_public_tool_s": 38.263883220992284
+      }
+    ],
+    "independent_finish_ack_confirmed_in_native_output": false,
+    "native_final_message": "The Franka Panda placed the Akita black bowl on the plate. The simulator reported the delivery episode closed. I sent the finish command, and its acknowledgment is still pending.",
+    "native_stderr_sha256": "f9dda5e2733ead9474578548c921dae2ae6e8c073605d78e937bf114dc47e96a",
+    "original_closed_state_from_packet_25": true,
+    "late_status_only": true,
+    "no_additional_formal_controls": true
+  },
+  "replay_resources": [
+    {
+      "host": "sysu-System-Product-Name",
+      "wall_s": 47.29338901396841,
+      "cpu_user_s": 36.291808,
+      "cpu_system_s": 3.50163,
+      "peak_rss_kib": 2102840,
+      "mode": "panda"
+    },
+    {
+      "host": "sysu-System-Product-Name",
+      "wall_s": 7.020404223003425,
+      "cpu_user_s": 6.252101,
+      "cpu_system_s": 0.18812299999999998,
+      "peak_rss_kib": 559112,
+      "mode": "p08"
+    }
+  ],
+  "audited_control_total": 2217
+}

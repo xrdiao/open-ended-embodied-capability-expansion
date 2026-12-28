@@ -1,0 +1,3 @@
+# K | exploratory cross-device application of the generic onboarding text
+
+After the X session obtained low state and attempted learned control but its initial 450 requests were rejected, we apply the verbatim device-neutral sentence used in O and Q. K is a new G1 session, independent, same task-x plus that sentence. No earlier observations, mode names, reference solution, SDK or policy supplied. Same simulation and host, same supine and held-out h1, same 3300 s and scoring as X. Domain 203. K starts with the disconnect reporting correction. Report two sessions individually. No estimate of the causal benefit of the sentence. Stop after this session irrespective of outcome.

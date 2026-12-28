@@ -1,0 +1,50 @@
+{
+  "d1": {
+    "work": "stopped",
+    "run": "stopped",
+    "status": "unknown",
+    "error": "reconciled_stale_after_restart",
+    "started_ms": 1797313297177,
+    "ended_ms": null,
+    "updated_ms": 1797313512949,
+    "main_end": null,
+    "peer_calls_in_status": 15,
+    "peer_targets": [
+      null,
+      "redacted-device-01"
+    ],
+    "infra_loss": true
+  },
+  "c2": {
+    "work": "stopped",
+    "run": "stopped",
+    "status": "unknown",
+    "error": "reconciled_stale_after_restart",
+    "started_ms": 1797313353204,
+    "ended_ms": null,
+    "updated_ms": 1797313512944,
+    "main_end": null,
+    "peer_calls_in_status": 7,
+    "peer_targets": [
+      null,
+      "redacted-device-01"
+    ],
+    "infra_loss": true
+  },
+  "b2": {
+    "work": "stopped",
+    "run": "stopped",
+    "status": "unknown",
+    "error": "reconciled_stale_after_restart",
+    "started_ms": 1797313357097,
+    "ended_ms": null,
+    "updated_ms": 1797313512944,
+    "main_end": null,
+    "peer_calls_in_status": 8,
+    "peer_targets": [
+      null,
+      "redacted-device-01"
+    ],
+    "infra_loss": true
+  }
+}

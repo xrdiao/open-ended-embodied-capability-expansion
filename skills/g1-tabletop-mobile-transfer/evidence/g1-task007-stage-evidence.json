@@ -1,0 +1,40 @@
+{
+  "task": "g1-mobile-manipulation-task-007",
+  "runtime": "public Unitree G1-with-Dex3 ROS position interface in scoped MuJoCo practice",
+  "code_sha256": {
+    "arm.py": "54284639ecb56b10f98a55500cb52c49edda7df6323b4d6252c04322c0fd97b0",
+    "execute.py": "b5473b7decba8512c0b719282d6aac3a763636031e0c03a880a9b4df531f911c",
+    "grip_load.py": "51295d1d92ecc38b6b49311d44cf6c477d8b9aa6883237fb9bbfad62f67ed230",
+    "nav.py": "beeda7cf0351b948e17dde01369112ef67575a591eb8eace928de4ab2a275760",
+    "transfer.py": "b5e9aedd27ab61d01817af748115b0f51bf5111d1dfc92a994b4875202838956"
+  },
+  "resource_sha256": {
+    "public_g1_model": "21444152235a36fe368819caeded78c4fdc5f3eb89e2624ecd0969a9cebf3a58",
+    "gr00t_balance": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+    "gr00t_walk": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407",
+    "ompl_2_0_1": "3792acfda54e2c5a9462d92272863823c1ef6e781258341a470a198a186e5d47"
+  },
+  "components": {
+    "bounded_three_digit_steps": true,
+    "stale_feedback_ignored": true,
+    "sustained_overload_latched": true,
+    "near_table_detour_respects_observed_footprint": true
+  },
+  "source_approach": {
+    "condition": "visible source and near-lane obstacle in ROS practice",
+    "approach_reached": true,
+    "effect_evidence_sha256": "6c56a9d0282ad4b7bb296a4dc4036dd8b9643c2ab0e390be4e20af03dc2a16e8",
+    "action_result_sha256": "ab2893e967931bad0284ff2aa9730835bd78fa625b01979836842aa51c2cc01f"
+  },
+  "pick_and_lift": {
+    "condition": "visible upright cylinder and observed horizontal support within Dex3 reach",
+    "opposing_contact_confirmed": true,
+    "three_digit_preload_confirmed": true,
+    "unsupported_clearance_verified": false,
+    "unresolved": "Independent off-support lift was not established before tactile contact was lost.",
+    "effect_evidence_sha256": "fe184d15f7f1abdf15132486e48a0e619efaf47ed125c21ade2911ac079c943d",
+    "action_result_sha256": "1eab3713e97631b9cf102f63828ae09b08f81c116eb7f9c76717f266646b6347"
+  },
+  "whole_task_success": false,
+  "formal_attempts": 0
+}

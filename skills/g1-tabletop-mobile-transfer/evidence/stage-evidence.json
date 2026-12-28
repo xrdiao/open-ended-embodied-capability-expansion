@@ -1,0 +1,25 @@
+{
+  "task": "g1-mobile-manipulation-task-006",
+  "controller": "Public G1 position bridge and source-timed onboard sensing",
+  "source_approach": true,
+  "source_approach_level": "ros",
+  "measured_joint_replay_with_observed_support": true,
+  "observed_sample_collision_proxy_replay": true,
+  "lift_verified": false,
+  "release_verified": false,
+  "live_close_attempted": true,
+  "opposing_contact_verified": true,
+  "code_sha256": {
+    "execute.py": "0795cb499a0ebfdd660175afcc2717d719ad14c6f3597cda0f80ade84f764ca1",
+    "arm.py": "3d259f653706ed0dc46abe722b380eabc5c552f80cc15c9304fd9ead53fc2a3e",
+    "nav.py": "59f70c0f9185573b3fafd3592592733bdfaa35da2d3a96ce094fc7dda9a8a747",
+    "transfer.py": "586d327570e130b95c660c0df69a7de10f824551c00bc01ad6695605a223d312"
+  },
+  "linked_stage_evidence": {
+    "approach": "7c2b06af8a913ffb32cc449a3c1a3e1248e0903099c0453f8b0c7adb0a18c0c0",
+    "tactile_abort": "770c981a5b76bb5c0abe6881861fe6b1ddab0adc8db705c90d79784d5ee95709",
+    "opposing_contact_followed_by_lift_abort": "05fa8645b7b279ccc8c29cf30c4be0bb9319a1d5d7dcbc45c234a6702176dc6a",
+    "padded_workspace_planning": "0be4e5c5c8a6e335d6c5e1ee895a203e2855afbb886946b3ba0594f7d83c3590",
+    "latest_attempt": "8392bf54ecab4defad7c8d874981379270f310e0fdd31280a4dedfb2bf96405e"
+  }
+}

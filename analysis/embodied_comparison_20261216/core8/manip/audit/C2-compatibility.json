@@ -1,0 +1,88 @@
+{
+  "P08": {
+    "native_program_sha256": "f2a9142c6d64c20bf4936453ebd8ad214778898eeecea4d55087c71a5404049c",
+    "metadata_experiment": "audit/C2-alias-P08.json",
+    "channels_byte_equal": 6,
+    "canonical_fields_equal": true,
+    "outcomes": {
+      "P08-0": {
+        "steps": 203,
+        "physical_control": true,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/P08-0/formal/result.json"
+      },
+      "P08-1": {
+        "steps": 249,
+        "physical_control": true,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/P08-1/formal/result.json"
+      },
+      "P08-2": {
+        "steps": 197,
+        "physical_control": true,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/P08-2/formal/result.json"
+      },
+      "P08-3": {
+        "steps": 94,
+        "physical_control": true,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/P08-3/formal/result.json"
+      },
+      "P08-4": {
+        "steps": 196,
+        "physical_control": true,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/P08-4/formal/result.json"
+      }
+    }
+  },
+  "X02": {
+    "native_program_sha256": "835e7ee118f6b945f2fa17180dfa64ee31a4d56995746e145dab220fe1fcd2d8",
+    "metadata_experiment": "audit/C2-alias-X02.json",
+    "channels_byte_equal": 6,
+    "canonical_fields_equal": true,
+    "outcomes": {
+      "X02-0": {
+        "steps": 40,
+        "physical_control": true,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/X02-0/formal/result.json"
+      },
+      "X02-1": {
+        "steps": 0,
+        "physical_control": false,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/X02-1/formal/result.json"
+      },
+      "X02-2": {
+        "steps": 0,
+        "physical_control": false,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/X02-2/formal/result.json"
+      },
+      "X02-3": {
+        "steps": 0,
+        "physical_control": false,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/X02-3/formal/result.json"
+      },
+      "X02-4": {
+        "steps": 0,
+        "physical_control": false,
+        "raw_delivery": false,
+        "program_exit": "exit=0",
+        "result": "results/C2-compat/X02-4/formal/result.json"
+      }
+    }
+  }
+}

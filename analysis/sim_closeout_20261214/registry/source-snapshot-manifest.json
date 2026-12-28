@@ -1,0 +1,105 @@
+{
+  "registry_root": "/home/sysu/atest/oce-experiment-registry",
+  "git_repository": false,
+  "tracked_snapshot_policy": "Only this E3-E6 source update and final rebuild receipts are copied; original registry data remain in place.",
+  "files": {
+    "collect_recent.py": {
+      "sha256": "9f2770b0822a2ce25147ab8114bc56c8ead06020d4443f001ea7e7721e5bc6e0",
+      "bytes": 15424
+    },
+    "build.py": {
+      "sha256": "5bf08c91d4714ebaf882c0326166a830b6caae0e1803ef46b08771bec12af429",
+      "bytes": 5143
+    },
+    "curated.py": {
+      "sha256": "07d3dbb9f23b274a905779f00be27ca17f04f422e8702e89494d19a528abfe36",
+      "bytes": 13103
+    },
+    "html_registry.py": {
+      "sha256": "589dd13e335fe7239e5a0c10d2d343febaf768558e0d0d224f68ea9f9c23e5af",
+      "bytes": 1311
+    },
+    "README-template.md": {
+      "sha256": "8b2797a0160884d771089c77adfd5db6cc92faed7a771ff3ed5dc71de1578b50",
+      "bytes": 11571
+    },
+    "pack_offline.py": {
+      "sha256": "31bf741154c79fef195c97d1427ca0e862c4ed4237fa905a93deae0d2c7ce980",
+      "bytes": 1789
+    },
+    "questions.tsv": {
+      "sha256": "3e623a898d2eb83263fe44c99ba8b77d20f70169f7ba006bcec923e2943b64af",
+      "bytes": 8646
+    }
+  },
+  "coordinator_snapshots": {
+    "recorded_utc": "2026-12-13T23:30:26.918707+00:00",
+    "source_host": "lihe",
+    "transfer": "authorized Hub transfer_file; each destination checked against source SHA-256",
+    "files": [
+      {
+        "source": "/home/lihe/atest/oce-acquisition-access-20261213/EXPERIMENT_REPORT.md",
+        "snapshot": "source-reports/E3-E6/E3/EXPERIMENT_REPORT.md",
+        "sha256": "98ce9dc7639390cdaf6a2f734e19647ca07b5d095559a6882f3d52414a24f955",
+        "bytes": 7041
+      },
+      {
+        "source": "/home/lihe/atest/oce-acquisition-access-20261213/PROTOCOL.md",
+        "snapshot": "source-reports/E3-E6/E3/PROTOCOL.md",
+        "sha256": "c4233b41547932ea9e13084b3772141cd728978438385a29dcd9d2c45dae0e49",
+        "bytes": 3866
+      },
+      {
+        "source": "/home/lihe/atest/oce-acquisition-access-20261213/results.json",
+        "snapshot": "source-reports/E3-E6/E3/results.json",
+        "sha256": "e56cb948d6e13eb0f1577bae3a68e94d0b7e546889d8e53869140c90e61f43c9",
+        "bytes": 163305
+      },
+      {
+        "source": "/home/lihe/atest/oce-condition-adaptation-20261213/EXPERIMENT_REPORT.md",
+        "snapshot": "source-reports/E3-E6/E4/EXPERIMENT_REPORT.md",
+        "sha256": "dab522ac07b4a8e19683c3b29d72a2ead7436da2353c1ab6a43ffb8977d13035",
+        "bytes": 12799
+      },
+      {
+        "source": "/home/lihe/atest/oce-condition-adaptation-20261213/PROTOCOL.md",
+        "snapshot": "source-reports/E3-E6/E4/PROTOCOL.md",
+        "sha256": "4067a10024b57b99d9692781f01a603789c88df28729158f128c3deb8d3255d2",
+        "bytes": 3991
+      },
+      {
+        "source": "/home/lihe/atest/oce-condition-adaptation-20261213/results.json",
+        "snapshot": "source-reports/E3-E6/E4/results.json",
+        "sha256": "ec7b649dad408968976d79e5444023416ae0e6216515b8172c4448638da8b75c",
+        "bytes": 562004
+      },
+      {
+        "source": "/home/lihe/atest/oce-capability-update-20261213/EXPERIMENT_REPORT.md",
+        "snapshot": "source-reports/E3-E6/E56/EXPERIMENT_REPORT.md",
+        "sha256": "54b69717ba171579d90cf90edb278ef7cf1d659e4457eb9859237ec8ae10c2dc",
+        "bytes": 7336
+      },
+      {
+        "source": "/home/lihe/atest/oce-capability-update-20261213/PROTOCOL.md",
+        "snapshot": "source-reports/E3-E6/E56/PROTOCOL.md",
+        "sha256": "02bfec0e62bfdcb687404428f17ba7745cebc6ba8d37e3456de5d9a0a2c984c3",
+        "bytes": 9218
+      },
+      {
+        "source": "/home/lihe/atest/oce-capability-update-20261213/results.json",
+        "snapshot": "source-reports/E3-E6/E56/results.json",
+        "sha256": "62d6777fadd581a6b7f0053497b35ab13d68fa6ba756745ed0afa9c303aa27e6",
+        "bytes": 3222376
+      }
+    ]
+  },
+  "content_correction": {
+    "recorded_utc": "2026-12-13T23:49:26.207194+00:00",
+    "scope": "README source template and Q21 only; original scores, count mapping and raw records unchanged",
+    "C1_and_E4_C": "visibility maintained",
+    "C2_FIRST": "nine-point geometric occlusion; original RGB at25.4/25.9s still shows foot/lower leg",
+    "C2_REUSE": "nine-point geometric occlusion; original RGB at26.9/28.4s shows no target body",
+    "pixel_annotation_of_whole_interval": false,
+    "new_physical_runs": 0
+  }
+}

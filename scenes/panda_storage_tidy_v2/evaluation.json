@@ -1,0 +1,49 @@
+{
+  "items": [
+    "item_01",
+    "item_06",
+    "item_07",
+    "item_02",
+    "item_03",
+    "item_04",
+    "item_05"
+  ],
+  "containers": [
+    {
+      "name": "packing_box",
+      "center": [
+        0.54,
+        -0.265
+      ],
+      "inner_half_size": [
+        0.16,
+        0.105
+      ],
+      "bottom_top_z": 0.012,
+      "wall_top_z": 0.112,
+      "yaw_rad": 0.2617993877991494
+    }
+  ],
+  "table": {
+    "geom": "worktop",
+    "top_z": 0.0,
+    "center": [
+      0.4,
+      0.0
+    ],
+    "half_size": [
+      0.48,
+      0.46
+    ]
+  },
+  "lid": {
+    "body": "packing_box_lid",
+    "joint": "packing_box_lid_hinge",
+    "panel": "packing_box_lid_panel",
+    "handle": "packing_box_lid_handle",
+    "closed_angle_rad": 0.0,
+    "closed_tolerance_rad": 0.035,
+    "stable_velocity_rad_s": 0.05,
+    "stable_window_s": 5.0
+  }
+}

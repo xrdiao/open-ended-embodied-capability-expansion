@@ -1,0 +1,44 @@
+{
+  "schema": "go2_formal_failure_summary_v1",
+  "traversability_or_support_limited": true,
+  "same_run_all_gauges": false,
+  "formal_run_count": 4,
+  "formal_stop_audits": [
+    {
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": false,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "b2ed10be80b7c4750ab4c4fc74d0f12393e8cc938018dce71dd4634e2d195e96",
+      "closure_sha256": "196fdc77f0462965df98c598882745c2e2cf3646c647271394a679f37d2cfaec"
+    },
+    {
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": true,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "e0dae155e233ebfc880a0c43267ae8a47e60e411e3567d5734f2b6a822534e2c",
+      "closure_sha256": "35fcee7bd9939164e32d8260e1ffcdab5be70b800767efd7b8ef770fdc259655"
+    },
+    {
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": false,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "6c74514e93b88eda28a9d791967d2b24ef825cc6d58e486e079093f116c6c520",
+      "closure_sha256": "3ddf612ed896c016708cfd4fa95c8791cbb75a546b3676f56eb5adf51580f73c"
+    },
+    {
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": false,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "8724d370130034be6836160755541310654446e9388f7f62ec681f3a4d5fa6b0",
+      "closure_sha256": "dd43b51b2f05acc75fa3f04b3871f1e5128935161a6c67046dee358a1a64970a"
+    }
+  ]
+}

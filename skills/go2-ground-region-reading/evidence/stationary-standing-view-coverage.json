@@ -1,0 +1,8 @@
+{
+  "task": "go2-navigation-dev-002",
+  "paired_frames": 10,
+  "readable_crops": 0,
+  "matched_replay_frames": 10,
+  "evidence_sha256": "1cd9506c7df886371c74ca83fa496a703308f3f59db2e1e1fd45600033679ae2",
+  "condition": "Quiet standing viewpoint with front and down RGB-D during practice."
+}

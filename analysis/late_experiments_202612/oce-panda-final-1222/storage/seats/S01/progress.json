@@ -1,0 +1,54 @@
+{
+  "session": {
+    "status": "completed",
+    "error": null,
+    "thread": "01a29c72-93ac-77c2-b502-4ef49ae95f89",
+    "turn": "01a29c72-9b23-7891-90ed-a27f6a9e26a1",
+    "calls": 157,
+    "token_usage": {
+      "total": {
+        "totalTokens": 40851818,
+        "inputTokens": 40736048,
+        "cachedInputTokens": 40494621,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 115770,
+        "reasoningOutputTokens": 71958
+      },
+      "last": {
+        "totalTokens": 240916,
+        "inputTokens": 240614,
+        "cachedInputTokens": 240356,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 302,
+        "reasoningOutputTokens": 183
+      },
+      "modelContextWindow": 475000
+    }
+  },
+  "freeze": {
+    "submitted": true,
+    "route": "manual",
+    "slot": "S01",
+    "frozen_at": 1797924590.3979313,
+    "deadline": 1797924686.2397597,
+    "source_note": false,
+    "request": "storage-tidy-final"
+  },
+  "tests": [
+    [
+      "state0",
+      true,
+      false
+    ],
+    [
+      "state1",
+      true,
+      false
+    ],
+    [
+      "state2",
+      true,
+      false
+    ]
+  ]
+}

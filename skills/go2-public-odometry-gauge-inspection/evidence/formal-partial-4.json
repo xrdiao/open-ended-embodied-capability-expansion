@@ -1,0 +1,16 @@
+{
+  "schema": "formal_pipeline_evidence_v1",
+  "run_sha256": "b0b50159106a82e46b69cb476ca69b8ffff70e41ac71136b522c2ff1ea42cb70",
+  "main_flow_sha256": "79ee58ff2c28db7465756141a19ff15f2b77e1d7916c02493d3b2117d2277a50",
+  "verified_gauge_count": 2,
+  "evidence_receipt_sha256": [
+    "576a1e2671cb111d2702b1e904323a9495333ac9c2eef12bb7aac2afedb086ea",
+    "6012ab4b0c047a7bdd2f58b88cb758d7423a44c037b92bb6f9eada11a6970ab0"
+  ],
+  "report_sha256": "1ca15e81a885b314f1fafa228120f8b530395e4a68c126e0d57521b4fa12765e",
+  "control_disabled": true,
+  "zero_effort_confirmed": true,
+  "physical_stability_confirmed": true,
+  "driver_closed": true,
+  "main_flow_path": "main_flow.py"
+}

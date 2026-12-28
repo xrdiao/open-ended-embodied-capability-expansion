@@ -1,0 +1,20 @@
+{
+  "scope": "Retrospective component baseline. Reuse the first two walk-only practice programs from session GH3 as frozen. No tuning or development session. Independent of the main 27 submissions.",
+  "source": "/home/lihe/atest/oce-supp-run-1221d",
+  "programs": {
+    "0.65": "evidence/GH3/01/solve.py",
+    "1.00": "evidence/GH3/02/solve.py"
+  },
+  "cases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "test": "Use unchanged harness.evaluate, stairs cases 1 through 8. Qualify a program only if all eight runs succeed under the original goal, time and safety checks. No pooling or selection across programs. No new model or direct torques.",
+  "hardware": "Simulated G1 only. Network disabled in the controller by the original evaluator."
+}

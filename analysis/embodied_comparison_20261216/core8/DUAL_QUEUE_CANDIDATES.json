@@ -1,0 +1,1176 @@
+{
+  "version": 1,
+  "source": "core8 ledger and registered methods",
+  "generated_at": "2026-12-16",
+  "policy": {
+    "no_duplicate": true,
+    "existing_seats_resume": true,
+    "sysu_reserve_gib": 4,
+    "lihe_reserve_gib": 5,
+    "lihe_gpu": "GPU0 only if free, do not touch GPU1 or other projects",
+    "automatic_claim": "atomic stable seat ID; terminal evidence frees capacity; resource check before next admission; no rerun of completed; recover UNKNOWN",
+    "method_boundary": "O1/O2/C1 physical and evaluation sysu only, native Codex lihe; external baseline preflight and validated closed-loop on lihe, final evidence sync sysu; no change to frozen cases"
+  },
+  "sysu_candidates": [
+    {
+      "id": "h07-0-c1",
+      "task": "H07",
+      "case_id": "H07-0",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-0-o2",
+      "task": "H07",
+      "case_id": "H07-0",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "x02-1-c1",
+      "task": "X02",
+      "case_id": "X02-1",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-1-o2",
+      "task": "X02",
+      "case_id": "X02-1",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "t03-1-c1",
+      "task": "T03",
+      "case_id": "T03-1",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-1-o1",
+      "task": "T03",
+      "case_id": "T03-1",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-1-o2",
+      "task": "T03",
+      "case_id": "T03-1",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "a05-1-c1",
+      "task": "A05",
+      "case_id": "A05-1",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-1-o1",
+      "task": "A05",
+      "case_id": "A05-1",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-1-o2",
+      "task": "A05",
+      "case_id": "A05-1",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "q03-1-c1",
+      "task": "Q03",
+      "case_id": "Q03-1",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-1-o1",
+      "task": "Q03",
+      "case_id": "Q03-1",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-1-o2",
+      "task": "Q03",
+      "case_id": "Q03-1",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "h07-1-c1",
+      "task": "H07",
+      "case_id": "H07-1",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-1-o1",
+      "task": "H07",
+      "case_id": "H07-1",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-1-o2",
+      "task": "H07",
+      "case_id": "H07-1",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "p08-2-c1",
+      "task": "P08",
+      "case_id": "P08-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "p08-2-o1",
+      "task": "P08",
+      "case_id": "P08-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "p08-2-o2",
+      "task": "P08",
+      "case_id": "P08-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-2-c1",
+      "task": "X02",
+      "case_id": "X02-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-2-o1",
+      "task": "X02",
+      "case_id": "X02-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-2-o2",
+      "task": "X02",
+      "case_id": "X02-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "t03-2-c1",
+      "task": "T03",
+      "case_id": "T03-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-2-o1",
+      "task": "T03",
+      "case_id": "T03-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-2-o2",
+      "task": "T03",
+      "case_id": "T03-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "a05-2-c1",
+      "task": "A05",
+      "case_id": "A05-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-2-o1",
+      "task": "A05",
+      "case_id": "A05-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-2-o2",
+      "task": "A05",
+      "case_id": "A05-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "q03-2-c1",
+      "task": "Q03",
+      "case_id": "Q03-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-2-o1",
+      "task": "Q03",
+      "case_id": "Q03-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-2-o2",
+      "task": "Q03",
+      "case_id": "Q03-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "h07-2-c1",
+      "task": "H07",
+      "case_id": "H07-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-2-o1",
+      "task": "H07",
+      "case_id": "H07-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-2-o2",
+      "task": "H07",
+      "case_id": "H07-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "p01-2-c1",
+      "task": "P01",
+      "case_id": "spatial-0-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p01-2-o1",
+      "task": "P01",
+      "case_id": "spatial-0-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p01-2-o2",
+      "task": "P01",
+      "case_id": "spatial-0-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-2-c1",
+      "task": "P02",
+      "case_id": "object-0-2",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-2-o1",
+      "task": "P02",
+      "case_id": "object-0-2",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-2-o2",
+      "task": "P02",
+      "case_id": "object-0-2",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p08-3-c1",
+      "task": "P08",
+      "case_id": "P08-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "p08-3-o1",
+      "task": "P08",
+      "case_id": "P08-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "p08-3-o2",
+      "task": "P08",
+      "case_id": "P08-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-3-c1",
+      "task": "X02",
+      "case_id": "X02-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-3-o1",
+      "task": "X02",
+      "case_id": "X02-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-3-o2",
+      "task": "X02",
+      "case_id": "X02-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "t03-3-c1",
+      "task": "T03",
+      "case_id": "T03-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-3-o1",
+      "task": "T03",
+      "case_id": "T03-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-3-o2",
+      "task": "T03",
+      "case_id": "T03-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "a05-3-c1",
+      "task": "A05",
+      "case_id": "A05-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-3-o1",
+      "task": "A05",
+      "case_id": "A05-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-3-o2",
+      "task": "A05",
+      "case_id": "A05-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "q03-3-c1",
+      "task": "Q03",
+      "case_id": "Q03-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-3-o1",
+      "task": "Q03",
+      "case_id": "Q03-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-3-o2",
+      "task": "Q03",
+      "case_id": "Q03-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "h07-3-c1",
+      "task": "H07",
+      "case_id": "H07-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-3-o1",
+      "task": "H07",
+      "case_id": "H07-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-3-o2",
+      "task": "H07",
+      "case_id": "H07-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "p01-3-c1",
+      "task": "P01",
+      "case_id": "spatial-0-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p01-3-o1",
+      "task": "P01",
+      "case_id": "spatial-0-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p01-3-o2",
+      "task": "P01",
+      "case_id": "spatial-0-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-3-c1",
+      "task": "P02",
+      "case_id": "object-0-3",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-3-o1",
+      "task": "P02",
+      "case_id": "object-0-3",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-3-o2",
+      "task": "P02",
+      "case_id": "object-0-3",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p08-4-c1",
+      "task": "P08",
+      "case_id": "P08-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "p08-4-o1",
+      "task": "P08",
+      "case_id": "P08-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "p08-4-o2",
+      "task": "P08",
+      "case_id": "P08-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-4-c1",
+      "task": "X02",
+      "case_id": "X02-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-4-o1",
+      "task": "X02",
+      "case_id": "X02-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "x02-4-o2",
+      "task": "X02",
+      "case_id": "X02-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.25
+    },
+    {
+      "id": "t03-4-c1",
+      "task": "T03",
+      "case_id": "T03-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-4-o1",
+      "task": "T03",
+      "case_id": "T03-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "t03-4-o2",
+      "task": "T03",
+      "case_id": "T03-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.45
+    },
+    {
+      "id": "a05-4-c1",
+      "task": "A05",
+      "case_id": "A05-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-4-o1",
+      "task": "A05",
+      "case_id": "A05-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "a05-4-o2",
+      "task": "A05",
+      "case_id": "A05-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.5
+    },
+    {
+      "id": "q03-4-c1",
+      "task": "Q03",
+      "case_id": "Q03-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-4-o1",
+      "task": "Q03",
+      "case_id": "Q03-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "q03-4-o2",
+      "task": "Q03",
+      "case_id": "Q03-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 1.6
+    },
+    {
+      "id": "h07-4-c1",
+      "task": "H07",
+      "case_id": "H07-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-4-o1",
+      "task": "H07",
+      "case_id": "H07-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "h07-4-o2",
+      "task": "H07",
+      "case_id": "H07-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2
+    },
+    {
+      "id": "p01-4-c1",
+      "task": "P01",
+      "case_id": "spatial-0-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p01-4-o1",
+      "task": "P01",
+      "case_id": "spatial-0-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p01-4-o2",
+      "task": "P01",
+      "case_id": "spatial-0-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-4-c1",
+      "task": "P02",
+      "case_id": "object-0-4",
+      "method": "C1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-4-o1",
+      "task": "P02",
+      "case_id": "object-0-4",
+      "method": "O1",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    },
+    {
+      "id": "p02-4-o2",
+      "task": "P02",
+      "case_id": "object-0-4",
+      "method": "O2",
+      "compute_host": "sysu",
+      "native_host": "lihe",
+      "state": "candidate",
+      "peak_gib": 2.25
+    }
+  ],
+  "lihe_candidates": [
+    {
+      "id": "V2",
+      "method": "V2",
+      "tasks": [
+        "P01"
+      ],
+      "name": "OpenVLA 7B spatial",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "V3",
+      "method": "V3",
+      "tasks": [
+        "P02"
+      ],
+      "name": "OpenVLA 7B object",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "V4",
+      "method": "V4",
+      "tasks": [
+        "P01"
+      ],
+      "name": "OpenVLA-OFT spatial",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "V5",
+      "method": "V5",
+      "tasks": [
+        "P02"
+      ],
+      "name": "OpenVLA-OFT object",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "V6",
+      "method": "V6",
+      "tasks": [
+        "P01",
+        "P02"
+      ],
+      "name": "OpenVLA-OFT joint",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4",
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "V7",
+      "method": "V7",
+      "tasks": [
+        "P01",
+        "P02"
+      ],
+      "name": "pi0.5 LIBERO",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4",
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "R2",
+      "method": "R2",
+      "tasks": [
+        "P01",
+        "P02"
+      ],
+      "name": "Uni-Robot-Agent RoboUse",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4",
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "R3",
+      "method": "R3",
+      "tasks": [
+        "P01",
+        "P02"
+      ],
+      "name": "PyRUA-Coder 27B",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4",
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "K1",
+      "method": "K1",
+      "tasks": [
+        "P01",
+        "P02"
+      ],
+      "name": "Kinex-Sim",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4",
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    },
+    {
+      "id": "L3",
+      "method": "L3",
+      "tasks": [
+        "P01",
+        "P02"
+      ],
+      "name": "BC-RNN",
+      "compute_host": "lihe",
+      "native_host": "lihe",
+      "state": "preflight_required",
+      "formal_cases": [
+        "P01-0",
+        "P01-1",
+        "P01-2",
+        "P01-3",
+        "P01-4",
+        "P02-0",
+        "P02-1",
+        "P02-2",
+        "P02-3",
+        "P02-4"
+      ],
+      "rule": "Original method and checkpoint, same frozen scene, only activate after validated compatibility, distinct adapted results."
+    }
+  ],
+  "blocked_core_external": [
+    {
+      "id": "P01-R1",
+      "reason": "missing_original_interface",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "P02-R1",
+      "reason": "missing_original_interface",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "P08-C2",
+      "reason": "interface_blocked",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "X02-C2",
+      "reason": "interface_blocked",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "T03-M1",
+      "reason": "missing",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "Q03-M1",
+      "reason": "missing",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "H07-V8",
+      "reason": "missing",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "H07-R5",
+      "reason": "missing",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "T03-TRAIN",
+      "reason": "needs_separate_training",
+      "state": "not_automatically_dispatched"
+    },
+    {
+      "id": "Q03-TRAIN",
+      "reason": "needs_separate_training",
+      "state": "not_automatically_dispatched"
+    }
+  ]
+}

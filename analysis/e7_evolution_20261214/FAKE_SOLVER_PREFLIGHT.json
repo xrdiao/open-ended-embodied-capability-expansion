@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "formal_runs_consumed": 0,
+  "E7_practice_runs_consumed": 0,
+  "disposable_fake_practice_runs": 3,
+  "first_attempt_persisted_then_interrupted": true,
+  "second_attempt_resumed_and_merged": true,
+  "fresh_workspace_reuse_initialization": "PASS",
+  "run_receipts": [
+    {
+      "task": "E7-PREFLIGHT-FAKE",
+      "run": "practice_20261214T004821020258Z",
+      "state": "program_exited",
+      "exit": 75,
+      "driver_stopped": true,
+      "stop_receipt_present": true
+    },
+    {
+      "task": "E7-PREFLIGHT-FAKE",
+      "run": "practice_20261214T004824520675Z",
+      "state": "program_exited",
+      "exit": 0,
+      "driver_stopped": true,
+      "stop_receipt_present": true
+    },
+    {
+      "task": "E7-PREFLIGHT-REUSE",
+      "run": "practice_20261214T004828023854Z",
+      "state": "program_exited",
+      "exit": 0,
+      "driver_stopped": true,
+      "stop_receipt_present": true
+    }
+  ],
+  "frozen_artifact_sha256": {
+    "MERGED.json": "74b7f3d6745e76b11c292a17e340b80ff487199bd757d422179433298a790271",
+    "attempt-1.json": "f8efcc26a2c8d17215ce67a02b5ab4b0cac445ff9440c223bb9141bd3b5a57cd",
+    "attempt-2.json": "5f39e6e4d20d1525b5637553b72249edf23749bf437582f58584961df2bce0a2",
+    "controller.sh": "f203386152ea070d3f11d8cff9c454df38962c4aa95979966c5126f28bf0262e"
+  },
+  "reuse_receipt": {
+    "reuse": "PASS",
+    "entry_sha256": "f203386152ea070d3f11d8cff9c454df38962c4aa95979966c5126f28bf0262e"
+  },
+  "no_sdk_or_motion_command": "fake program only writes workspace files; it never imports SDK or publishes low-level commands",
+  "recorded_at": "2026-12-14T00:48:31.107377+00:00"
+}\n

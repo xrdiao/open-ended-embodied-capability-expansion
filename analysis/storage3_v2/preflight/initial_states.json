@@ -1,0 +1,70 @@
+{
+  "p01": {},
+  "storage": {
+    "state0": {
+      "state": "state0",
+      "model": "/home/sysu/atest/franka_agent_trial/scenes/panda_storage_tidy_v2/model_state0.xml",
+      "model_sha256": "ab6ed1caf95e9c91b83e150eabe064f3171036d796e98ae0bab516f6243139ab",
+      "language": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "budget": 36000,
+      "initial_task_status": "FAIL",
+      "initial_lid_angle_rad": 1.9,
+      "initial_robot_state": [
+        0.5544995069503784,
+        -6.5943841773363536e-34,
+        0.624502420425415,
+        2.221550464630127,
+        2.221332311630249,
+        1.744019927270719e-16,
+        0.03999999910593033,
+        0.03999999910593033
+      ],
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "oblique",
+        "overhead"
+      ],
+      "remaining_control_steps": 36000,
+      "seconds": 1.2467846870422363
+    },
+    "state4": {
+      "state": "state4",
+      "model": "/home/sysu/atest/franka_agent_trial/scenes/panda_storage_tidy_v2/model_state4.xml",
+      "model_sha256": "48d3ea598ebcaab74d22e406c61f9f19fb75f0104803a427287dad952cc62998",
+      "language": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "budget": 36000,
+      "initial_task_status": "FAIL",
+      "initial_lid_angle_rad": 1.9,
+      "initial_robot_state": [
+        0.5544995069503784,
+        -6.5943841773363536e-34,
+        0.624502420425415,
+        2.221550464630127,
+        2.221332311630249,
+        1.744019927270719e-16,
+        0.03999999910593033,
+        0.03999999910593033
+      ],
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "oblique",
+        "overhead"
+      ],
+      "remaining_control_steps": 36000,
+      "seconds": 0.21865487098693848
+    }
+  },
+  "elapsed_seconds": 1.482778787612915
+}

@@ -1,0 +1,24 @@
+{
+  "task": "go2_asset_inspection_001",
+  "run": "formal_20261210T104112061388Z",
+  "evidence_path": "evidence/formal_20261210T104112061388Z/asset_inspection/assets.json",
+  "evidence_sha256": "8b7b18c5e3283aada063eb2c289ed5a1c0908ae2b2a5e5c93f1b6c8f601768d1",
+  "source": "Go2 VideoClient.GetImageSample original JPEG",
+  "image_size_wh": [
+    640,
+    480
+  ],
+  "matched_asset_locations": 3,
+  "views_per_location": 2,
+  "replayed_frames": 6,
+  "checks": {
+    "original_jpeg_sha256": true,
+    "matching_payload_bytes": true,
+    "distinct_view_source_hashes": true,
+    "unique_payload_count": 3,
+    "synthetic_roundtrip": true,
+    "blank_rejected": true
+  },
+  "decoder": "zxing-cpp==2.3.0",
+  "applicability": "QR Code in visible onboard images. Some small or oblique target views were unreadable until the viewpoint changed."
+}

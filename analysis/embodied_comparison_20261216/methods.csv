@@ -1,0 +1,40 @@
+id,method,family,stage,primary_tasks,core_tasks,implementation,requirements,url
+O1,完整 OCE,研究组,计划,P01 P02 P03 P06 P08 X02 U01 A05 A06 F01 F02 C03 T03 Q02 Q03 Q05 N01 N02 H04 H05 H07 S02 I02 V02,P01 P02 P08 X02 A05 T03 Q03 H07,lihe 原生 Codex gpt-6.2-sol，high，standard。给型号、目标和控制通道，自主开发与联网。,冷启动：加载与 sysu 对齐的 OCE 框架（AGENTS.md、META_SKILL、通用技能和 cap），每席一份只含通用部分的可写库，不带积累技能、预接接口或历史产物，不继承其他试次。任务池 24 项，先跑核心批 8 项。代码、下载、训练依赖和人类干预逐案归档。自主下载的整任务策略单列。历史 OCE 交付和未加载框架的核心批结果只作历史证据，不顶替本行。,
+O2,离线可编程 Codex,研究组,计划,P01 P02 P03 P06 P08 X02 U01 A05 A06 F01 F02 C03 T03 Q02 Q03 Q05 N01 N02 H04 H05 H07 S02 I02 V02,P01 P02 P08 X02 A05 T03 Q03 H07,与 O1 使用同一个通用模型、工具和初始缓存，保留本地编程、运行、调试及控制。,与 O1 加载同一框架，关闭外部检索与下载，保留模型服务。与 O1 同批同初态，只用来估计开放外部资源的贡献，不作为第二种外部方法。,
+O3,受限 Codex · 直接动作,研究组,已测,P01 P02,P01 P02,gpt-6.2-sol 只提交七维动作，14 次决策，关闭 shell 与搜索。,旧记录按 P01、P02 分别为 1/2、0/2，原四例同方法同条件可复用。不可标成完整 OCE，不能顶替 O1，也不足以单独估计断网代价。,
+R0,本地 RUA 变体,受限实现,已测,P01 P02,P01 P02,Qwen3-VL-4B-Instruct Q4_K_M，OpenRUA 的场景加载器，自建绝对位姿跟踪器。,P01、P02 均为 0/2，原四例可复用。多处偏离原版，436 步保持开爪。成绩只归本地实现，RUA 一列以 R1 原版为准。,
+V1,SmolVLA · LIBERO,训练策略,已测,P01 P02,P01 P02,lerobot/smolvla_libero。同一权重，官方处理器和 LIBERO 专项训练。,旧记录两任务均为 2/2，原四例同方法同条件可复用，增补初态须补跑。记录权重和预处理器版本，不自动扩展至 Panda 全部任务。,https://huggingface.co/lerobot/smolvla_libero
+V2,OpenVLA 7B · Spatial,训练策略,同基准,P01,,openvla/openvla-7b-finetuned-libero-spatial,按训练套件选择的检查点。核对图像方向、归一化键与夹爪符号。只分配黑碗。,https://huggingface.co/openvla/openvla-7b-finetuned-libero-spatial
+V3,OpenVLA 7B · Object,训练策略,同基准,P02,,openvla/openvla-7b-finetuned-libero-object,按训练套件选择的另一份权重。只分配字母汤罐。与 V2 合用算换权重。,https://huggingface.co/openvla/openvla-7b-finetuned-libero-object
+V4,OpenVLA-OFT · Spatial,训练策略,同基准,P01,,moojink/openvla-7b-oft-finetuned-libero-spatial,套件专门版本。保留动作块和原始处理流程，跟联合检查点分行。,https://github.com/moojink/openvla-oft/blob/main/LIBERO.md
+V5,OpenVLA-OFT · Object,训练策略,同基准,P02,,moojink/openvla-7b-oft-finetuned-libero-object,套件专门版本。换用它需要记录选模和载入成本。,https://github.com/moojink/openvla-oft/blob/main/LIBERO.md
+V6,OpenVLA-OFT · 联合,训练策略,同基准,P01 P02,,moojink/openvla-7b-oft-finetuned-libero-spatial-object-goal-10,一份权重固定跑两个任务，覆盖指标只按这个版本本身计算。,https://github.com/moojink/openvla-oft/blob/main/LIBERO.md
+V7,π0.5 · LIBERO,训练策略,同基准,P01 P02,,openpi 配置 pi05_libero，gs://openpi-assets/checkpoints/pi05_libero/,同一权重和归一化统计跑两项。不得替换成真实 ALOHA 或 DROID 的权重。,https://github.com/Physical-Intelligence/openpi/blob/main/examples/libero/README.md
+R1,OpenRUA · 原版框架,可编程系统,同基准,P01 P02,P01 P02,terminalworld/OpenRUA，Panda + LIBERO，候选后端为 Codex。具备代码执行和反馈。,核查原版控制器、ROS 2、所附工具和相机。原版与本场接口不一致时只报适配版。不能用 R0 替代。,https://github.com/terminalworld/OpenRUA
+R2,Uni-Robot-Agent · RoboUse,可编程系统,同基准,P01 P02,,Open-RUA/uni-robot-agent，RoboUse 的 LIBERO 集成，Panda 世界坐标 OSC 接口。,核对题目 ID、初态文件、标定信息与 Direct 工具。不能拿加入其他执行策略的 Hybrid 成绩代替。,https://github.com/Open-RUA/uni-robot-agent/blob/main/scripts/robouse/README.md
+R3,PyRUA-Coder 1.0 · 27B,可编程系统,同基准,P01 P02,,经仿真后训练的代码模型，使用其 Robot API 和本体描述。,核查可用模型、许可、具体 LIBERO 任务和传感器。换成通用 Codex 运行同一 API 需重新命名。,https://dagroup-pku.github.io/PyRUA-Lean/coder/
+K1,Kinex · Kinex-Sim,直接 Agent,同基准,P01 P02,,stacx-lab/kinex 公开列出 Panda 的 LIBERO 工作区。,核对预装设备描述和时间暂停机制，记录安装时人提供的配置。其他 Panda 任务均需另建工作区。,https://github.com/stacx-lab/kinex
+K2,Kinex · 新工作区,直接 Agent,适配,P03 P06 P08 X02 U01 A05 A06 F01 F02,,专门检验同一 Agent 系统能否面对新安装环境工作。任务是拟测范围。,从最少设备信息开始，记录由谁建立工作区。若人提供接口封装、设备测量或技能，移入人工准备栏。本行与 K1 不合并。,https://github.com/stacx-lab/kinex
+K3,AMP1 · ml-amp,直接 Agent,适配,P01 P02 P03 A05 A06,,公开环境包含 CaP-Gym 的 LIBERO-PRO、robosuite 及 RoboDojo 等。,PRO 与标准 LIBERO 不同。核验机器人、观察、API 及后端是否可对齐。双臂任务须新接 ALOHA 2，不能用 RoboDojo 原成绩。,https://github.com/apple-aiml-research/ml-amp
+R4,PyRUA-Coder · 双臂 FR3,可编程系统,适配,F01 F02,,作者报告在实体双 FR3 上迁移，沿用其 27B 模型。,本地是 FR3 Duo 仿真，双臂布局、末端、任务和传感器须重新核查。验证本体描述成本。,https://dagroup-pku.github.io/PyRUA-Lean/coder/
+R5,Uni-Robot-Agent · Hybrid GR00T,混合策略,适配,H07,H07,官方绑定为 Arena G1 的货架取箱放入蓝箱，有专门的 GR00T 执行策略。,仅在不替换 H07 的任务、手部与物理条件且满足原策略接口时进入适配测试。分开记上层决策与动作模型。,https://github.com/Open-RUA/uni-robot-agent/blob/main/docs/isaaclab_arena.md
+V8,GR00T N1.6 · G1 搬箱,训练策略,适配,H07,H07,nvidia/GN1x-Tuned-Arena-G1-Loco-Manipulation，经 Isaac Lab Arena 取放任务微调。,与 MuJoCo G1 Dex3 跨桌入托在物体、手部、环境和控制上不同。先查冻结权重迁移可行性，重新示教或训练须另列。,https://huggingface.co/nvidia/GN1x-Tuned-Arena-G1-Loco-Manipulation
+V9,ACT · Transfer Cube,模仿学习,适配,A05,A05,lerobot/act_aloha_sim_transfer_cube_human，仅把这份仿真方块交接权重用于迁移探查。,检查 ALOHA 2 运动学、交接方向、相机和任务终点。转移方块与样品入槽不同，不据此认定原生覆盖。,https://huggingface.co/lerobot/act_aloha_sim_transfer_cube_human
+L1,ACT · 逐任务训练,模仿学习,另训,A05 A06 F01 F02,A05,复用原始 ACT 的策略实现，各任务按本机示教训练独立模型。,四项对应四个独立训练预算。不能把双臂插销任务当作横梁装配，也不把 OCE 轨迹当作免费示教。,https://github.com/tonyzhaozh/act
+L2,Diffusion Policy · 逐任务训练,模仿学习,另训,P03 P06 P08 X02 U01 A05 A06 F01 F02,P08 X02,候选为视觉条件的 Diffusion Policy。使用目标本体匹配的观测和动作维度。,每个机器人与任务单独提供示教、训练和验证，先核定多阶段任务可行性。与 ACT 重合的任务共用同一示教预算。,https://github.com/real-stanford/diffusion_policy
+L3,BC-RNN · 单任务,模仿学习,另训,P01 P02,,用 LIBERO 仓库的 bc_rnn_policy，分别训练两个单任务模型。,独立基准，训练示教与测试初态分离。不能把两个训练成品拼成一个通用模型。,https://github.com/Lifelong-Robot-Learning/LIBERO
+M1,ROSClaw,ROS Agent,适配,T03 Q02 Q03 Q05 H04 H05,T03 Q03,原论文有 TurtleBot3 Waffle Pi、Go2 Pro、G1，仓库提供相应平台配置。,本项目的 Burger、Go2 型号与 G1 任务不同。先核实观测、导航、按键和读数是否可用。若需人补工具要完整记账。,https://arxiv.org/pdf/2603.26997
+M2,ROSA · NASA JPL,ROS Agent,适配,T03 Q02 Q03 Q05 N01 N02 H04 H05 S02 I02,,使用 ROSA 原有 ROS 能力和可用工具试接。按本项目实际公开的 ROS 接口逐台预检。,这是拟验证的跨平台范围。没有兼容接口先标待适配。不为其预写导航、仪表读取或任务技能再报成原生结果。,https://github.com/nasa-jpl/rosa
+M3,Stretch AI · 语言取放,移动操作,适配,S02,,hello-robot/stretch_ai 的 Stretch 3 语言取放与导航入口。,检查仿真能否提供原版需要的传感器，以及柜门开启、关门是否可由原版解决。只取到物体不能算整项达标。,https://github.com/hello-robot/stretch_ai
+M4,Go2 Edu · 专项人员跟随,专项系统,适配,Q02,,erib001/autonomous_robot_following。公开工程实现，非通用策略，有人员跟踪与丢失后搜索。,仅作 Q02 专项工程参照。核对 RGB-D、身份初始化与终点停止，不能人工持续选人或额外提供深度真值。,https://github.com/erib001/autonomous_robot_following
+M5,VoLN-MLLM · VoLN-UAV,专项系统,适配,V02,,候选空中导航 Agent。只有确定飞行平台并核对 AirSim 等接口后才测试。,航点导航没有证明会提交资产编号。能否独立完成盘点是待测问题。不可外挂人工编写的编号识别流程。,https://github.com/Admire-ljb/VoLN-UAV
+C1,通用 Codex · 固定工具集,机制对照,计划,P01 P02 P03 P06 P08 X02 U01 A05 A06 F01 F02 C03 T03 Q02 Q03 Q05 N01 N02 H04 H05 H07 S02 I02 V02,P01 P02 P08 X02 A05 T03 Q03 H07,同一 Codex 在事先登记且不可扩展的原生机器人操作集合中选择，允许相同资料访问。,研究自建对照，与 O1 同批同初态，直接检验加限制的影响。冻结完整接口清单，不能人为删除可用操作。若人封装高级技能单列成本，不冠以某个 RUA 论文名称。,
+C2,Code as Policies · 本地复现,机制对照,适配,P03 P06 P08 X02 U01 C03,P08 X02,用同一代码模型编写程序，执行仅调用预登记控制和感知接口，记录提供的示例。,基于方法的本地实验。需给 Create 2 提供串口包装或示例时单列人力。不能把复现当原论文运行。,https://code-as-policies.github.io/
+C3,SayCan · 本地复现,机制对照,另训,P03 P06 S02,,利用既有技能和可行性估计选择行动，记录每个技能的来源与覆盖范围。,必须有真实可执行技能及对应价值或可行性估计。若只用文字选动作，不以 SayCan 署名。,https://say-can.github.io/
+D1,JustRUA,文献,参考,A05 A06 F01 F02,,公开原版基于 RoboDojo、GPT-6 Astra、深度预测与持续编码会话。,原场景与当前双臂任务不同。不采用 Qwen 变体代替原版，也不直接转录原榜单。,https://github.com/ZefanW/JustRUA
+D2,ELEVATE,文献,参考,H07 S02,,有机械臂的四足机器人在失败后获得新控制能力。,只支持失败后开发能力这一研究问题，与本清单的 G1、Stretch 3 均不匹配。,https://arxiv.org/abs/2610.38388
+D3,PragmaBot,文献,参考,P03 P08,,公开的视觉语言规划与工具使用流程可以改变操作组合。,动作执行留给集成方，执行层不完整。不可只运行上层规划并计入物理任务成功率。,https://github.com/leggedrobotics/pragmabot
+D4,机床上下料多模态示教方法,文献,参考,U01,,Learning Machine Tending from Demonstration with Multimodal LLMs，使用人类示教及移动底座上的 UR5e。,与现有仿真工位不同。可对照所需人类准备，待核实实现与复现条件。,https://ieeexplore.ieee.org/abstract/document/11163852
+D5,TIAGo++ 模块化 LLM 工具系统,文献,参考,I02,,Menéndez 等在 TIAGo++ 上集成语言模型与工具。,同型号证据。未核实有宽箱双侧承载过门实现，不给 I02 记成绩。,https://revistas.udc.es/index.php/JA_CEA/article/download/12229/9124
+D6,π0 · ALOHA Tupperware,文献,参考,A06,,pi0_aloha_tupperware 的目标为从食品容器取出食物。,和持续维持回弹盖开口并取瓶有本质验收差异。可排查跨任务迁移条件，当前不作为对应检查点。,https://github.com/Physical-Intelligence/openpi
+D7,CaP-X · CaP-Gym,文献,参考,P01 P02,,提供以编程方式调用感知和控制的环境与训练资源。,框架名本身不足以确定参评策略。若用 AMP1 作为策略，只计一次且注明环境版本。,https://github.com/capgym/cap-x

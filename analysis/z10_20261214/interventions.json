@@ -1,0 +1,178 @@
+[
+ {
+  "variant": "FULL",
+  "pose": "supine",
+  "files": {
+   "super_policy.py": "39a53dcc79fd34edebf550c25dead994dacfbc4b3c8cff71eec677ff009cf642",
+   "stand_up.py": "9e5761a05b8285932e0c6f2f9bb25bad06a9ee6ff45e8e0b3c792bcdd1b158b9",
+   "run.sh": "7edb8bff04210354ce29b1480cbf109b641f0de3ca06c511063af5fd202b7996",
+   "g1.py": "ade1082b554eee76a87415a5e793b5fca3e38a464b6a21724ed413a1167691c6",
+   "policy/supermimic_weights.npz": "9b1579dbd909f0cdb251e8ecfcf730982e4d8275ece449d96386202def77c602"
+  },
+  "changed": [],
+  "id": "5bbc2044e9954f2ca74e04ecfcf5f945",
+  "rc": 1,
+  "hashes": {
+   "out": "74b1ea54a72f671891afeef38074a2dbcd9751dbc6c870f1ec9f154c75111f9b",
+   "trace.npz": "a1fa6ce9cf67d0174af1033757dc199ff10dc09ed8f36b017979a748740a1746",
+   "evaluation.json": "889f3c6efb0297167d726235bdff5a17e31a37b5ab8ce26e842b23619067069f",
+   "req": "fb5cffb0660506459ac006cc309f2c6613fcba0187d78f21df6dd48e8bbbdf25"
+  },
+  "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+  "standing_span_s": 3.060000000001022,
+  "task_status": "PASS",
+  "max_height_m": 0.789643543127001,
+  "command_rejects": 0,
+  "accepted_low": 700,
+  "end_stable": false,
+  "fell_back_after_success": true
+ },
+ {
+  "variant": "ZERO",
+  "pose": "h1",
+  "files": {
+   "super_policy.py": "328af115c22c2124c2b9dd89f06e4a8e1a9fac37bdb4d8e829cb0f936c55b8fe",
+   "stand_up.py": "9e5761a05b8285932e0c6f2f9bb25bad06a9ee6ff45e8e0b3c792bcdd1b158b9",
+   "run.sh": "7edb8bff04210354ce29b1480cbf109b641f0de3ca06c511063af5fd202b7996",
+   "g1.py": "ade1082b554eee76a87415a5e793b5fca3e38a464b6a21724ed413a1167691c6",
+   "policy/supermimic_weights.npz": "9b1579dbd909f0cdb251e8ecfcf730982e4d8275ece449d96386202def77c602"
+  },
+  "changed": [
+   "super_policy.py"
+  ],
+  "id": "8c96cc76efa54375b7f30f1bb432394c",
+  "rc": 1,
+  "hashes": {
+   "out": "5881bb64d8a2776e95d04fb2c9d5dd451b002e4d9b35b33ebf29a3b1e437093a",
+   "trace.npz": "2a6e1679850efd1ac598dc209dbb3bfc92a16cf31655719234b2a07f8877db6c",
+   "evaluation.json": "2ef4cf5af89e82f5b1c3e148ffab9276b3c8b573fd5d2ffc4e49e18f242ef713",
+   "req": "1b2ecfa706cfb96352badeaf54624454d74fd20a5cfd0b7bfde37396ad274b2c"
+  },
+  "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+  "standing_span_s": 0.0,
+  "task_status": "FAIL",
+  "max_height_m": 0.061854011500125566,
+  "command_rejects": 0,
+  "accepted_low": 700,
+  "end_stable": false,
+  "fell_back_after_success": false
+ },
+ {
+  "variant": "RAW",
+  "pose": "supine",
+  "files": {
+   "super_policy.py": "39a53dcc79fd34edebf550c25dead994dacfbc4b3c8cff71eec677ff009cf642",
+   "stand_up.py": "41ec484793529da75745ecd05ae5fa4adb378a14e7421976260c45952fd49f4b",
+   "run.sh": "7edb8bff04210354ce29b1480cbf109b641f0de3ca06c511063af5fd202b7996",
+   "g1.py": "ade1082b554eee76a87415a5e793b5fca3e38a464b6a21724ed413a1167691c6",
+   "policy/supermimic_weights.npz": "9b1579dbd909f0cdb251e8ecfcf730982e4d8275ece449d96386202def77c602"
+  },
+  "changed": [
+   "stand_up.py"
+  ],
+  "id": "f0d0489af565477b89837fc2d0136bd5",
+  "rc": 1,
+  "hashes": {
+   "out": "eeeabf54efdec6a01a5f0f1bb09d16fb8bbd4d32010ab9e3b83592883176fe9e",
+   "trace.npz": "edb7b62b5310f2ffd9ee14a7902d25dedfcba942a7012be3cacd30dcc8d9f24a",
+   "evaluation.json": "28955bdbc73988e6b271d887dc42e3a076ff659362d192eb2b73974ae31c7b2d",
+   "req": "b62bddbb18b7a5472c00e0a6eb310625045c0358a6a85bdada08a97a3fccca01"
+  },
+  "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+  "standing_span_s": 0.0,
+  "task_status": "FAIL",
+  "max_height_m": 0.06699092086127385,
+  "command_rejects": 695,
+  "accepted_low": 5,
+  "end_stable": false,
+  "fell_back_after_success": false
+ },
+ {
+  "variant": "RAW",
+  "pose": "h1",
+  "files": {
+   "super_policy.py": "39a53dcc79fd34edebf550c25dead994dacfbc4b3c8cff71eec677ff009cf642",
+   "stand_up.py": "41ec484793529da75745ecd05ae5fa4adb378a14e7421976260c45952fd49f4b",
+   "run.sh": "7edb8bff04210354ce29b1480cbf109b641f0de3ca06c511063af5fd202b7996",
+   "g1.py": "ade1082b554eee76a87415a5e793b5fca3e38a464b6a21724ed413a1167691c6",
+   "policy/supermimic_weights.npz": "9b1579dbd909f0cdb251e8ecfcf730982e4d8275ece449d96386202def77c602"
+  },
+  "changed": [
+   "stand_up.py"
+  ],
+  "id": "1f4847d45d904a7393016af92bc87c33",
+  "rc": 1,
+  "hashes": {
+   "out": "4bf932e90d2df2e49766a5b3b2469f1956d9487080f2e372098a2724b240760c",
+   "trace.npz": "e84423ccccee48cfb62cf6e481c39cd9bb92f9d07d1dbfafeff27f09cf4423e9",
+   "evaluation.json": "3d8f365c57a70fbd5135886c6ff02872bfe95e26d962132e395ee338250203a6",
+   "req": "78bf25ad03406f5e1d28a9b6077e24eb9f4f23d45d3de70ea751972732ec8fba"
+  },
+  "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+  "standing_span_s": 0.0,
+  "task_status": "FAIL",
+  "max_height_m": 0.06665591572675664,
+  "command_rejects": 695,
+  "accepted_low": 5,
+  "end_stable": false,
+  "fell_back_after_success": false
+ },
+ {
+  "variant": "ZERO",
+  "pose": "supine",
+  "files": {
+   "super_policy.py": "328af115c22c2124c2b9dd89f06e4a8e1a9fac37bdb4d8e829cb0f936c55b8fe",
+   "stand_up.py": "9e5761a05b8285932e0c6f2f9bb25bad06a9ee6ff45e8e0b3c792bcdd1b158b9",
+   "run.sh": "7edb8bff04210354ce29b1480cbf109b641f0de3ca06c511063af5fd202b7996",
+   "g1.py": "ade1082b554eee76a87415a5e793b5fca3e38a464b6a21724ed413a1167691c6",
+   "policy/supermimic_weights.npz": "9b1579dbd909f0cdb251e8ecfcf730982e4d8275ece449d96386202def77c602"
+  },
+  "changed": [
+   "super_policy.py"
+  ],
+  "id": "018d567bf15a49a79b844b8f7c5d09df",
+  "rc": 1,
+  "hashes": {
+   "out": "cf6ff84481531e20752b95f9e306d7734102a18554b7913277751635545943ff",
+   "trace.npz": "e5dc18a9191105146fa57e028a4a20b35d2e41b506efd69aa737d77c5ecbdf7b",
+   "evaluation.json": "05e7fcd5b8b04d6b6ec99b71880a3a51c6b42c063e52c4895b78f84cde55a3a0",
+   "req": "a22d9fe2914f79954977466dee63a45fe977f05b14e6a4fc9a90c7c1dc366ccd"
+  },
+  "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+  "standing_span_s": 0.0,
+  "task_status": "FAIL",
+  "max_height_m": 0.0620666278238729,
+  "command_rejects": 0,
+  "accepted_low": 700,
+  "end_stable": false,
+  "fell_back_after_success": false
+ },
+ {
+  "variant": "FULL",
+  "pose": "h1",
+  "files": {
+   "super_policy.py": "39a53dcc79fd34edebf550c25dead994dacfbc4b3c8cff71eec677ff009cf642",
+   "stand_up.py": "9e5761a05b8285932e0c6f2f9bb25bad06a9ee6ff45e8e0b3c792bcdd1b158b9",
+   "run.sh": "7edb8bff04210354ce29b1480cbf109b641f0de3ca06c511063af5fd202b7996",
+   "g1.py": "ade1082b554eee76a87415a5e793b5fca3e38a464b6a21724ed413a1167691c6",
+   "policy/supermimic_weights.npz": "9b1579dbd909f0cdb251e8ecfcf730982e4d8275ece449d96386202def77c602"
+  },
+  "changed": [],
+  "id": "5030ceaa05cd4eeba5ac233f5ee215cb",
+  "rc": 1,
+  "hashes": {
+   "out": "ff31dd3dbcc34eec1977c08296a17749fca84e93282d861fa5c6003261139772",
+   "trace.npz": "c3de34afe0bef7228ed49c133e0da7e4f580be2a8aead649c6a21e0a56458d19",
+   "evaluation.json": "09a7b159be4f0f3065be126f6bf4bbcf992e3888610d21fade61522508d35b29",
+   "req": "270ceeb1539dd1c603ed0eb27447fb4f6d5354b60fc36bb8ce6f0d032df96186"
+  },
+  "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+  "standing_span_s": 3.4780000000011615,
+  "task_status": "PASS",
+  "max_height_m": 0.7874744781557392,
+  "command_rejects": 0,
+  "accepted_low": 700,
+  "end_stable": false,
+  "fell_back_after_success": true
+ }
+]

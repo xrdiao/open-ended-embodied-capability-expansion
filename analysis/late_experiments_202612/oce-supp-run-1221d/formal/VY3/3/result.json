@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 15.24, "steps": 762, "status": "done", "events": [], "reported": {"tag": "P-NJTYC", "readings": [83]}, "visits": [1], "pressed": [], "recorded": false, "seconds": 0.8239793070824817}

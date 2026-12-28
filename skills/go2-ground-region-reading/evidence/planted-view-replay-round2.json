@@ -1,0 +1,16 @@
+{
+  "task": "go2-navigation-dev-001",
+  "candidate_still_requires_independent_admission": true,
+  "paired_frame_records": 187,
+  "identical_crop_comparisons": 51,
+  "detection_results_identical": true,
+  "layout_verified_regions": 1,
+  "additional_verified_regions_after_motion": 0,
+  "evidence_fingerprints": {
+    "single-foot-verified": "079e9cf02139c90ecf953fb37424fb0364dc5e81976e65e28ebaf77b4a79a938",
+    "course-view": "506d1feffabcd8b25df7bdfc4cfdafb4fbe5ca93404577ed0966c757eaf851f0",
+    "layout-blue-view": "9acf611adb00b822ec05faa306ab571bf73a48e9643e07b494cc0f8d8d543e08",
+    "layout-blue-right": "5dcc1fd8ea1b06d4987c1b9c0e9e915095ebbf355b75a2c5dcd0eb617c81c093"
+  },
+  "view_limit": "A strong color component with source-paired depth improved pointing. The new view showed partial printing at the edge of an occluder without a verified full reading."
+}

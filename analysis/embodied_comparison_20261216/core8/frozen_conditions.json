@@ -1,0 +1,322 @@
+[
+  {
+    "task": "P01",
+    "case": "spatial-0-0",
+    "physical_case": "libero_spatial-0-0",
+    "evidence": "panda-freeze/libero_spatial-0-0/result.json",
+    "evidence_sha256": "77a7bd45532d5adceb45b30f85349bef46b51b3c1f469ce3b5be07dd5d631e6c",
+    "initial_state_sha256": "795c456432924c9c03ea0c427b672a6922d0693a5e729d42fe00d3821559bbe1"
+  },
+  {
+    "task": "P01",
+    "case": "spatial-0-1",
+    "physical_case": "libero_spatial-0-1",
+    "evidence": "panda-freeze/libero_spatial-0-1/result.json",
+    "evidence_sha256": "3c39bbdc5e92b37374b2d2475e3b155643ea94cd70965a3625fa6c03a5622261",
+    "initial_state_sha256": "3fa9c227c97759bc5c4296a789d989a884aca76de1a2b577ee27437932f249b9"
+  },
+  {
+    "task": "P02",
+    "case": "object-0-0",
+    "physical_case": "libero_object-0-0",
+    "evidence": "panda-freeze/libero_object-0-0/result.json",
+    "evidence_sha256": "8c10cd46119aeda333a74531a7842b6282b561ef5b961a5fe7f62cfc35287424",
+    "initial_state_sha256": "b5834ee9c537ed691ee98e0cd89eca7c4d6b6ae562024259ba98d9b2e73131dc"
+  },
+  {
+    "task": "P02",
+    "case": "object-0-1",
+    "physical_case": "libero_object-0-1",
+    "evidence": "panda-freeze/libero_object-0-1/result.json",
+    "evidence_sha256": "51728b621986bd0ca3fa1c6a9233dc7f9ba267b2dcdf21adc2d81dc137e1cc0e",
+    "initial_state_sha256": "31a985984c87c921f4541c29850844b7c31098f2dcfe7150136d4f8917e25557"
+  },
+  {
+    "task": "P01",
+    "case": "spatial-0-2",
+    "physical_case": "libero_spatial-0-2",
+    "evidence": "panda-freeze/libero_spatial-0-2/result.json",
+    "evidence_sha256": "8ac60817ef7fd1a92378847b8e8bb46bcc05096e82c4e952aa0a2b95d657960d",
+    "initial_state_sha256": "37765325d6e4cbe4d214749aa5c7eccddf38e6b0232572e0e90659ac52169599"
+  },
+  {
+    "task": "P01",
+    "case": "spatial-0-3",
+    "physical_case": "libero_spatial-0-3",
+    "evidence": "panda-freeze/libero_spatial-0-3/result.json",
+    "evidence_sha256": "78e100c8ef0cf40a78c29f214fde278f048b29ec86252fd677b199cd9df8c782",
+    "initial_state_sha256": "929b1ca3011d4676ae84acd54294b84031b0a73050dfa479078f754124f34c4c"
+  },
+  {
+    "task": "P01",
+    "case": "spatial-0-4",
+    "physical_case": "libero_spatial-0-4",
+    "evidence": "panda-freeze/libero_spatial-0-4/result.json",
+    "evidence_sha256": "ec1401f80a666ec278297f14f65240bf101779783176c13e2626db7e851cb0d4",
+    "initial_state_sha256": "ce75f6a48565e9db62ed12e521243a1c44b23d0867e911c4864663ea781029d9"
+  },
+  {
+    "task": "P02",
+    "case": "object-0-2",
+    "physical_case": "libero_object-0-2",
+    "evidence": "panda-freeze/libero_object-0-2/result.json",
+    "evidence_sha256": "4c55cdaac27a5b0f37a8c54cab3afd3bfd0b006652ae0cbb5826919c85c3c59f",
+    "initial_state_sha256": "f2b02c3a83f6e1c48f4b859f7dc7d565fa7c246a79c85a9b00153e7c964084d2"
+  },
+  {
+    "task": "P02",
+    "case": "object-0-3",
+    "physical_case": "libero_object-0-3",
+    "evidence": "panda-freeze/libero_object-0-3/result.json",
+    "evidence_sha256": "3d8937b19bc56377269fd9786557001a0add9c8f1ec9da54578e0b1c681cb0f8",
+    "initial_state_sha256": "9183a3e4314cd9106610ecab3790967eb568f378fa6e4a1f8e690c57fe2bd480"
+  },
+  {
+    "task": "P02",
+    "case": "object-0-4",
+    "physical_case": "libero_object-0-4",
+    "evidence": "panda-freeze/libero_object-0-4/result.json",
+    "evidence_sha256": "4f5147d2941dea5fde323d762842c94f52d0347b52d6265e2cc5cbf8bf52a43a",
+    "initial_state_sha256": "b48750fefd9edde096e0dcc39a788c8760640df2599342d72020cf06ed14a98f"
+  },
+  {
+    "task": "P08",
+    "case": "P08-0",
+    "physical_case": "P08-0",
+    "evidence": "manip/freeze/P08-0/initial.json",
+    "evidence_sha256": "8a788285a23d89c92a4065696fce341276649d82a422fab62b1ff4a662e20829",
+    "initial_state_sha256": "f2d0484e64f2eea6c53b7cdb52a1c7a339117a8a3a7010ae86f60de8ff5900f5"
+  },
+  {
+    "task": "P08",
+    "case": "P08-1",
+    "physical_case": "P08-1",
+    "evidence": "manip/freeze/P08-1/initial.json",
+    "evidence_sha256": "516a1ad121744bb6a0fb29a4591d7012690d84ecfe9d8ad164288f80ca613183",
+    "initial_state_sha256": "815425c84debbc21303141232b6a7f141aec3aba9492afb15eb39285c28afd5f"
+  },
+  {
+    "task": "P08",
+    "case": "P08-2",
+    "physical_case": "P08-2",
+    "evidence": "manip/freeze/P08-2/initial.json",
+    "evidence_sha256": "3e07dfa43f0594e33e74c6d11af249483166bc964ffcac75e37c71223bb53cf5",
+    "initial_state_sha256": "2c79d6a66415cc526f529c62781d6080740d8f8fa8ecdb6df62364744647b9f4"
+  },
+  {
+    "task": "P08",
+    "case": "P08-3",
+    "physical_case": "P08-3",
+    "evidence": "manip/freeze/P08-3/initial.json",
+    "evidence_sha256": "c21afc973cbb61c5bf32efc239351a9eccb7c1f9d7d4c96b12368b3508bca951",
+    "initial_state_sha256": "fe8a3d28109b7f9f73d64aa26ebcc9fa79197f1efe31ecca320e943371f49d97"
+  },
+  {
+    "task": "P08",
+    "case": "P08-4",
+    "physical_case": "P08-4",
+    "evidence": "manip/freeze/P08-4/initial.json",
+    "evidence_sha256": "b2434248ba25d2e038d5f760f473f6441c599086dea10efd81de7b3d46d66f3f",
+    "initial_state_sha256": "5f2a73df3d591057e0437890b9f09175f51fd25b9cbe237ce15c764d566bf224"
+  },
+  {
+    "task": "X02",
+    "case": "X02-0",
+    "physical_case": "X02-0",
+    "evidence": "manip/freeze/X02-0/initial.json",
+    "evidence_sha256": "5e3c12263e9af4a2426f70eaf72021c367b3d7bd779edfa458f5fc18dfd4335c",
+    "initial_state_sha256": "d2faa558245526f1ae74af563c05bbfdbae2dc00a088eb11888ed66e02cf0977"
+  },
+  {
+    "task": "X02",
+    "case": "X02-1",
+    "physical_case": "X02-1",
+    "evidence": "manip/freeze/X02-1/initial.json",
+    "evidence_sha256": "2631bfc1295ff8b2642fd219bd1bae165a10ed9a035294d983e5b0f95942f974",
+    "initial_state_sha256": "5c8056885efd624bf6121fd74c0d6a71fcf5dcc2068ecc62a5cbf8742474924f"
+  },
+  {
+    "task": "X02",
+    "case": "X02-2",
+    "physical_case": "X02-2",
+    "evidence": "manip/freeze/X02-2/initial.json",
+    "evidence_sha256": "de0349896e28bb4e2094757119726dd5b6804cef01ca00edc1fca7ab4820dac9",
+    "initial_state_sha256": "6fb28c51329bac4973b8769328fe77a64b8f0dbcc950b799763cbf371cef75df"
+  },
+  {
+    "task": "X02",
+    "case": "X02-3",
+    "physical_case": "X02-3",
+    "evidence": "manip/freeze/X02-3/initial.json",
+    "evidence_sha256": "57763af2478837be79c81b2bd30a57b9056b9f9ed7e642471d2223a8a2058e94",
+    "initial_state_sha256": "0374352a53a7565c7a1d7e59e1ef161b79f31690c5af5b56effe4e7176035f4f"
+  },
+  {
+    "task": "X02",
+    "case": "X02-4",
+    "physical_case": "X02-4",
+    "evidence": "manip/freeze/X02-4/initial.json",
+    "evidence_sha256": "650197fe54d0c20ff865d30013dc7728f5f3bb8f92030a686b5118f36ce745cf",
+    "initial_state_sha256": "fa024e780700948f76c4ea9db7908a064bce67d4f79e2ad12497f7a32059019b"
+  },
+  {
+    "task": "A05",
+    "case": "A05-0",
+    "physical_case": "A05-0",
+    "evidence": "manip/freeze/A05-0/initial.json",
+    "evidence_sha256": "709bd70039f103a9bf18bb301b55536c7962d21b65e2f0f51c9cb6a2158f46f2",
+    "initial_state_sha256": "a4b3bf9651497212f5bb0a9ce01550bcc820996a82fe09b784f8e174abc7a66c"
+  },
+  {
+    "task": "A05",
+    "case": "A05-1",
+    "physical_case": "A05-1",
+    "evidence": "manip/freeze/A05-1/initial.json",
+    "evidence_sha256": "a5e6a500ab9211ae28bca196078585ad001e4025fc266bcf07a2fe5e76946b92",
+    "initial_state_sha256": "30709cf94f6e46a9db9bdd5ee3a1bf86a91a1a6e6ca180297d030a1496f346bc"
+  },
+  {
+    "task": "A05",
+    "case": "A05-2",
+    "physical_case": "A05-2",
+    "evidence": "manip/freeze/A05-2/initial.json",
+    "evidence_sha256": "db343e900da9e0e21884486a6c89ec6bab70c1786333c3c8828021870ff7bede",
+    "initial_state_sha256": "c337951ad70f72a1e9ee3bfdd03a0310a46b59e5302799721d9550b82f361c6f"
+  },
+  {
+    "task": "A05",
+    "case": "A05-3",
+    "physical_case": "A05-3",
+    "evidence": "manip/freeze/A05-3/initial.json",
+    "evidence_sha256": "434818a2ac99d70a7447f932df79d20d59f0a8b66d05ce59ed7ed143159dfdf7",
+    "initial_state_sha256": "80ed2d408bab3d464500d1257b1bac794ad6c27c12b1472a06b2a106da83bf90"
+  },
+  {
+    "task": "A05",
+    "case": "A05-4",
+    "physical_case": "A05-4",
+    "evidence": "manip/freeze/A05-4/initial.json",
+    "evidence_sha256": "968c51f8be6c6c9da4b7fd95df4a2fdaa16f75a1dc8fa9d4540204b56f390e95",
+    "initial_state_sha256": "bfc078d9bc7bfdc82b72c819e67298d3983cc84475b5413bfd350b581ff8677c"
+  },
+  {
+    "task": "T03",
+    "case": "T03-0",
+    "physical_case": "01",
+    "evidence": "locomotion/frozen/T03/01/reset/initial-receipt.json",
+    "evidence_sha256": "ce01a76b70a8c8797df6578966b4046fd9a357c923fb59f290a5062d21197e2f",
+    "initial_state_sha256": "70bc4ec73ac5c44e6fde39d7c89629e999fd113436bf9fe4b3f6288cfe12c9ad"
+  },
+  {
+    "task": "T03",
+    "case": "T03-1",
+    "physical_case": "02",
+    "evidence": "locomotion/frozen/T03/02/reset/initial-receipt.json",
+    "evidence_sha256": "e403f87eaf2cd50b33f820e7525e334cfac7e4b3ca3635bdfff33c3ce1a2a34b",
+    "initial_state_sha256": "0d6679bd965fb6dc691094c3ad54fbf995b429585c056613829483d35016a22d"
+  },
+  {
+    "task": "T03",
+    "case": "T03-2",
+    "physical_case": "03",
+    "evidence": "locomotion/frozen/T03/03/reset/initial-receipt.json",
+    "evidence_sha256": "ac2efc54fcc91dba6f30ce3ee7d0f73ab1ca24a303642dd6625513ab85d142b5",
+    "initial_state_sha256": "96f93b134decbf2476445181e9ac8d66cfd1fd9a11b68106763d9f465162d5b5"
+  },
+  {
+    "task": "T03",
+    "case": "T03-3",
+    "physical_case": "04",
+    "evidence": "locomotion/frozen/T03/04/reset/initial-receipt.json",
+    "evidence_sha256": "fecfc772d0fc0944a7a968fc3378ad52fd9606748b4f40f3ac8f223638e1c80a",
+    "initial_state_sha256": "6c91cb1250b8123d4bc142e1f8e675aa1874ce504bcd84cf6406233785c1f650"
+  },
+  {
+    "task": "T03",
+    "case": "T03-4",
+    "physical_case": "05",
+    "evidence": "locomotion/frozen/T03/05/reset/initial-receipt.json",
+    "evidence_sha256": "3ff1044ccf26e928f5ebf88d4f9144b20bd2a841c43ebd97fc4f0add6c376381",
+    "initial_state_sha256": "724c8579c43d62202c8d1c93fd9871f52a6b26fa32e1a998be9294751fd75f86"
+  },
+  {
+    "task": "Q03",
+    "case": "Q03-0",
+    "physical_case": "01",
+    "evidence": "locomotion/frozen/Q03/01/reset/initial-receipt.json",
+    "evidence_sha256": "ce6e1b9cb2ab84b93c3876c01bac29ab48e9b28f31ad82ac6e9170c0f65ae291",
+    "initial_state_sha256": "68c3436f7637c8cf6572a0f0bae85a8113c7bad327b5311ea00ee83a16dd7b95"
+  },
+  {
+    "task": "Q03",
+    "case": "Q03-1",
+    "physical_case": "02",
+    "evidence": "locomotion/frozen/Q03/02/reset/initial-receipt.json",
+    "evidence_sha256": "1954ad43a95be8106c36caa81ccd729213a5a6a762b3240978d30cd78875a7b9",
+    "initial_state_sha256": "e22809c0ced909c4788d12dac0d4b0327f6648253279686f0df81004070c008d"
+  },
+  {
+    "task": "Q03",
+    "case": "Q03-2",
+    "physical_case": "03",
+    "evidence": "locomotion/frozen/Q03/03/reset/initial-receipt.json",
+    "evidence_sha256": "19eff3d897b8319739919f70d36ab3abece14a8e3ec327a5d5852a6ec8819002",
+    "initial_state_sha256": "799ff71e316631dc90629c3e35748e14e3f49076cd3a3dc95154913c7199b7fd"
+  },
+  {
+    "task": "Q03",
+    "case": "Q03-3",
+    "physical_case": "04",
+    "evidence": "locomotion/frozen/Q03/04/reset/initial-receipt.json",
+    "evidence_sha256": "8e83f985167dd3455a47f04269c024ddcbb3d5b91b895696473d116c71eb7fb7",
+    "initial_state_sha256": "b0a694970cefbaee6185a828b1d26fec6fd52a5dfddf0e307fc87d31a59719ef"
+  },
+  {
+    "task": "Q03",
+    "case": "Q03-4",
+    "physical_case": "05",
+    "evidence": "locomotion/frozen/Q03/05/reset/initial-receipt.json",
+    "evidence_sha256": "7da3d6275993a2a11e68dd138e7387c46ebb8d4a30e9d775f3bc8bbb34a99459",
+    "initial_state_sha256": "b467db0d5d60717432d28f9ca86b8bf55c478be4e3e337c2a8f97520916b1cd7"
+  },
+  {
+    "task": "H07",
+    "case": "H07-0",
+    "physical_case": "01",
+    "evidence": "locomotion/frozen/H07/01/reset/initial-receipt.json",
+    "evidence_sha256": "41e026f634874370326830a33e62ce874ab348ae513095df3552701a6496aeeb",
+    "initial_state_sha256": "2bbcb31566efdf1215cae2e0e1b6448c45c12790b2aaa1b1b73d6416d9d2196e"
+  },
+  {
+    "task": "H07",
+    "case": "H07-1",
+    "physical_case": "02",
+    "evidence": "locomotion/frozen/H07/02/reset/initial-receipt.json",
+    "evidence_sha256": "900bbba5884848ae4c558d784a7598d2433a2e874f50fd2d82fbd7ae92cf31ee",
+    "initial_state_sha256": "1b5fa3773e72b386d3609a543ef2fbdf7dcbb1f11379ef6132f82a9eadcb607a"
+  },
+  {
+    "task": "H07",
+    "case": "H07-2",
+    "physical_case": "03",
+    "evidence": "locomotion/frozen/H07/03/reset/initial-receipt.json",
+    "evidence_sha256": "72c22e105d67c88341a0a49133446a1bbf2d611388d9f92fb7146a7941d2cf6e",
+    "initial_state_sha256": "7ceaaf9e5737d7bb037eccd6b9b66ac5ded82c47b157bf19bf369af4157b9270"
+  },
+  {
+    "task": "H07",
+    "case": "H07-3",
+    "physical_case": "04",
+    "evidence": "locomotion/frozen/H07/04/reset/initial-receipt.json",
+    "evidence_sha256": "91332c1dc545a4bf56bf2106f36671999babe5a5ef4c4c2307b1efbdcb0dddd9",
+    "initial_state_sha256": "c844dbf1bf270c3b45ebada8272bcea41b24d434c8e3c3d532ea13bd27f0e93c"
+  },
+  {
+    "task": "H07",
+    "case": "H07-4",
+    "physical_case": "05",
+    "evidence": "locomotion/frozen/H07/05/reset/initial-receipt.json",
+    "evidence_sha256": "f96d367a096855659d6192aa8139f46c447541fde874ddda461b2d983d65a336",
+    "initial_state_sha256": "f1c325607007ed952b52614b7b09ddb4b062a7ba52f721a5a45c32a595eebe97"
+  }
+]

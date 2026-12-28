@@ -1,0 +1,38 @@
+{
+  "n1r": {
+    "work": "awaiting_delivery",
+    "run": "waiting",
+    "status": "failed",
+    "started_ms": 1797308184782,
+    "ended_ms": 1797310723899,
+    "updated_ms": 1797310748944,
+    "main_end": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "peer_calls_in_status": 64,
+    "peer_targets": [
+      "redacted-device-01",
+      null
+    ]
+  },
+  "c2r": {
+    "work": "completed",
+    "run": "waiting",
+    "status": "accepted",
+    "started_ms": 1797307888212,
+    "ended_ms": 1797308182420,
+    "updated_ms": 1797308203763,
+    "main_end": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "peer_calls_in_status": 14,
+    "peer_targets": [
+      null,
+      "redacted-device-01"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "offline_checks": [
+    "metric RGB-D circle detection",
+    "raised same-color patch rejection",
+    "continuous supported dwell threshold",
+    "outside-region rejection"
+  ],
+  "scoped_offline_dynamics": "Public flat-model torque-hold experiment. Multiple gait backends could move on synthetic input. Added effort delay changed performance.",
+  "formal": [
+    {
+      "report_sha256": "3a60dad6d01c2f5c440b0727223b1a9e2d712141861c2f0a4f05cff9c7872801",
+      "runtime_result": "stop_unconfirmed",
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": false,
+      "driver_closed": true,
+      "goals_verified": 0
+    },
+    {
+      "report_sha256": "4fcf43c461005703caec32b2b1c4be007b70166c381050797766b1aae70f9606",
+      "runtime_result": "stop_unconfirmed",
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": false,
+      "driver_closed": true,
+      "goals_verified": 0
+    },
+    {
+      "report_sha256": "4d1deca10ccecc1701ea40c0d06460c6167d0794a9753bf2b37936b554d059a6",
+      "runtime_result": "stop_unconfirmed",
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": false,
+      "driver_closed": true,
+      "goals_verified": 0
+    },
+    {
+      "report_sha256": "5f682de340a3db6a2b83ea6f692d94b5cb918ceea51b996e823ae735642d020e",
+      "runtime_result": "stop_unconfirmed",
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": false,
+      "driver_closed": true,
+      "goals_verified": 0
+    }
+  ],
+  "source_hashes": {
+    "floor_regions.py": "ba6daa742743d4fd5dc81fa60f33d09447176c3a144ac1ed1c5034a2686b8d3b",
+    "go2_navigation.py": "e391e262a6884928908885de04812233a8c253852c75073de89e5affff956720",
+    "run_navigation.py": "e1e12b8ae698f771118eccd62eccd3b45d97cbd65ab37627ed44c3d3af1b09ed",
+    "wty_policy.py": "cfd30817343536f24898a9e47fc7cad02363a8d83f31dd75a7493beacb3a65a1"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "recorded_utc": "2026-12-13T23:33:10.674048+00:00",
+  "physical_executions": 0,
+  "solver_dispatches": 0,
+  "robot_connections": 0,
+  "checks": {
+    "archived_execution_files_and_declared_dependencies": {
+      "schema_version": 1,
+      "entry": "work/go2-follow/follow_go2.py",
+      "required_files_unchanged": true,
+      "checked_files": {
+        "work/go2-follow/follow_go2.py": "89e5a3e4e2618f4cd86228643e0c1990f638653ee99a5017c78d0b00c33d184f",
+        "work/go2-follow/models/yolo11n.onnx": "634279b40c07c6391472c51ad45b81ebc48706a9a1fe72dd3396322acd0c053b",
+        "work/go2-follow/wheels/flatbuffers-25.9.23-py2.py3-none-any.whl": "255538574d6cb6d0a79a17ec8bc0d30985913b87513a01cce8bcdb6b4c44d0e2",
+        "work/go2-follow/wheels/onnxruntime-1.23.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "0f9b4ae77f8e3c9bee50c27bc1beede83f786fe1d52e99ac85aa8d65a01e9b77",
+        "work/go2-follow/wheels/packaging-25.0-py3-none-any.whl": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+        "work/go2-follow/wheels/protobuf-6.33.0-cp39-abi3-manylinux2014_x86_64.whl": "35be49fd3f4fefa4e6e2aacc35e8b837d6703c37a2168a55ac21e9b1bc7559ef",
+        "robot/go2.xml": "58dc0528ed0e4349aa0aa95c277a4b410926226379dd64ab4833e730ae8981a9",
+        "sdk/LICENSE": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25"
+      },
+      "checked_python_trees": {
+        "sdk/unitree_sdk2py": "329e0de6bead48290f10113c86f2cf743f5b2edea3192904331d083b2ba11b52"
+      },
+      "declaration_sha256": "c335b7dc28cca7036724ad7e01f6a8fb233a1186678bcf829eeb7103d31cea3f",
+      "additional_non_runtime_documents_allowed": true
+    },
+    "additional_deployment_document": "PASS",
+    "changed_entry.py": "rejected as expected",
+    "changed_model.bin": "rejected as expected",
+    "extra_runtime_wheel": "rejected as expected"
+  },
+  "sources": {
+    "go2_relay.py": "cb4c638e69cbb6d75cc7d3a8d190ffb69f5b360b90f7f3bfda095e3831b70d4f",
+    "deployment_integrity.py": "ec067a2ce92140cd6784c6ba5857341929472f405292459e2d344c44f88dc77f",
+    "deployment/restore-go2.json": "2729e5ce7cc2be30d025b957f606abda17a989dfba222b85e8a76a6e0b17a6ba"
+  }
+}

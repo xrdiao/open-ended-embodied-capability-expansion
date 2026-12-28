@@ -1,0 +1,719 @@
+--- OA1/skills/go2-visual-follow/sensing.py yellow_markers
++++ OA2/skills/go2-visual-follow/sensing.py yellow_markers
+@@ -3,4 +3,4 @@
+     r, g, b = np.moveaxis(rgb.astype(np.int16), 2, 0)
+-    mask = (r >= 105) & (g >= 85) & (r - b >= 42) & (g - b >= 31)
+-    mask &= (g * 5 >= r * 3) & (g <= r + 27)
++    mask = (r >= 55) & (g >= 42) & (b * 2 < np.minimum(r, g))
++    mask &= (g * 25 >= r * 18) & (g <= r + 20)
+     labels, _ = ndimage.label(mask, structure=np.ones((3, 3), dtype=bool))
+@@ -12,3 +12,3 @@
+         w, h = (x.stop - x.start, y.stop - y.start)
+-        if min(w, h) < 3 or w > h * 2 or h > w * 3:
++        if min(w, h) < 3 or w > h * 2 or h > w * 4:
+             continue
+--- OA2/skills/go2-visual-follow/sensing.py yellow_markers
++++ OA5/skills/g1-visual-marker-stop/marker_stop.py yellow_components
+@@ -1,19 +1,16 @@
+-def yellow_markers(rgb):
+-    """Find compact, strongly yellow components in a front camera frame."""
+-    r, g, b = np.moveaxis(rgb.astype(np.int16), 2, 0)
+-    mask = (r >= 55) & (g >= 42) & (b * 2 < np.minimum(r, g))
+-    mask &= (g * 25 >= r * 18) & (g <= r + 20)
+-    labels, _ = ndimage.label(mask, structure=np.ones((3, 3), dtype=bool))
+-    markers = []
+-    for index, slices in enumerate(ndimage.find_objects(labels), 1):
+-        if slices is None:
++def yellow_components(rgb):
++    """Yield compact saturated-yellow regions, allowing foreshortened disks."""
++    red, green, blue = np.moveaxis(rgb.astype(np.int16), 2, 0)
++    yellow = (red >= 75) & (green >= 60) & (green * 20 >= red * 13) & (green * 20 <= red * 24) & (2 * blue < np.minimum(red, green))
++    labels, _ = ndimage.label(yellow, structure=np.ones((3, 3)))
++    for index, bounds in enumerate(ndimage.find_objects(labels), 1):
++        y_slice, x_slice = bounds
++        height = y_slice.stop - y_slice.start
++        width = x_slice.stop - x_slice.start
++        if min(height, width) < 3 or max(height, width) > 8 * min(height, width):
+             continue
+-        y, x = slices
+-        w, h = (x.stop - x.start, y.stop - y.start)
+-        if min(w, h) < 3 or w > h * 2 or h > w * 4:
++        ys, xs = np.nonzero(labels[bounds] == index)
++        if len(xs) < max(12, 0.35 * width * height):
+             continue
+-        ys, xs = np.nonzero(labels[slices] == index)
+-        if len(xs) < max(10, 0.38 * w * h):
+-            continue
+-        markers.append(Marker(float(xs.mean() + x.start), float(ys.mean() + y.start), w, h, len(xs)))
+-    return sorted(markers, key=lambda m: m.area, reverse=True)
++        clipped = x_slice.start <= 1 or y_slice.start <= 1 or x_slice.stop >= rgb.shape[1] - 1 or (y_slice.stop >= rgb.shape[0] - 1)
++        yield (xs + x_slice.start, ys + y_slice.start, clipped, (width, height))
+--- OA5/skills/g1-visual-marker-stop/marker_stop.py yellow_components
++++ OA6/skills/g1-visual-marker-stop/go2_perception.py floor_markers
+@@ -1,16 +1,48 @@
+-def yellow_components(rgb):
+-    """Yield compact saturated-yellow regions, allowing foreshortened disks."""
++def floor_markers(rgb, state, plane=None):
++    """Measure compact yellow regions in metric ground coordinates."""
+     red, green, blue = np.moveaxis(rgb.astype(np.int16), 2, 0)
+-    yellow = (red >= 75) & (green >= 60) & (green * 20 >= red * 13) & (green * 20 <= red * 24) & (2 * blue < np.minimum(red, green))
+-    labels, _ = ndimage.label(yellow, structure=np.ones((3, 3)))
+-    for index, bounds in enumerate(ndimage.find_objects(labels), 1):
+-        y_slice, x_slice = bounds
+-        height = y_slice.stop - y_slice.start
+-        width = x_slice.stop - x_slice.start
+-        if min(height, width) < 3 or max(height, width) > 8 * min(height, width):
++    yellow = (red >= 85) & (green >= 65) & (green * 20 >= red * 13) & (green <= red + 30) & (2 * blue < np.minimum(red, green))
++    labels, _ = ndimage.label(yellow, structure=np.ones((3, 3), dtype=bool))
++    rotation = body_rotation(state.imu_state.rpy)
++    camera_height = state.body_height + rotation[2] @ CAMERA_POSITION
++    if plane is not None:
++        (roll, pitch), camera_height = plane
++        rotation = body_rotation((roll, pitch, state.imu_state.rpy[2]))
++    camera_xy = np.asarray(state.position[:2]) + (rotation @ CAMERA_POSITION)[:2]
++    forward = rotation @ CAMERA_FORWARD
++    up = rotation @ CAMERA_UP
++    right = -rotation[:, 1]
++    image_h, image_w = yellow.shape
++    focal = CAMERA_FOCAL * image_h / 480
++    markers = []
++    for component, bounds in enumerate(ndimage.find_objects(labels), 1):
++        y, x = bounds
++        if y.start < 2 or x.start < 2 or y.stop > image_h - 2 or (x.stop > image_w - 2):
+             continue
+-        ys, xs = np.nonzero(labels[bounds] == index)
+-        if len(xs) < max(12, 0.35 * width * height):
++        if min(y.stop - y.start, x.stop - x.start) < 6:
+             continue
+-        clipped = x_slice.start <= 1 or y_slice.start <= 1 or x_slice.stop >= rgb.shape[1] - 1 or (y_slice.stop >= rgb.shape[0] - 1)
+-        yield (xs + x_slice.start, ys + y_slice.start, clipped, (width, height))
++        mask = labels[bounds] == component
++        ys, xs = np.nonzero(mask)
++        if len(xs) < 65:
++            continue
++        outline = ~ndimage.binary_erosion(mask)[ys, xs]
++        u, v = (xs + x.start, ys + y.start)
++        rays = forward + ((u - (image_w - 1) / 2) / focal)[:, None] * right + (((image_h - 1) / 2 - v) / focal)[:, None] * up
++        depression = -rays[:, 2]
++        if (depression <= 0.055).any():
++            continue
++        points = rays[:, :2] * (camera_height / depression[:, None])
++        weights = depression ** (-3)
++        center = np.average(points, weights=weights, axis=0)
++        offset = points - center
++        covariance = offset.T * weights @ offset / weights.sum()
++        values, axes = np.linalg.eigh(covariance)
++        if values[0] <= 0:
++            continue
++        aspect = math.sqrt(values[0] / values[1])
++        diameter = 4 * (values[0] * values[1]) ** 0.25
++        normalized = offset[outline] @ axes / np.sqrt(values)
++        radius = np.linalg.norm(normalized, axis=1)
++        low, median, high = np.percentile(radius, [10, 50, 90])
++        markers.append(GroundMarker(camera_xy + center, diameter, (high - low) / median, aspect, len(xs), (float(u.mean()), float(v.mean()))))
++    return markers
+--- OB1/skills/go2-yellow-marker-follow/follow.py TargetTrack.observe
++++ OB2/skills/go2-yellow-marker-follow/follow.py TargetTrack.observe
+@@ -9,3 +9,5 @@
+         prediction = self.position + self.velocity * min(gap, 0.65)
+-    for mark in yellow_markers(rgb)[:6]:
++    marks = yellow_markers(rgb)
++    self.candidates = len(marks)
++    for mark in marks[:12]:
+         position = localize_marker(mark, state, cloud, *self.args)
+@@ -33,2 +35,5 @@
+     self.pending = None
++    self.partial = mark.width < 0.73 * mark.height and mark.height >= 16
++    if self.partial and prediction is not None:
++        measurement = 0.59 * prediction + 0.41 * measurement
+     self.history.append((t, measurement))
+--- OB1/skills/go2-yellow-marker-follow/navigation.py obstacles_in_body
++++ OB2/skills/go2-yellow-marker-follow/navigation.py obstacles_in_body
+@@ -3,2 +3,2 @@
+         return np.empty((0, 2))
+-    return (np.concatenate([points for _, points in scans]) - state.position[:2]) @ rotation_2d(state.rpy[2])
++    return (np.concatenate([points[:, :2] for _, points in scans]) - state.position[:2]) @ rotation_2d(state.rpy[2])
+--- OB3/skills/g1-supine-recovery/get_up.py control
++++ OB4/skills/g1-supine-recovery/get_up.py control
+@@ -11,3 +11,5 @@
+     pelvis_z, _, up = kinematics.measure(quaternion, q)
+-    print(f'Initial tick={state.tick} pelvis~{pelvis_z:.3f} torso_up={up:.3f} imu_quat={quaternion.round(3).tolist()}', flush=True)
++    forward_z = kinematics.torso_forward_z()
++    initial = {'tick_ms': int(state.tick), 'pelvis_height_estimate_m': round(pelvis_z, 3), 'torso_up': round(up, 4), 'torso_forward_z': round(forward_z, 4)}
++    print(f'Initial tick={state.tick} pelvis~{pelvis_z:.3f} torso_up={up:.3f} torso_forward_z={forward_z:.3f} imu_quat={quaternion.round(3).tolist()}', flush=True)
+     robot.enable()
+@@ -20,7 +22,12 @@
+     stood_3s = False
+-    best_stand = 0.0
++    best_stand = 0
++    internal = False
++    switch_pending = args.internal_stand
++    last_wall = time.monotonic()
++    previous_tick = int(state.tick)
++    standing_ticks = 0
+     evidence = Path('evidence')
+     evidence.mkdir(exist_ok=True)
+-    with (evidence / 'g1_supine_recovery.csv').open('w', buffering=1) as log:
+-        log.write('time_s,pelvis_height_estimate_m,torso_height_proxy_m,torso_up,gyro_speed_rad_s,joint_speed_rms_rad_s,left_foot_n,right_foot_n,stable_s\n')
++    with (evidence / f'{args.evidence_stem}.csv').open('w', buffering=1) as log:
++        log.write('time_s,pelvis_height_estimate_m,torso_height_proxy_m,torso_up,gyro_speed_rad_s,joint_speed_rms_rad_s,left_foot_n,right_foot_n,stable_s,controller\n')
+         while True:
+@@ -28,4 +35,13 @@
+             if state is None:
+-                raise RuntimeError(f'No fresh G1 feedback after tick {next_tick}')
++                if time.monotonic() - last_wall > 2.0:
++                    raise RuntimeError(f'No fresh G1 feedback after tick {next_tick}')
++                continue
++            now = time.monotonic()
+             tick = int(state.tick)
++            if not internal and tick < end_tick and (now - last_wall >= 0.45 or tick - previous_tick >= 450):
++                print(f'Reacquiring low-level control after feedback gap at tick {tick}', flush=True)
++                policy.reset()
++                robot.enable()
++            last_wall = now
++            previous_tick = tick
+             if origin is None:
+@@ -34,6 +50,7 @@
+             quaternion, q, dq, gyro = observations(state)
+-            target, kp, kd = policy.step(quaternion, q, dq, gyro)
++            if not internal:
++                target, kp, kd = policy.step(quaternion, q, dq, gyro)
++                if not robot.write(target, kp, kd):
++                    raise RuntimeError('Could not publish G1 LowCmd')
+             pelvis_z, height, up = kinematics.measure(quaternion, q)
+-            if not robot.write(target, kp, kd):
+-                raise RuntimeError('Could not publish G1 LowCmd')
+             skipped = next_tick + 20 < tick
+@@ -47,20 +64,32 @@
+                 if stand_start is None:
+-                    stand_start = t
++                    stand_start = tick
+             else:
+                 stand_start = None
+-            duration = 0.0 if stand_start is None else t - stand_start
+-            best_stand = max(best_stand, duration)
+-            if duration >= 3.0 and (not stood_3s):
++            standing_ticks = 0 if stand_start is None else tick - stand_start
++            duration = standing_ticks * 0.001
++            best_stand = max(best_stand, standing_ticks)
++            if standing_ticks >= 3000 and (not stood_3s):
+                 stood_3s = True
+-                summary = {'standing_start_sim_s': round(stand_start, 3), 'standing_verified_at_sim_s': round(t, 3), 'standing_duration_sim_s': round(duration, 3), 'pelvis_height_estimate_m': round(pelvis_z, 3), 'torso_up': round(up, 4), 'foot_contact_n': [round(left, 1), round(right, 1)]}
+-                (evidence / 'g1_supine_recovery.json').write_text(json.dumps(summary, indent=2) + '\n')
++                summary = {'initial': initial, 'standing_start_sim_s': round((stand_start - origin) * 0.001, 3), 'standing_verified_at_sim_s': round(t, 3), 'standing_duration_sim_s': round(duration, 3), 'pelvis_height_estimate_m': round(pelvis_z, 3), 'torso_up': round(up, 4), 'foot_contact_n': [round(left, 1), round(right, 1)]}
++                (evidence / f'{args.evidence_stem}.json').write_text(json.dumps(summary, indent=2) + '\n')
+                 print(f'STANDING VERIFIED {json.dumps(summary)}', flush=True)
++            if switch_pending and standing_ticks >= 3000:
++                switch_pending = False
++                code = robot.stand_internally()
++                internal = code == 0
++                print(f'Internal standing request at t={t:.3f}: SDK status {code}', flush=True)
++            if internal and (up < 0.82 or pelvis_z < 0.56):
++                robot.enable()
++                policy.reset()
++                internal = False
++                print(f'Resuming low-level recovery at t={t:.3f}', flush=True)
++            controller = 'internal' if internal else 'sdk_lowcmd'
+             if t >= log_at:
+-                log.write(f'{t:.3f},{pelvis_z:.3f},{height:.3f},{up:.4f},{gyro_speed:.3f},{joint_speed:.3f},{left},{right},{duration:.3f}\n')
+-                log_at += 0.1
++                log.write(f'{t:.3f},{pelvis_z:.3f},{height:.3f},{up:.4f},{gyro_speed:.3f},{joint_speed:.3f},{left},{right},{duration:.3f},{controller}\n')
++                log_at = t + 0.1
+             if t >= print_at:
+                 print(f't={t:.2f} pelvis~{pelvis_z:.3f} torso~{height:.3f} up={up:.3f} feet={left},{right} stable={duration:.2f}', flush=True)
+-                print_at += 1.0
++                print_at = t + 1.0
+             if tick >= end_tick:
+-                print(f'Finished at sim tick {tick}; longest stable stand {best_stand:.3f} s', flush=True)
++                print(f'Finished at sim tick {tick}; longest stable stand {best_stand * 0.001:.3f} s; final stable stand {duration:.3f} s; controller={controller}', flush=True)
+                 return 0 if stood_3s else 1
+--- OB2/skills/go2-yellow-marker-follow/marker.py yellow_markers
++++ OB6/skills/go2-yellow-marker-follow/marker.py yellow_mask
+@@ -1,19 +1,3 @@
+-def yellow_markers(rgb):
++def yellow_mask(rgb):
+     r, g, b = rgb.astype(np.int16).transpose(2, 0, 1)
+-    mask = (r > 105) & (g > 90) & (r - b > 49) & (g - b > 43) & (g * 10 > r * 6) & (g * 10 < r * 13)
+-    labels, count = ndimage.label(mask)
+-    if not count:
+-        return []
+-    sizes = np.bincount(labels.ravel())
+-    result = []
+-    for i, box in enumerate(ndimage.find_objects(labels), 1):
+-        if box is None or sizes[i] < 9:
+-            continue
+-        yr, xr = box
+-        w, h = (xr.stop - xr.start, yr.stop - yr.start)
+-        if min(w, h) < 2 or not 0.17 <= w / h <= 3.0 or sizes[i] < 0.32 * w * h:
+-            continue
+-        yy, xx = np.nonzero(labels[box] == i)
+-        clipped = min(xr.start, yr.start, rgb.shape[0] - yr.stop, rgb.shape[1] - xr.stop) <= 1
+-        result.append(Marker(xr.start + float(xx.mean()), yr.start + float(yy.mean()), w, h, int(sizes[i]), clipped))
+-    return sorted(result, key=lambda m: m.area, reverse=True)
++    return (r > 105) & (g > 90) & (r - b > 49) & (g - b > 43) & (g * 10 > r * 6) & (g * 10 < r * 13)
+--- OB4/skills/g1-supine-recovery/get_up.py control
++++ OB7/skills/g1-supine-recovery/get_up.py control
+@@ -1,2 +1,2 @@
+-def control(args, robot, policy, feet, kinematics):
++def control(args, robot, policy, feet, kinematics, behavior=None):
+     state = robot.read(0, 10.0)
+@@ -85,2 +85,5 @@
+                 print(f'Resuming low-level recovery at t={t:.3f}', flush=True)
++            if internal and behavior is not None:
++                effort = np.array([motor.tau_est for motor in state.motor_state[:29]])
++                behavior.update(tick, robot, q, effort, stable, standing_ticks)
+             controller = 'internal' if internal else 'sdk_lowcmd'
+--- NA1/follow.py yellow_blobs
++++ NA2/follow.py yellow_blobs
+@@ -28,4 +28,5 @@
+         fill = n / (w * h)
+-        if 6 <= n < 7000 and 0.24 < w / h < 3.5 and (fill > 0.28):
+-            candidates.append((2 * sx / n, 2 * sy / n, 4 * n, 2 * w, 2 * h, fill))
++        if 12 <= n < 9500 and w >= 5 and (h >= 5) and (0.24 < w / h < 3.5) and (fill > 0.38):
++            clipped_top = y0 <= 1
++            candidates.append((2 * sx / n, 2 * sy / n, 4 * n, 2 * w, 2 * h, fill, clipped_top))
+     return candidates
+--- NA1/follow.py Target.update
++++ NA2/follow.py Target.update
+@@ -2,6 +2,4 @@
+     elapsed = t - self.stamp
+-    if self.position is None or elapsed > 1.6:
+-        self.history.clear()
++    if self.position is None:
+         self.position = measurement
+-        self.velocity[:] = 0
+     else:
+@@ -10,10 +8,11 @@
+         distance = np.linalg.norm(residual)
+-        if distance > max(1.05, 2.0 * elapsed):
+-            return
+-        self.position = prior + 0.49 * residual
++        if distance > min(4.5, 0.48 + 0.7 * elapsed):
++            return False
++        gain = 0.46 if elapsed < 0.45 else 0.8
++        self.position = prior + gain * residual
+         if elapsed >= 0.045:
+-            self.velocity = 0.88 * self.velocity + 0.13 / elapsed * residual
++            self.velocity = 0.88 * self.velocity + 0.12 / elapsed * residual
+             speed = np.linalg.norm(self.velocity)
+-            if speed > 1.45:
+-                self.velocity *= 1.45 / speed
++            if speed > 0.85:
++                self.velocity *= 0.85 / speed
+     self.stamp = t
+@@ -22 +21,2 @@
+         self.history.popleft()
++    return True
+--- NA2/follow.py yellow_blobs
++++ NA5/yellow_circle.py find_disks
+@@ -1,32 +1,38 @@
+-def yellow_blobs(image):
+-    rgb = np.asarray(image)[::2, ::2].astype(np.int16)
+-    r, g, b = rgb.transpose(2, 0, 1)
+-    mask = (r >= 110) & (g >= 100) & (g * 100 >= r * 67) & (r * 100 >= g * 89)
+-    mask &= (np.minimum(r, g) - b > 43) & (b * 100 < np.minimum(r, g) * 70)
+-    rows, cols = mask.shape
++def find_disks(rgb, depth, intrinsics, transform):
++    r, g, b = np.moveaxis(rgb.astype(np.int16), -1, 0)
++    mask = (r >= 105) & (g >= 95) & (100 * g > 64 * r) & (100 * r > 74 * g)
++    mask &= (np.minimum(r, g) - b > 44) & (100 * b < 72 * np.minimum(r, g))
++    marks, count = ndimage.label(mask)
++    fx, fy, cx, cy = intrinsics
++    camera_rotation = rotation(transform.rotation)
++    camera_position = xyz(transform.translation)
+     candidates = []
+-    for y, x in zip(*np.nonzero(mask)):
+-        if not mask[y, x]:
++    for label, bounds in enumerate(ndimage.find_objects(marks, count), 1):
++        rows, cols = bounds
++        height, width = (rows.stop - rows.start, cols.stop - cols.start)
++        if min(height, width) < 4:
+             continue
+-        stack = [(y, x)]
+-        mask[y, x] = False
+-        sx = sy = n = 0
+-        x0 = x1 = x
+-        y0 = y1 = y
+-        while stack:
+-            yy, xx = stack.pop()
+-            n += 1
+-            sx += xx
+-            sy += yy
+-            x0, x1 = (min(x0, xx), max(x1, xx))
+-            y0, y1 = (min(y0, yy), max(y1, yy))
+-            for ny, nx in ((yy - 1, xx), (yy + 1, xx), (yy, xx - 1), (yy, xx + 1)):
+-                if 0 <= ny < rows and 0 <= nx < cols and mask[ny, nx]:
+-                    mask[ny, nx] = False
+-                    stack.append((ny, nx))
+-        w, h = (x1 - x0 + 1, y1 - y0 + 1)
+-        fill = n / (w * h)
+-        if 12 <= n < 9500 and w >= 5 and (h >= 5) and (0.24 < w / h < 3.5) and (fill > 0.38):
+-            clipped_top = y0 <= 1
+-            candidates.append((2 * sx / n, 2 * sy / n, 4 * n, 2 * w, 2 * h, fill, clipped_top))
+-    return candidates
++        vv, uu = np.nonzero(marks[bounds] == label)
++        if len(uu) < 20 or len(uu) < 0.3 * width * height:
++            continue
++        u, v = (uu + cols.start, vv + rows.start)
++        d = depth[v, u].astype(float)
++        good = np.isfinite(d) & (d > 0.28) & (d < 6)
++        if np.count_nonzero(good) < 0.6 * len(d):
++            continue
++        u, v, d = (u[good], v[good], d[good])
++        optical = np.column_stack(((u - cx) * d / fx, (v - cy) * d / fy, d))
++        world = camera_position + camera_rotation.apply(optical)
++        z = float(np.median(world[:, 2]))
++        level = abs(world[:, 2] - z) < 0.06
++        if np.mean(level) < 0.85 or z > 0.3:
++            continue
++        weights = d[level] ** 3
++        center = np.average(world[level], axis=0, weights=weights)
++        diameter = np.ptp(world[level, :2], axis=0)
++        clipped = rows.start < 2 or cols.start < 2 or rows.stop > rgb.shape[0] - 2 or (cols.stop > rgb.shape[1] - 2)
++        if max(diameter) > 1.6 or min(diameter) < 0.08:
++            continue
++        shape = min(diameter) / max(diameter)
++        candidates.append((shape * math.sqrt(len(d)), center, clipped, [int(x) for x in (cols.start, rows.start, width, height)], np.round(diameter, 3).tolist()))
++    return sorted(candidates, key=lambda entry: entry[0], reverse=True)
+--- NA5/yellow_circle.py find_disks
++++ NA6/go2_marker.py yellow_mask
+@@ -1,38 +1,4 @@
+-def find_disks(rgb, depth, intrinsics, transform):
+-    r, g, b = np.moveaxis(rgb.astype(np.int16), -1, 0)
+-    mask = (r >= 105) & (g >= 95) & (100 * g > 64 * r) & (100 * r > 74 * g)
+-    mask &= (np.minimum(r, g) - b > 44) & (100 * b < 72 * np.minimum(r, g))
+-    marks, count = ndimage.label(mask)
+-    fx, fy, cx, cy = intrinsics
+-    camera_rotation = rotation(transform.rotation)
+-    camera_position = xyz(transform.translation)
+-    candidates = []
+-    for label, bounds in enumerate(ndimage.find_objects(marks, count), 1):
+-        rows, cols = bounds
+-        height, width = (rows.stop - rows.start, cols.stop - cols.start)
+-        if min(height, width) < 4:
+-            continue
+-        vv, uu = np.nonzero(marks[bounds] == label)
+-        if len(uu) < 20 or len(uu) < 0.3 * width * height:
+-            continue
+-        u, v = (uu + cols.start, vv + rows.start)
+-        d = depth[v, u].astype(float)
+-        good = np.isfinite(d) & (d > 0.28) & (d < 6)
+-        if np.count_nonzero(good) < 0.6 * len(d):
+-            continue
+-        u, v, d = (u[good], v[good], d[good])
+-        optical = np.column_stack(((u - cx) * d / fx, (v - cy) * d / fy, d))
+-        world = camera_position + camera_rotation.apply(optical)
+-        z = float(np.median(world[:, 2]))
+-        level = abs(world[:, 2] - z) < 0.06
+-        if np.mean(level) < 0.85 or z > 0.3:
+-            continue
+-        weights = d[level] ** 3
+-        center = np.average(world[level], axis=0, weights=weights)
+-        diameter = np.ptp(world[level, :2], axis=0)
+-        clipped = rows.start < 2 or cols.start < 2 or rows.stop > rgb.shape[0] - 2 or (cols.stop > rgb.shape[1] - 2)
+-        if max(diameter) > 1.6 or min(diameter) < 0.08:
+-            continue
+-        shape = min(diameter) / max(diameter)
+-        candidates.append((shape * math.sqrt(len(d)), center, clipped, [int(x) for x in (cols.start, rows.start, width, height)], np.round(diameter, 3).tolist()))
+-    return sorted(candidates, key=lambda entry: entry[0], reverse=True)
++def yellow_mask(image):
++    red, green, blue = np.asarray(image).astype(np.int16).transpose(2, 0, 1)
++    weak = np.minimum(red, green)
++    return (red >= 100) & (green >= 86) & (100 * green >= 66 * red) & (100 * red >= 84 * green) & (weak - blue >= 36) & (100 * blue < 75 * weak)
+--- NA5/yellow_circle.py find_disks
++++ NA7/press_vision.py buttons
+@@ -1,5 +1,5 @@
+-def find_disks(rgb, depth, intrinsics, transform):
++def buttons(rgb, depth, intrinsics, transform):
+     r, g, b = np.moveaxis(rgb.astype(np.int16), -1, 0)
+-    mask = (r >= 105) & (g >= 95) & (100 * g > 64 * r) & (100 * r > 74 * g)
+-    mask &= (np.minimum(r, g) - b > 44) & (100 * b < 72 * np.minimum(r, g))
++    mask = (r >= 95) & (g >= 85) & (100 * g > 60 * r) & (100 * r > 69 * g)
++    mask &= (np.minimum(r, g) - b > 38) & (100 * b < 76 * np.minimum(r, g))
+     marks, count = ndimage.label(mask)
+@@ -7,3 +7,3 @@
+     camera_rotation = rotation(transform.rotation)
+-    camera_position = xyz(transform.translation)
++    camera = xyz(transform.translation)
+     candidates = []
+@@ -11,7 +11,4 @@
+         rows, cols = bounds
+-        height, width = (rows.stop - rows.start, cols.stop - cols.start)
+-        if min(height, width) < 4:
+-            continue
+         vv, uu = np.nonzero(marks[bounds] == label)
+-        if len(uu) < 20 or len(uu) < 0.3 * width * height:
++        if len(uu) < 12:
+             continue
+@@ -19,20 +16,25 @@
+         d = depth[v, u].astype(float)
+-        good = np.isfinite(d) & (d > 0.28) & (d < 6)
+-        if np.count_nonzero(good) < 0.6 * len(d):
++        good = np.isfinite(d)
++        if np.count_nonzero(good) < 8:
+             continue
+         u, v, d = (u[good], v[good], d[good])
++        good = abs(d - np.median(d)) < 0.075
++        u, v, d = (u[good], v[good], d[good])
++        if len(d) < 8:
++            continue
+         optical = np.column_stack(((u - cx) * d / fx, (v - cy) * d / fy, d))
+-        world = camera_position + camera_rotation.apply(optical)
+-        z = float(np.median(world[:, 2]))
+-        level = abs(world[:, 2] - z) < 0.06
+-        if np.mean(level) < 0.85 or z > 0.3:
+-            continue
+-        weights = d[level] ** 3
+-        center = np.average(world[level], axis=0, weights=weights)
+-        diameter = np.ptp(world[level, :2], axis=0)
+-        clipped = rows.start < 2 or cols.start < 2 or rows.stop > rgb.shape[0] - 2 or (cols.stop > rgb.shape[1] - 2)
+-        if max(diameter) > 1.6 or min(diameter) < 0.08:
+-            continue
+-        shape = min(diameter) / max(diameter)
+-        candidates.append((shape * math.sqrt(len(d)), center, clipped, [int(x) for x in (cols.start, rows.start, width, height)], np.round(diameter, 3).tolist()))
+-    return sorted(candidates, key=lambda entry: entry[0], reverse=True)
++        world = planar_face(camera + camera_rotation.apply(optical))
++        center = world.mean(axis=0)
++        _, sigmas, axes = np.linalg.svd(world - center, full_matrices=False)
++        projection = (world - center) @ axes[:2].T
++        center += 0.5 * (projection.max(axis=0) + projection.min(axis=0)) @ axes[:2]
++        normal = axes[-1]
++        if normal @ (camera - center) < 0:
++            normal = -normal
++        spread = (world - center) @ axes[:2].T
++        size = np.ptp(spread, axis=0)
++        box = [int(u.min()), int(v.min()), int(np.ptp(u) + 1), int(np.ptp(v) + 1)]
++        clipped = u.min() < 1 or v.min() < 1 or u.max() >= rgb.shape[1] - 1 or (v.max() >= rgb.shape[0] - 1)
++        if 0.25 < center[2] < 1.48 and 0.012 < size[1] <= size[0] < 0.35 and (sigmas[-1] / np.sqrt(len(world)) < 0.018):
++            candidates.append((len(d), center, normal, size, box, clipped))
++    return sorted(candidates, key=lambda item: item[0], reverse=True)
+--- NB1/follow.py marker_candidates
++++ NB2/badge_follow.py marker_candidates
+@@ -3,5 +3,5 @@
+     yellow = np.minimum(r, g)
+-    mask = (r > 115) & (g > 105) & (r > 0.81 * g) & (g > 0.66 * r)
+-    mask &= (yellow - b > 34) & (b < 0.75 * yellow)
+-    labels, count = ndimage.label(mask)
++    mask = (r > 30) & (g > 27) & (r > 0.9 * g) & (r < 1.34 * g)
++    mask &= (yellow - b > 24) & (b < 0.5 * yellow)
++    labels, count = ndimage.label(mask, structure=np.ones((3, 3), dtype=bool))
+     if not count:
+@@ -12,3 +12,3 @@
+         size = sizes[index]
+-        if box is None or size < 13 or size > 20000:
++        if box is None or size < 32 or size > 19000:
+             continue
+@@ -16,6 +16,6 @@
+         width, height = (cols.stop - cols.start, rows.stop - rows.start)
+-        if min(width, height) < 3 or not 0.44 < width / height < 2.1:
++        if height < 8 or width < 3 or (not 0.1 < width / height < 1.8):
+             continue
+         fill = size / (width * height)
+-        if fill < 0.39:
++        if fill < 0.31:
+             continue
+@@ -23,3 +23,3 @@
+         x, y = (cols.start + xs.mean(), rows.start + ys.mean())
+-        quality = math.sqrt(size) * fill * math.exp(-0.45 * abs(math.log(width / height)))
++        quality = math.sqrt(size) * fill * math.exp(-0.2 * abs(math.log(width / height)))
+         markers.append((x, y, int(size), quality))
+--- NB1/follow.py TargetTracker.observe
++++ NB2/badge_follow.py TargetTracker.observe
+@@ -44 +44,3 @@
+     self.time = t
++    if not self.trail or np.linalg.norm(self.pos - self.trail[-1]) > 0.13:
++        self.trail.append(self.pos.copy())
+--- NB2/badge_follow.py marker_candidates
++++ NB5/approach_yellow.py marker
+@@ -1,26 +1,45 @@
+-def marker_candidates(image):
+-    r, g, b = np.asarray(image).astype(np.int16).transpose(2, 0, 1)
++def marker(rgb, depth, intrinsic, origin, orientation):
++    r, g, b = rgb.astype(np.int16).transpose(2, 0, 1)
+     yellow = np.minimum(r, g)
+-    mask = (r > 30) & (g > 27) & (r > 0.9 * g) & (r < 1.34 * g)
+-    mask &= (yellow - b > 24) & (b < 0.5 * yellow)
+-    labels, count = ndimage.label(mask, structure=np.ones((3, 3), dtype=bool))
++    mask = (yellow >= 45) & (r >= 0.84 * g) & (g >= 0.6 * r)
++    mask &= (yellow - b >= 24) & (b < 0.64 * yellow)
++    labels, count = ndimage.label(mask, np.ones((3, 3)))
+     if not count:
+-        return []
+-    sizes = np.bincount(labels.ravel())[1:]
+-    markers = []
+-    for index, box in enumerate(ndimage.find_objects(labels)):
+-        size = sizes[index]
+-        if box is None or size < 32 or size > 19000:
++        return None
++    sizes = np.bincount(labels.ravel())
++    height, width = depth.shape
++    fx, fy, cx, cy = intrinsic
++    best = None
++    for i, box in enumerate(ndimage.find_objects(labels), start=1):
++        if box is None or sizes[i] < 16:
+             continue
+         rows, cols = box
+-        width, height = (cols.stop - cols.start, rows.stop - rows.start)
+-        if height < 8 or width < 3 or (not 0.1 < width / height < 1.8):
++        h, w = (rows.stop - rows.start, cols.stop - cols.start)
++        if min(h, w) < 3 or sizes[i] / (h * w) < 0.33:
+             continue
+-        fill = size / (width * height)
+-        if fill < 0.31:
++        y, x = np.nonzero(labels[box] == i)
++        y, x = (y + rows.start, x + cols.start)
++        z = depth[y, x]
++        valid = np.isfinite(z) & (z > 0.27) & (z < 6.01)
++        if np.count_nonzero(valid) < max(12, sizes[i] * 0.5):
+             continue
+-        ys, xs = np.nonzero(labels[box] == index + 1)
+-        x, y = (cols.start + xs.mean(), rows.start + ys.mean())
+-        quality = math.sqrt(size) * fill * math.exp(-0.2 * abs(math.log(width / height)))
+-        markers.append((x, y, int(size), quality))
+-    return markers
++        x, y, z = (x[valid], y[valid], z[valid])
++        points = origin + orientation.apply(np.column_stack(((x - cx) * z / fx, (y - cy) * z / fy, z)))
++        z0 = np.median(points[:, 2])
++        flat = np.abs(points[:, 2] - z0) < 0.035
++        if np.mean(flat) < 0.75:
++            continue
++        points = points[flat]
++        lo, hi = np.quantile(points, [0.02, 0.98], axis=0)
++        diameter = float(max(hi[:2] - lo[:2]))
++        if not 0.035 < diameter < 0.95:
++            continue
++        center = np.mean(points, axis=0)
++        clipped = rows.start < 2 or rows.stop > height - 2 or cols.start < 2 or (cols.stop > width - 2)
++        quality = math.sqrt(sizes[i]) / (1 + 6 * abs(z0))
++        if clipped:
++            quality *= 0.3
++        detail = (round(float(x.mean())), round(float(y.mean())), int(sizes[i]), round(diameter, 3), round(float(z0), 3), clipped)
++        if best is None or quality > best[0]:
++            best = (quality, center, detail)
++    return best
+--- NB5/approach_yellow.py marker
++++ NB6/go2_yellow_vision.py yellow_regions
+@@ -1,45 +1,7 @@
+-def marker(rgb, depth, intrinsic, origin, orientation):
+-    r, g, b = rgb.astype(np.int16).transpose(2, 0, 1)
++def yellow_regions(image):
++    r, g, b = np.asarray(image).astype(np.int16).transpose(2, 0, 1)
+     yellow = np.minimum(r, g)
+-    mask = (yellow >= 45) & (r >= 0.84 * g) & (g >= 0.6 * r)
+-    mask &= (yellow - b >= 24) & (b < 0.64 * yellow)
+-    labels, count = ndimage.label(mask, np.ones((3, 3)))
+-    if not count:
+-        return None
+-    sizes = np.bincount(labels.ravel())
+-    height, width = depth.shape
+-    fx, fy, cx, cy = intrinsic
+-    best = None
+-    for i, box in enumerate(ndimage.find_objects(labels), start=1):
+-        if box is None or sizes[i] < 16:
+-            continue
+-        rows, cols = box
+-        h, w = (rows.stop - rows.start, cols.stop - cols.start)
+-        if min(h, w) < 3 or sizes[i] / (h * w) < 0.33:
+-            continue
+-        y, x = np.nonzero(labels[box] == i)
+-        y, x = (y + rows.start, x + cols.start)
+-        z = depth[y, x]
+-        valid = np.isfinite(z) & (z > 0.27) & (z < 6.01)
+-        if np.count_nonzero(valid) < max(12, sizes[i] * 0.5):
+-            continue
+-        x, y, z = (x[valid], y[valid], z[valid])
+-        points = origin + orientation.apply(np.column_stack(((x - cx) * z / fx, (y - cy) * z / fy, z)))
+-        z0 = np.median(points[:, 2])
+-        flat = np.abs(points[:, 2] - z0) < 0.035
+-        if np.mean(flat) < 0.75:
+-            continue
+-        points = points[flat]
+-        lo, hi = np.quantile(points, [0.02, 0.98], axis=0)
+-        diameter = float(max(hi[:2] - lo[:2]))
+-        if not 0.035 < diameter < 0.95:
+-            continue
+-        center = np.mean(points, axis=0)
+-        clipped = rows.start < 2 or rows.stop > height - 2 or cols.start < 2 or (cols.stop > width - 2)
+-        quality = math.sqrt(sizes[i]) / (1 + 6 * abs(z0))
+-        if clipped:
+-            quality *= 0.3
+-        detail = (round(float(x.mean())), round(float(y.mean())), int(sizes[i]), round(diameter, 3), round(float(z0), 3), clipped)
+-        if best is None or quality > best[0]:
+-            best = (quality, center, detail)
+-    return best
++    mask = (yellow >= 40) & (r >= 0.85 * g) & (g >= 0.66 * r)
++    mask &= (yellow - b >= 23) & (b < 0.64 * yellow)
++    labels, _ = ndimage.label(mask, structure=np.ones((3, 3), dtype=bool))
++    return (labels, np.bincount(labels.ravel()))
+--- NB5/approach_yellow.py marker
++++ NB7/side_button.py yellow_button
+@@ -1,45 +1,33 @@
+-def marker(rgb, depth, intrinsic, origin, orientation):
+-    r, g, b = rgb.astype(np.int16).transpose(2, 0, 1)
+-    yellow = np.minimum(r, g)
+-    mask = (yellow >= 45) & (r >= 0.84 * g) & (g >= 0.6 * r)
+-    mask &= (yellow - b >= 24) & (b < 0.64 * yellow)
++def yellow_button(rgb, depth, intrinsic, origin, orientation):
++    red, green, blue = rgb.astype(np.int16).transpose(2, 0, 1)
++    yellow = np.minimum(red, green)
++    mask = (yellow >= 45) & (red >= 0.84 * green) & (green >= 0.6 * red)
++    mask &= (yellow - blue >= 24) & (blue < 0.64 * yellow)
+     labels, count = ndimage.label(mask, np.ones((3, 3)))
+-    if not count:
+-        return None
+-    sizes = np.bincount(labels.ravel())
+-    height, width = depth.shape
+     fx, fy, cx, cy = intrinsic
+     best = None
+-    for i, box in enumerate(ndimage.find_objects(labels), start=1):
+-        if box is None or sizes[i] < 16:
++    for index, box in enumerate(ndimage.find_objects(labels), 1):
++        y, x = np.nonzero(labels[box] == index)
++        if len(x) < 12:
+             continue
+-        rows, cols = box
+-        h, w = (rows.stop - rows.start, cols.stop - cols.start)
+-        if min(h, w) < 3 or sizes[i] / (h * w) < 0.33:
++        y, x = (y + box[0].start, x + box[1].start)
++        z = depth[y, x]
++        valid = np.isfinite(z) & (z > 0.28) & (z < 6)
++        if np.count_nonzero(valid) < max(8, 0.5 * len(x)):
+             continue
+-        y, x = np.nonzero(labels[box] == i)
+-        y, x = (y + rows.start, x + cols.start)
+-        z = depth[y, x]
+-        valid = np.isfinite(z) & (z > 0.27) & (z < 6.01)
+-        if np.count_nonzero(valid) < max(12, sizes[i] * 0.5):
++        z0 = np.median(z[valid])
++        valid &= abs(z - z0) < 0.09
++        x, y, z = (x[valid], y[valid], z[valid])
++        if len(x) < 8:
+             continue
+-        x, y, z = (x[valid], y[valid], z[valid])
+         points = origin + orientation.apply(np.column_stack(((x - cx) * z / fx, (y - cy) * z / fy, z)))
+-        z0 = np.median(points[:, 2])
+-        flat = np.abs(points[:, 2] - z0) < 0.035
+-        if np.mean(flat) < 0.75:
++        center, normal, radius, fit = button_face(points, x, y, rgb.shape[:2], origin)
++        if center is None:
+             continue
+-        points = points[flat]
+-        lo, hi = np.quantile(points, [0.02, 0.98], axis=0)
+-        diameter = float(max(hi[:2] - lo[:2]))
+-        if not 0.035 < diameter < 0.95:
+-            continue
+-        center = np.mean(points, axis=0)
+-        clipped = rows.start < 2 or rows.stop > height - 2 or cols.start < 2 or (cols.stop > width - 2)
+-        quality = math.sqrt(sizes[i]) / (1 + 6 * abs(z0))
+-        if clipped:
+-            quality *= 0.3
+-        detail = (round(float(x.mean())), round(float(y.mean())), int(sizes[i]), round(diameter, 3), round(float(z0), 3), clipped)
+-        if best is None or quality > best[0]:
+-            best = (quality, center, detail)
++        clipped = bool(np.any(x < 2) or np.any(y < 2) or np.any(x > rgb.shape[1] - 3) or np.any(y > rgb.shape[0] - 3))
++        gap = panel_gap(rgb, depth, intrinsic, origin, orientation, center, normal, radius, box, mask)
++        detail = (normal, len(x), np.ptp(points, axis=0), clipped, (float(x.mean()), float(y.mean())), radius, fit, gap)
++        score = len(x) * (0.6 if clipped else 1)
++        if best is None or score > best[0]:
++            best = (score, center, detail)
+     return best

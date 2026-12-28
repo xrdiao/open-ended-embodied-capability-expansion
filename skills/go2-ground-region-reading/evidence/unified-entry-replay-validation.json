@@ -1,0 +1,15 @@
+{
+  "level": "replay",
+  "implementation_sha256": "adfb8d6d4e85ac9e930d776dbd80a6d9b92387dd699a33689f0aab0f7f0966e1",
+  "source_frame_sha256": [
+    "646e59008976738b124df62a7ce3c01946bd003be0ce051c54d7d93fab1a92cc",
+    "8b56e850a05b99d5a2df8e6cca7cedd0599e466df03096eee272385315ef2339",
+    "d134e517a1cb1b45139ad72850991c818258f8b27fcefc1edd126e8febdd8d9f"
+  ],
+  "effective_source_count": 3,
+  "crop_match": "Pixel equality with the existing rectifier on all effective samples.",
+  "out_of_view": "degraded",
+  "epoch_mismatch": "rejected",
+  "source_skew": "rejected",
+  "candidate_without_opt_in": "rejected"
+}

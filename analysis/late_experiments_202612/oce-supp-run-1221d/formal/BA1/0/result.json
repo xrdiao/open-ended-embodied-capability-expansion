@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 13.4, "steps": 670, "status": "done", "events": [], "reported": {"tag": "P-CPZ9S", "readings": [76]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 1.1654950220836326}

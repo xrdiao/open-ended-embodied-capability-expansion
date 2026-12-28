@@ -1,0 +1,29 @@
+{
+  "schema": "same_source_gauge_replay_v1",
+  "valid_cases": [
+    {
+      "legacy_matches": true,
+      "official_source_hashes_checked": true,
+      "public_receipt_fingerprint": "da560be08fa705cb37671f92f522b2e39d9a11fcb22c9f09cecbfda5a1c2f898"
+    },
+    {
+      "legacy_matches": true,
+      "official_source_hashes_checked": true,
+      "public_receipt_fingerprint": "44257bf7f06719584de22d2d1f1296de481b340925d0380bbf3b6900e7d8cd82"
+    },
+    {
+      "legacy_matches": true,
+      "official_source_hashes_checked": true,
+      "public_receipt_fingerprint": "42940e1fde027258e046de1be786f71dc484e95f8c62f9a5cb7ac55f21c937ce"
+    },
+    {
+      "legacy_matches": true,
+      "official_source_hashes_checked": true,
+      "public_receipt_fingerprint": "d2f5f0df100a53e60e772d7491f185a555d515c01345aa204e0a2bca48fbef5b"
+    }
+  ],
+  "same_run_report_replays": 3,
+  "mixed_runs_rejected": true,
+  "duplicate_target_rejected": true,
+  "wrong_target_rejected": true
+}

@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 180, "steps": 9000, "wall_s": 600, "cpu_s": 360}, "simulation_seconds": 9.92, "steps": 496, "status": "done", "events": [], "reported": {"position": [3.8476359223174064, 0.025850988902468355, 1.0425617511570386], "stable_seconds": 1.42}, "visits": [], "pressed": [], "recorded": false, "seconds": 3.2761993270833045}

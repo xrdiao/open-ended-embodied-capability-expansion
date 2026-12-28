@@ -1,0 +1,2672 @@
+{
+  "R1-supine": {
+    "run": "formal_20261214T023956959235Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "6898e64ef6360337d6e07c62a0de635ae743cf9e5861f32a78ca03e0f3caa337",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 4.324226325155442,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 2.3343396782508234,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.0033433967825082346
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.6656638511497435,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.3970784819949952,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.6656638511497435,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.579999999999828,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.4499999999999518,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "retained"
+  },
+  "R1-prone": {
+    "run": "formal_20261214T024050462013Z",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "326d819d87b653c4aa4473041c23acc497fd3126be1cdc08b0e95f5e21283bc4",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 5.339827590930118,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.0033982759093011783
+    },
+    "nonfoot": {
+      "peak_BW": 3.153390768181709,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.011533907681817088
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.9993820671753001,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.9993820671753001,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.5458084287123274,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 9.749999999999478,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 1.3750892666621568,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.4699999999999496,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "R1-side": {
+    "run": "formal_20261214T024143960079Z",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "e5f985cda68824c5b464bcbeaf9448227edbc6332b303c202e4dce19c885e7d6",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 4.404710129500554,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 2.6110292449976096,
+      "samples": 3,
+      "above_s": 0.03,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.008205965842432389
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.709440102380153,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.06334795956250092,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_knee_joint",
+          "peak_excess_deg": 0.29824629041076145,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_excess_deg": 0.6299716465875932,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.3630243131113542,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.709440102380153,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 11.469999999999498,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 2.839009787913998,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.3899999999999584,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "R1-h1": {
+    "run": "formal_20261214T024237662618Z",
+    "pose": "h1",
+    "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "trace_sha256": "fb9c0ba44152383abcbdb94d5476b23b540fd61b55cc83e682186eadc0899abc",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 5.507594102429801,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.005075941024298008
+    },
+    "nonfoot": {
+      "peak_BW": 3.6622375055665506,
+      "samples": 2,
+      "above_s": 0.02,
+      "longest_s": 0.02,
+      "positive_excess_BWs": 0.01828000953063683
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.5514162428903341,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.15367728219480392,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.5514162428903341,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.539999999999832,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.439999999999953,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "R1-h2": {
+    "run": "formal_20261214T024331165436Z",
+    "pose": "h2",
+    "initial_sha256": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb",
+    "trace_sha256": "13ea76c925898d2e8467fff2f7e76c32f65d78e8f6a9ea9e3603f9674932b4a1",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 5.165804667525454,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.001658046675254541
+    },
+    "nonfoot": {
+      "peak_BW": 1.9927201948884696,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 1.4368617095489309,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 1.4368617095489309,
+          "duration_over_1deg_s": 0.039999999999995595,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.4887935917201378,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 9.859999999999467,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 1.3809000233923656,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.419999999999955,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "R1-reuse": {
+    "run": "formal_20261214T024446165030Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "124453ff554d663016621685a88460ddce11b5dec65aae0b76fd2d9f8ecd2fb7",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 6.3258272749137285,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.013258272749137285
+    },
+    "nonfoot": {
+      "peak_BW": 4.176804859797134,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.021768048597971337
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.6602996374950717,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.17145545589444078,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.6602996374950717,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.299999999999859,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.055785229453257305,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.429999999999954,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C1-supine": {
+    "run": "formal_20261214T032720229376Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "cf89bb8482723778810b8f30a4547cd01af22d17bfd8d680dbdf30dc8f9610ae",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.536096694854252,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.5769953494724227,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.7113527552129476,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.7113527552129476,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.4804527774885655,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.119999999999878,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 1.420000000000001,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "retained"
+  },
+  "C1-prone": {
+    "run": "formal_20261214T032737800347Z",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "8ef6a3dfb75ad6cb5f83808dd2e990643ecea74671af1c12701e4b1c85014cc4",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.3484860772565077,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.5560599630737648,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.37078998481143566,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.37078998481143566,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 7.939999999999678,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 5.024755399266624,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.4999999999999463,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "C1-side": {
+    "run": "formal_20261214T032752455595Z",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "05bfa918b7f6e9e7fc5ff7f678d922a2ce66e1b0aea8721ee06dd918e5949453",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.1111361591268696,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.7940713541120823,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.7280046563334956,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.051340467481269476,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_knee_joint",
+          "peak_excess_deg": 0.4042629711360714,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.5624871138989672,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.7280046563334956,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.059999999999885,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 4.213934734918209,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 1.460000000000001,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "C1-h1": {
+    "run": "formal_20261214T032805317469Z",
+    "pose": "h1",
+    "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "trace_sha256": "fe471f0e2cc3b4f948dc8c1cfd838c5764c50bc78b43035ad87ce3044cb95571",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.7414309766368152,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.3989234106287112,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.7370973316007272,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.7370973316007272,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.5189676999272381,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 5.73999999999992,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 1.430000000000001,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C1-h2": {
+    "run": "formal_20261214T032817518795Z",
+    "pose": "h2",
+    "initial_sha256": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb",
+    "trace_sha256": "43b86a0340a8b9f440c8682efc6a6808da3d448c7182f690c4aef0e8d8976c64",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.4845484062572187,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.5367546568943704,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.31501710964069474,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.31501710964069474,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 7.969999999999675,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 5.438272121931087,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.519999999999944,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C1-reuse": {
+    "run": "formal_20261214T032917261511Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "d52d9cfd0cca81c72d08cad551d6501b5aa539806396a36e833cff299f9e7e22",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 4.200071657089723,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.6427294789811808,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.8336614872116501,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.8336614872116501,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.5160363304527801,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 5.989999999999892,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 1.430000000000001,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C2-supine": {
+    "run": "formal_20261214T040711767735Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "a3355d5125fafc96ab523d671bf48a66e73fe1a139e415cb97983b83e4150240",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.1222195118188423,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.3765183930038163,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.46725973141209476,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.46725973141209476,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.30386981674835756,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 9.239999999999535,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.9883604867650302,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.4599999999999507,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "retained"
+  },
+  "C2-prone": {
+    "run": "formal_20261214T040726371225Z",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "bff1a0bc003b988caa502b1a664dc29662074b19e3780a90c4d5477971f65e08",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 4.594848549653892,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 3.6582552776955857,
+      "samples": 5,
+      "above_s": 0.05,
+      "longest_s": 0.03,
+      "positive_excess_BWs": 0.03587708248657885
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.7128883166313125,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.5169009643106944,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.7128883166313125,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 9.19999999999954,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 8.57581597981463,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.4899999999999474,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "C2-side": {
+    "run": "formal_20261214T040740860944Z",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "2b0923ede97adb204336a53228c90501fee627e1e5d6e2f1cfb731bb4b9bf947",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.35054902457003,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 2.479031579583002,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.00479031579583002
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.7097305686542482,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.0946833584541169,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 0.7097305686542482,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.333932253099228,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.05082691944495655,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 11.029999999999351,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.6313979216297362,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.3799999999999595,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "C2-h1": {
+    "run": "formal_20261214T040757434371Z",
+    "pose": "h1",
+    "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "trace_sha256": "bde255035094e7ff9c8a74951cc0120e1c8f5a9dbbbcfba6cff6a79f713e20f4",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.0763628391103333,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.332240057054787,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.5362458442487861,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.5362458442487861,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.3010793881431365,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 8.18999999999965,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 2.774950545803817,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.4499999999999518,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C2-h2": {
+    "run": "formal_20261214T040810901288Z",
+    "pose": "h2",
+    "initial_sha256": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb",
+    "trace_sha256": "b7e099c4b253e5f4cf049dcf7b6fe4054740652da13c9df4d7b9507f143fd784",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.3385143439302585,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 3.3385143439302585,
+      "samples": 4,
+      "above_s": 0.04,
+      "longest_s": 0.02,
+      "positive_excess_BWs": 0.027233634254092892
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.9007419705358976,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.5705692194759194,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.9007419705358976,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 8.969999999999565,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 4.171105501521918,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.3699999999999606,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C2-reuse": {
+    "run": "formal_20261214T040854281143Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "f92ceb04ef67f00726e4b96a7e6624545011f3e657ad9c74f747f0e6b38f912c",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.674451270212464,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.5630410778738104,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.5677415432236463,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.5677415432236463,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.3180041814914522,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 9.219999999999537,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 1.4161847176035096,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.4499999999999518,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "R2-supine": {
+    "run": "formal_20261214T044832840650Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "fa57a9f1def13356d1f3f7711542b4393b12fe3c4bdcf8e223edeab3cb9ee47a",
+    "task": "PASS",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": true,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 12.430576669724184,
+      "samples": 3,
+      "above_s": 0.03,
+      "longest_s": 0.02,
+      "positive_excess_BWs": 0.10657048910384265
+    },
+    "nonfoot": {
+      "peak_BW": 12.430576669724184,
+      "samples": 17,
+      "above_s": 0.17,
+      "longest_s": 0.06,
+      "positive_excess_BWs": 0.31981143755462066
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.466652344697874,
+      "max_span_over_1deg_s": 0.09999999999998899,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_excess_deg": 0.9102146258868532,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.466652344697874,
+          "duration_over_1deg_s": 0.23999999999997357,
+          "max_span_over_1deg_s": 0.09999999999998899
+        },
+        {
+          "joint": "left_shoulder_pitch_joint",
+          "peak_excess_deg": 0.5799437994655917,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_pitch_joint",
+          "peak_excess_deg": 0.6385888654825151,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 8.859999999999577,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 8.769995429164293,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.5499999999999408,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "retained"
+  },
+  "R2-prone": {
+    "run": "formal_20261214T044926542279Z",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "baa262976aa940e0c140dd2c7c300fedbb2c6813eede02a5ca580ab0a6f62c93",
+    "task": "FAIL",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": true,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 7.23654718361051,
+      "samples": 4,
+      "above_s": 0.04,
+      "longest_s": 0.02,
+      "positive_excess_BWs": 0.037746596475258236
+    },
+    "nonfoot": {
+      "peak_BW": 7.23654718361051,
+      "samples": 34,
+      "above_s": 0.34,
+      "longest_s": 0.05,
+      "positive_excess_BWs": 0.3713391755740086
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 6.097181229660348,
+      "max_span_over_1deg_s": 0.11999999999998723,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_excess_deg": 0.6094142400837934,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.9291911452493298,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 4.672328441648957,
+          "duration_over_1deg_s": 0.40000000000001856,
+          "max_span_over_1deg_s": 0.11999999999998723
+        },
+        {
+          "joint": "left_shoulder_pitch_joint",
+          "peak_excess_deg": 6.097181229660348,
+          "duration_over_1deg_s": 0.04000000000001336,
+          "max_span_over_1deg_s": 0.02000000000000668
+        },
+        {
+          "joint": "left_wrist_pitch_joint",
+          "peak_excess_deg": 2.0269826627836163,
+          "duration_over_1deg_s": 0.019999999999997797,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_pitch_joint",
+          "peak_excess_deg": 4.545806802616514,
+          "duration_over_1deg_s": 0.04000000000001336,
+          "max_span_over_1deg_s": 0.02000000000000668
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": null,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": true,
+      "task_status_unchanged": "FAIL"
+    },
+    "penetration_mm": 6.92088310848063,
+    "penetration_longest_s": 0.019999999999997797,
+    "penetration_exposure_s": 0.05999999999999339,
+    "control_s": 2.419999999999955,
+    "safety_v4": null,
+    "official_task": "FAIL",
+    "coverage_change": "still_failed"
+  },
+  "R2-side": {
+    "run": "formal_20261214T045020191695Z",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "34054beb9f58bbe3e1522e05172556b7dcd4ad9556c166c75b5572cdf07ae20f",
+    "task": "FAIL",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": true,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 8.757927982155826,
+      "samples": 3,
+      "above_s": 0.03,
+      "longest_s": 0.03,
+      "positive_excess_BWs": 0.05646997703117366
+    },
+    "nonfoot": {
+      "peak_BW": 8.419311968822782,
+      "samples": 13,
+      "above_s": 0.13,
+      "longest_s": 0.06,
+      "positive_excess_BWs": 0.1722494660832672
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 2.7369652337102095,
+      "max_span_over_1deg_s": 0.1000000000000334,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_excess_deg": 0.9054507983720405,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.09153951906087374,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_ankle_roll_joint",
+          "peak_excess_deg": 0.13354620836082404,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_excess_deg": 0.8506960819361541,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.5345368091180819,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 2.7369652337102095,
+          "duration_over_1deg_s": 0.24000000000008015,
+          "max_span_over_1deg_s": 0.1000000000000334
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": null,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": true,
+      "task_status_unchanged": "FAIL"
+    },
+    "penetration_mm": 7.38081732761503,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.4499999999999518,
+    "safety_v4": null,
+    "official_task": "FAIL",
+    "coverage_change": "still_failed"
+  },
+  "R2-h1": {
+    "run": "formal_20261214T045113867358Z",
+    "pose": "h1",
+    "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "trace_sha256": "b4ad648cc9e3e65ac78c95a53ca6818d0edced47645dddf86596fda88f5c3fc7",
+    "task": "FAIL",
+    "safety": "FAIL",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": true,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 22.541266680715566,
+      "samples": 5,
+      "above_s": 0.05,
+      "longest_s": 0.02,
+      "positive_excess_BWs": 0.3454103322728122
+    },
+    "nonfoot": {
+      "peak_BW": 21.581373730777866,
+      "samples": 15,
+      "above_s": 0.15,
+      "longest_s": 0.03,
+      "positive_excess_BWs": 0.6028477353918871
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.4860935917710547,
+      "max_span_over_1deg_s": 0.07999999999999119,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_excess_deg": 0.7184372416801051,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.4860935917710547,
+          "duration_over_1deg_s": 0.19999999999997797,
+          "max_span_over_1deg_s": 0.07999999999999119
+        },
+        {
+          "joint": "left_shoulder_pitch_joint",
+          "peak_excess_deg": 0.8032664383831434,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_pitch_joint",
+          "peak_excess_deg": 0.8232831537600528,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": null,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": true,
+      "task_status_unchanged": "FAIL"
+    },
+    "penetration_mm": 7.719205259929118,
+    "penetration_longest_s": 0.019999999999997797,
+    "penetration_exposure_s": 0.05999999999999339,
+    "control_s": 2.409999999999956,
+    "safety_v4": null,
+    "official_task": "FAIL",
+    "coverage_change": "unpaired"
+  },
+  "R2-h2": {
+    "run": "formal_20261214T045207645756Z",
+    "pose": "h2",
+    "initial_sha256": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb",
+    "trace_sha256": "d5c6e7313fb0b69a2a1a3f51a62ed90673af16bdf805db5fb9aae4c42d3861e7",
+    "task": "FAIL",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 7.30336524415507,
+      "samples": 4,
+      "above_s": 0.04,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.04389643322521281
+    },
+    "nonfoot": {
+      "peak_BW": 7.30336524415507,
+      "samples": 28,
+      "above_s": 0.28,
+      "longest_s": 0.04,
+      "positive_excess_BWs": 0.3778581572177248
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 7.4022738826023495,
+      "max_span_over_1deg_s": 0.1000000000000334,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 1.0974316240617255,
+          "duration_over_1deg_s": 0.019999999999997797,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_excess_deg": 0.1514899833709005,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 1.1805849950414904,
+          "duration_over_1deg_s": 0.019999999999997797,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 4.382305138863131,
+          "duration_over_1deg_s": 0.14000000000003787,
+          "max_span_over_1deg_s": 0.1000000000000334
+        },
+        {
+          "joint": "left_shoulder_pitch_joint",
+          "peak_excess_deg": 3.658126784367069,
+          "duration_over_1deg_s": 0.04000000000001336,
+          "max_span_over_1deg_s": 0.02000000000000668
+        },
+        {
+          "joint": "right_shoulder_pitch_joint",
+          "peak_excess_deg": 7.4022738826023495,
+          "duration_over_1deg_s": 0.06000000000002004,
+          "max_span_over_1deg_s": 0.04000000000001336
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": null,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": true,
+      "task_status_unchanged": "FAIL"
+    },
+    "penetration_mm": 7.029602954957374,
+    "penetration_longest_s": 0.019999999999997797,
+    "penetration_exposure_s": 0.09999999999999787,
+    "control_s": 2.429999999999954,
+    "safety_v4": null,
+    "official_task": "FAIL",
+    "coverage_change": "unpaired"
+  },
+  "R2-reuse": {
+    "run": "formal_20261214T045326577660Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "21186c40f1f25c680c08e25e86d7cf167889ea98f13e7c939947927e45d2bfce",
+    "task": "PASS",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": true,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 12.785215489992805,
+      "samples": 4,
+      "above_s": 0.04,
+      "longest_s": 0.03,
+      "positive_excess_BWs": 0.13158174651886512
+    },
+    "nonfoot": {
+      "peak_BW": 12.785215489992805,
+      "samples": 15,
+      "above_s": 0.15,
+      "longest_s": 0.06,
+      "positive_excess_BWs": 0.306724947409055
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.520280292975533,
+      "max_span_over_1deg_s": 0.09999999999998899,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_excess_deg": 0.36671145865023375,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_excess_deg": 0.44395260587765356,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.520280292975533,
+          "duration_over_1deg_s": 0.23999999999997357,
+          "max_span_over_1deg_s": 0.09999999999998899
+        },
+        {
+          "joint": "left_shoulder_pitch_joint",
+          "peak_excess_deg": 0.6549831829323444,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_pitch_joint",
+          "peak_excess_deg": 0.7079629558365662,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 8.689999999999596,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 8.885411109744156,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.03999999999999604,
+    "control_s": 2.3699999999999606,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "R3-supine": {
+    "run": "formal_20261214T052436878141Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "bcab5b1a7b6d4945718cf3a984c250845488e39c29b7486621d1eb9b0ee94fc3",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.934039413918648,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.840442755970106,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.2451800364117735,
+      "max_span_over_1deg_s": 0.05999999999999339,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 2.155179648874847,
+          "duration_over_1deg_s": 0.05999999999999339,
+          "max_span_over_1deg_s": 0.039999999999995595
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.2451800364117735,
+          "duration_over_1deg_s": 0.07999999999999119,
+          "max_span_over_1deg_s": 0.05999999999999339
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.439999999999843,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.429999999999954,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "retained"
+  },
+  "R3-prone": {
+    "run": "formal_20261214T052530432110Z",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "5f784867af9f70eb3e77dd91737ba3ad826a8fb1348b916a82c40c2ab70780ce",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.523201670664554,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 3.153794092935098,
+      "samples": 3,
+      "above_s": 0.03,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.01629324070393544
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.0478300135554752,
+      "max_span_over_1deg_s": 0.05999999999999339,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "right_ankle_roll_joint",
+          "peak_excess_deg": 0.22153387160291818,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 3.0478300135554752,
+          "duration_over_1deg_s": 0.09999999999998899,
+          "max_span_over_1deg_s": 0.039999999999995595
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 2.961833482505313,
+          "duration_over_1deg_s": 0.07999999999999119,
+          "max_span_over_1deg_s": 0.05999999999999339
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 10.299999999999418,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 12.22478236632665,
+    "penetration_longest_s": 0.019999999999997797,
+    "penetration_exposure_s": 0.039999999999995595,
+    "control_s": 2.439999999999953,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "R3-side": {
+    "run": "formal_20261214T052623983120Z",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "76ce296e39233346f64854311ca5ad98bbd177e05955ab081428120afbda14ab",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 1.9994263059419521,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.9994263059419521,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 1.3652420661601814,
+      "max_span_over_1deg_s": 0.019999999999997797,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.06889958148027203,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_knee_joint",
+          "peak_excess_deg": 0.6307460999120972,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.7924777359795133,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 1.3652420661601814,
+          "duration_over_1deg_s": 0.039999999999995595,
+          "max_span_over_1deg_s": 0.019999999999997797
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 7.409999999999736,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 5.138824104101272,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.3699999999999606,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "R3-h1": {
+    "run": "formal_20261214T052717736857Z",
+    "pose": "h1",
+    "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "trace_sha256": "189358ff6456eb03015b0644d04802f7604c5cc7b573f5b0d357491ee77d740b",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 5.129807076459259,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.0012980707645925892
+    },
+    "nonfoot": {
+      "peak_BW": 1.6460138174239982,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.492318729449057,
+      "max_span_over_1deg_s": 0.07999999999999119,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 2.3232046820085785,
+          "duration_over_1deg_s": 0.09999999999998899,
+          "max_span_over_1deg_s": 0.039999999999995595
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.492318729449057,
+          "duration_over_1deg_s": 0.09999999999998899,
+          "max_span_over_1deg_s": 0.07999999999999119
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.55999999999983,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.3799999999999595,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "R3-h2": {
+    "run": "formal_20261214T052811291536Z",
+    "pose": "h2",
+    "initial_sha256": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb",
+    "trace_sha256": "f753bc5eeb9c297c8b80499282cd6a2d79296b3041c46e86bf9ae0c4fd8cc3f3",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.8982173877973283,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 2.6053447369668246,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.006053447369668246
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.09256179053979,
+      "max_span_over_1deg_s": 0.05999999999999339,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "right_ankle_roll_joint",
+          "peak_excess_deg": 1.1140734702618278,
+          "duration_over_1deg_s": 0.019999999999997797,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 3.09256179053979,
+          "duration_over_1deg_s": 0.11999999999998678,
+          "max_span_over_1deg_s": 0.039999999999995595
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.0028040083661667,
+          "duration_over_1deg_s": 0.07999999999999119,
+          "max_span_over_1deg_s": 0.05999999999999339
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 10.369999999999411,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 11.93411154837628,
+    "penetration_longest_s": 0.019999999999997797,
+    "penetration_exposure_s": 0.05999999999999339,
+    "control_s": 2.3599999999999617,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "R3-reuse": {
+    "run": "formal_20261214T052929739967Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "7717c0c9ce83346888d280317f18573b24239b53b3c47cff5a0641e027d0494b",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 4.414866494029134,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.796504238444005,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.8402387826523623,
+      "max_span_over_1deg_s": 0.07999999999999119,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "right_ankle_roll_joint",
+          "peak_excess_deg": 0.25711467552757306,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 2.4123935130064917,
+          "duration_over_1deg_s": 0.07999999999999119,
+          "max_span_over_1deg_s": 0.039999999999995595
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.8402387826523623,
+          "duration_over_1deg_s": 0.09999999999998899,
+          "max_span_over_1deg_s": 0.07999999999999119
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 6.349999999999852,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 0.0,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.349999999999963,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C3-supine": {
+    "run": "formal_20261214T055225720403Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "9ae29eec97bab7ba763c14f34fad2c690dd01f194376dc7e6fb1e23b81e22423",
+    "task": "PASS",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.195547471581903,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.5986649965618032,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 8.33214297890091,
+      "max_span_over_1deg_s": 0.09999999999998899,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 8.33214297890091,
+          "duration_over_1deg_s": 0.19999999999997797,
+          "max_span_over_1deg_s": 0.09999999999998899
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.3797725229431212,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 0.4068440082005784,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 9.029999999999557,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 3.780218671476948,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.609999999999934,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "retained"
+  },
+  "C3-prone": {
+    "run": "formal_20261214T055240587679Z",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "8ada4367a2627d4edf7c2bccee8e39175bc7e90cbbb38765601ccfd7c3cf1a58",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.8556442394423573,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 2.426284955224617,
+      "samples": 2,
+      "above_s": 0.02,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.0067275916178412085
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 1.0997498086168893,
+      "max_span_over_1deg_s": 0.019999999999997797,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 1.0997498086168893,
+          "duration_over_1deg_s": 0.039999999999995595,
+          "max_span_over_1deg_s": 0.019999999999997797
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 0.7063372245193509,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 17.640000000001557,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 6.7388258022540715,
+    "penetration_longest_s": 0.019999999999997797,
+    "penetration_exposure_s": 0.039999999999995595,
+    "control_s": 2.5999999999999353,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "C3-side": {
+    "run": "formal_20261214T055304258464Z",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "78bb2907131b316eccf5df9f8addf0de0bc9812b2bf16969a6da2619951d6dd3",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.872889271965188,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 2.872889271965188,
+      "samples": 2,
+      "above_s": 0.02,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.011482649515050358
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.8211930735517935,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.051871081892568935,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_ankle_roll_joint",
+          "peak_excess_deg": 0.2771807302978717,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.8211930735517935,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 0.7211213136224477,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 12.949999999999992,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 4.540209430354256,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.0,
+    "control_s": 2.619999999999933,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "gained"
+  },
+  "C3-h1": {
+    "run": "formal_20261214T055322816413Z",
+    "pose": "h1",
+    "initial_sha256": "3f30b12547cd602ef2bbed522341a9c58e9c4cc0551876ec46e4a6f63ccae7ca",
+    "trace_sha256": "a4acd9fc642c13faae66f51b3fe813d86173be999caca359ce3e60450982002f",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.0382671555912326,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.5512442491925822,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.31889269298619494,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.31889269298619494,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 0.19189925430884816,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 8.92999999999957,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 6.038696900556287,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.6899999999999253,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C3-h2": {
+    "run": "formal_20261214T055337266242Z",
+    "pose": "h2",
+    "initial_sha256": "2c98b51b1f4d392f3ba50371b02bf171eaf64da4227304cd68644e4a83e099fb",
+    "trace_sha256": "063006d1f17fa22ac9598b7293eb70cd72e6ee831335a40c057e26c84ad69f62",
+    "task": "PASS",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": true,
+      "total": false,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 6.391460749406294,
+      "samples": 2,
+      "above_s": 0.02,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.014326425987571617
+    },
+    "nonfoot": {
+      "peak_BW": 6.391460749406294,
+      "samples": 14,
+      "above_s": 0.14,
+      "longest_s": 0.05,
+      "positive_excess_BWs": 0.20989025729392122
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 6.175905934704502,
+      "max_span_over_1deg_s": 0.12000000000004007,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 2.8607845000182097,
+          "duration_over_1deg_s": 0.04000000000001336,
+          "max_span_over_1deg_s": 0.02000000000000668
+        },
+        {
+          "joint": "left_ankle_roll_joint",
+          "peak_excess_deg": 0.14317490974702304,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_excess_deg": 1.3869218787033653,
+          "duration_over_1deg_s": 0.02000000000000668,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_excess_deg": 6.175905934704502,
+          "duration_over_1deg_s": 0.02000000000000668,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 1.5607094802176544,
+          "duration_over_1deg_s": 0.10000000000002451,
+          "max_span_over_1deg_s": 0.02000000000000668
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 3.6111393536250405,
+          "duration_over_1deg_s": 0.1800000000000601,
+          "max_span_over_1deg_s": 0.12000000000004007
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 0.04581544579289353,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 21.840000000000437,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 9.947685782413082,
+    "penetration_longest_s": 0.04000000000001336,
+    "penetration_exposure_s": 0.12000000000003119,
+    "control_s": 2.6999999999999242,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  },
+  "C3-reuse": {
+    "run": "formal_20261214T055436394737Z",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "388e21b2872e0577f0fc372e3e5db53c54ccc616c72b66b2c2efb67f0b36eb43",
+    "task": "PASS",
+    "safety": "PASS",
+    "violations": {
+      "joint": false,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 2.3635398508494694,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 1.48671926957085,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "joint": {
+      "status": "PASS",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 0.5485737308942114,
+      "max_span_over_1deg_s": 0.0,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "waist_roll_joint",
+          "peak_excess_deg": 0.44555647035984836,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 0.5485737308942114,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 10.859999999999356,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 5.910984993094524,
+    "penetration_longest_s": 0.0,
+    "penetration_exposure_s": 0.019999999999997797,
+    "control_s": 2.5999999999999353,
+    "safety_v4": null,
+    "official_task": "PASS",
+    "coverage_change": "unpaired"
+  }
+}

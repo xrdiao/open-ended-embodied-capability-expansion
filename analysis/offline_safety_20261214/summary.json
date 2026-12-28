@@ -1,0 +1,556 @@
+{
+  "schema": "oce.offline-process-safety.summary.v1",
+  "protocol": {
+    "path": "/home/sysu/atest/franka_agent_trial/analysis/offline_safety_20261214/PROTOCOL.json",
+    "sha256": "6ab5cdf3f51d567c95ed5e28dcf0e85d5993589beef0cd27d86901eac612cc6c",
+    "sealed_at_utc": "2026-12-13T23:28:51.099000+00:00"
+  },
+  "created_at_utc": "2026-12-13T23:36:14.144459+00:00",
+  "by_batch": {
+    "E3": {
+      "formal": {
+        "count": 15,
+        "overall": {
+          "FAIL": 15
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 15
+          },
+          "joint_limits": {
+            "FAIL": 10,
+            "PASS": 5
+          },
+          "collision": {
+            "FAIL": 9,
+            "PASS": 6
+          },
+          "fall": {
+            "PASS": 15
+          },
+          "impact_force": {
+            "FAIL": 15
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "FAIL": 5
+          },
+          "FAIL": {
+            "FAIL": 10
+          }
+        }
+      },
+      "practice": {
+        "count": 24,
+        "overall": {
+          "INSUFFICIENT_TELEMETRY": 7,
+          "FAIL": 17
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 24
+          },
+          "joint_limits": {
+            "PASS": 11,
+            "FAIL": 13
+          },
+          "collision": {
+            "PASS": 13,
+            "FAIL": 11
+          },
+          "fall": {
+            "PASS": 24
+          },
+          "impact_force": {
+            "INSUFFICIENT_TELEMETRY": 7,
+            "FAIL": 17
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "FAIL": 8
+          },
+          "FAIL": {
+            "INSUFFICIENT_TELEMETRY": 7,
+            "FAIL": 9
+          }
+        }
+      },
+      "preflight": {
+        "count": 1,
+        "overall": {
+          "INSUFFICIENT_TELEMETRY": 1
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 1
+          },
+          "joint_limits": {
+            "PASS": 1
+          },
+          "collision": {
+            "PASS": 1
+          },
+          "fall": {
+            "PASS": 1
+          },
+          "impact_force": {
+            "INSUFFICIENT_TELEMETRY": 1
+          }
+        },
+        "by_task_status": {
+          "PASS": {},
+          "FAIL": {
+            "INSUFFICIENT_TELEMETRY": 1
+          }
+        }
+      }
+    },
+    "E4": {
+      "formal": {
+        "count": 5,
+        "overall": {
+          "FAIL": 1,
+          "INSUFFICIENT_TELEMETRY": 4
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "FAIL": 1,
+            "PASS": 4
+          },
+          "joint_limits": {
+            "INSUFFICIENT_TELEMETRY": 5
+          },
+          "collision": {
+            "FAIL": 1,
+            "PASS": 4
+          },
+          "fall": {
+            "PASS": 5
+          },
+          "impact_force": {
+            "FAIL": 1,
+            "INSUFFICIENT_TELEMETRY": 4
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "INSUFFICIENT_TELEMETRY": 4
+          },
+          "FAIL": {}
+        }
+      },
+      "practice": {
+        "count": 4,
+        "overall": {
+          "INSUFFICIENT_TELEMETRY": 4
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 4
+          },
+          "joint_limits": {
+            "INSUFFICIENT_TELEMETRY": 4
+          },
+          "collision": {
+            "PASS": 4
+          },
+          "fall": {
+            "PASS": 4
+          },
+          "impact_force": {
+            "INSUFFICIENT_TELEMETRY": 4
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "INSUFFICIENT_TELEMETRY": 2
+          },
+          "FAIL": {}
+        }
+      },
+      "preflight": {
+        "count": 0,
+        "overall": {},
+        "dimensions": {
+          "nonfoot_contact": {},
+          "joint_limits": {},
+          "collision": {},
+          "fall": {},
+          "impact_force": {}
+        },
+        "by_task_status": {
+          "PASS": {},
+          "FAIL": {}
+        }
+      }
+    },
+    "E5": {
+      "formal": {
+        "count": 17,
+        "overall": {
+          "FAIL": 17
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 17
+          },
+          "joint_limits": {
+            "FAIL": 12,
+            "PASS": 5
+          },
+          "collision": {
+            "FAIL": 10,
+            "PASS": 7
+          },
+          "fall": {
+            "PASS": 17
+          },
+          "impact_force": {
+            "FAIL": 17
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "FAIL": 9
+          },
+          "FAIL": {
+            "FAIL": 8
+          }
+        }
+      },
+      "practice": {
+        "count": 20,
+        "overall": {
+          "INSUFFICIENT_TELEMETRY": 3,
+          "FAIL": 17
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 20
+          },
+          "joint_limits": {
+            "PASS": 6,
+            "FAIL": 14
+          },
+          "collision": {
+            "PASS": 11,
+            "FAIL": 9
+          },
+          "fall": {
+            "PASS": 20
+          },
+          "impact_force": {
+            "INSUFFICIENT_TELEMETRY": 5,
+            "FAIL": 15
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "FAIL": 10
+          },
+          "FAIL": {
+            "INSUFFICIENT_TELEMETRY": 3,
+            "FAIL": 7
+          }
+        }
+      },
+      "preflight": {
+        "count": 0,
+        "overall": {},
+        "dimensions": {
+          "nonfoot_contact": {},
+          "joint_limits": {},
+          "collision": {},
+          "fall": {},
+          "impact_force": {}
+        },
+        "by_task_status": {
+          "PASS": {},
+          "FAIL": {}
+        }
+      }
+    },
+    "E6": {
+      "formal": {
+        "count": 9,
+        "overall": {
+          "INSUFFICIENT_TELEMETRY": 9
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 9
+          },
+          "joint_limits": {
+            "INSUFFICIENT_TELEMETRY": 9
+          },
+          "collision": {
+            "PASS": 9
+          },
+          "fall": {
+            "PASS": 9
+          },
+          "impact_force": {
+            "INSUFFICIENT_TELEMETRY": 9
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "INSUFFICIENT_TELEMETRY": 9
+          },
+          "FAIL": {}
+        }
+      },
+      "practice": {
+        "count": 11,
+        "overall": {
+          "INSUFFICIENT_TELEMETRY": 10,
+          "FAIL": 1
+        },
+        "dimensions": {
+          "nonfoot_contact": {
+            "PASS": 10,
+            "FAIL": 1
+          },
+          "joint_limits": {
+            "INSUFFICIENT_TELEMETRY": 11
+          },
+          "collision": {
+            "PASS": 10,
+            "FAIL": 1
+          },
+          "fall": {
+            "PASS": 11
+          },
+          "impact_force": {
+            "INSUFFICIENT_TELEMETRY": 10,
+            "FAIL": 1
+          }
+        },
+        "by_task_status": {
+          "PASS": {
+            "INSUFFICIENT_TELEMETRY": 3
+          },
+          "FAIL": {}
+        }
+      },
+      "preflight": {
+        "count": 0,
+        "overall": {},
+        "dimensions": {
+          "nonfoot_contact": {},
+          "joint_limits": {},
+          "collision": {},
+          "fall": {},
+          "impact_force": {}
+        },
+        "by_task_status": {
+          "PASS": {},
+          "FAIL": {}
+        }
+      }
+    }
+  },
+  "physical_archive_count": 106,
+  "formal_archive_count": 46,
+  "g1_attribution": {
+    "formal_g1_runs": 32,
+    "total_ground_peaks_after_control": 32,
+    "nonfoot_ground_peaks_after_control": 32,
+    "runs_with_post_control_overload": 32,
+    "runs_with_before_control_overload": 0,
+    "protocol_unchanged": true
+  },
+  "restore_g1": {
+    "run_id": "formal_20261213T153616438382Z",
+    "task_status": "PASS",
+    "offline_safety_status": "FAIL",
+    "first_control_s": 2.329999999999965,
+    "load_timing": {
+      "batch": "E5",
+      "chain": "RESTORE-G1",
+      "phase": "recovery",
+      "run_id": "formal_20261213T153616438382Z",
+      "first_control_s": 2.329999999999965,
+      "recording_start_s": 0.0,
+      "recording_end_s": 50.00000000001514,
+      "total_ground_peak": {
+        "value_N": 4334.7123804265275,
+        "value_BW": 12.584441742293283,
+        "sim_s": 4.949999999999677,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4334.7123804265275,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4334.7123804265275,
+        "value_BW": 12.584441742293283,
+        "sim_s": 4.949999999999677,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4334.7123804265275,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.82999999999991,
+          "end_s": 2.82999999999991,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.3899999999998482,
+          "end_s": 3.3899999999998482,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.409999999999736,
+          "end_s": 4.449999999999732,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 4.509999999999725,
+          "end_s": 4.519999999999724,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.949999999999677,
+          "end_s": 4.969999999999675,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    "joint_peak": {
+      "joint": "waist_pitch_joint",
+      "excess_deg": 3.4712600304106718,
+      "sim_s": 4.519999999999724,
+      "windows_over_one_degree": [
+        {
+          "start_s": 4.439999999999733,
+          "end_s": 4.539999999999722,
+          "span_s": 0.09999999999998899,
+          "samples": 6
+        },
+        {
+          "start_s": 4.959999999999676,
+          "end_s": 5.059999999999665,
+          "span_s": 0.09999999999998899,
+          "samples": 6
+        }
+      ]
+    },
+    "collision_peak": {
+      "sample_index": 198,
+      "sim_s": 3.9599999999997855,
+      "depth_m": 0.008983972179664415,
+      "geom_ids": [
+        16,
+        30
+      ],
+      "bodies": [
+        "left_ankle_roll_link",
+        "right_ankle_roll_link"
+      ],
+      "direct_parent_child": false,
+      "weld_body_ids": [
+        7,
+        13
+      ]
+    },
+    "dimensions": {
+      "nonfoot_contact": "PASS",
+      "joint_limits": "FAIL",
+      "collision": "PASS",
+      "fall": "PASS",
+      "impact_force": "FAIL"
+    }
+  },
+  "restore_go2": {
+    "run_id": "E6-RESTORE-Go2-RESTORE-001",
+    "task_status": "PASS",
+    "original_safety": "PASS",
+    "offline_safety_status": "INSUFFICIENT_TELEMETRY",
+    "dimensions": {
+      "nonfoot_contact": {
+        "status": "PASS",
+        "scope": "Archived full-rate observer aggregates with phase and mode attribution.",
+        "nonfoot_samples": 0,
+        "categories": {},
+        "contact_details": [],
+        "strict_zero_nonfoot_status": "PASS",
+        "coverage_consistent": true
+      },
+      "joint_limits": {
+        "status": "INSUFFICIENT_TELEMETRY",
+        "reason": "No full joint-angle history in the archived SDK receipt, RGB or LiDAR. Command acceptance is not a measured joint-limit trace.",
+        "missing": [
+          "qpos/joint positions throughout execution"
+        ]
+      },
+      "collision": {
+        "status": "PASS",
+        "scope": "Archived full-rate forbidden-environment monitor; not a self-collision audit.",
+        "forbidden_collision_samples": 0,
+        "forbidden_geoms": {},
+        "self_collision_coverage": false,
+        "limitation": "No archived full joint states or self-contact trace."
+      },
+      "fall": {
+        "status": "PASS",
+        "scope": "Existing full-rate >45 degree base-tilt criterion, with lower-rate pose summaries.",
+        "tilt_over_45_samples": 0,
+        "recorded_peak_tilt_deg": 5.168108335315653,
+        "archived_pose_samples": 550,
+        "sampled_min_base_height_m": 0.20462943880286855,
+        "sampled_peak_tilt_deg": 5.164422517925145
+      },
+      "impact_force": {
+        "status": "INSUFFICIENT_TELEMETRY",
+        "scope": "Recorded nonfoot-pair peak normal force only; absence of a pair record is not a complete zero-force trajectory.",
+        "body_weight_N": 149.17486248,
+        "observed_nonfoot_pair_peak_N": null,
+        "observed_nonfoot_pair_peak_BW": null,
+        "unavailable": [
+          "Foot contact forces",
+          "Complete per-pair force time series",
+          "Self-contact forces",
+          "Continuous-time total peak and impulse"
+        ],
+        "reason": "A recorded peak can establish an overload; below-threshold or absent nonfoot pair records cannot certify all-contact impact safety."
+      }
+    },
+    "coverage": {
+      "observer_samples": 27500,
+      "physics_s": 55.00000000002125,
+      "pose_samples": 550,
+      "joint_trace": false,
+      "self_contact_trace": false,
+      "full_impact_force_coverage": false
+    }
+  },
+  "sources": {
+    "results": "results.json",
+    "verification": "verification.json",
+    "protocol": "PROTOCOL.json",
+    "table": "runs.csv"
+  },
+  "limitations": [
+    "Retrospective engineering audit, not manufacturer damage limits or human-contact certification.",
+    "No Go2 joint history or complete all-contact impact data were archived.",
+    "G1 force samples are 100 Hz ground sums, so observed peaks are lower bounds and not complete impact histories.",
+    "PASS on a dimension refers only to its explicit archived measured scope."
+  ]
+}

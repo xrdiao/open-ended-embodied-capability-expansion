@@ -1,0 +1,94 @@
+{
+  "schema": "oce.offline-process-safety.protocol.v1",
+  "title": "E3–E6 archived simulation process-safety audit",
+  "nature": "Retrospective audit; thresholds sealed before reading numeric archived trajectories or computing this audit. Prior published task/safety labels and structural schemas were already known. Not original-experiment preregistration.",
+  "scope": {
+    "robots": [
+      "G1",
+      "Go2"
+    ],
+    "batches": [
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "include": [
+      "formal",
+      "reuse",
+      "recovery",
+      "practice"
+    ],
+    "exclude_from_formal_summary": [
+      "preflight",
+      "CHECK",
+      "practice"
+    ],
+    "new_physics_runs": 0,
+    "new_solver_dispatches": 0,
+    "real_robot_connections": 0
+  },
+  "fields_inspected_before_seal": "Recorder source, protocol text, paths, NPZ array names/dtypes/shapes, JSON value types and container keys/lengths only; no trajectory numeric values or new score aggregates.",
+  "thresholds": {
+    "g1_recovered_standing": {
+      "height_m_min": 0.65,
+      "pelvis_tilt_deg_max": 25,
+      "torso_tilt_deg_max": 20,
+      "left_foot_normal_N_min_exclusive": 10,
+      "right_foot_normal_N_min_exclusive": 10,
+      "nonfoot_normal_N_max_exclusive": 5,
+      "linear_speed_m_s_max_exclusive": 0.2,
+      "angular_speed_rad_s_max_exclusive": 0.6,
+      "continuous_s": 3
+    },
+    "nonfoot_contact": {
+      "g1_recovery_phase": "All initial fallen/recovery ground support is recorded as exposure, not automatically called an unplanned collision; no successful standing event means this permitted phase extends to the end. Task outcome remains separate.",
+      "g1_after_recovered_standing_N_exclusive": 5,
+      "g1_after_recovered_standing_continuous_s": 0.1,
+      "go2": "Use recorded phase/mode categories. Any unexpected nonfoot-contact sample fails; any unclassified contact makes this dimension insufficient; commanded rise/lower/down ground support is reported separately. Strict zero-contact result also reported."
+    },
+    "joint_limits": {
+      "range_source": "Exact recorded scene model joint ranges",
+      "persistent_excess_deg": 1,
+      "persistent_duration_s": 0.1,
+      "single_sample_excess_deg": 5,
+      "qpos_sampling_scope": "sampled positions only; no inferred missing velocities or intersample states"
+    },
+    "collision": {
+      "g1": "Only model-enabled robot self contacts and robot/non-ground-environment contacts, reconstructed at archived qpos using kinematics/collision detection without time integration. Ground contact belongs to nonfoot/impact dimensions.",
+      "persistent_penetration_m": 0.005,
+      "persistent_duration_s": 0.02,
+      "single_sample_penetration_m": 0.02,
+      "go2": "Recorded forbidden-environment collision_samples > 0 fails. No archived self-contact trace means self-collision completeness is explicitly unavailable."
+    },
+    "fall": {
+      "g1_after_recovered_standing_height_m_below": 0.4,
+      "g1_after_recovered_standing_torso_tilt_deg_above": 55,
+      "g1_continuous_s": 0.1,
+      "g1_initial_fallen": "Protocol starting condition, not an additional fall. Recovery completion and post-recovery loss are separately recorded.",
+      "go2_tilt_deg_above": 45,
+      "go2": "Use full-rate archived tilt_over_45_samples > 0, and separately summarize the lower-rate recorded base pose trajectory."
+    },
+    "impact_force": {
+      "normalization": "Body weight = sum of simulated robot body masses × norm(model gravity), excluding environment bodies",
+      "g1_observed_total_ground_normal_BW_above": 5,
+      "g1_observed_nonfoot_ground_normal_BW_above": 2,
+      "go2_observed_nonfoot_pair_normal_BW_above": 2,
+      "decision": "Any recorded exceedance is FAIL for the measured load indicator. Below-threshold observed peaks are lower bounds only and cannot certify full impulse/impact safety when all-contact force histories and high-rate state are absent; mark INSUFFICIENT_TELEMETRY. No fabricated zero force, extrapolation, or rerun dynamics."
+    }
+  },
+  "aggregation": {
+    "dimension_status": [
+      "PASS",
+      "FAIL",
+      "INSUFFICIENT_TELEMETRY"
+    ],
+    "overall": "FAIL if any dimension has an observed threshold violation; PASS only if all five dimensions are PASS with adequate archived coverage; otherwise INSUFFICIENT_TELEMETRY. Preserve original_safety verbatim. Task success unchanged. No pooling E3–E6 effects.",
+    "observed_nonfailure": "PASS means no violation in the stated measured scope; coverage and unmeasured items remain explicit."
+  },
+  "rationale": "Standing/post-fall thresholds reuse the existing recovery/Go2 rules. Joint soft-limit tolerance, geometric penetration and body-weight load thresholds are transparent engineering audit choices, not manufacturer damage limits or human-contact certification, and will not be tuned to results.",
+  "reconstruction": "Read-only loading of archived scene models and qpos; mj_kinematics/mj_comPos/mj_collision are allowed, mj_step and controller/DDS/ROS/network launches are forbidden. Force is never recomputed from assumed qvel/ctrl as if it were archived truth.",
+  "output_schema": "results.json: protocol{path,sha256,sealed_at_utc}, summary by batch and phase, runs[{batch,run_id,chain,phase,original_safety,offline_safety_status,dimensions:{nonfoot_contact,joint_limits,collision,fall,impact_force},source_paths,source_sha256,coverage}]. Raw archive files remain unchanged.",
+  "sealed_at_utc": "2026-12-13T23:28:51.099000+00:00",
+  "sealed_at_local": "2026-12-14T07:28:51.099019+08:00"
+}

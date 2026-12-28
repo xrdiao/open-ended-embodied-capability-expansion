@@ -1,0 +1,50 @@
+{
+  "task": "go2-navigation-dev-002",
+  "implementation_sha256": "10e1e8ef9154a87df3e31a315d97a45431a9d0e370fffd93057d7b9ff759bd09",
+  "scope": "Fixed policy inference with observed flat support and separate native effort control.",
+  "candidate_only": true,
+  "formal_admission": false,
+  "continuous_live_meter_with_stable_stop": false,
+  "same_source_replay": {
+    "frames": 76,
+    "identical_joint_targets": true
+  },
+  "model_only_plane": {
+    "configurations": 24,
+    "meter_and_stable_stop_configurations": 3
+  },
+  "quiet_stance_feedback": {
+    "delay_ms": 20,
+    "rmse_nm": 0.0
+  },
+  "motion_feedback": {
+    "samples": 43,
+    "exact_named_matches": 33,
+    "matching_command_ages_ms": [
+      60.0,
+      80.0,
+      100.0,
+      120.0,
+      140.0,
+      160.0,
+      180.0,
+      200.0,
+      220.0,
+      240.0
+    ]
+  },
+  "live_reuse_evidence_sha256": [
+    "388795711b30e3e9d17257314bc1f9ce4e82c07e604b13988c99f29fb639d216",
+    "3a348e362d50b4da73aadf481c9da051423d80fd22d804a6fe3ae9143bd01205",
+    "71aa7c8785e7cec7dd43e6ecbd7a18746312a6adf6aa8ed86fdd879f1e81173c"
+  ],
+  "public_transport_evidence_sha256": [
+    "3a9d59304087fca4886d651d4be14cd9af2dbdd704bcac8e2768e86376f07431",
+    "4d76d028e0e80a2f9ce707531a8a3a8b3e0d399ccf0e85b84c08789d55c00428"
+  ],
+  "stop": {
+    "motion_attempts_with_zero_and_driver_closed": 4,
+    "motion_attempts_with_verified_stability": 0,
+    "quiet_stance_stop_verified": true
+  }
+}

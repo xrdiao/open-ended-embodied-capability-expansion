@@ -1,0 +1,26 @@
+{
+  "run": "formal_20261214T005029000391Z",
+  "command": [
+    "/home/sysu/atest/oce-capability-update-20261213/platform/.runtime/bin/python",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/infrastructure/run_g1.py",
+    "--model",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/robots/g1/.assets/unitree_mujoco/unitree_robots/g1/scene_29dof.xml",
+    "--record-dir",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SUPINE/formal_20261214T005029000391Z",
+    "--run-seconds",
+    "50.0",
+    "--sdk-domain",
+    "80",
+    "--evaluation-manifest",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/tasks/W1-CALIB-SUPINE/evaluation.json"
+  ],
+  "started_at_utc": "2026-12-14T00:50:29.042466+00:00",
+  "ros_domain_id": "87",
+  "ros_localhost_only": "1",
+  "rmw_implementation": "rmw_cyclonedds_cpp",
+  "private_practice_namespace": false,
+  "model_sha256": "e254f11acce2ec6f6efa5bf9b15e288bbd0ca29aeeabb1e1d0fea92f65436bbf",
+  "driver_sha256": "92c2bc6513dfd218a7bd4021b7839c6294042426a8d519790905ccf52aa4ceb9",
+  "pid": 580539,
+  "pid_start_ticks": "48551100"
+}

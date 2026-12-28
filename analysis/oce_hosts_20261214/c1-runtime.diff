@@ -1,0 +1,56 @@
+--- schedule.py
++++ c1_schedule.py
+@@ -2 +2 @@
+-import os, sys, time, subprocess, signal, threading, json, uuid, tempfile
++import os, sys, time, subprocess, signal, shutil, threading, json, uuid, traceback, tempfile, hashlib
+@@ -6 +6 @@
+-from public_host import M,R,command,probe
++from public_host import M,R,command,probe,job
+@@ -39,8 +39 @@
+-            if not q.resolve().is_relative_to(ws):raise ValueError('non-public destination')
+-            if p.is_symlink():
+-                # data-filter extraction has already validated archive links.
+-                if not (q.parent/os.readlink(p)).resolve().is_relative_to(ws):raise ValueError('non-public link')
+-                if q.is_symlink() and os.readlink(p)==os.readlink(q):continue
+-                if not q.exists() or q.lstat().st_mtime_ns<=archive.with_name('input.tar').stat().st_mtime_ns:p.replace(q)
+-                continue
+-            if q.is_symlink():raise ValueError('destination changed to a link')
++            if q.is_symlink() or not q.resolve().is_relative_to(ws):raise ValueError('non-public destination')
+@@ -65,0 +59,2 @@
++        if resume and code=='C1' and B==7 and turn=='turn-04':
++            for i in (2,3):self.workers.append(spawn(cwd,job(i,True),self.out/f'resume-{i}.log',True))
+@@ -158,0 +154,30 @@
++def recover_c1():
++    code='C1';ws=M/'sessions/solve-C1';d=E/code/'solve'
++    if (d/'terminal.json').exists():return
++    initial=read(d/'accepted.json')
++    prior=read(d/'turn-01/identity.json')
++    state=sim.state(code)
++    failed=read(M/'attempt-2/infrastructure-interruption.json')
++    assert state==dict(failed['original'],deadline=failed['deadline'])
++    paused=float((M/'pause3').read_text())
++    assert state['accepted']==initial['accepted_at_epoch'] and abs(state['deadline']-failed['total_downtime_s']-initial['deadline_epoch'])<1e-5
++    assert not (d/'turn-04').exists() and not state.get('frozen')
++    assert state['entry']['request_id']=='solve-e771d1a8674f4504bb687b06467befa7'
++    assert len(list((ws/'evidence').glob('practice_*')))==6
++    assert all(f.with_name(f.name.replace('request.json','result.json')).exists() for f in (ws/'.bridge').glob('*.request.json'))
++    probe(ws,d,None)
++    left=state['deadline']-paused
++    assert 987<left<988
++    now=time.time();deadline=now+left
++    incident=dict(original=state,paused=paused,resumed=now,downtime_s=now-paused,remaining_s=left,
++        deadline=deadline,practices=6,original_thread=prior['thread_id'],cause='user-directed host migration',completed_offline=[133,116],pending_offline=[68,30])
++    incident.update(previous=failed,total_downtime_s=failed['total_downtime_s']+incident['downtime_s'],
++        cause='Transport permission initialization error. Active worker time counted. Zero new simulation requests.')
++    dump(d.parent/'infrastructure-interruption.json',incident)
++    sim.update(code,dict(state,deadline=deadline))
++    msg='已配置本任务两个 sysu 工具的调用权限，请使用 oce 的 sysu_exec 和 sysu_poll。同一线程续跑，剩余约 987 秒。第六次练习已完成，结果在 evidence/ 和 .bridge/，练习额度已用完。此前的两组离线作业已在 sysu 接续原文件，不要重启。'
++    result=c.native_turn(code,'G1','C','solve',ws,d/'turn-04',state['accepted'],deadline,4,prior['thread_id'],msg)
++    assert result['identity']['thread_id']==prior['thread_id']
++    result.update(thread_id=prior['thread_id'],phase='solve',accepted_at_epoch=state['accepted'],deadline_epoch=deadline,
++        practice_count=6,last_practice=state['entry'],infrastructure_interruption=incident)
++    dump(d/'terminal.json',result)
+@@ -170 +195,2 @@
+-        assert (E/'C1/chain-result.json').is_file(), 'C1 handoff required'
++        c.active='C1'
++        recover_c1()

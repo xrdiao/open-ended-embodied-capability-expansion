@@ -1,0 +1,422 @@
+--- before/build.py
++++ after/build.py
+@@ -89,6 +89,8 @@
+     collect_framework()
+     collect_skill_runs()
+     collect_additions()
++    from collect_recent import collect_recent
++    collect_recent()
+     for file in sorted(ARCHIVED_REPORTS.iterdir()):
+         if file.is_file():
+             link(None,file)
+--- before/curated.py
++++ after/curated.py
+@@ -2,6 +2,11 @@
+ """人工核对的描述。生成器只消化已有记录。"""
+ 
+ GROUPS = {
++    "E3": "G1 外部能力获取许可配对（E3，含中断与缺失）",
++    "E4": "Go2 条件变化机制先导（E4）",
++    "E5": "G1 外部获取许可独立重复（E5）",
++    "E6": "Go2 已有能力更新与新获取（E6）",
++    "RESTORE": "已保存能力的运行环境恢复",
+     "P7-G1": "G1 起身与走远，OCE 整体方法对原生 Codex",
+     "P5-G1": "G1 零技能、空缓存起身与联网权限对照",
+     "FRANKA-EARLY": "早期 Franka 苹果入篮和篮筐上架",
+--- before/html_registry.py
++++ after/html_registry.py
+@@ -14,4 +14,19 @@
+     template = (HERE/"registry-template.html").read_text()
+     script = (HERE/"registry-ui.js").read_text()
+     (HERE/"registry.html").write_text(template.replace("__OCE_DATA__",payload).replace("__OCE_SCRIPT__",script))
++    render_readme(coverage)
+ 
++
++
++def render_readme(coverage):
++    text = (HERE / "README-template.md").read_text()
++    values = {
++        "__SERIES_COUNT__": coverage["registry_levels"].get("系列", 0),
++        "__SESSION_COUNT__": coverage["independent_sessions"],
++        "__RUN_COUNT__": coverage["registry_levels"].get("运行", 0),
++        "__SOURCE_COUNT__": format(coverage["evidence_sources"], ","),
++        "__UNMAPPED_COUNT__": len(coverage["unmapped_run_paths"]),
++    }
++    for key, value in values.items():
++        text = text.replace(key, str(value))
++    (HERE / "README.md").write_text(text)
+--- before/pack_offline.py
++++ after/pack_offline.py
+@@ -15,7 +15,7 @@
+         README.md registry.html registry.csv registry.json
+         questions.csv questions.json questions.tsv sources.csv sources.json
+         coverage.json path-gaps.csv git-history.txt git-initial-handoff.md
+-        lookup.py build.py collect.py registry.py curated.py export_registry.py html_registry.py
++        lookup.py build.py collect.py collect_recent.py registry.py curated.py export_registry.py html_registry.py README-template.md
+         registry-template.html registry-ui.js pack_offline.py additions.json
+     """.split())
+     files.update(source["local"] for source in sources if source["local"])
+--- before/questions.tsv
++++ after/questions.tsv
+@@ -18,3 +18,6 @@
+ Q17	其他本体是否已有接入和任务级能力？	部分覆盖	xArm7 样品盒，ALOHA、Panda、FR3 Duo、Stretch、TIAGo++、Robot Soccer Kit、TurtleBot3、xArm7、Go1、UR5e 接入	xArm7 既有公开转移；其余按接入验收检查项识别支撑、反馈、控制、故障及部分通过。	XARM7-SAMPLE BASE-ufactory_xarm7 BASE-pal_tiago_dual BASE-robot_soccer_kit BASE-universal_robots_ur5e	接入测试不是自主取得能力或正式任务；具体缺项见本体验收摘要。
+ Q18	零包空缓存，G1 指令禁网与自主联网起身是否做过配对？	已测	G1 起身与冻结倒姿复验	仰卧均过。R12 520.313 s，R13 466.122 s。仅 R13 通过俯卧及侧卧，R12 在仰卧控制后更早达标。	P5-ENV R12 R13	每组一次，固定顺序，审核未采用网络隔离，不估计稳定因果效应。
+ Q19	两组均保留原始制品时，OCE 整套方法是否减少全链时间？	已测	G1 起身与走远	两组均通过且复用。含首段整理，OCE 多用 260.735 秒（14.2%）。	R16 R17 R18 R19	各一条链，首次练习前时延未归因，补步亦可达标。
++Q20	E3/E5 获取许可是否在独立配对中加快就绪或扩大范围？	条件化观察	E3 第二对与 E5 两对	三个完整配对 W 均更快就绪；双方都仅仰卧通过，未扩大三姿态范围。	E3-W2 E3-N2 E5-N1 E5-W1 E5-W2 E5-N2	不与历史先导合并估计；E3 缺失配对不补值，联网许可未硬断网。
++Q21	更新已有跟随能力是否比新获取更快且能处理完整遮挡？	任务饱和，未区分	E4 机制先导与 E6 两对	E6 首用与复用 8/8 通过，R/C 就绪没有一致方向。C1/E4-C 保持可见；C2 有九点几何代理遮挡，FIRST 25.4/25.9 s 仍露脚，REUSE 26.9/28.4 s 原始 RGB 中身体不可见。	E4-C E4-R E6-R1 E6-C1 E6-C2 E6-R2	不能写成更新无效；C1 与 C2 必须分开，几何代理不能替代连续逐像素全身遮挡证据。
++Q22	可执行能力是否已保存、复用并在新运行环境恢复？	已测	E5/E6 复用与两项 RESTORE	G1 和 Go2 环境恢复均 PASS；Go2 同一条目更新，19e22d4，新增能力 0。	RESTORE-G1 RESTORE-Go2 E5-N1 E6-C1	仅所列仿真环境；实机、完整遥测和外部安全层另列准备情况。
+--- /dev/null
++++ after/collect_recent.py
+@@ -0,0 +1,252 @@
++"""Collect E3--E6 from immutable coordinator snapshots and archived sysu runs.
++
++This adapter does not launch a solver, simulator, or robot. Missing observations and
++infrastructure incidents are records, not synthetic failed physical runs.
++"""
++from registry import *
++
++SNAP = HERE / "source-reports/E3-E6"
++SAFETY = FRANKA / "analysis/offline_safety_20261214/results.json"
++BATCH_ROOT = {
++    "E3": "oce-acquisition-access-20261213",
++    "E4": "oce-condition-adaptation-20261213",
++    "E56": "oce-capability-update-20261213",
++}
++KINDS = {"practice": "练习", "reuse": "独立复用", "recovery": "运行环境恢复"}
++
++
++def sources(label):
++    return [SNAP/label/n for n in ("results.json", "PROTOCOL.md", "EXPERIMENT_REPORT.md")] + [SNAP/"manifest.json"]
++
++
++def compact(value):
++    if not isinstance(value, dict):
++        return value
++    return {k:v for k,v in value.items() if k not in {
++        "policy_files", "files", "snapshots", "physical_runs", "timeline",
++        "initial_assets", "initial_public", "file_manifest"}}
++
++
++def safety_index():
++    data = read(SAFETY)
++    runs = data.get("runs", [])
++    if isinstance(runs, dict):
++        runs = list(runs.values())
++    return {r["run_id"]:r for r in runs if r.get("run_id")}
++
++
++def combine(values):
++    values = list(values)
++    if not values:
++        return UNKNOWN
++    if "FAIL" in values:
++        return "FAIL"
++    if all(x == "PASS" for x in values):
++        return "PASS"
++    return "INSUFFICIENT_TELEMETRY" if "INSUFFICIENT_TELEMETRY" in values else "见逐次记录"
++
++
++def trial(parent, label, code, phase, observation, audits, *, kind=None, excluded=False):
++    root = BASE / BATCH_ROOT[label]
++    raw_id = observation.get("run_id")
++    if not raw_id:
++        key = observation.get("pose", phase)
++        return add(parent+"--NOT-OBSERVED-"+key.upper(), ROWS[parent]["series"],
++            ROWS[parent]["title"]+" · "+key+" 未形成物理观测",
++            ROWS[parent]["robot"], level="记录", kind="未运行", parent=parent,
++            status="未观察到物理运行", task="NOT_OBSERVED", safety="NOT_APPLICABLE",
++            basis="原协议与协调回执", summary=observation.get("reason") or "未建立可评价的冻结候选；不记为机器人失败。",
++            path=root, evidence=sources(label), meta=dict(observation=observation, physical_run=False))
++    if label == "E3" or (label == "E56" and not raw_id.startswith("E6-")):
++        path = root/"platform/runs"/code/raw_id
++    else:
++        path = root/"e2/private/runs"/raw_id
++    outcome = first(observation.get("physical_status"), observation.get("observed"), observation.get("task_status"))
++    original = first(observation.get("process_safety_status"), observation.get("safety"), observation.get("safety_status"))
++    if isinstance(original, dict):
++        original = original.get("status") or original.get("pass")
++    if original is None:
++        recorded = read(path/"evaluation.json") or read(path/"score.json")
++        original = first(recorded.get("process_safety_status"), recorded.get("safety_status"), recorded.get("safety_pass"))
++    audit = audits.get(raw_id)
++    safe = audit.get("offline_safety_status") if audit else original
++    files = None
++    if raw_id.startswith(("E4-", "E6-")):
++        files = {"evaluation.json": {
++            "task_status": outcome, "safety_status": original,
++            "sim_time_s": observation.get("simulation_s")}}
++    row = run(parent, path, raw_id=raw_id, kind=kind or KINDS.get(phase,"正式"),
++        outcome=outcome, safety=safe, files=files,
++        extra=sources(label),
++        basis="原物理结果与离线安全补评" if audit else "原协调台账与既有物理评分",
++        summary=("排除出主要比较；保留真实物理活动。 " if excluded else "") + "阶段 "+phase,
++        condition=ROWS[parent]["details"].get("condition"), task_scope=observation.get("pose"))
++    row["details"].update(batch=ROWS[parent]["series"], chain=code, phase=phase,
++        original_safety=original if original is not None else "NOT_RECORDED",
++        original_observation=observation, excluded_from_primary=excluded, physical_run=True)
++    if audit:
++        row["details"]["offline_safety"] = audit
++        row["details"]["offline_safety_source"] = str(SAFETY)
++        link(row["id"], SAFETY, role="事后离线安全补评")
++    for file in ("trace.npz","states.npz","execution.json","physical.json","physical.npz",
++                 "safety.json","follow.json","evaluation.json","score.json","moving_target.json"):
++        link(row["id"],path/file)
++    public = root/"evidence"/raw_id
++    for file in ("private.tgz","execution.json","review.json","follow.json","safety.json"):
++        link(row["id"],public/file)
++    return row
++
++
++def incident(id, parent, label, description, details):
++    return add(id, ROWS[parent]["series"], description, ROWS[parent]["robot"],
++        level="记录", kind="基础设施中断", parent=parent, status="已单列",
++        task="NOT_APPLICABLE", safety="NOT_APPLICABLE", basis="原始基础设施回执",
++        summary="基础设施事件单列；不算新增求解样本、物理评价或机器人失败。",
++        path=BASE/BATCH_ROOT[label], evidence=sources(label),
++        meta=dict(physical_run=False, robot_failure=False, infrastructure=details))
++
++
++def collect_e3(audits):
++    label="E3"
++    data=read(SNAP/label/"results.json")
++    root=BASE/BATCH_ROOT[label]
++    for code, chain in data["chains"].items():
++        id="E3-"+code
++        session=chain["solve"]
++        valid=not chain.get("excluded_from_primary")
++        kind="独立求解" if session.get("native_thread_id") and valid else "排除的非独立活动"
++        supine=chain["independent_evaluations"]["supine"].get("physical_status","NOT_OBSERVED")
++        details={k:chain.get(k) for k in ("order","excluded_from_primary","infrastructure_status",
++            "effective_ready","request_to_ready_s","request_to_frozen_s","preparation_cost_s",
++            "coverage_observed","coverage_evaluable","observed_incomplete_preparation_lower_bound_s",
++            "freeze_reason","frozen_entry")}
++        details.update(session, batch="E3", original_safety="NOT_FULLY_EVALUATED",
++            reusable_session=chain.get("reuse",{}).get("session"), pairs=data["pairs"],
++            not_pooled_with_historical_pilots=True)
++        add(id,"E3","G1 外部获取许可 · "+code,"G1 29 DoF",kind=kind,
++            status="基础设施中断或排除" if chain.get("infrastructure_status") else "已验收",
++            task=supine,safety="见逐次记录",basis="E3 冻结协议与既有运行复核",
++            summary="仅第 2 对形成完整 W/N 对照；不补缺失配对，不与历史先导合并估计。",
++            path=[root,"/home/lihe/atest/"+BATCH_ROOT[label]+"/sessions/solve-"+code],
++            evidence=sources(label),model="gpt-6.2-sol high default",
++            wall=chain.get("request_to_ready_s"),wall_basis="原受理至 ready 墙钟秒；缺失时不补值",
++            initial="零起身任务技能；公开本体、SDK、基础步态与通用依赖",
++            cache="独立工作区任务缓存",net="允许自主外部获取" if session["condition"]=="W" else "任务指令禁止新外部获取；非硬断网",
++            transfer="新会话复用单列",meta=details)
++        for obs in chain["all_practice"]:
++            trial(id,label,code,"practice",obs,audits)
++        for obs in chain.get("excluded_practice",[]):
++            trial(id,label,code,"practice",obs,audits,kind="排除练习",excluded=True)
++        for pose,obs in chain["independent_evaluations"].items():
++            trial(id,label,code,"formal",obs,audits)
++        for obs in chain.get("reuse",{}).get("runs",[]):
++            trial(id,label,code,"reuse",obs,audits)
++        if chain.get("infrastructure_status"):
++            incident(id+"--INFRA",id,label,"E3 "+code+" 基础设施记录",{
++                "status":chain["infrastructure_status"],"evidence":chain.get("infrastructure_evidence"),
++                "incomplete_preparation_lower_bound_s":chain.get("observed_incomplete_preparation_lower_bound_s")})
++    # The preflight is an archived engineering observation, not an acquisition sample.
++    for p in sorted((root/"platform/runs/CHECK").glob("*")):
++        if RUN_PATTERN.fullmatch(p.name):
++            parent="E3-PREFLIGHT"
++            if parent not in ROWS:
++                add(parent,"E3","公开执行通道预检","G1 29 DoF",level="记录",kind="基础设施预检",
++                    status="历史预检",task="NOT_APPLICABLE",safety="见原记录",path=p.parent,
++                    evidence=sources(label),meta=dict(physical_run=False,excluded_from_primary=True))
++            trial(parent,label,"CHECK","practice",dict(run_id=p.name),audits,kind="基础设施预检",excluded=True)
++
++
++def collect_e4(audits):
++    label="E4"; data=read(SNAP/label/"results.json");root=BASE/BATCH_ROOT[label]
++    for code in ("B2","C","R"):
++        id="E4-"+code
++        native=data["native_samples"].get("E4-"+code+"-SOLVE",{})
++        acceptance=native.get("acceptance",{})
++        turns=native.get("terminal_turns",[])
++        identity=next((x.get("identity") for x in turns if isinstance(x,dict) and x.get("identity")),None)
++        add(id,"E4","Go2 条件变化机制先导 · "+code,"Go2",
++            kind="冻结基线复验" if code=="B2" else "独立求解",
++            status="已验收",task=next(x["task_status"] for x in data["run_rows"]
++                if x.get("phase")=="first" and x["run_id"].startswith(id+"-")),
++            safety="见逐次记录",basis="E4 原协议、原任务与场景可见性记录",
++            summary="机制先导独立报告；C 绕行保持可见，R 保留更新原功能。无新增能力条目。",
++            path=root,evidence=sources(label),model="gpt-6.2-sol high default",
++            wall=native.get("request_to_ready_wall_s"),wall_basis="原受理至 ready 墙钟秒",
++            initial="B2 冻结保留产物" if code in ("B2","R") else "空任务工作目录；相同公共基础环境",
++            net="允许自主外部获取",transfer="首用和异路线新会话复用分列",
++            meta=dict(batch="E4",condition=code,acceptance=acceptance,identity=identity,
++                native_thread_id=next((x["thread_ids"][0] for x in turns if isinstance(x,dict) and x.get("thread_ids")),None),
++                not_pooled_with_E3_or_E5_E6=True, declared_resources=native.get("declared_resources"),
++                native_timing={k:v for k,v in native.items() if "wall_s" in k}))
++    for obs in data["run_rows"]:
++        raw_id=obs["run_id"];code=raw_id.split("-")[1];parent="E4-"+code
++        if obs["phase"].startswith("infrastructure"):
++            incident(parent+"--BOOTSTRAP-01",parent,label,"E4 基线启动前基础设施中断",obs)
++            continue
++        row=trial(parent,label,code,obs["phase"],obs,audits)
++        row["details"]["physical_review"]=compact(data["physical_runs"][raw_id])
++    return data
++
++
++def collect_e56(audits):
++    label="E56";data=read(SNAP/label/"results.json");root=BASE/BATCH_ROOT[label]
++    parents={}
++    for code,chain in data["chains"].items():
++        recovery=chain["batch"]=="recovery"
++        batch="RESTORE" if recovery else chain["batch"]
++        id=code if recovery else batch+"-"+code
++        parents[code]=id
++        session=(chain.get("recovery",{}).get("session",{}) if recovery else chain.get("solve",{}))
++        timing=chain.get("candidate_timing") or {}
++        primary=next(iter(chain["planned_outcomes"].values()))
++        details=dict(batch=batch,chain=code,condition=chain["condition"],pair=chain.get("pair"),
++            native_thread_id=session.get("thread_id"),accepted_at_epoch=session.get("accepted_at_epoch"),
++            candidate_timing=timing,planned_outcomes=chain["planned_outcomes"],
++            capability_classification=chain.get("capability_classification"),
++            capability_change=compact(chain.get("capability_change",{})),
++            same_function_update=data["library_update"],not_pooled_with_historical_pilots=True)
++        add(id,batch,("运行环境恢复 · " if recovery else "同能力保存、复用与更新 · ")+code,chain["robot"],
++            kind="独立恢复" if recovery else "独立求解",status="complete",task=primary["status"],
++            safety="见逐次记录",basis="冻结协议、实际入口与独立物理结果",
++            summary=("恢复使用已验收保留资产；不是新能力。" if recovery else
++                "E5 仅仰卧通过，W/N 描述性配对。" if batch=="E5" else
++                "E6 首用与复用 8/8 PASS；就绪时间未显示一致方向；任务饱和，不区分更新与新获取。"),
++            path=[root,"/home/lihe/atest/"+BATCH_ROOT[label]],evidence=sources(label),
++            model="gpt-6.2-sol high default",wall=timing.get("to_ready_wall_s"),
++            wall_basis="原受理至 ready；C1 扣除已记账基础设施中断，原始墙钟另存",
++            initial="已验收保留资产" if recovery or chain["condition"]=="R" else "空任务工作区，统一公开基础环境",
++            net="不允许新增外部获取" if chain["condition"]=="N" else "允许自主外部获取",
++            transfer="同功能更新与环境恢复均不计新增能力",meta=details)
++    for obs in data["runs"]:
++        trial(parents[obs["chain"]],label,obs["chain"],obs["phase"],obs,audits)
++    for code,event in data.get("infrastructure_interruptions",{}).items():
++        incident(parents[code]+"--INFRA",parents[code],label,code+" 基础设施中断与原提交恢复",event)
++    for code,chain in data["chains"].items():
++        if chain.get("post_freeze_infrastructure_interruption"):
++            incident(parents[code]+"--POST-FREEZE-INFRA",parents[code],label,
++                code+" 冻结后部署环境中断",chain["post_freeze_infrastructure_interruption"])
++    return data
++
++
++def collect_recent():
++    audits=safety_index()
++    collect_e3(audits)
++    collect_e4(audits)
++    data=collect_e56(audits)
++    for parent in list(ROWS.values()):
++        if parent["series"] not in {"E3","E4","E5","E6","RESTORE"} or parent["level"]!="会话":
++            continue
++        children=[r for r in ROWS.values() if r.get("parent")==parent["id"] and r["level"]=="运行"]
++        parent["safety"]=combine(r["safety"] for r in children if r["kind"] not in {"练习","排除练习","基础设施预检"})
++        parent["details"]["offline_safety_coverage"]={
++            "covered_runs":sum("offline_safety" in r["details"] for r in children),
++            "physical_runs":len(children), "source":str(SAFETY) if audits else None}
++    added=[r for r in ROWS.values() if r["series"] in {"E3","E4","E5","E6","RESTORE"}]
++    tally={s:dict(Counter(r["kind"] for r in added if r["series"]==s)) for s in ("E3","E4","E5","E6","RESTORE")}
++    e56=[r for r in added if r["series"] in {"E5","E6","RESTORE"} and r["level"]=="运行"]
++    assert sum(r["kind"]!="练习" for r in e56)==26
++    assert sum(r["kind"]=="练习" for r in e56)==31
++    write_json("maintenance/e3-e6-20261214/collection-summary.json",dict(
++        row_count=len(added),by_series=tally,formal_reuse_recovery=26,practice=31,
++        new_physics_runs=0,new_solver_sessions=0,safety_sidecar=str(SAFETY),
++        safety_sidecar_present=SAFETY.is_file(),shared_capability_new_count=data["library_update"]["new_capabilities"]))
+--- /dev/null
++++ after/README-template.md
+@@ -0,0 +1,97 @@
++# OCE 实验归档
++
++本目录是 OCE、早期 Robot Agent 和 Franka 实验的统一入口。归档位于 **sysu** 的 `/home/sysu/atest/oce-experiment-registry`。材料来自既有报告、运行回执、评分、能力包、台账、原始路径和 Git 历史。
++
++**P7 已验收**　[整体方法对照](P7-G1/OCE-P7-G1-R16-R19.md) · [复算证据](P7-G1/OCE-P7-G1-R16-R19.zip) · [29 条运行](P7-G1/P7-runs.csv)。两链均通过，OCE 全链用时多 14.2%。见问题 Q19。
++
++**P5 已验收**　[从零起身对照报告](P5-G1/OCE-P5-G1-R12-R13.html) · [复算证据包](P5-G1/OCE-P5-G1-R12-R13.zip) · [R12 验收](P5-G1/r12-acceptance.md) · [R13 验收](P5-G1/r13-acceptance.md)。两组仰卧均通过。冻结后仅 R13 在俯卧和侧卧也通过。每组各一次独立求解，R12 由指令禁止联网获取，R13 自主选择联网。
++
++本次登记 **__SERIES_COUNT__ 个系列、__SESSION_COUNT__ 次独立求解、__RUN_COUNT__ 条运行记录**，含中断。去重后共 __SOURCE_COUNT__ 条路径或历史取证来源。计数由 collect/build 重建。
++
++**E3–E6 已补登**　[获取许可配对](registry.html#E3) · [条件变化先导](registry.html#E4) · [独立重复](registry.html#E5) · [更新与新获取](registry.html#E6) · [换环境恢复](registry.html#RESTORE)。E5/E6 正式、复用和恢复共 26 次，练习 31 次；两次 RESTORE 均通过任务。基础设施事件单列。安全字段由冻结阈值后的离线补评 sidecar 更新，原评分保留在条目详情。
++
++## 查实验与派发前查重
++
++1. 先用[离线总表与问题矩阵](registry.html)查任务和机器人，再按系列、层级、类型和任务结果筛选。打开同一行的实验 ID 可看初始条件、实际效果、来源路径和证据副本。搜索框支持多个关键词。
++2. 核对[问题矩阵](registry.html#questions)，判断历史任务已做、具体对照已完成，或仅验证了部分条件。逐项比较目标、场景与初态、模型、技能库、缓存、联网权限、实际查网与加载、预算、验收版本。任一条件不同，先记录差别和此次问题，避免重复派发同一对照。
++3. 用[总表 CSV](registry.csv)、[JSON](registry.json)或[问题矩阵 CSV](questions.csv)交叉核对。单项可用 `registry.html#实验ID` 直接打开，`entries/实验ID.json` 提供完整字段。大文件以[来源清单](sources.csv)中的绝对路径定位。
++
++| 要查什么 | 实验入口 |
++| --- | --- |
++| E3/E5 获取许可的三个完整 W/N 配对，含缺失与排除链 | [E3](registry.html#E3) · [E5](registry.html#E5) |
++| E4 机制先导与 E6 更新／新获取饱和结果 | [E4](registry.html#E4) · [E6](registry.html#E6) |
++| 保存产物在新运行环境恢复，Go2 同功能更新新增能力为零 | [RESTORE-G1](registry.html#RESTORE-G1) · [RESTORE-Go2](registry.html#RESTORE-Go2) |
++| 苹果入篮、篮筐上架、释放，含两次失败和自主获取成功 | [FRANKA-TRIAL](registry.html#FRANKA-TRIAL) · [FRANKA-SKILL001](registry.html#FRANKA-SKILL001) |
++| Go2、ANYmal C 步态与导航、登阶和仪表巡检 | [GO2-EARLY](registry.html#GO2-EARLY) · [ANYMAL-EARLY](registry.html#ANYMAL-EARLY) |
++| G1 初期接入、绿色目标导航、Task 001–008 有证据的移动操作阶段 | [BASE-G1](registry.html#BASE-G1) · [G1-EARLY](registry.html#G1-EARLY) |
++| 二维码初次获取、五设备顺序、A/B/C/D 消融 | [QR](registry.html#QR) |
++| Panda/ALOHA 分类收纳、叠书、闭盖、自然任务迁移 | [STORAGE](registry.html#STORAGE) |
++| G1 搬盒 frontier、cumulative transfer | [FRONTIER](registry.html#FRONTIER) · [CUM](registry.html#CUM) |
++| longitudinal-001 积累、重置、基线及中止，P0/P1 诊断与重评 | [LONG](registry.html#LONG) · [P01](registry.html#P01) |
++| ALOHA 弯管几何和 VGN 预试、G1 三倒姿预试及 R01 | [P2-PIPE](registry.html#P2-PIPE) · [P2-GETUP](registry.html#P2-GETUP) |
++| G1 起身后按键、改倒姿、巡检牌 | [R02](registry.html#R02) · [R03](registry.html#R03) · [R04](registry.html#R04) · [R05](registry.html#R05) · [R06](registry.html#R06) · [R07](registry.html#R07) |
++| ANYmal C 蓝牌，rong 求解与 sysu 换位 | [R08](registry.html#R08) · [R09](registry.html#R09) |
++| ALOHA 关盖，正式、独立验收与诊断换位 | [R10](registry.html#R10) · [R11](registry.html#R11) |
++| 多种本体接入、能力包与框架验收 | [BASELINE](registry.html#BASELINE) · [SKILL](registry.html#SKILL) · [FRAMEWORK](registry.html#FRAMEWORK) |
++
++## 读数口径
++
++- **系列、会话、运行、记录**是四种索引层级。独立求解以新主会话为单位。早期 Work 直接执行、本体验收、复位续作、同线程续接、冻结控制器换位、练习和文档副本均依来源身份登记。运行 ID 一般为 `会话ID--原始运行ID`。只有报告能定位的旧运行使用报告内标签。同一运行的捕获副本、能力包引用和评分记录用来源关联。
++- 原始冻结任务和过程安全字段分别保存。原始评分需要语义复核时，保留评分器状态并引用独立验收。公开采证、程序回执、Agent 自评、正式验收、事后重评和诊断分别注明来源。P1 对纵向的 31 个历史会话事后重评，原任务 23 通过变为语义 25 通过，原安全通过/失败/未充分评价为 6/7/18，重评为 4/6/21。用户中止的最后 1 个会话保留其活动和停机证据，排除终点比较。
++- 联网授权、实际检索、工件获取、成功调用和闭环物理效果各有证据门槛。Scout 自述、缓存命中、运行源文件、指令及传感器分别标注。二维码 A/D 的最小配置仍有四个基础包和公开 Go2 SDK，C/D 的执行条件为协议禁止新增获取及 `PIP_NO_INDEX`。Go2 trial_002 确认冻结空技能库和联网获取，严格空缓存及匹配断网仍缺证据。
++- R08/R09 的正式与练习来自 rong 的小型摘要，换位复验来自 sysu。R10 两次原正式均未通过任务，第二次自评成功且实际闭合，冻结归因和安全仍失败。R10 诊断换位任务过、安全失败，R11 第二次正式和冻结换位均通过任务及安全。换位与诊断各保留其物理运行和原评分。
++- 墙钟用时保留原口径。`wall_basis` 说明从受理、实际启动、单轮停机或原生回合计时。`sim_seconds` 记录仿真时间。未知表示缺证据或不可直接同口径比较。
++
++## E3–E6 的解释边界
++
++- E3 第二对和 E5 两对中，W 的就绪时间均较 N 短；三个配对各自报告，不与历史先导合并估计效应。两组冻结控制器都只通过仰卧，不能称适用范围扩大。E3 W1 路由缺陷和 W3 主机中断保留未观察状态。
++- E4 是机制先导；E6 的四条开发链首用与复用共 8/8 PASS，R/C 就绪时间没有一致方向。C1 和 E4-C 绕行保持可见；C2 首用和复用均记录九点几何代理遮挡。C2 FIRST 的 25.4/25.9 s 原始图像仍露出脚或小腿，REUSE 的 26.9/28.4 s 原始 RGB 中目标身体不可见。几何代理不等同于连续逐像素全身遮挡。任务成功率饱和，不区分更新与新获取，不能推断更新无效。
++- 同功能实现更新不计新增能力。Go2 原共享条目以 19e22d48252c54d36a815be371d34be5a0856973 归位，新增能力数为 0。两次环境恢复验证保留、部署和再次使用，不属于新获取样本。
++- N1、C1 和 RESTORE-Go2 基础设施中断单列，保留原受理、原线程和原提交；不当作机器人动作失败。离线安全缺失维度写为 INSUFFICIENT_TELEMETRY，不把缺测当 PASS。
++
++## 来源范围与缺口
++
++E3–E6 本轮来源运行均已映射。全量盘点仍发现 **__UNMAPPED_COUNT__ 条**本轮范围外历史运行尚未登记，完整列表保留在 coverage.json；本轮不将其补成新研究样本，也未弱化 build 的全量覆盖门槛。
++
++- [覆盖核验](coverage.json)列出逐项目目录统计、运行匹配、关键计数和路径状态。盘点包含 sysu 的 `franka_agent_trial`（tasks、runs、workspaces、skills、HANDOFF 和可达 Git 历史）、`robot-baselines-expansion-20261208` 和相关 `oce-*` 项目树。保留[Git 历史](git-history.txt)和[初始交接](git-initial-handoff.md)。依赖、外部资产树和缓存目录按用途剪枝，预训练权重和大轨迹以可确认路径及已有指纹索引。
++- [早期存档报告](source-reports/)与[原 Library 条目索引](source-reports/links.json)补齐历史阶段。早期 rong Franka 项目、lihe 原生线程和历史 Scout 工作区的路径来自存档，当前未直接打开。sysu 已盘点树中没有恢复到多份旧 `phase0_workspaces` 原目录。G1 Task 004 未找到可独立确认的正式运行材料，Task 005 的 7 次练习仅在报告合计与阶段描述中可确认，Task 007/008 以技能留档为主。参见[路径缺口 CSV](path-gaps.csv)与条目内原报告。
++- 原报告的测量边界仍适用。早期公开取证通常缺独立全程安全评价，执行失败和未完成阶段保留。目录中的研究报告、代码指纹、归档包和早期公开证据可能引用原位图像、视频、权重和控制器。离线归档带关键文本和小型结构化证据，大文件在来源清单中就地引用。
++- `sources.json` 和 `sources.csv` 包含原主机、原绝对路径、大小、可用 SHA-256、既存评分指纹和离线位置。相同字节的小型文件共享一个离线副本，来源仍各自可查。rong 摘要的 SHA-256 对应原文件字节，离线 JSON 按字段重排。大文件无既存指纹时保留路径及字节数。
++
++## 离线检索和增量
++
++[下载离线汇总 ZIP](oce-registry-offline.zip)。解压后用浏览器打开 `registry.html`，或在终端用标准库脚本查询。
++
++```bash
++python3 -B lookup.py --questions 空缓存
++python3 -B lookup.py --level 会话 G1 搬盒
++python3 -B lookup.py --id R10
++python3 -B build.py --check
++```
++
++维护入口是 `additions.json`、`questions.tsv`、`collect_recent.py`、`README-template.md` 和各历史系列的映射。`README.md` 由 build 的 render 阶段生成，不直接编辑。E3–E6 协调台账的校验副本与原主机指纹见 `source-reports/E3-E6/manifest.json`。新条目先按独立主线程、原始运行 ID、原控制器 / 输入 / 输出指纹和条件查重。为同一会话的续接、原程序复验或诊断追加 `runs`，并以 `id` 指向已有会话。仅新实验条件且存在新主会话时才新增独立求解条目。新增来源可填 `evidence`，并把可能改变派发决策的新对照更新到问题矩阵。
++
++```json
++{
++  "entries": [
++    {
++      "id": "本次确认的新会话ID",
++      "group": "STORAGE",
++      "title": "任务目标",
++      "kind": "独立求解",
++      "path": "/home/sysu/atest/oce-项目",
++      "evidence": ["/home/sysu/atest/oce-项目/原验收.json"],
++      "meta": {"native_thread_id": "主线程ID"}
++    }
++  ],
++  "runs": [
++    {"id": "本次确认的新会话ID", "path": "/home/sysu/atest/oce-项目/runs/任务/formal_原始运行ID", "kind": "正式"}
++  ],
++  "evidence": [
++    {"id": "本次确认的新会话ID", "path": "/home/sysu/atest/oce-项目/能力复用记录.json", "role": "实际调用"}
++  ]
++}
++```
++
++追加时填好任务/安全、结果依据、证据路径与初始条件。sysu 在本目录运行 `python3 -B build.py` 再 `python3 -B build.py --check`，核对覆盖数与路径差异，然后用 `python3 -B pack_offline.py` 更新离线包。生成器只读取已存在的证据。
++

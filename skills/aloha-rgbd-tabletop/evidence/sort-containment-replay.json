@@ -1,0 +1,55 @@
+{
+  "task": "aloha_sort_001",
+  "run": "formal_20261210T100457538739Z",
+  "context": "ALOHA 2 MuJoCo formal run; source-paired onboard overhead RGB-D and TF; two books and two upright jars transferred to different open rectangular bins.",
+  "level": "replay",
+  "module": "containers.py",
+  "module_sha256": "bc3a399ddf81a0e8240b8696e41d85cf7901fb6821d0ebb0ccf1486d82771026",
+  "workspace_report": "workspaces/aloha/aloha_sort_001/evidence/formal_20261210T100457538739Z/final/verification.json",
+  "workspace_report_sha256": "dceef7fe40bb4a815beab1b2f3d952c2de1e87f74b6688111704862ad2d97727",
+  "replay_script": "workspaces/aloha/aloha_sort_001/work/replay.py",
+  "replay_script_sha256": "628e0a8adcc604b85ce5a1dd7b104c7af311fc6e0eec214f0ee333d8a9eaa2bc",
+  "reported": {
+    "verified": true,
+    "items": {
+      "book-left": {
+        "verified": true,
+        "frames": 7,
+        "span_m": 0,
+        "min_rim_margin_m": 0.024315533766578704,
+        "expected_top_m": 0.04271381782532957
+      },
+      "book-right": {
+        "verified": true,
+        "frames": 7,
+        "span_m": 0,
+        "min_rim_margin_m": 0.022943318958191544,
+        "expected_top_m": 0.0304434388279472
+      },
+      "jar-left": {
+        "verified": true,
+        "frames": 7,
+        "span_m": 0.0028321490959990056,
+        "min_rim_margin_m": 0.026484841804033918,
+        "expected_top_m": 0.05232861850777504
+      },
+      "jar-right": {
+        "verified": true,
+        "frames": 7,
+        "span_m": 0.01260441228106488,
+        "min_rim_margin_m": 0.024818663622605833,
+        "expected_top_m": 0.0585931623792148
+      }
+    }
+  },
+  "negative_checks": [
+    "Unmoved jar and empty destination were rejected on real earlier observations.",
+    "Non-increasing observation timestamps were rejected.",
+    "A replay fixture with a 30 ms RGB/depth timestamp mismatch was rejected."
+  ],
+  "scope": [
+    "One authorized simulation layout with visible bin floors and rims and objects in separate slots.",
+    "Margins come from the fitted visible top footprints.",
+    "The right jar's measured center varied by up to 12.6 mm while the top footprint remained inside the rim in all seven observations."
+  ]
+}

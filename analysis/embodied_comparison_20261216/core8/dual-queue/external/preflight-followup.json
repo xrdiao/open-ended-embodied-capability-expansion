@@ -1,0 +1,71 @@
+{
+  "stage": "external_preflight",
+  "formal_episodes": 0,
+  "snapshot_time": "2026-12-16T03:27:17.425Z",
+  "source_host": "lihe",
+  "R2": {
+    "status": "installing_source_cli",
+    "repository": "Open-RUA/uni-robot-agent",
+    "revision": "53510a3b6ce9e2c442d29a1ece912801032e3d95",
+    "start_operation": "56f6a89c-5ff3-499e-8b6e-340b935de12b",
+    "notes": "Official source verified. Exact LIBERO profile and policy binding pending."
+  },
+  "R3": {
+    "status": "official_weights_unreleased",
+    "source": {
+      "method": "R3",
+      "repository": "DAGroup-PKU/PyRUA-Lean",
+      "ref": "Coder",
+      "revision": "fbabc0e341b0aad39cde12dd5c49e34a112846b3",
+      "archive": "external-source-recovery/R3/fbabc0e341b0aad39cde12dd5c49e34a112846b3.tar.gz",
+      "sha256": "914419b538a420e38c0a4eb7aade657a605b3d14e17b4ee58b7c1a5b451559bb",
+      "size": 12050509,
+      "route": "official-configured-proxy",
+      "stage": "source_only",
+      "formal_episodes": 0,
+      "dependency_files": [
+        "pyproject.toml"
+      ]
+    },
+    "evidence": "Official Coder repository README and serve/README state the checkpoint is not released."
+  },
+  "K1": {
+    "status": "cli_catalog_verified_frozen_validation_pending",
+    "source": {
+      "method": "K1",
+      "repository": "stacx-lab/kinex-sim",
+      "ref": "main",
+      "revision": "71c8734d546fce49af49eaa50bb87df830ddd2d4",
+      "archive": "external-source-recovery/K1/71c8734d546fce49af49eaa50bb87df830ddd2d4.tar.gz",
+      "sha256": "0306cc4c3aa560c250901dc83ebb6b2e5401803e36f63f4520c35f0fe3a8021e",
+      "size": 1046699,
+      "route": "official-direct",
+      "stage": "source_only",
+      "formal_episodes": 0,
+      "dependency_files": [
+        "pixi.lock",
+        "pyproject.toml"
+      ]
+    },
+    "cli_version": "1.2.1",
+    "catalog_count": 130,
+    "matching_listing": {
+      "libero/libero-spatial-01": 600,
+      "libero/libero-object-01": 600
+    },
+    "frozen_physical_budgets": {
+      "P01": 220,
+      "P02": 280
+    }
+  },
+  "L3": {
+    "status": "matching_checkpoint_unverified",
+    "notes": "No verified same-scene BC-RNN checkpoint or training run."
+  },
+  "panda": {
+    "status": "asset_transfer_and_probe_environment_in_progress",
+    "source_sha256": "9ee2a510b1cab72ec43a053c0524f1726612bfbaa27db4658a53e97076549c12",
+    "transfer_operation": "d275df9d-0098-4547-843f-ebdedc2bf5b9",
+    "probe_local_job": "796da6f4-8dea-46fd-8300-e963439c711f"
+  }
+}

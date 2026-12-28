@@ -1,0 +1,28 @@
+{
+  "parent": null,
+  "sources": {
+    "legged": {
+      "context": "Go2 EDU sign approach, two public practice transcripts",
+      "sha256": "9cdfaa47a7fea74e4bf6e1c6b13cfb9aa59565f3b68604ebbd7eeb9cfb976933"
+    },
+    "wheeled": {
+      "context": "Create 2 bumper, reverse, turn, one practice transcript",
+      "sha256": "1ec98cd8242a5a52850d60b290a467262cc962b2de8e857904e37c4a06f72515"
+    }
+  },
+  "files": {
+    "SKILL.md": "150dc2096059072effd9cf3aea8d95bf60d91518eafe41067a8eee40f3490f8c",
+    "skill.json": "76bf3f653058ccc15a546f0c60a0e51a94524ffd158cdc789890cf3d831a3949",
+    "skill.py": "d0bd0547d52a6d450f1ef9a5182a577b998e3896f21d3181b53415a4f51ad08c",
+    "test_skill.py": "594bc7fbaf5ab5ff3b7e172215b16eb1511c0aee1556dda527e28f20b22b455b"
+  },
+  "version": "e9ba100e5853928aa6bde16851f1db0618de1739f2ef76e090def536b6dc293d",
+  "checks": [
+    {
+      "rc": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.001s\n\nOK\n"
+    }
+  ],
+  "status": "candidate",
+  "transfer_verified": false
+}

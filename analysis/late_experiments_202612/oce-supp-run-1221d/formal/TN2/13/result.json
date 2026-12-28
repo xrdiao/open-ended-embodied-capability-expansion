@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 240, "steps": 12000, "wall_s": 780, "cpu_s": 480}, "simulation_seconds": 17.92, "steps": 896, "status": "done", "events": [], "reported": {"tag": "P-EGRPU", "readings": [64]}, "visits": [1], "pressed": [], "recorded": false, "seconds": 0.9294793449807912}

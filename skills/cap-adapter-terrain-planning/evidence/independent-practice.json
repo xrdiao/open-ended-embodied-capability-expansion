@@ -1,0 +1,20 @@
+{
+  "schema": "cap-practice-evidence-v1",
+  "independent": true,
+  "practice": true,
+  "live_observation": true,
+  "declared_effect_confirmed": true,
+  "scope": "Live observed support grid yielded an exact geometrical path; independent dense sweep and rejected outside goal. No gait or dynamic route-tracking claim.",
+  "evidence_sha256": "424f5349126e2941ed4548ab99810b9a9075010a3fe8cfe5697c22b14b211159",
+  "trace_sha256": "90c50d8ed7a92fd549bb6103b7e8dd5a05a76abdd59f7f82b9f95f24e998c23a",
+  "metrics": {
+    "status": "pass",
+    "reason": "Exact geometry only on current observed support; no gait execution or dynamic guarantee.",
+    "call_status": "effective",
+    "exact": true,
+    "independent_sweep": true,
+    "goal_distance_m": 1.1320777390267862,
+    "outside_goal_rejected": true,
+    "valid_observed_poses": 41
+  }
+}

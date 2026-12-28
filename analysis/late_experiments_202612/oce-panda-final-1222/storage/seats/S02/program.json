@@ -1,0 +1,18 @@
+{
+  "robot_control.py": {
+    "sha256": "c564d22a19e5a50eaa44bca0363d37d1b3cb511d2c5756af90badf43b787cd32",
+    "mode": 384
+  },
+  "run.sh": {
+    "sha256": "7a0687664a0b2f63c012061bf6aae3445fa2168e719a17c90f9b972764fff7c1",
+    "mode": 448
+  },
+  "tidy.py": {
+    "sha256": "f1e274c923c68b8deb8a7ff32da0329a06eee7bc2ac29dc5c3ec8c12f1829aad",
+    "mode": 384
+  },
+  "vision.py": {
+    "sha256": "b8c4f7ccea6402e4c3e86eef202c4635e89f0bc6393bb585ba0e4dd04eaa652d",
+    "mode": 384
+  }
+}

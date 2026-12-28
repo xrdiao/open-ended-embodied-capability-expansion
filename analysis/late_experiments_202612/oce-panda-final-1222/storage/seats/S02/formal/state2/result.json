@@ -1,0 +1,49 @@
+{
+  "rc": 0,
+  "output": "Picking mug [0.647 0.114] attempt 1\nRetry needed for mug\nPicking teal book [0.517 0.244] attempt 1\nPlaced teal book\nPicking red book [0.522 0.247] attempt 1\nRetry needed for red book\nPicking blue tin [ 0.653 -0.015] attempt 1\nRetry needed for blue tin\nOpened the lid\nPicking blue tin [ 0.656 -0.016] attempt 2\nRetry needed for blue tin\nOpened the lid\nPicking blue carton [0.361 0.041] attempt 1\nPlaced blue carton\nPicking yellow carton [ 0.335 -0.268] attempt 1\nRetry needed for yellow carton\nPicking orange vial [0.543 0.009] attempt 1\nRetry needed for orange vial\nPicking yellow carton [0.527 0.029] attempt 2\nPlaced yellow carton\nPicking orange vial [ 0.404 -0.067] attempt 2\nObject slipped on the approach to the box\nRetry needed for orange vial\nPicking blue tin [ 0.655 -0.017] attempt 3\nRetry needed for blue tin\nPlaced 3 of 7 tabletop items\nUpright lid score after closing: 0.0\n",
+  "wall_seconds": 364.56238772603683,
+  "robot_result": {
+    "task": "storage",
+    "state": "state2",
+    "practice": false,
+    "success": false,
+    "task_status": "FAIL",
+    "control_steps": 9441,
+    "sim_seconds": 472.05000000152586,
+    "model_sha256": "8c48b1913f36943199fd24328c8162b1efecc37effbc93830a21fbdf76840b6e",
+    "request": "unknown",
+    "evaluator": "storage_review_current",
+    "rejected_actions": 4
+  },
+  "task_status": "FAIL",
+  "complete": true,
+  "strict": false,
+  "items_contained": 5,
+  "strict_volume_count": 5,
+  "lid_closed_stable": true,
+  "grasp_lift": {
+    "definition": "simultaneous contact with both finger bodies at a sampled control step",
+    "threshold_m": 0.034,
+    "peak_elevation_m": {
+      "item_01": 0.40352791183089787,
+      "item_06": 0.41433143627183844,
+      "item_07": 0.3990261014943977,
+      "item_02": 0.39365595855882174,
+      "item_03": 0.41082555279354077,
+      "item_04": 0.3392933810476963,
+      "item_05": 0.4197862625002064
+    },
+    "items": [
+      "item_01",
+      "item_06",
+      "item_07",
+      "item_02",
+      "item_03",
+      "item_04",
+      "item_05"
+    ]
+  },
+  "seat": "S02",
+  "start_label": "state2",
+  "ended": 1797925016.9294443
+}

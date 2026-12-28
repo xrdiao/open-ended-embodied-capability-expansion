@@ -1,0 +1,36 @@
+{
+  "task": "go2-navigation-dev-001",
+  "stable_stance": {
+    "ros_practices": 2,
+    "measured_supported_dwell": true,
+    "measured_lowering_and_stable_zero_effort": true,
+    "max_active_tilt_degrees": 4.687
+  },
+  "guarded_translation": {
+    "bounded_advance_met_distance_and_dwell": false,
+    "bounded_advance_measured_m": 0.0069,
+    "bounded_advance_stable_stop": true,
+    "instability_active_peak_degrees": 24.55,
+    "instability_stop_zero_effort": true,
+    "instability_stop_physical_stability": false
+  },
+  "external_assets": {
+    "rough_checkpoint": {
+      "source": "https://github.com/tatsuya-ogawa/IsaacSim_pretrained_models/tree/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough",
+      "graph_sha256": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+      "weights_sha256": "48c2e1ea4fb3cad2acc36ce2989cea9ac674c1ccd1e93544611860a673237e3e",
+      "checked": "Pinned digests matched; the existing CPU NumPy ONNX backend produced twelve finite targets and was exercised in practice."
+    },
+    "ompl": {
+      "source": "https://mirrors.aliyun.com/pypi/simple/ompl/",
+      "version": "2.0.1",
+      "wheel_sha256": "3792acfda54e2c5a9462d92272863823c1ef6e781258341a470a198a186e5d47",
+      "checked": "The pinned CPython 3.12 wheel passed pip hash enforcement and the Navigator import preflight."
+    }
+  },
+  "component_fingerprints": {
+    "go2-floor-region-navigation/go2_navigation.py": "e391e262a6884928908885de04812233a8c253852c75073de89e5affff956720",
+    "go2-onboard-gauge-inspection/go2_io.py": "4107787c4f8c9b87a4696fa506f7827842c407ffd4ec0ab1d8ba218236de6765",
+    "go2-rough-effort-locomotion/policy.py": "a0c98a6cf7341b9a9b0d0d4d4144cf02088f75745992c807659ccdeb565914e2"
+  }
+}

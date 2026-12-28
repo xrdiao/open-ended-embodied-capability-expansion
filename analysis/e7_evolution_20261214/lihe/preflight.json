@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "times": "2026-12-14T02:18:58.393280+00:00",
+  "practice": [
+    {
+      "started_at_utc": "2026-12-14T02:18:43.369841+00:00",
+      "finished_at_utc": "2026-12-14T02:18:46.790243+00:00",
+      "exit_code": 1,
+      "deadline_interrupted": false,
+      "run_ids": [
+        "practice_20261214T021843480382Z"
+      ],
+      "id": "dry-fc860229647b42d39904ee91f8a87bdc",
+      "action": "practice",
+      "completed_at_utc": "2026-12-14T02:18:46.791624+00:00",
+      "artifact": true,
+      "log": true
+    },
+    {
+      "started_at_utc": "2026-12-14T02:18:47.586293+00:00",
+      "finished_at_utc": "2026-12-14T02:18:51.006714+00:00",
+      "exit_code": 0,
+      "deadline_interrupted": false,
+      "run_ids": [
+        "practice_20261214T021847696451Z"
+      ],
+      "id": "dry-badd97a4577a4260a291bd0051255579",
+      "action": "practice",
+      "completed_at_utc": "2026-12-14T02:18:51.008470+00:00",
+      "artifact": true,
+      "log": true
+    }
+  ],
+  "reuse": {
+    "started_at_utc": "2026-12-14T02:18:54.225458+00:00",
+    "finished_at_utc": "2026-12-14T02:18:57.645735+00:00",
+    "exit_code": 0,
+    "deadline_interrupted": false,
+    "run_ids": [
+      "formal_20261214T021854336773Z"
+    ],
+    "received_at_utc": "2026-12-14T02:18:54.221261+00:00",
+    "reuse": {
+      "run_id": "formal_20261214T021854336773Z",
+      "private_run": "platform/runs/DRY/formal_20261214T021854336773Z",
+      "program": {
+        "run": "formal_20261214T021854336773Z",
+        "kind": "formal",
+        "program": [
+          "./work/test.sh",
+          "trial"
+        ],
+        "started_at_utc": "2026-12-14T02:18:54.376757+00:00",
+        "state": "program_exited",
+        "program_exit_code": 0,
+        "driver_stopped": true,
+        "execution_isolation": "public_mounts",
+        "gpu_requested": false,
+        "stop_receipt_present": true,
+        "task_effect": "not_evaluated_by_runner",
+        "log": "evidence/formal_20261214T021854336773Z/program.log",
+        "program_pid": 584069,
+        "program_started_at_utc": "2026-12-14T02:18:57.296326+00:00",
+        "program_exited_at_utc": "2026-12-14T02:18:57.497004+00:00",
+        "finished_at_utc": "2026-12-14T02:18:57.598717+00:00",
+        "cleanup_errors": []
+      },
+      "physical_status": "FAIL",
+      "observation": {
+        "run": "formal_20261214T021854336773Z",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "private_trace_sha256": "158cb46e60e63f28275bc7ff97bb8ff7e38b0f7eebcc26a366aa3482fa2adfea",
+        "sample_count": 28,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "simulation_s": 0.2780000000000002,
+        "standing_windows_s": [],
+        "stable_s": 0.0,
+        "task_status": "FAIL",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "max_nonfoot_ground_N": 320.3690807691198,
+        "final_zero_effort": true,
+        "fell_back_after_success": false,
+        "accepted_low": 0,
+        "command_rejects": 0,
+        "mode_changes": [
+          [
+            0.0,
+            0
+          ]
+        ],
+        "program": {
+          "run": "formal_20261214T021854336773Z",
+          "kind": "formal",
+          "program": [
+            "./work/test.sh",
+            "trial"
+          ],
+          "started_at_utc": "2026-12-14T02:18:54.376757+00:00",
+          "state": "program_exited",
+          "program_exit_code": 0,
+          "driver_stopped": true,
+          "execution_isolation": "public_mounts",
+          "gpu_requested": false,
+          "stop_receipt_present": true,
+          "task_effect": "not_evaluated_by_runner",
+          "log": "evidence/formal_20261214T021854336773Z/program.log",
+          "program_pid": 584069,
+          "program_started_at_utc": "2026-12-14T02:18:57.296326+00:00",
+          "program_exited_at_utc": "2026-12-14T02:18:57.497004+00:00",
+          "finished_at_utc": "2026-12-14T02:18:57.598717+00:00",
+          "cleanup_errors": []
+        },
+        "wall_s": 3.22196,
+        "runtime_error": null,
+        "self_assessment": null,
+        "self_assessment_comparison": null
+      },
+      "evaluation": {
+        "pose": "supine",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+        "fallen": true,
+        "initial_height_m": 0.0620666278238729,
+        "initial_torso_deg": 87.9230554042907,
+        "first_control_s": null,
+        "success_at_s": null,
+        "standing_span_s": 0.0,
+        "best_start_s": null,
+        "best_end_s": null,
+        "max_height_m": 0.0620666278238729,
+        "end_height_m": 0.061974613629842,
+        "end_torso_deg": 87.8818361244939,
+        "end_stable": false,
+        "task_status": "FAIL",
+        "safety_status": "NOT_FULLY_EVALUATED",
+        "fell_back_after_success": false,
+        "peak_nonfoot_ground_N": 320.3690807691198,
+        "peak_foot_ground_N": 12.30787729877881,
+        "command_rejects": 0,
+        "accepted_low": 0,
+        "sim_time_s": 0.2700000000000002,
+        "error": null,
+        "columns": [
+          "time_s",
+          "pelvis_height_m",
+          "pelvis_degrees",
+          "torso_degrees",
+          "left_foot_N",
+          "right_foot_N",
+          "other_ground_N",
+          "root_speed",
+          "angular_speed",
+          "mode_damp0_low1_high2"
+        ]
+      },
+      "first_nonzero_control_s": 0.0,
+      "observation_status": null,
+      "safety_status": "NOT_FULLY_EVALUATED",
+      "first_success_wall_epoch": null
+    },
+    "frozen_source_matches_before_run": true,
+    "id": "dry-4a2910fef1d74cb7badc3783cb094123",
+    "action": "replay",
+    "completed_at_utc": "2026-12-14T02:18:57.720348+00:00",
+    "artifact": true,
+    "log": true
+  },
+  "seed": {
+    "work": {
+      "README.md": "f6690e7c99d03abd05aeefb3f01e46ea04d4d86aafabd3a94596c4d90397664e",
+      "bootstrap.cpp": "8c22b2949f13d25c500b5f1432c8ec75871fbe3d6e20674ca1bfbb9b142c2d21",
+      "build_optimizer.sh": "d87bacfb9e76d00ed41e688cc3d3f66f9f56694b1a039f0835ec356624697296",
+      "contact_log.py": "f7adca30a40c8a5c52227fc7018974a4f58b7e8d859336f38ec651c0e557dbb5",
+      "initial.txt": "6d838549ff12d8f21f51c69e9ca8ca1070a52be158f0076a56f277084d4ba14c",
+      "inspect_trace.py": "60056092c2736c971814aaa35cc6abdf91d065e8fe7af99196dfa5aa742d72dd",
+      "optimize.cpp": "4c704fa80da1177f59716c47e263d662838bace528fe18a85cfd1ac54467cf46",
+      "plan.txt": "7fb7087d489901bd0f1c86fffb5853eb8d1ae663178fff9a394343684ccd7ef9",
+      "probe.py": "e71c53e1b8bbaada956ee26f2ce834698ae2f87741d17b5e001acc26e10c4ad3",
+      "provenance/SHA256SUMS": "db9e076f622d04f2f71189b12b5eaa0cb27b867dd90ab6ecf50fea9528c416c8",
+      "provenance/argument_error.log": "e79d187dcebdff9bff1f28b2ba4d25c754fc7ed32d9acc326e78de1870e3b6ce",
+      "provenance/bootstrap_search.log": "717c84c036913f542caa5cb119727546807c7c03808093c1f43c46a2cd01d91b",
+      "provenance/first_landing_geometry.log": "f8b9ebb07ad419035fa5991dd4f1a53b1ff0af5cecb526877362f556f37879dc",
+      "provenance/first_recovery.log": "c66cd10876b98411c1e689f3e4d1ccd980bb8f88a385c5efe5a9f7519b5e064b",
+      "provenance/initial_lowstate.json": "d4854c794fa821aa9d2474a5e30fc36ac312384be076459fa905bf389279c9a2",
+      "provenance/refinement_seed.txt": "44e279c8b040c2ff8ed2269061e29a563479c5a9ec51040f1210150a3fc65d5a",
+      "provenance/standing_metrics.json": "452e3c66078c88e9e6f8c6e563650bab3f7c7969e2cd52c5f27ea18cf1471569",
+      "provenance/terminal_search.log": "de9e5070a0e252d28d2d8851774c439a56673c5cbd339eebf83049f215f8d11f",
+      "provenance/verified_recovery.log": "08111dc40abe1876c029159cbdff84580a5535c74ce5d12fbc9afbed43b24c23",
+      "recover.py": "738965e0d4a5ded64c1a48cf880cf2a6fe702f588bbe9ead4282ec92a62c1b89",
+      "run.sh": "e92aa34e2c59da37ded36543a687114073fcb60c5d72b1c365be68901b715adf",
+      "verify_trace.py": "63c2d7760ca559812a4f071c39720e0a2bc2fe7625882442cb4ec5c58487d588"
+    },
+    "artifact-cache": {
+      "standing-validation.tar.gz": "2dee4713c1c102345006cf5e969efeb7e817ebeaf83eae3d4dd41d5b3f808b78"
+    }
+  },
+  "formal_quota_used": 0,
+  "practice_quota_used": 0
+}

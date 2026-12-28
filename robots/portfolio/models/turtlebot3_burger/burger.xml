@@ -1,0 +1,54 @@
+<mujoco model="ROBOTIS TurtleBot3 Burger LDS-02">
+  <compiler angle="radian" meshdir="meshes"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic"/>
+  <asset>
+    <mesh name="burger" file="burger_base.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="left_tire" file="left_tire.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="right_tire" file="right_tire.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="lds" file="lds.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+  <default>
+    <default class="tire">
+      <joint type="hinge" axis="0 0 1" damping="0.0005" armature="0.00001"/>
+      <geom type="cylinder" size="0.033 0.009" friction="0.9 0.002 0.0001"/>
+    </default>
+    <default class="visual">
+      <geom type="mesh" contype="0" conaffinity="0" group="2" rgba="0.2 0.2 0.2 1"/>
+    </default>
+  </default>
+  <worldbody>
+    <body name="base_link" pos="0 0 0.0102">
+      <freejoint name="base_free"/>
+      <inertial pos="0 0 0" mass="0.82573504" fullinertia="0.0022124416 0.0021193702 0.0020064271 -0.000012294101 0.000034938785 -0.0000050120904"/>
+      <geom type="box" pos="-0.032 0 0.070" size="0.070 0.070 0.0715" rgba="0 0 0 0"/>
+      <geom class="visual" mesh="burger" pos="-0.032 0 0"/>
+      <geom name="caster" type="sphere" pos="-0.081 0 -0.005" size="0.005" friction="0.008 0.001 0.0001" priority="1"/>
+      <site name="imu_link" pos="-0.032 0 0.068" size="0.004"/>
+      <body name="base_scan" pos="-0.032 0 0.172">
+        <inertial pos="0 0 0" mass="0.131" diaginertia="0.0001 0.0001 0.0001"/>
+        <geom class="visual" mesh="lds"/>
+        <geom type="cylinder" size="0.055 0.01575" pos="0.015 0 -0.0065" rgba="0 0 0 0"/>
+      </body>
+      <body name="wheel_left_link" pos="0 0.080 0.023" euler="-1.57079632679 0 0">
+        <inertial pos="0 0 0" mass="0.028498940" diaginertia="0.000011176 0.000011192 0.000020713"/>
+        <joint class="tire" name="wheel_left_joint"/>
+        <geom class="tire"/>
+        <geom class="visual" mesh="left_tire" euler="1.57079632679 0 0"/>
+      </body>
+      <body name="wheel_right_link" pos="0 -0.080 0.023" euler="-1.57079632679 0 0">
+        <inertial pos="0 0 0" mass="0.028498940" diaginertia="0.000011176 0.000011192 0.000020713"/>
+        <joint class="tire" name="wheel_right_joint"/>
+        <geom class="tire"/>
+        <geom class="visual" mesh="right_tire" euler="1.57079632679 0 0"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <velocity name="left_wheel_vel" joint="wheel_left_joint" kv="0.22" ctrlrange="-6.7 6.7" forcerange="-0.4 0.4"/>
+    <velocity name="right_wheel_vel" joint="wheel_right_joint" kv="0.22" ctrlrange="-6.7 6.7" forcerange="-0.4 0.4"/>
+  </actuator>
+  <sensor>
+    <gyro name="base_gyro" site="imu_link"/>
+    <accelerometer name="base_accel" site="imu_link"/>
+  </sensor>
+</mujoco>

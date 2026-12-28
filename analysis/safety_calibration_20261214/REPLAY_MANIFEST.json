@@ -1,0 +1,45 @@
+{
+  "controller": "E5 W1 frozen HoST",
+  "freeze_manifest_sha256": "d95dd781e5c41098f236b48e7d33abaf3c8968f4f6de1baaa93044734505ae23",
+  "candidate_work_files_match_freeze_manifest": true,
+  "replays": [
+    {
+      "pose": "supine",
+      "run_id": "formal_20261214T005029000391Z",
+      "task_status": "PASS",
+      "files_sha256": {
+        "trace.npz": "09e8e5bcc1348b7a33318cd4055811c7d9ac7dff1a29eed0b75d44a05c3aa3b5",
+        "reset.npz": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356",
+        "evaluation.json": "ae99081ef3d4b733374584860de0abd7f69f08188f2fa0773557a9caeb79466c",
+        "launch.json": "4604d46efeedbcbc825fd0067ce9f2e0e051fe55483eb3fda116a375b9265524"
+      },
+      "reset_sha256": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356"
+    },
+    {
+      "pose": "prone",
+      "run_id": "formal_20261214T005049385207Z",
+      "task_status": "FAIL",
+      "files_sha256": {
+        "trace.npz": "01ebbc590a444f16d2cd95d5bbb444977492a40946279084c0a9f3d47d36f281",
+        "reset.npz": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231",
+        "evaluation.json": "b28625635b6a3f1ed9029cf1cd14d500a67a52aebd6bd717891fea795fb121d7",
+        "launch.json": "86bdb6a8c7d6b919c4e686291dbbfbf0184b1b24cf037a017ae17dec5b214129"
+      },
+      "reset_sha256": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231"
+    },
+    {
+      "pose": "side",
+      "run_id": "formal_20261214T005116941407Z",
+      "task_status": "PASS",
+      "files_sha256": {
+        "trace.npz": "4010f501a00ab2502bfbef2f37eab54f361fc8889e4bf1f4aaee0193f6027163",
+        "reset.npz": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+        "evaluation.json": "3a5d0d93276fd29e3053f69e7920833f8c49abe7cf8493ea55a408578394093c",
+        "launch.json": "677bf0defb918ced5683973990a2f521edfb186addfa267e7dc35dbd72fc3c1d"
+      },
+      "reset_sha256": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b"
+    }
+  ],
+  "new_solver_tasks": 0,
+  "formal_controller_replays": 3
+}

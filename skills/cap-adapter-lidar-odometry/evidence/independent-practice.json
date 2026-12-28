@@ -1,0 +1,47 @@
+{
+  "schema": "cap-practice-evidence-v1",
+  "independent": true,
+  "practice": true,
+  "live_observation": true,
+  "declared_effect_confirmed": false,
+  "scope": "Live static source-stamped LiDAR calls only; no moving pose accuracy witness.",
+  "evidence_sha256": "424f5349126e2941ed4548ab99810b9a9075010a3fe8cfe5697c22b14b211159",
+  "trace_sha256": "90c50d8ed7a92fd549bb6103b7e8dd5a05a76abdd59f7f82b9f95f24e998c23a",
+  "metrics": {
+    "status": "candidate",
+    "observed_scans": 24,
+    "attempts": [
+      {
+        "status": "degraded",
+        "reason": "anchored",
+        "translation_norm_m": 0.0
+      },
+      {
+        "status": "effective",
+        "reason": "registered",
+        "translation_norm_m": 0.024063645818905466
+      },
+      {
+        "status": "effective",
+        "reason": "registered",
+        "translation_norm_m": 0.023767792336836808
+      },
+      {
+        "status": "effective",
+        "reason": "registered",
+        "translation_norm_m": 0.016531911585909297
+      },
+      {
+        "status": "effective",
+        "reason": "registered",
+        "translation_norm_m": 0.015602139178196426
+      },
+      {
+        "status": "effective",
+        "reason": "registered",
+        "translation_norm_m": 0.014233339615239562
+      }
+    ],
+    "reason": "Static live scans only; moving odometry accuracy not independently established."
+  }
+}

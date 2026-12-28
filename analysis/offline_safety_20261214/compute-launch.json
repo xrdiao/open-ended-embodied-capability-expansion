@@ -1,0 +1,9 @@
+{
+  "pid": 576697,
+  "started_at_utc": "2026-12-13T23:32:32.579641+00:00",
+  "script_sha256": "9a79d12a0013a1fe3ebaf272c562cbdfb86946e022f462a97992acc51e80a484",
+  "protocol_sha256": "6ab5cdf3f51d567c95ed5e28dcf0e85d5993589beef0cd27d86901eac612cc6c",
+  "offline_only": true,
+  "physical_runs_started": 0,
+  "prior_attempt": "Tool wall timeout after 15s; prior offline process exited; no archived input modified."
+}

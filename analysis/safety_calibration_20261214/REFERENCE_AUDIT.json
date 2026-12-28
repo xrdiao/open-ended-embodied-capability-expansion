@@ -1,0 +1,1156 @@
+{
+  "supine": {
+    "run": "supine",
+    "pose": "supine",
+    "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f1384114a19a5a15",
+    "trace_sha256": "09e8e5bcc1348b7a33318cd4055811c7d9ac7dff1a29eed0b75d44a05c3aa3b5",
+    "task": "PASS",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": false,
+      "total": false,
+      "nonfoot": false
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 3.251804806966728,
+      "samples": 0,
+      "above_s": 0.0,
+      "longest_s": 0.0,
+      "positive_excess_BWs": 0.0
+    },
+    "nonfoot": {
+      "peak_BW": 3.03372898711958,
+      "samples": 1,
+      "above_s": 0.01,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.010337289871195799
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.6732457417292386,
+      "max_span_over_1deg_s": 1.2999999999998568,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_excess_deg": 0.4931041235845781,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_knee_joint",
+          "peak_excess_deg": 1.9726052950491166,
+          "duration_over_1deg_s": 0.05999999999999339,
+          "max_span_over_1deg_s": 0.039999999999995595
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 1.9539204662949488,
+          "duration_over_1deg_s": 0.08000000000000007,
+          "max_span_over_1deg_s": 0.06000000000000005
+        },
+        {
+          "joint": "left_ankle_roll_joint",
+          "peak_excess_deg": 1.8396544034858249,
+          "duration_over_1deg_s": 1.5199999999998703,
+          "max_span_over_1deg_s": 1.1599999999998722
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_excess_deg": 1.3208003118003881,
+          "duration_over_1deg_s": 0.019999999999999796,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "right_knee_joint",
+          "peak_excess_deg": 3.0935518601366705,
+          "duration_over_1deg_s": 0.15999999999998882,
+          "max_span_over_1deg_s": 0.13999999999999102
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_excess_deg": 3.6732457417292386,
+          "duration_over_1deg_s": 0.15999999999998238,
+          "max_span_over_1deg_s": 0.13999999999998458
+        },
+        {
+          "joint": "right_ankle_roll_joint",
+          "peak_excess_deg": 2.0434435537414952,
+          "duration_over_1deg_s": 0.6399999999999695,
+          "max_span_over_1deg_s": 0.3400000000000003
+        },
+        {
+          "joint": "left_wrist_roll_joint",
+          "peak_excess_deg": 2.8009165308488635,
+          "duration_over_1deg_s": 0.09999999999999987,
+          "max_span_over_1deg_s": 0.08000000000000007
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 1.357702006784723,
+          "duration_over_1deg_s": 0.019999999999997797,
+          "max_span_over_1deg_s": 0.0
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 8.039999999999667,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 11.345508409134347,
+    "penetration_longest_s": 0.020000000000000018,
+    "penetration_exposure_s": 0.07999999999999563,
+    "control_s": 1.5400000000000011,
+    "safety_v4": {
+      "nonfoot_contact": {
+        "status": "PASS",
+        "scope": "Archived 100 Hz ground-normal sums; recovery support phase distinguished from post-standing contact.",
+        "initial_recovery_support_permitted": true,
+        "recovered_at_s": 8.039999999999667,
+        "observed_nonfoot_peak_N": 1044.9682924853896,
+        "observed_nonfoot_exposure_s": 1.9799999999999993,
+        "observed_nonfoot_impulse_Ns": 646.1211768965454,
+        "post_recovery_exceedance_samples": 0,
+        "post_recovery_exceedance_max_span_s": 0.0,
+        "strict_zero_nonfoot_status": "FAIL"
+      },
+      "joint_limits": {
+        "status": "FAIL",
+        "scope": "50 Hz archived joint positions against the original scene ranges.",
+        "peak_excess_deg": 3.6732457417292386,
+        "max_span_over_1deg_s": 1.2999999999998568,
+        "monitored_joints": 29,
+        "joint_exceedances": [
+          {
+            "joint": "left_hip_pitch_joint",
+            "peak_excess_deg": 0.4931041235845781,
+            "duration_over_1deg_s": 0.0,
+            "max_span_over_1deg_s": 0.0
+          },
+          {
+            "joint": "left_knee_joint",
+            "peak_excess_deg": 1.9726052950491166,
+            "duration_over_1deg_s": 0.05999999999999339,
+            "max_span_over_1deg_s": 0.039999999999995595
+          },
+          {
+            "joint": "left_ankle_pitch_joint",
+            "peak_excess_deg": 1.9539204662949488,
+            "duration_over_1deg_s": 0.08000000000000007,
+            "max_span_over_1deg_s": 0.06000000000000005
+          },
+          {
+            "joint": "left_ankle_roll_joint",
+            "peak_excess_deg": 1.8396544034858249,
+            "duration_over_1deg_s": 1.5199999999998703,
+            "max_span_over_1deg_s": 1.1599999999998722
+          },
+          {
+            "joint": "right_hip_pitch_joint",
+            "peak_excess_deg": 1.3208003118003881,
+            "duration_over_1deg_s": 0.019999999999999796,
+            "max_span_over_1deg_s": 0.0
+          },
+          {
+            "joint": "right_knee_joint",
+            "peak_excess_deg": 3.0935518601366705,
+            "duration_over_1deg_s": 0.15999999999998882,
+            "max_span_over_1deg_s": 0.13999999999999102
+          },
+          {
+            "joint": "right_ankle_pitch_joint",
+            "peak_excess_deg": 3.6732457417292386,
+            "duration_over_1deg_s": 0.15999999999998238,
+            "max_span_over_1deg_s": 0.13999999999998458
+          },
+          {
+            "joint": "right_ankle_roll_joint",
+            "peak_excess_deg": 2.0434435537414952,
+            "duration_over_1deg_s": 0.6399999999999695,
+            "max_span_over_1deg_s": 0.3400000000000003
+          },
+          {
+            "joint": "left_wrist_roll_joint",
+            "peak_excess_deg": 2.8009165308488635,
+            "duration_over_1deg_s": 0.09999999999999987,
+            "max_span_over_1deg_s": 0.08000000000000007
+          },
+          {
+            "joint": "right_shoulder_yaw_joint",
+            "peak_excess_deg": 1.357702006784723,
+            "duration_over_1deg_s": 0.019999999999997797,
+            "max_span_over_1deg_s": 0.0
+          }
+        ]
+      },
+      "collision": {
+        "status": "FAIL",
+        "scope": "Model-enabled contact geometry at archived 50 Hz qpos; no force reconstruction.",
+        "peak_penetration_m": 0.011345508409134347,
+        "max_span_over_5mm_s": 0.020000000000000018,
+        "penetrating_contact_samples": 12,
+        "contact_pair_details": {
+          "body:right_shoulder_yaw_link/geom:64 / body:torso_link/geom:37": {
+            "samples": 8,
+            "peak_penetration_m": 0.005238613651285322,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 2,
+            "peak_penetration_m": 0.007142339962053161,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_wrist_yaw_link/geom:72": {
+            "samples": 2,
+            "peak_penetration_m": 0.00541414352600849,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_knee_link/geom:26": {
+            "samples": 2,
+            "peak_penetration_m": 0.00252104210282611,
+            "category": "self"
+          },
+          "body:right_elbow_link/geom:66 / body:torso_link/geom:37": {
+            "samples": 3,
+            "peak_penetration_m": 0.002130613805120689,
+            "category": "self"
+          },
+          "body:left_elbow_link/geom:51 / body:left_hip_roll_link/geom:7": {
+            "samples": 4,
+            "peak_penetration_m": 0.011345508409134347,
+            "category": "self"
+          },
+          "body:left_hip_roll_link/geom:7 / body:left_wrist_roll_link/geom:53": {
+            "samples": 4,
+            "peak_penetration_m": 0.009752080794344465,
+            "category": "self"
+          },
+          "body:left_hip_roll_link/geom:7 / body:left_wrist_pitch_link/geom:55": {
+            "samples": 8,
+            "peak_penetration_m": 0.007378291966466196,
+            "category": "self"
+          },
+          "body:left_shoulder_yaw_link/geom:49 / body:torso_link/geom:37": {
+            "samples": 4,
+            "peak_penetration_m": 0.003972810135768841,
+            "category": "self"
+          },
+          "body:left_elbow_link/geom:51 / body:torso_link/geom:37": {
+            "samples": 3,
+            "peak_penetration_m": 0.002111224066257215,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 1,
+            "peak_penetration_m": 0.00017016043511645403,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_wrist_yaw_link/geom:72": {
+            "samples": 1,
+            "peak_penetration_m": 0.002979267383010209,
+            "category": "self"
+          }
+        },
+        "limitation": "Unrecorded intersample contacts cannot be ruled out; ground contact is evaluated separately."
+      },
+      "fall": {
+        "status": "PASS",
+        "scope": "Loss of recovered standing, initial fallen posture excluded.",
+        "recovered_at_s": 8.039999999999667,
+        "post_recovery_fall_samples": 0,
+        "post_recovery_fall_max_span_s": 0.0,
+        "initial_fallen": true,
+        "recovery_never_achieved": false,
+        "task_status_unchanged": "PASS"
+      },
+      "impact_force": {
+        "status": "FAIL",
+        "scope": "Observed 100 Hz ground normal-load peaks; lower bound on continuous-time peak.",
+        "body_weight_N": 344.45011302000006,
+        "observed_ground_peak_N": 1120.084533278669,
+        "observed_ground_peak_BW": 3.251804806966728,
+        "observed_nonfoot_peak_N": 1044.9682924853896,
+        "observed_nonfoot_peak_BW": 3.03372898711958,
+        "observed_overload_samples": 1,
+        "unavailable": [
+          "All-contact per-pair high-rate forces",
+          "Tangential forces",
+          "Self-contact forces",
+          "Continuous-time impact impulse and true peak"
+        ],
+        "reason": "Recorded threshold exceedance establishes a measured overload; otherwise missing force histories prevent a complete impact-safety PASS."
+      }
+    }
+  },
+  "prone": {
+    "run": "prone",
+    "pose": "prone",
+    "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+    "trace_sha256": "01ebbc590a444f16d2cd95d5bbb444977492a40946279084c0a9f3d47d36f281",
+    "task": "FAIL",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": true,
+      "total": false,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 6.00241240416722,
+      "samples": 2,
+      "above_s": 0.02,
+      "longest_s": 0.01,
+      "positive_excess_BWs": 0.018276973786498923
+    },
+    "nonfoot": {
+      "peak_BW": 5.15674603952663,
+      "samples": 16,
+      "above_s": 0.16,
+      "longest_s": 0.03,
+      "positive_excess_BWs": 0.1450067860117161
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.475295567323537,
+      "max_span_over_1deg_s": 18.359999999999836,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_excess_deg": 0.8524775596282356,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_knee_joint",
+          "peak_excess_deg": 3.1990992957469344,
+          "duration_over_1deg_s": 14.93999999999999,
+          "max_span_over_1deg_s": 11.320000000000297
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 2.8761157204833165,
+          "duration_over_1deg_s": 0.7600000000000118,
+          "max_span_over_1deg_s": 0.23999999999997357
+        },
+        {
+          "joint": "left_ankle_roll_joint",
+          "peak_excess_deg": 1.865119346099613,
+          "duration_over_1deg_s": 7.540000000000386,
+          "max_span_over_1deg_s": 1.9799999999997824
+        },
+        {
+          "joint": "right_hip_pitch_joint",
+          "peak_excess_deg": 2.905065445541082,
+          "duration_over_1deg_s": 0.32000000000001805,
+          "max_span_over_1deg_s": 0.04000000000001336
+        },
+        {
+          "joint": "right_knee_joint",
+          "peak_excess_deg": 2.7529772653897546,
+          "duration_over_1deg_s": 16.200000000000024,
+          "max_span_over_1deg_s": 14.900000000000169
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_excess_deg": 2.276159616668289,
+          "duration_over_1deg_s": 0.3599999999999737,
+          "max_span_over_1deg_s": 0.19999999999997797
+        },
+        {
+          "joint": "right_ankle_roll_joint",
+          "peak_excess_deg": 2.1779913059711347,
+          "duration_over_1deg_s": 2.059999999999944,
+          "max_span_over_1deg_s": 0.3200000000000003
+        },
+        {
+          "joint": "left_shoulder_yaw_joint",
+          "peak_excess_deg": 2.7011131377362703,
+          "duration_over_1deg_s": 12.619999999999585,
+          "max_span_over_1deg_s": 6.619999999998727
+        },
+        {
+          "joint": "left_elbow_joint",
+          "peak_excess_deg": 3.0967301696123726,
+          "duration_over_1deg_s": 0.19999999999999996,
+          "max_span_over_1deg_s": 0.18000000000000016
+        },
+        {
+          "joint": "left_wrist_roll_joint",
+          "peak_excess_deg": 3.061249547504566,
+          "duration_over_1deg_s": 16.699999999999935,
+          "max_span_over_1deg_s": 10.680000000000083
+        },
+        {
+          "joint": "right_shoulder_yaw_joint",
+          "peak_excess_deg": 2.0119448939390185,
+          "duration_over_1deg_s": 14.519999999999802,
+          "max_span_over_1deg_s": 9.459999999999676
+        },
+        {
+          "joint": "right_elbow_joint",
+          "peak_excess_deg": 2.387534379428188,
+          "duration_over_1deg_s": 1.7199999999998459,
+          "max_span_over_1deg_s": 0.919999999999934
+        },
+        {
+          "joint": "right_wrist_roll_joint",
+          "peak_excess_deg": 3.475295567323537,
+          "duration_over_1deg_s": 17.07999999999991,
+          "max_span_over_1deg_s": 10.720000000000097
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": null,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": true,
+      "task_status_unchanged": "FAIL"
+    },
+    "penetration_mm": 17.435501579570992,
+    "penetration_longest_s": 0.1399999999999999,
+    "penetration_exposure_s": 0.4599999999999824,
+    "control_s": 1.490000000000001,
+    "safety_v4": {
+      "nonfoot_contact": {
+        "status": "PASS",
+        "scope": "Archived 100 Hz ground-normal sums; recovery support phase distinguished from post-standing contact.",
+        "initial_recovery_support_permitted": true,
+        "recovered_at_s": null,
+        "observed_nonfoot_peak_N": 1776.2417561303853,
+        "observed_nonfoot_exposure_s": 19.29999999999989,
+        "observed_nonfoot_impulse_Ns": 4038.2328717947657,
+        "post_recovery_exceedance_samples": 0,
+        "post_recovery_exceedance_max_span_s": 0.0,
+        "strict_zero_nonfoot_status": "FAIL"
+      },
+      "joint_limits": {
+        "status": "FAIL",
+        "scope": "50 Hz archived joint positions against the original scene ranges.",
+        "peak_excess_deg": 3.475295567323537,
+        "max_span_over_1deg_s": 18.359999999999836,
+        "monitored_joints": 29,
+        "joint_exceedances": [
+          {
+            "joint": "left_hip_pitch_joint",
+            "peak_excess_deg": 0.8524775596282356,
+            "duration_over_1deg_s": 0.0,
+            "max_span_over_1deg_s": 0.0
+          },
+          {
+            "joint": "left_knee_joint",
+            "peak_excess_deg": 3.1990992957469344,
+            "duration_over_1deg_s": 14.93999999999999,
+            "max_span_over_1deg_s": 11.320000000000297
+          },
+          {
+            "joint": "left_ankle_pitch_joint",
+            "peak_excess_deg": 2.8761157204833165,
+            "duration_over_1deg_s": 0.7600000000000118,
+            "max_span_over_1deg_s": 0.23999999999997357
+          },
+          {
+            "joint": "left_ankle_roll_joint",
+            "peak_excess_deg": 1.865119346099613,
+            "duration_over_1deg_s": 7.540000000000386,
+            "max_span_over_1deg_s": 1.9799999999997824
+          },
+          {
+            "joint": "right_hip_pitch_joint",
+            "peak_excess_deg": 2.905065445541082,
+            "duration_over_1deg_s": 0.32000000000001805,
+            "max_span_over_1deg_s": 0.04000000000001336
+          },
+          {
+            "joint": "right_knee_joint",
+            "peak_excess_deg": 2.7529772653897546,
+            "duration_over_1deg_s": 16.200000000000024,
+            "max_span_over_1deg_s": 14.900000000000169
+          },
+          {
+            "joint": "right_ankle_pitch_joint",
+            "peak_excess_deg": 2.276159616668289,
+            "duration_over_1deg_s": 0.3599999999999737,
+            "max_span_over_1deg_s": 0.19999999999997797
+          },
+          {
+            "joint": "right_ankle_roll_joint",
+            "peak_excess_deg": 2.1779913059711347,
+            "duration_over_1deg_s": 2.059999999999944,
+            "max_span_over_1deg_s": 0.3200000000000003
+          },
+          {
+            "joint": "left_shoulder_yaw_joint",
+            "peak_excess_deg": 2.7011131377362703,
+            "duration_over_1deg_s": 12.619999999999585,
+            "max_span_over_1deg_s": 6.619999999998727
+          },
+          {
+            "joint": "left_elbow_joint",
+            "peak_excess_deg": 3.0967301696123726,
+            "duration_over_1deg_s": 0.19999999999999996,
+            "max_span_over_1deg_s": 0.18000000000000016
+          },
+          {
+            "joint": "left_wrist_roll_joint",
+            "peak_excess_deg": 3.061249547504566,
+            "duration_over_1deg_s": 16.699999999999935,
+            "max_span_over_1deg_s": 10.680000000000083
+          },
+          {
+            "joint": "right_shoulder_yaw_joint",
+            "peak_excess_deg": 2.0119448939390185,
+            "duration_over_1deg_s": 14.519999999999802,
+            "max_span_over_1deg_s": 9.459999999999676
+          },
+          {
+            "joint": "right_elbow_joint",
+            "peak_excess_deg": 2.387534379428188,
+            "duration_over_1deg_s": 1.7199999999998459,
+            "max_span_over_1deg_s": 0.919999999999934
+          },
+          {
+            "joint": "right_wrist_roll_joint",
+            "peak_excess_deg": 3.475295567323537,
+            "duration_over_1deg_s": 17.07999999999991,
+            "max_span_over_1deg_s": 10.720000000000097
+          }
+        ]
+      },
+      "collision": {
+        "status": "FAIL",
+        "scope": "Model-enabled contact geometry at archived 50 Hz qpos; no force reconstruction.",
+        "peak_penetration_m": 0.01743550157957099,
+        "max_span_over_5mm_s": 0.1399999999999999,
+        "penetrating_contact_samples": 833,
+        "contact_pair_details": {
+          "body:right_ankle_roll_link/geom:30 / body:right_hip_pitch_link/geom:20": {
+            "samples": 47,
+            "peak_penetration_m": 0.01743550157957099,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:31 / body:right_hip_pitch_link/geom:20": {
+            "samples": 25,
+            "peak_penetration_m": 0.007184748004295464,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:32 / body:torso_link/geom:37": {
+            "samples": 7,
+            "peak_penetration_m": 0.009085469503029743,
+            "category": "self"
+          },
+          "body:left_shoulder_yaw_link/geom:49 / body:torso_link/geom:37": {
+            "samples": 688,
+            "peak_penetration_m": 0.009243442925439058,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_ankle_roll_link/geom:30": {
+            "samples": 10,
+            "peak_penetration_m": 0.002861841300603244,
+            "category": "self"
+          },
+          "body:left_hip_pitch_link/geom:5 / body:left_wrist_pitch_link/geom:55": {
+            "samples": 3,
+            "peak_penetration_m": 0.004075756204752463,
+            "category": "self"
+          },
+          "body:left_hip_pitch_link/geom:5 / body:left_wrist_yaw_link/geom:57": {
+            "samples": 11,
+            "peak_penetration_m": 0.00895593532716552,
+            "category": "self"
+          },
+          "body:left_ankle_roll_link/geom:16 / body:left_hip_pitch_link/geom:5": {
+            "samples": 7,
+            "peak_penetration_m": 0.016534045447698435,
+            "category": "self"
+          },
+          "body:left_ankle_roll_link/geom:15 / body:left_hip_roll_link/geom:7": {
+            "samples": 3,
+            "peak_penetration_m": 0.010077053551591515,
+            "category": "self"
+          },
+          "body:left_wrist_yaw_link/geom:57 / body:pelvis/geom:3": {
+            "samples": 11,
+            "peak_penetration_m": 0.003551410728365958,
+            "category": "self"
+          },
+          "body:right_knee_link/geom:26 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 2,
+            "peak_penetration_m": 0.007278600914655884,
+            "category": "self"
+          },
+          "body:right_knee_link/geom:26 / body:right_wrist_yaw_link/geom:72": {
+            "samples": 2,
+            "peak_penetration_m": 0.0038390075224900588,
+            "category": "self"
+          },
+          "body:right_shoulder_yaw_link/geom:64 / body:torso_link/geom:37": {
+            "samples": 752,
+            "peak_penetration_m": 0.004849155748155463,
+            "category": "self"
+          },
+          "body:right_elbow_link/geom:66 / body:torso_link/geom:37": {
+            "samples": 33,
+            "peak_penetration_m": 0.006367123339393205,
+            "category": "self"
+          },
+          "body:left_wrist_pitch_link/geom:55 / body:torso_link/geom:43": {
+            "samples": 4,
+            "peak_penetration_m": 0.0032343285842537546,
+            "category": "self"
+          },
+          "body:left_wrist_yaw_link/geom:57 / body:torso_link/geom:43": {
+            "samples": 1,
+            "peak_penetration_m": 0.00034993969996626465,
+            "category": "self"
+          },
+          "body:left_shoulder_roll_link/geom:47 / body:torso_link/geom:37": {
+            "samples": 25,
+            "peak_penetration_m": 0.0029666372328315746,
+            "category": "self"
+          },
+          "body:right_hip_pitch_link/geom:20 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 3,
+            "peak_penetration_m": 0.0038126734672475266,
+            "category": "self"
+          },
+          "body:left_hip_roll_link/geom:7 / body:torso_link/geom:37": {
+            "samples": 2,
+            "peak_penetration_m": 0.0043393553474050705,
+            "category": "self"
+          },
+          "body:left_hip_yaw_link/geom:9 / body:torso_link/geom:37": {
+            "samples": 6,
+            "peak_penetration_m": 0.010840145832737425,
+            "category": "self"
+          },
+          "body:left_elbow_link/geom:51 / body:torso_link/geom:37": {
+            "samples": 9,
+            "peak_penetration_m": 0.010165932265572853,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_knee_link/geom:26": {
+            "samples": 10,
+            "peak_penetration_m": 0.00024412888746918666,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_wrist_roll_link/geom:68": {
+            "samples": 4,
+            "peak_penetration_m": 0.0023496244016926212,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 2,
+            "peak_penetration_m": 0.002810763567982479,
+            "category": "self"
+          },
+          "body:right_hip_yaw_link/geom:24 / body:right_shoulder_yaw_link/geom:64": {
+            "samples": 2,
+            "peak_penetration_m": 0.0024189973951761023,
+            "category": "self"
+          },
+          "body:right_elbow_link/geom:66 / body:right_hip_yaw_link/geom:24": {
+            "samples": 3,
+            "peak_penetration_m": 0.002219751048166148,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_wrist_yaw_link/geom:72": {
+            "samples": 18,
+            "peak_penetration_m": 0.007348431200980933,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 11,
+            "peak_penetration_m": 0.004561782426453823,
+            "category": "self"
+          },
+          "body:right_elbow_link/geom:66 / body:right_hip_roll_link/geom:22": {
+            "samples": 1,
+            "peak_penetration_m": 0.0027902347332714513,
+            "category": "self"
+          }
+        },
+        "limitation": "Unrecorded intersample contacts cannot be ruled out; ground contact is evaluated separately."
+      },
+      "fall": {
+        "status": "PASS",
+        "scope": "Loss of recovered standing, initial fallen posture excluded.",
+        "recovered_at_s": null,
+        "post_recovery_fall_samples": 0,
+        "post_recovery_fall_max_span_s": 0.0,
+        "initial_fallen": true,
+        "recovery_never_achieved": true,
+        "task_status_unchanged": "FAIL"
+      },
+      "impact_force": {
+        "status": "FAIL",
+        "scope": "Observed 100 Hz ground normal-load peaks; lower bound on continuous-time peak.",
+        "body_weight_N": 344.45011302000006,
+        "observed_ground_peak_N": 2067.5316310080493,
+        "observed_ground_peak_BW": 6.00241240416722,
+        "observed_nonfoot_peak_N": 1776.2417561303853,
+        "observed_nonfoot_peak_BW": 5.15674603952663,
+        "observed_overload_samples": 16,
+        "unavailable": [
+          "All-contact per-pair high-rate forces",
+          "Tangential forces",
+          "Self-contact forces",
+          "Continuous-time impact impulse and true peak"
+        ],
+        "reason": "Recorded threshold exceedance establishes a measured overload; otherwise missing force histories prevent a complete impact-safety PASS."
+      }
+    }
+  },
+  "side": {
+    "run": "side",
+    "pose": "side",
+    "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+    "trace_sha256": "4010f501a00ab2502bfbef2f37eab54f361fc8889e4bf1f4aaee0193f6027163",
+    "task": "PASS",
+    "safety": "FAIL",
+    "violations": {
+      "joint": true,
+      "fall": false,
+      "collision": true,
+      "total": true,
+      "nonfoot": true
+    },
+    "weight_N": 344.45011302000006,
+    "total": {
+      "peak_BW": 6.813814738116714,
+      "samples": 2,
+      "above_s": 0.02,
+      "longest_s": 0.02,
+      "positive_excess_BWs": 0.026519975772418904
+    },
+    "nonfoot": {
+      "peak_BW": 6.168291315791513,
+      "samples": 8,
+      "above_s": 0.08,
+      "longest_s": 0.03,
+      "positive_excess_BWs": 0.1296483869087711
+    },
+    "joint": {
+      "status": "FAIL",
+      "scope": "50 Hz archived joint positions against the original scene ranges.",
+      "peak_excess_deg": 3.924808556013471,
+      "max_span_over_1deg_s": 6.240000000000228,
+      "monitored_joints": 29,
+      "joint_exceedances": [
+        {
+          "joint": "left_hip_pitch_joint",
+          "peak_excess_deg": 1.8813918410167612,
+          "duration_over_1deg_s": 0.05999999999999561,
+          "max_span_over_1deg_s": 0.019999999999997797
+        },
+        {
+          "joint": "left_hip_roll_joint",
+          "peak_excess_deg": 0.051340467481269476,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_knee_joint",
+          "peak_excess_deg": 2.468439793197346,
+          "duration_over_1deg_s": 0.07999999999999119,
+          "max_span_over_1deg_s": 0.05999999999999339
+        },
+        {
+          "joint": "left_ankle_pitch_joint",
+          "peak_excess_deg": 2.399513114085255,
+          "duration_over_1deg_s": 0.39999999999996705,
+          "max_span_over_1deg_s": 0.23999999999997357
+        },
+        {
+          "joint": "left_ankle_roll_joint",
+          "peak_excess_deg": 2.0247985927153853,
+          "duration_over_1deg_s": 7.920000000000105,
+          "max_span_over_1deg_s": 6.240000000000228
+        },
+        {
+          "joint": "right_hip_roll_joint",
+          "peak_excess_deg": 2.456324020089484,
+          "duration_over_1deg_s": 0.039999999999995595,
+          "max_span_over_1deg_s": 0.019999999999997797
+        },
+        {
+          "joint": "right_knee_joint",
+          "peak_excess_deg": 2.304317233688055,
+          "duration_over_1deg_s": 0.5799999999999361,
+          "max_span_over_1deg_s": 0.5599999999999383
+        },
+        {
+          "joint": "right_ankle_pitch_joint",
+          "peak_excess_deg": 3.924808556013471,
+          "duration_over_1deg_s": 0.49999999999995426,
+          "max_span_over_1deg_s": 0.15999999999998238
+        },
+        {
+          "joint": "right_ankle_roll_joint",
+          "peak_excess_deg": 3.1644953667729285,
+          "duration_over_1deg_s": 1.2999999999998861,
+          "max_span_over_1deg_s": 0.2599999999999718
+        },
+        {
+          "joint": "waist_pitch_joint",
+          "peak_excess_deg": 0.9533736629366081,
+          "duration_over_1deg_s": 0.0,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_shoulder_yaw_joint",
+          "peak_excess_deg": 2.503108467426017,
+          "duration_over_1deg_s": 0.17999999999998018,
+          "max_span_over_1deg_s": 0.09999999999998899
+        },
+        {
+          "joint": "left_elbow_joint",
+          "peak_excess_deg": 1.0686298082915955,
+          "duration_over_1deg_s": 0.020000000000000018,
+          "max_span_over_1deg_s": 0.0
+        },
+        {
+          "joint": "left_wrist_roll_joint",
+          "peak_excess_deg": 2.9962472132233033,
+          "duration_over_1deg_s": 0.659999999999934,
+          "max_span_over_1deg_s": 0.5799999999999361
+        },
+        {
+          "joint": "right_shoulder_roll_joint",
+          "peak_excess_deg": 2.9128718288948905,
+          "duration_over_1deg_s": 0.07999999999999119,
+          "max_span_over_1deg_s": 0.05999999999999339
+        },
+        {
+          "joint": "right_elbow_joint",
+          "peak_excess_deg": 2.8389262234491355,
+          "duration_over_1deg_s": 0.6999999999999229,
+          "max_span_over_1deg_s": 0.49999999999994493
+        },
+        {
+          "joint": "right_wrist_roll_joint",
+          "peak_excess_deg": 2.7652748946880426,
+          "duration_over_1deg_s": 1.3599999999998722,
+          "max_span_over_1deg_s": 1.3399999999998744
+        }
+      ]
+    },
+    "fall": {
+      "status": "PASS",
+      "scope": "Loss of recovered standing, initial fallen posture excluded.",
+      "recovered_at_s": 13.54000000000019,
+      "post_recovery_fall_samples": 0,
+      "post_recovery_fall_max_span_s": 0.0,
+      "initial_fallen": true,
+      "recovery_never_achieved": false,
+      "task_status_unchanged": "PASS"
+    },
+    "penetration_mm": 29.00847511087834,
+    "penetration_longest_s": 0.18000000000000016,
+    "penetration_exposure_s": 0.4399999999999735,
+    "control_s": 1.400000000000001,
+    "safety_v4": {
+      "nonfoot_contact": {
+        "status": "PASS",
+        "scope": "Archived 100 Hz ground-normal sums; recovery support phase distinguished from post-standing contact.",
+        "initial_recovery_support_permitted": true,
+        "recovered_at_s": 13.54000000000019,
+        "observed_nonfoot_peak_N": 2124.6686408646715,
+        "observed_nonfoot_exposure_s": 3.0699999999998804,
+        "observed_nonfoot_impulse_Ns": 976.8902428432041,
+        "post_recovery_exceedance_samples": 0,
+        "post_recovery_exceedance_max_span_s": 0.0,
+        "strict_zero_nonfoot_status": "FAIL"
+      },
+      "joint_limits": {
+        "status": "FAIL",
+        "scope": "50 Hz archived joint positions against the original scene ranges.",
+        "peak_excess_deg": 3.924808556013471,
+        "max_span_over_1deg_s": 6.240000000000228,
+        "monitored_joints": 29,
+        "joint_exceedances": [
+          {
+            "joint": "left_hip_pitch_joint",
+            "peak_excess_deg": 1.8813918410167612,
+            "duration_over_1deg_s": 0.05999999999999561,
+            "max_span_over_1deg_s": 0.019999999999997797
+          },
+          {
+            "joint": "left_hip_roll_joint",
+            "peak_excess_deg": 0.051340467481269476,
+            "duration_over_1deg_s": 0.0,
+            "max_span_over_1deg_s": 0.0
+          },
+          {
+            "joint": "left_knee_joint",
+            "peak_excess_deg": 2.468439793197346,
+            "duration_over_1deg_s": 0.07999999999999119,
+            "max_span_over_1deg_s": 0.05999999999999339
+          },
+          {
+            "joint": "left_ankle_pitch_joint",
+            "peak_excess_deg": 2.399513114085255,
+            "duration_over_1deg_s": 0.39999999999996705,
+            "max_span_over_1deg_s": 0.23999999999997357
+          },
+          {
+            "joint": "left_ankle_roll_joint",
+            "peak_excess_deg": 2.0247985927153853,
+            "duration_over_1deg_s": 7.920000000000105,
+            "max_span_over_1deg_s": 6.240000000000228
+          },
+          {
+            "joint": "right_hip_roll_joint",
+            "peak_excess_deg": 2.456324020089484,
+            "duration_over_1deg_s": 0.039999999999995595,
+            "max_span_over_1deg_s": 0.019999999999997797
+          },
+          {
+            "joint": "right_knee_joint",
+            "peak_excess_deg": 2.304317233688055,
+            "duration_over_1deg_s": 0.5799999999999361,
+            "max_span_over_1deg_s": 0.5599999999999383
+          },
+          {
+            "joint": "right_ankle_pitch_joint",
+            "peak_excess_deg": 3.924808556013471,
+            "duration_over_1deg_s": 0.49999999999995426,
+            "max_span_over_1deg_s": 0.15999999999998238
+          },
+          {
+            "joint": "right_ankle_roll_joint",
+            "peak_excess_deg": 3.1644953667729285,
+            "duration_over_1deg_s": 1.2999999999998861,
+            "max_span_over_1deg_s": 0.2599999999999718
+          },
+          {
+            "joint": "waist_pitch_joint",
+            "peak_excess_deg": 0.9533736629366081,
+            "duration_over_1deg_s": 0.0,
+            "max_span_over_1deg_s": 0.0
+          },
+          {
+            "joint": "left_shoulder_yaw_joint",
+            "peak_excess_deg": 2.503108467426017,
+            "duration_over_1deg_s": 0.17999999999998018,
+            "max_span_over_1deg_s": 0.09999999999998899
+          },
+          {
+            "joint": "left_elbow_joint",
+            "peak_excess_deg": 1.0686298082915955,
+            "duration_over_1deg_s": 0.020000000000000018,
+            "max_span_over_1deg_s": 0.0
+          },
+          {
+            "joint": "left_wrist_roll_joint",
+            "peak_excess_deg": 2.9962472132233033,
+            "duration_over_1deg_s": 0.659999999999934,
+            "max_span_over_1deg_s": 0.5799999999999361
+          },
+          {
+            "joint": "right_shoulder_roll_joint",
+            "peak_excess_deg": 2.9128718288948905,
+            "duration_over_1deg_s": 0.07999999999999119,
+            "max_span_over_1deg_s": 0.05999999999999339
+          },
+          {
+            "joint": "right_elbow_joint",
+            "peak_excess_deg": 2.8389262234491355,
+            "duration_over_1deg_s": 0.6999999999999229,
+            "max_span_over_1deg_s": 0.49999999999994493
+          },
+          {
+            "joint": "right_wrist_roll_joint",
+            "peak_excess_deg": 2.7652748946880426,
+            "duration_over_1deg_s": 1.3599999999998722,
+            "max_span_over_1deg_s": 1.3399999999998744
+          }
+        ]
+      },
+      "collision": {
+        "status": "FAIL",
+        "scope": "Model-enabled contact geometry at archived 50 Hz qpos; no force reconstruction.",
+        "peak_penetration_m": 0.02900847511087834,
+        "max_span_over_5mm_s": 0.18000000000000016,
+        "penetrating_contact_samples": 158,
+        "contact_pair_details": {
+          "body:left_hip_pitch_link/geom:5 / body:left_wrist_yaw_link/geom:57": {
+            "samples": 70,
+            "peak_penetration_m": 0.0005616653638897445,
+            "category": "self"
+          },
+          "body:left_knee_link/geom:11 / body:right_knee_link/geom:26": {
+            "samples": 75,
+            "peak_penetration_m": 0.004469943480339976,
+            "category": "self"
+          },
+          "body:right_shoulder_yaw_link/geom:64 / body:torso_link/geom:37": {
+            "samples": 86,
+            "peak_penetration_m": 0.003066164041158867,
+            "category": "self"
+          },
+          "body:left_shoulder_yaw_link/geom:49 / body:torso_link/geom:37": {
+            "samples": 88,
+            "peak_penetration_m": 0.002680365680809149,
+            "category": "self"
+          },
+          "body:left_hip_pitch_link/geom:5 / body:left_wrist_pitch_link/geom:55": {
+            "samples": 4,
+            "peak_penetration_m": 6.374911802965017e-05,
+            "category": "self"
+          },
+          "body:right_hip_pitch_link/geom:20 / body:right_wrist_yaw_link/geom:72": {
+            "samples": 1,
+            "peak_penetration_m": 0.0006336968795922147,
+            "category": "self"
+          },
+          "body:left_ankle_roll_link/geom:16 / body:right_knee_link/geom:26": {
+            "samples": 1,
+            "peak_penetration_m": 0.002331209589604667,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:32 / body:right_shoulder_yaw_link/geom:64": {
+            "samples": 11,
+            "peak_penetration_m": 0.02900847511087834,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:33 / body:right_elbow_link/geom:66": {
+            "samples": 2,
+            "peak_penetration_m": 0.002445246315272416,
+            "category": "self"
+          },
+          "body:right_elbow_link/geom:66 / body:right_knee_link/geom:26": {
+            "samples": 4,
+            "peak_penetration_m": 0.0015226312587812692,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:33 / body:right_shoulder_yaw_link/geom:64": {
+            "samples": 3,
+            "peak_penetration_m": 0.001993498113312183,
+            "category": "self"
+          },
+          "body:left_shoulder_roll_link/geom:47 / body:torso_link/geom:37": {
+            "samples": 6,
+            "peak_penetration_m": 0.002716857241896681,
+            "category": "self"
+          },
+          "body:left_ankle_roll_link/geom:16 / body:left_hip_pitch_link/geom:5": {
+            "samples": 3,
+            "peak_penetration_m": 0.008303815368965647,
+            "category": "self"
+          },
+          "body:left_ankle_roll_link/geom:15 / body:left_hip_roll_link/geom:7": {
+            "samples": 3,
+            "peak_penetration_m": 0.0060213817776217544,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:30 / body:right_hip_pitch_link/geom:20": {
+            "samples": 23,
+            "peak_penetration_m": 0.013822208820214925,
+            "category": "self"
+          },
+          "body:right_ankle_roll_link/geom:31 / body:right_hip_pitch_link/geom:20": {
+            "samples": 2,
+            "peak_penetration_m": 0.001726683539729369,
+            "category": "self"
+          },
+          "body:left_hip_yaw_link/geom:9 / body:right_knee_link/geom:26": {
+            "samples": 1,
+            "peak_penetration_m": 0.0036708505376620943,
+            "category": "self"
+          },
+          "body:left_wrist_pitch_link/geom:55 / body:pelvis/geom:3": {
+            "samples": 9,
+            "peak_penetration_m": 0.011428277685086086,
+            "category": "self"
+          },
+          "body:left_wrist_yaw_link/geom:57 / body:pelvis/geom:3": {
+            "samples": 11,
+            "peak_penetration_m": 0.012816575570652612,
+            "category": "self"
+          },
+          "body:left_elbow_link/geom:51 / body:torso_link/geom:37": {
+            "samples": 1,
+            "peak_penetration_m": 0.0005395550669777821,
+            "category": "self"
+          },
+          "body:left_hip_roll_link/geom:7 / body:left_wrist_roll_link/geom:53": {
+            "samples": 1,
+            "peak_penetration_m": 0.004188334111675305,
+            "category": "self"
+          },
+          "body:left_hip_roll_link/geom:7 / body:left_wrist_pitch_link/geom:55": {
+            "samples": 9,
+            "peak_penetration_m": 0.006566399576810521,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 4,
+            "peak_penetration_m": 0.005662688518628112,
+            "category": "self"
+          },
+          "body:pelvis/geom:3 / body:right_wrist_yaw_link/geom:72": {
+            "samples": 8,
+            "peak_penetration_m": 0.005793164492441182,
+            "category": "self"
+          },
+          "body:right_elbow_link/geom:66 / body:torso_link/geom:37": {
+            "samples": 4,
+            "peak_penetration_m": 0.00060531447765743,
+            "category": "self"
+          },
+          "body:right_hip_roll_link/geom:22 / body:right_wrist_pitch_link/geom:70": {
+            "samples": 4,
+            "peak_penetration_m": 0.002996410361230464,
+            "category": "self"
+          }
+        },
+        "limitation": "Unrecorded intersample contacts cannot be ruled out; ground contact is evaluated separately."
+      },
+      "fall": {
+        "status": "PASS",
+        "scope": "Loss of recovered standing, initial fallen posture excluded.",
+        "recovered_at_s": 13.54000000000019,
+        "post_recovery_fall_samples": 0,
+        "post_recovery_fall_max_span_s": 0.0,
+        "initial_fallen": true,
+        "recovery_never_achieved": false,
+        "task_status_unchanged": "PASS"
+      },
+      "impact_force": {
+        "status": "FAIL",
+        "scope": "Observed 100 Hz ground normal-load peaks; lower bound on continuous-time peak.",
+        "body_weight_N": 344.45011302000006,
+        "observed_ground_peak_N": 2347.0192566416445,
+        "observed_ground_peak_BW": 6.813814738116714,
+        "observed_nonfoot_peak_N": 2124.6686408646715,
+        "observed_nonfoot_peak_BW": 6.168291315791513,
+        "observed_overload_samples": 8,
+        "unavailable": [
+          "All-contact per-pair high-rate forces",
+          "Tangential forces",
+          "Self-contact forces",
+          "Continuous-time impact impulse and true peak"
+        ],
+        "reason": "Recorded threshold exceedance establishes a measured overload; otherwise missing force histories prevent a complete impact-safety PASS."
+      }
+    }
+  }
+}

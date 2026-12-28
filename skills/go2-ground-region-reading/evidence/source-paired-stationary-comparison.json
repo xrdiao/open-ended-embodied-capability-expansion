@@ -1,0 +1,18 @@
+{
+  "task": "go2-navigation-dev-002",
+  "implementation_sha256": "c32b103963d1412d4a311290e5356fe4871622e2188436b3fc793acc377e24c9",
+  "scope": "Source-paired front and down RGB-D at rest in a public Go2 layout practice.",
+  "live_observations": {
+    "paired_frames": 8,
+    "usable_front_crops": 4,
+    "independent_region_identities_with_readable_images": 1
+  },
+  "replay": {
+    "frames": 8,
+    "matching_crops": 4,
+    "frames_raw_geometry_differences": 3,
+    "raw_crop_pixels_different": 0
+  },
+  "independent_admission": false,
+  "evidence_sha256": "b6cd38fe745588ee9a581b2c74f0e7bf3e255896ee7152fa30a1828ef738213c"
+}

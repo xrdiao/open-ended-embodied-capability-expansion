@@ -1,0 +1,127 @@
+{
+  "run": "practice_20261210T093751186044Z",
+  "context": "Public practice scene with agent-generated flat cuboids, opposing gripper contacts.",
+  "before": {
+    "workspace_path": "evidence/trial-bimanual-before.npz",
+    "sha256": "cc19753a8ea1bc2308cb89141250c48cef2842b106b3167c7673fa9778e21d3c",
+    "rgb_depth_skew_ms": 0.0,
+    "depth_tf_skew_ms": 0.752771,
+    "depth_stamp_ns": 1796895474941703709
+  },
+  "after": [
+    {
+      "workspace_path": "evidence/trial-bimanual-after-0.npz",
+      "sha256": "6e17758615458906dda9e5e2d360a6843110124a31fbb69ead3ca4b26dbd94f1",
+      "rgb_depth_skew_ms": 0.0,
+      "depth_tf_skew_ms": 9.692263,
+      "depth_stamp_ns": 1796895512666256676,
+      "measurement": {
+        "verified": true,
+        "center_error_m": 0.022018862220120058,
+        "angle_error_deg": 10.62894445363048,
+        "top_rise_m": 0.021686904127848405,
+        "expected_rise_m": 0.020334212799934415,
+        "top_size_error_m": 0.0009176551133044566,
+        "source_remaining": false,
+        "top": {
+          "center": [
+            0.08424498409131352,
+            0.07051540536658907
+          ],
+          "size": [
+            0.20963648019007736,
+            0.13363925090372294
+          ],
+          "axis": [
+            -0.9236602129574751,
+            0.38321248805245334
+          ],
+          "top": 0.05106431567921943,
+          "rgb": [
+            255.0,
+            162.0,
+            126.0
+          ],
+          "pixels": 627
+        }
+      }
+    },
+    {
+      "workspace_path": "evidence/trial-bimanual-after-1.npz",
+      "sha256": "50a17a396d6e9416d61d54ec40db8f5cb7df70b28d8b19afba8833d755231160",
+      "rgb_depth_skew_ms": 0.0,
+      "depth_tf_skew_ms": 9.638968,
+      "depth_stamp_ns": 1796895512966265308,
+      "measurement": {
+        "verified": true,
+        "center_error_m": 0.022018862220120058,
+        "angle_error_deg": 10.62894445363048,
+        "top_rise_m": 0.021686904127848405,
+        "expected_rise_m": 0.020334212799934415,
+        "top_size_error_m": 0.0009176551133044566,
+        "source_remaining": false,
+        "top": {
+          "center": [
+            0.08424498409131352,
+            0.07051540536658907
+          ],
+          "size": [
+            0.20963648019007736,
+            0.13363925090372294
+          ],
+          "axis": [
+            -0.9236602129574751,
+            0.38321248805245334
+          ],
+          "top": 0.05106431567921943,
+          "rgb": [
+            255.0,
+            162.0,
+            126.0
+          ],
+          "pixels": 627
+        }
+      }
+    },
+    {
+      "workspace_path": "evidence/trial-bimanual-after-2.npz",
+      "sha256": "45699dca0668099b5f233469c43290f0afcf5cb329cf8eaee3ea6e7689e411fe",
+      "rgb_depth_skew_ms": 0.0,
+      "depth_tf_skew_ms": 9.694699,
+      "depth_stamp_ns": 1796895513266251426,
+      "measurement": {
+        "verified": true,
+        "center_error_m": 0.022018862220120058,
+        "angle_error_deg": 10.62894445363048,
+        "top_rise_m": 0.021686904127848405,
+        "expected_rise_m": 0.020334212799934415,
+        "top_size_error_m": 0.0009176551133044566,
+        "source_remaining": false,
+        "top": {
+          "center": [
+            0.08424498409131352,
+            0.07051540536658907
+          ],
+          "size": [
+            0.20963648019007736,
+            0.13363925090372294
+          ],
+          "axis": [
+            -0.9236602129574751,
+            0.38321248805245334
+          ],
+          "top": 0.05106431567921943,
+          "rgb": [
+            255.0,
+            162.0,
+            126.0
+          ],
+          "pixels": 627
+        }
+      }
+    }
+  ],
+  "lift_verified_by_overhead_footprint": true,
+  "verification_path": "evidence/trial-bimanual-verification.json",
+  "verification_sha256": "c2392e695f81164dd1f26f12e3e91a6eaba59b8bbf5e30ffa0026fe8bd9ad395"
+}

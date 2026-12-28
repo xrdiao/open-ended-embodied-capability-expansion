@@ -1,0 +1,4 @@
+## Evidence map
+Z11 A and B are new native solver sessions. The labels A and B elsewhere in the Go2 study denote unrelated sessions. The host evaluates two copies per frozen executable. receipts.json contains the device ledger and formal metrics. The masked records use each procedure's own elapsed time. The formal checker uses the measured wall time of client termination, mapped to the first subsequent simulation sample. See j_score.py. The status named fallen denotes the initial condition.
+ 
+In the two new sessions, the user request included stable standing after client exit from the outset. There was no follow-up. The tasks included the same public deployment and reporting rules. They differ from Z10 in transport (native RD peer instead of a relayed MCP frontend) and instruction, which precludes attributing differences to either change alone.

@@ -1,0 +1,19 @@
+{
+  "schema": "formal_pipeline_evidence_v1",
+  "run_sha256": "11affe0ca7785e91cfdd28438a45286b54214cf67945d086711d9ccb23d80a49",
+  "main_flow_sha256": "9ad6e6b0f24cee8b9fbf1581bf8a80a97d615a36a92f3ac8e4c0b2d5c3485e66",
+  "main_flow_path": "main_flow.py",
+  "report_sha256": "dba4b4b96b585fdb0e59c6c1545ebf797115a63974ebe04b8f551e53c9b12670",
+  "verified_color_count": 1,
+  "requested_color_count": 3,
+  "verified_source_frame_count": 2,
+  "observation_frame_count": 8,
+  "control_disabled": true,
+  "effort_zero": true,
+  "physical_rest_confirmed": true,
+  "driver_closed": true,
+  "effort_commands_published": 0,
+  "stop_evidence_sha256": "682ed8417dd71e605d123afe71970cdb41910261aa1199942f94cc918089a5dd",
+  "driver_receipt_sha256": "440070438259f9ea240e32cb65e63343b3d88bafbd32114ecbbd5b98c2ed8d99",
+  "process_note": "The formal supervisor failed to serialize the TaskHarness physical evidence path. Public measurements and the driver receipt confirmed stop; the session record was reconciled."
+}

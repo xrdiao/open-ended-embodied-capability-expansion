@@ -1,0 +1,38 @@
+{
+  "basis": "dev/A05-single-arm-reach-901/reach.json",
+  "basis_sha256": "4c34022be95741e95e8013b56d68b9c6b323793ab831696bc078a496cc85807c",
+  "static_only": true,
+  "alternative_dynamic_attachment_or_throw_tested": false,
+  "cases": [
+    {
+      "case": "A05-0",
+      "right_fingertip_to_left_sample_gap_m": 0.03477658751046836,
+      "left_fingertip_to_right_tray_gap_m": 0.03892754494583989,
+      "frozen_prewarmed_sha256": "a4b3bf9651497212f5bb0a9ce01550bcc820996a82fe09b784f8e174abc7a66c"
+    },
+    {
+      "case": "A05-1",
+      "right_fingertip_to_left_sample_gap_m": 0.03166286439076521,
+      "left_fingertip_to_right_tray_gap_m": 0.04392754494583989,
+      "frozen_prewarmed_sha256": "30709cf94f6e46a9db9bdd5ee3a1bf86a91a1a6e6ca180297d030a1496f346bc"
+    },
+    {
+      "case": "A05-2",
+      "right_fingertip_to_left_sample_gap_m": 0.03595399424110629,
+      "left_fingertip_to_right_tray_gap_m": 0.03392754494583994,
+      "frozen_prewarmed_sha256": "c337951ad70f72a1e9ee3bfdd03a0310a46b59e5302799721d9550b82f361c6f"
+    },
+    {
+      "case": "A05-3",
+      "right_fingertip_to_left_sample_gap_m": 0.028953994241106285,
+      "left_fingertip_to_right_tray_gap_m": 0.04392754494583989,
+      "frozen_prewarmed_sha256": "80ed2d408bab3d464500d1257b1bac794ad6c27c12b1472a06b2a106da83bf90"
+    },
+    {
+      "case": "A05-4",
+      "right_fingertip_to_left_sample_gap_m": 0.038934128973544035,
+      "left_fingertip_to_right_tray_gap_m": 0.04192754494583989,
+      "frozen_prewarmed_sha256": "bfc078d9bc7bfdc82b72c819e67298d3983cc84475b5413bfd350b581ff8677c"
+    }
+  ]
+}

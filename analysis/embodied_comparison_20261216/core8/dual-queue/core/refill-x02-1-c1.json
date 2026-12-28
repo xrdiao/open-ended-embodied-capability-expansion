@@ -1,0 +1,66 @@
+{
+  "id": "x02-1-c1",
+  "previous_terminal": "p02-1-c1",
+  "previous_native_terminal_operation": "c4534773-a430-4ff1-b595-8a6f4a4fdbe7",
+  "previous_formal": {
+    "status": "complete",
+    "success": false,
+    "reason": "submitted",
+    "physical_steps": 267
+  },
+  "claim": {
+    "id": "x02-1-c1",
+    "observed": "2026-12-16T03:18:50.147Z",
+    "resource": {
+      "sysuGiB": 5.577537536621094,
+      "cpu": 10,
+      "load": 1.21,
+      "cores": 8,
+      "liheGiB": 22.55268096923828,
+      "stalled": [
+        "x02-0-c1"
+      ]
+    },
+    "trigger": [
+      {
+        "seat": "h07-0-o1",
+        "finishedAt": 1797390288.9809961,
+        "synchronized": true
+      },
+      {
+        "seat": "a05-0-c1",
+        "finishedAt": 1797390332.6717107,
+        "synchronized": true
+      },
+      {
+        "seat": "p02-1-c1",
+        "finishedAt": 1797390971.1024961,
+        "synchronized": true
+      }
+    ],
+    "remoteId": "oce-core8-start-x02-1-c1-sysu",
+    "nativeId": "oce-core8-start-x02-1-c1-lihe",
+    "receiptId": "oce-core8-start-x02-1-c1-receipt"
+  },
+  "sysu": {
+    "pid": 1010295,
+    "operation": "b9e7dab8-edb5-4d74-b208-d1c70cd6e51c"
+  },
+  "lihe": {
+    "pid": 2088156,
+    "operation": "3408c875-d318-4263-9af4-cfbde3f6d3fd",
+    "native_settings": {
+      "model": "gpt-6.2-sol",
+      "reasoningEffort": "high",
+      "serviceTier": "default"
+    }
+  },
+  "paired_launch_receipt": "f87653dc-8235-422e-b098-b7773ab97151",
+  "public_round_trip": {
+    "request": "request-0001.json",
+    "response": "response-0001.json",
+    "response_bytes": 399,
+    "response_sha256": "4600033c80a6999a74a9d4a0b8a6e164189c24101ee0b905b554f83bde249c4d",
+    "lihe_next_request": "request-0002.json"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "order": [
+    "p01-a0-1",
+    "storage-a1-1",
+    "p01-a2-1",
+    "storage-a0-1",
+    "p01-a1-1",
+    "storage-a2-1",
+    "p01-a0-2",
+    "storage-a1-2",
+    "p01-a2-2",
+    "storage-a0-2",
+    "p01-a1-2",
+    "storage-a2-2",
+    "p01-a0-3",
+    "storage-a1-3",
+    "p01-a2-3",
+    "storage-a0-3",
+    "p01-a1-3",
+    "storage-a2-3"
+  ],
+  "tasks": {
+    "p01": {
+      "name": "P01",
+      "robot": "Franka Panda",
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "goal": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "formal_states": [
+        "2",
+        "3",
+        "4"
+      ],
+      "practice_state": "0",
+      "control_budget": 220,
+      "robot_seconds": 90,
+      "formal_seconds": 90,
+      "interface": "INTERFACE_p01.md"
+    },
+    "storage": {
+      "name": "storage_tidy_001",
+      "robot": "Franka Panda",
+      "goal": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "scene": "scenes/panda_storage_tidy_001",
+      "evaluation": "scenes/panda_storage_tidy_001/evaluation.json",
+      "formal_states": [
+        "state0",
+        "state1",
+        "state2"
+      ],
+      "practice_state": "state4",
+      "control_budget": 36000,
+      "robot_seconds": 180,
+      "formal_seconds": 900,
+      "interface": "INTERFACE_storage.md"
+    }
+  },
+  "seats": {
+    "p01-a0-1": {
+      "task": "p01",
+      "condition": "A0",
+      "round": 1
+    },
+    "storage-a1-1": {
+      "task": "storage",
+      "condition": "A1",
+      "round": 1
+    },
+    "p01-a2-1": {
+      "task": "p01",
+      "condition": "A2",
+      "round": 1
+    },
+    "storage-a0-1": {
+      "task": "storage",
+      "condition": "A0",
+      "round": 1
+    },
+    "p01-a1-1": {
+      "task": "p01",
+      "condition": "A1",
+      "round": 1
+    },
+    "storage-a2-1": {
+      "task": "storage",
+      "condition": "A2",
+      "round": 1
+    },
+    "p01-a0-2": {
+      "task": "p01",
+      "condition": "A0",
+      "round": 2
+    },
+    "storage-a1-2": {
+      "task": "storage",
+      "condition": "A1",
+      "round": 2
+    },
+    "p01-a2-2": {
+      "task": "p01",
+      "condition": "A2",
+      "round": 2
+    },
+    "storage-a0-2": {
+      "task": "storage",
+      "condition": "A0",
+      "round": 2
+    },
+    "p01-a1-2": {
+      "task": "p01",
+      "condition": "A1",
+      "round": 2
+    },
+    "storage-a2-2": {
+      "task": "storage",
+      "condition": "A2",
+      "round": 2
+    },
+    "p01-a0-3": {
+      "task": "p01",
+      "condition": "A0",
+      "round": 3
+    },
+    "storage-a1-3": {
+      "task": "storage",
+      "condition": "A1",
+      "round": 3
+    },
+    "p01-a2-3": {
+      "task": "p01",
+      "condition": "A2",
+      "round": 3
+    },
+    "storage-a0-3": {
+      "task": "storage",
+      "condition": "A0",
+      "round": 3
+    },
+    "p01-a1-3": {
+      "task": "p01",
+      "condition": "A1",
+      "round": 3
+    },
+    "storage-a2-3": {
+      "task": "storage",
+      "condition": "A2",
+      "round": 3
+    }
+  },
+  "repeats": 3,
+  "seats_per_cell": 3
+}

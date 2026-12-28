@@ -1,0 +1,25 @@
+{
+  "official_rgbd_fixtures": [
+    {
+      "legacy_sha256": "5707c38d652b33cedd6c135cc9c60249425ad9ade4bed9bbdeaaea5de9722ba6",
+      "unified_sha256": "ebe66ad370c3f64a78be093a256f54e9bd60162ebeed743c860ca597ac1dc5b5",
+      "numeric_reading_match": true,
+      "target_and_capture_match": true
+    },
+    {
+      "legacy_sha256": "a7cd13a9cdb871c965cb3d5442dc73d7d374265b6d23b563b5dd249db6400d68",
+      "unified_sha256": "fa4b149b95f603be556d810c82eb2039a19094f005eac76f53be8f2f9e265b09",
+      "numeric_reading_match": true,
+      "target_and_capture_match": true
+    },
+    {
+      "legacy_sha256": "6f9fdfd9d59dd94f4192fa50d222e9bf937dac1127d8e3452d1cc656a044149c",
+      "unified_sha256": "e67b76c9d9e7fddab32bc3d31045ca8582da45fce02ef0073259ecaf5b9b97f1",
+      "numeric_reading_match": true,
+      "target_and_capture_match": true
+    }
+  ],
+  "wrong_target_rejected": true,
+  "mismatch_result_sha256": "49a36b76b52ffb4c172c0d65af60080ba5c5e3dd1c09b6fba12b5d15a774ff32",
+  "entry_sha256": "533fff07f0d1ee4da9f46f697d4778624bcf2b251fb98737e1d91c8c295c1eca"
+}

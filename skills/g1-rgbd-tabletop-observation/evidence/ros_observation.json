@@ -1,0 +1,12 @@
+{
+  "backend": "native G1 simulator ROS interface",
+  "method": "Source-paired public RGB-D and named robot state, public model camera FK",
+  "result": "Red tabletop cylinder and a visible horizontal support were associated in practice; formal survey provided timestamped RGB-D and LiDAR",
+  "raw_practice_evidence_sha256": "66f043ad9bf1276e452176243b48abb743c22af7f564e1bb49fcebfd6bb07894",
+  "raw_formal_survey_sha256": "50f52fcf45aa0d65ade8e55c6b57afeec05fd1ddaf8ca1492f2769887671fa53",
+  "implementation_sha256": "d79d89330246cfbe7d03c71fd9bfd5c1b40f746c4d394823fb5a60ffec6e764f",
+  "model_sha256": "21444152235a36fe368819caeded78c4fdc5f3eb89e2624ecd0969a9cebf3a58",
+  "practice_red_detected": true,
+  "formal_public_lidar_received": true,
+  "limits": "No generalization claim for unseen colors, cluttered table geometries or real hardware"
+}

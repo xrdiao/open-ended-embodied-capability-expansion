@@ -1,0 +1,30 @@
+{
+  "source": {
+    "url": "https://github.com/Ikhyeon-Cho/FastDEM",
+    "version": "v0.3.1",
+    "commit": "ce73b676f75c5f436333e5966762444124c5b241",
+    "license": "BSD-3-Clause"
+  },
+  "public_entries": {
+    "elevation.cpp": "29c75c4f8e37ee2154e1bbcfb45ff3a903715efb4dabae5b9d3b256eefab6d0f",
+    "CMakeLists.txt": "6e461d61eb16af9a3a63ab523d794cabcbe2c848a80a6e52acca1bd97e0d061c",
+    "SKILL.md": "5b4839ce2f9d7e62698ee98c1ab2f6f08617c5c4674539baea643df072fc40c1"
+  },
+  "scoped_record_hashes": {
+    "standalone_map.json": "ad6648bd13d4806a382e5fd46200f9eacceee0fe1507b8d5067ea64f2991bec3",
+    "terrain_navigation.json": "91ee71963baabe5dccf6699563016ac455e6312e5d25f449f2bacfec4c57a4a1",
+    "composed_route.json": "f85911e7ba5e65042aeba33c0fb588cb6f245a3867ec7bdb923d38571c8bb726"
+  },
+  "metrics": {
+    "standalone": {
+      "observed_cells": 500,
+      "unknown_cells": 2000,
+      "low_height_median_m": 0.0,
+      "upper_height_median_m": 0.1,
+      "step_feature_available": true
+    },
+    "observed_grid_cell_count": 2201,
+    "registered_cloud_floor_fit_fraction": 1.0,
+    "composed_geometric_result": "exact"
+  }
+}

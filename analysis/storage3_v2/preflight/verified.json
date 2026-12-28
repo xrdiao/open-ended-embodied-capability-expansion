@@ -1,0 +1,17 @@
+{
+  "status": "verified",
+  "at": 1797595608.1750667,
+  "storage_formal": [
+    "state0"
+  ],
+  "storage_practice": "state4",
+  "storage_model_hashes": {
+    "state0": "ab6ed1caf95e9c91b83e150eabe064f3171036d796e98ae0bab516f6243139ab",
+    "state4": "48d3ea598ebcaab74d22e406c61f9f19fb75f0104803a427287dad952cc62998"
+  },
+  "storage_initial_status": {
+    "state0": "FAIL",
+    "state4": "FAIL"
+  },
+  "preflight_file_sha256": "b1c611343946bce2244a664374fdab98e125886809bb34a44743570f3d7a97c2"
+}

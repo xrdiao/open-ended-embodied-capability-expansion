@@ -1,0 +1,143 @@
+{
+  "scope": "pipeline",
+  "provides": [
+    "observed_g1_source_approach",
+    "measured_joint_staged_dex3_pickup",
+    "rgbd_tactile_cylinder_lift_verification",
+    "g1_tabletop_transfer_attempt",
+    "obstacle_detour_near_table",
+    "bounded_three_digit_tactile_preload",
+    "observed_near_table_stance_retry",
+    "friction_cone_grasp_candidate_scoring"
+  ],
+  "requires": [
+    "public_g1_position_interface",
+    "g1_robot_skill_runtime",
+    "source_stamped_rgbd",
+    "g1_decoupled_position_balance",
+    "ompl_rrt_connect",
+    "two_distinct_supported_colors"
+  ],
+  "validated": [
+    {
+      "condition": "Native G1 simulator with current color and depth observations and a visible source work surface.",
+      "level": "ros",
+      "evidence_path": "evidence/stage-evidence.json",
+      "evidence_sha256": "1c0b33f616198b2ab9d328037711df60ac5b300e31f1bff5ba64be9aefdba57a",
+      "task": "g1-mobile-manipulation-task-006"
+    },
+    {
+      "condition": "Measured G1 feedback and tabletop cloud with known pregrasp and a cylinder collision proxy from the depth fit.",
+      "level": "replay",
+      "evidence_path": "evidence/stage-evidence.json",
+      "evidence_sha256": "1c0b33f616198b2ab9d328037711df60ac5b300e31f1bff5ba64be9aefdba57a",
+      "task": "g1-mobile-manipulation-task-006"
+    },
+    {
+      "condition": "Measured pelvis compensation in scoped G1 practice with a visible cylindrical sample and horizontal support.",
+      "level": "ros",
+      "evidence_path": "evidence/stage-evidence.json",
+      "evidence_sha256": "1c0b33f616198b2ab9d328037711df60ac5b300e31f1bff5ba64be9aefdba57a",
+      "task": "g1-mobile-manipulation-task-006"
+    },
+    {
+      "condition": "G1 ROS practice approaching a visible work surface with a near-lane obstacle. The observed local detour reached the source stance.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task007-stage-evidence.json",
+      "evidence_sha256": "ec2d8880fbbf39e1f42e96ab6b2028353077cc573a2dab4e842c62e936ce04ad",
+      "task": "g1-mobile-manipulation-task-007"
+    },
+    {
+      "condition": "G1 Dex3 approaching a visible upright cylinder. Source-aligned RGB-D and named tactile feedback supported a staged descent and three-digit preload.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task007-stage-evidence.json",
+      "evidence_sha256": "ec2d8880fbbf39e1f42e96ab6b2028353077cc573a2dab4e842c62e936ce04ad",
+      "task": "g1-mobile-manipulation-task-007"
+    },
+    {
+      "condition": "Synthetic force traces and observed-grid fixture verified bounded digit updates, stale feedback handling and swept-footprint detour selection.",
+      "level": "offline",
+      "evidence_path": "evidence/g1-task007-stage-evidence.json",
+      "evidence_sha256": "ec2d8880fbbf39e1f42e96ab6b2028353077cc573a2dab4e842c62e936ce04ad",
+      "task": "g1-mobile-manipulation-task-007"
+    },
+    {
+      "condition": "G1 with public RGB-D and LiDAR reached an alternate near-table stance after the first observed footprint route was blocked.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task008-stage-evidence.json",
+      "evidence_sha256": "716296074c21cb9a1036bbc9cc2aa13fe2ffb9f089f02ef6936611f53f989fe0",
+      "task": "g1-mobile-manipulation-task-008"
+    },
+    {
+      "condition": "A measured Dex3 approach plan preserved its previously feasible geometric preload distribution after friction scoring was introduced.",
+      "level": "replay",
+      "evidence_path": "evidence/g1-task008-stage-evidence.json",
+      "evidence_sha256": "716296074c21cb9a1036bbc9cc2aa13fe2ffb9f089f02ef6936611f53f989fe0",
+      "task": "g1-mobile-manipulation-task-008"
+    },
+    {
+      "condition": "A source-versioned scalar Ruckig profile preserved the checked segment. A friction cone linear program distinguished bilateral lifting geometry from one-sided contact.",
+      "level": "offline",
+      "evidence_path": "evidence/g1-task008-stage-evidence.json",
+      "evidence_sha256": "716296074c21cb9a1036bbc9cc2aa13fe2ffb9f089f02ef6936611f53f989fe0",
+      "task": "g1-mobile-manipulation-task-008"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "A path validated from a stationary state is executed on a balancing robot.",
+      "observed_effect": "A new hand contact can occur during transit. Scalar touch gives no contacting object identity.",
+      "level": "ros",
+      "evidence_path": "evidence/stage-evidence.json"
+    },
+    {
+      "condition": "The source stance is too far from the observed target or the hand sweep clearance is uncertain.",
+      "observed_effect": "A reachable hover may have no valid descent or dynamically usable arm transit.",
+      "level": "ros",
+      "evidence_path": "evidence/stage-evidence.json"
+    },
+    {
+      "condition": "A smooth axisymmetric cylinder has no trackable spin feature.",
+      "observed_effect": "RGB-D and scalar touch do not identify rotation about the cylinder axis after release.",
+      "level": "offline",
+      "evidence_path": "evidence/stage-evidence.json"
+    },
+    {
+      "condition": "A side grasp transfers load from the table to Dex3 under native position control.",
+      "observed_effect": "Tactile opposition and three-digit preload can occur before subsequent slip or contact expiry. Independent off-support lift remains open.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task007-stage-evidence.json"
+    },
+    {
+      "condition": "A long-reach descent starts with a pelvis pose displaced from the planned pose.",
+      "observed_effect": "Wrist compensation may saturate. A refreshed local descent can also fail inverse kinematics.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task007-stage-evidence.json"
+    },
+    {
+      "condition": "The turn velocity request is below the effective response range of the G1 gait.",
+      "observed_effect": "The working heading stays nearly fixed and target search can time out.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task008-stage-evidence.json"
+    },
+    {
+      "condition": "A successful approach leaves no compatible timely Dex3 contact and descent plan.",
+      "observed_effect": "The planner can enumerate reachable wrist endpoints without authorizing any arm motion.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task008-stage-evidence.json"
+    },
+    {
+      "condition": "Synchronized feedback is interrupted during native control stop.",
+      "observed_effect": "Control disable and driver shutdown can be confirmed independently of the joint lock and physical stance.",
+      "level": "ros",
+      "evidence_path": "evidence/g1-task008-stage-evidence.json"
+    }
+  ],
+  "open_gaps": [
+    "g1-dex3-arm-path-and-pickup-effect",
+    "g1-transit-hand-configuration-and-contact",
+    "g1-opposing-contact-to-off-support-lift",
+    "g1-task005-public-wbc-integration",
+    "g1-stop-measured-pose-lock-evidence"
+  ]
+}

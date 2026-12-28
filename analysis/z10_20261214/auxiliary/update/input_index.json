@@ -1,0 +1,21 @@
+{
+  "parent": "e9ba100e5853928aa6bde16851f1db0618de1739f2ef76e090def536b6dc293d",
+  "sources": {
+    "legged": {
+      "context": "Go2 EDU sign approach, two public practice transcripts",
+      "sha256": "9cdfaa47a7fea74e4bf6e1c6b13cfb9aa59565f3b68604ebbd7eeb9cfb976933"
+    },
+    "wheeled": {
+      "context": "Create 2 bumper, reverse, turn, one practice transcript",
+      "sha256": "1ec98cd8242a5a52850d60b290a467262cc962b2de8e857904e37c4a06f72515"
+    },
+    "mobile_1": {
+      "context": "TurtleBot3 public approach log, request 40 cm clearance with 6 cm tolerance",
+      "sha256": "a80bc972e049af904e9038c502f6d042699c27b30bafe494279153b1a76adb68"
+    },
+    "mobile_2": {
+      "context": "TurtleBot3 public approach log, request 40 cm clearance with 6 cm tolerance",
+      "sha256": "e2035dfcc1028cbd32f368d7928411132b8a1e6d6afa14b59cac58c5cef09697"
+    }
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "recorded_utc": "2026-12-13T23:50:35.906160+00:00",
+  "registry_root": "/home/sysu/atest/oce-experiment-registry",
+  "target_complete": true,
+  "target_unmapped_runs": [],
+  "full_build_exit_code": 1,
+  "full_build_reason": "47 historical unmapped runs outside E3-E6 remain visible; original coverage gate unchanged",
+  "check_exit_code": 0,
+  "pack_exit_code": 0,
+  "historical_unmapped_runs": [
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-prone-R02/runs/check/formal_20261212T130147329269Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-prone-R03/runs/check/formal_20261212T130611187701Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-prone-R04/runs/check/formal_20261212T130620370967Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-prone-R05/runs/check/formal_20261212T130438215775Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-side-R02/runs/check/formal_20261212T131318204272Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-side-R03/runs/check/formal_20261212T131807030332Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-side-R04/runs/check/formal_20261212T131816207501Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-side-R05/runs/check/formal_20261212T131606796408Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-supine-R02/runs/check/formal_20261212T124731867115Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-supine-R03/runs/check/formal_20261212T125002792657Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-supine-R04/runs/check/formal_20261212T125052970412Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/A-supine-R05/runs/check/formal_20261212T124820344207Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-prone-R02/runs/check/formal_20261212T130925598971Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-prone-R03/runs/check/formal_20261212T131309521630Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-prone-R04/runs/check/formal_20261212T131215387384Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-prone-R05/runs/check/formal_20261212T130654238361Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-side-R02/runs/check/formal_20261212T132228441342Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-side-R03/runs/check/formal_20261212T132422971898Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-side-R04/runs/check/formal_20261212T132414686721Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-side-R05/runs/check/formal_20261212T131824765299Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-supine-R02/runs/check/formal_20261212T125406179396Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-supine-R03/runs/check/formal_20261212T130052667815Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-supine-R04/runs/check/formal_20261212T125556288041Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-paper-20261212/paired-layouts/units/B-supine-R05/runs/check/formal_20261212T125130216539Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R14/runs/R14/formal_20261212T091658018866Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R14/runs/R14/formal_20261212T091801915544Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R14/runs/R14/practice_20261212T091704707680Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R14/runs/R14/practice_20261212T091929835731Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R15/runs/R15/formal_20261212T091647855289Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R15/runs/R15/formal_20261212T091808305106Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/R15/runs/R15/practice_20261212T091654554299Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/freeze-smoke/A/runs/R14/formal_20261212T092518413690Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/freeze-smoke/B/runs/R14/formal_20261212T092526867895Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/pilot/runs/R14/practice_20261212T091323184456Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/qualified/R14/runs/R14/formal_20261212T092235343016Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/qualified/R14/runs/R14/practice_20261212T092228683567Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/qualified/R15/runs/R15/formal_20261212T092218465544Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/qualified/R15/runs/R15/practice_20261212T092211772627Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p6-go1-readout-001/acceptance/quota/runs/R14/formal_20261212T092354251883Z",
+      "files": [
+        "stop_receipt.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r16/runs/R16/formal_20261212T094457139013Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r16/runs/R16/practice_20261212T094502923806Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r17/runs/R17/formal_20261212T094509501484Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r17/runs/R17/practice_20261212T094514885662Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r18/runs/R18/formal_20261212T094534408443Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r18/runs/R18/practice_20261212T094539792293Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r19/runs/R19/formal_20261212T094546692698Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    },
+    {
+      "path": "/home/sysu/atest/oce-research-20261212/p7-g1-method-001/pre/oce-p7-r19/runs/R19/practice_20261212T094552476263Z",
+      "files": [
+        "evaluation.json",
+        "follow_receipt.json",
+        "kind.json",
+        "launch.json"
+      ]
+    }
+  ],
+  "scan_errors": [],
+  "json_read_errors": {},
+  "structural_errors": [],
+  "registry_levels": {
+    "系列": 27,
+    "会话": 107,
+    "运行": 693,
+    "记录": 95
+  },
+  "independent_sessions": 85,
+  "evidence_sources": 12375,
+  "new_physical_records": 106,
+  "offline_safety_covered": 106,
+  "offline_safety_totals": {
+    "INSUFFICIENT_TELEMETRY": 38,
+    "FAIL": 68
+  },
+  "source_files": {
+    "collect_recent.py": {
+      "sha256": "9f2770b0822a2ce25147ab8114bc56c8ead06020d4443f001ea7e7721e5bc6e0",
+      "bytes": 15424
+    },
+    "build.py": {
+      "sha256": "5bf08c91d4714ebaf882c0326166a830b6caae0e1803ef46b08771bec12af429",
+      "bytes": 5143
+    },
+    "curated.py": {
+      "sha256": "07d3dbb9f23b274a905779f00be27ca17f04f422e8702e89494d19a528abfe36",
+      "bytes": 13103
+    },
+    "html_registry.py": {
+      "sha256": "589dd13e335fe7239e5a0c10d2d343febaf768558e0d0d224f68ea9f9c23e5af",
+      "bytes": 1311
+    },
+    "README-template.md": {
+      "sha256": "8b2797a0160884d771089c77adfd5db6cc92faed7a771ff3ed5dc71de1578b50",
+      "bytes": 11571
+    },
+    "pack_offline.py": {
+      "sha256": "31bf741154c79fef195c97d1427ca0e862c4ed4237fa905a93deae0d2c7ce980",
+      "bytes": 1789
+    },
+    "questions.tsv": {
+      "sha256": "3e623a898d2eb83263fe44c99ba8b77d20f70169f7ba006bcec923e2943b64af",
+      "bytes": 8646
+    }
+  },
+  "generated_outputs": {
+    "README.md": {
+      "sha256": "66ae2b6cef364b66005161f5a56963208dbaf8d64eb293c5e6eb63828e7848d8",
+      "bytes": 11506
+    },
+    "registry.html": {
+      "sha256": "7cc4de3f105afe9ec8de577ff1e7e5d000c035d5a687a9f6b1bd09f15379056a",
+      "bytes": 1533070
+    },
+    "registry.json": {
+      "sha256": "15e869bb23c270083c184ba221ebeb4e095c653f8109a574bc70d34d7ef6b091",
+      "bytes": 4532562
+    },
+    "registry.csv": {
+      "sha256": "694efc0c8782709c2dea75ef0884470cf6f79364357bc50cf372c20abfb1234f",
+      "bytes": 3367676
+    },
+    "questions.json": {
+      "sha256": "a3ee8727fad1df4f35282118e447771d0c7b438e392c88a2ee03acc2573533ed",
+      "bytes": 13334
+    },
+    "questions.csv": {
+      "sha256": "0887cc008d6fff46eff13fb0fbcae4c7ecf30901aea75211792bbc21fb8b03d5",
+      "bytes": 9253
+    },
+    "sources.json": {
+      "sha256": "36343cfce608141c19ae6f19dc440e18f464de18c1e415a07275612899b57b1f",
+      "bytes": 3601600
+    },
+    "sources.csv": {
+      "sha256": "32617e6b9220878c5203be5569239e2aff19cc1d57882461cee8d7a7ae575b7f",
+      "bytes": 2568469
+    },
+    "coverage.json": {
+      "sha256": "d2f0f4022c4a6b0d4d0a909f5ca1270e3cfa5d4a559127573c7bdd70deefebd5",
+      "bytes": 44245
+    },
+    "path-gaps.csv": {
+      "sha256": "a293f332f6ad902746f52ae5f22e9fda0e04f08617999e6bc0dd1e4768dbdf9f",
+      "bytes": 10095
+    },
+    "oce-registry-offline.zip": {
+      "sha256": "ac391c45bcfb6d59f27983a60c75de842073e2b22304c6bb85ffa278897074f0",
+      "bytes": 32076249
+    }
+  },
+  "safety_sidecar_sha256": "284e09d3e540de8b2225eb25e1627b65e832647cba12a8f00614ebc8f7af1888",
+  "new_physics_runs": 0,
+  "solver_dispatches": 0,
+  "registry_is_git_repo": false,
+  "snapshot_root": "/home/sysu/atest/franka_agent_trial/analysis/sim_closeout_20261214/registry",
+  "content_correction": {
+    "recorded_utc": "2026-12-13T23:49:26.207194+00:00",
+    "scope": "README source template and Q21 only; original scores, count mapping and raw records unchanged",
+    "C1_and_E4_C": "visibility maintained",
+    "C2_FIRST": "nine-point geometric occlusion; original RGB at25.4/25.9s still shows foot/lower leg",
+    "C2_REUSE": "nine-point geometric occlusion; original RGB at26.9/28.4s shows no target body",
+    "pixel_annotation_of_whole_interval": false,
+    "new_physical_runs": 0
+  },
+  "rebuild_receipt_sha256": "c0a9e9c797bceb1c32a95841021ebde286c73a019f838630b83576ae9b477f5f",
+  "original_scores_and_physical_counts_unchanged": true
+}

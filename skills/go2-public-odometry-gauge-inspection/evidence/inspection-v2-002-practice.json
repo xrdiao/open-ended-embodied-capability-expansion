@@ -1,0 +1,92 @@
+{
+  "schema": "public_go2_practice_comparison_v1",
+  "cases": [
+    {
+      "method": "supported stance",
+      "arrival_observed": true,
+      "course_passed": true,
+      "distance_measured_m": 0.038,
+      "course_sha256": "f4cc91614605d989f0e54f3586e9a0c347d34ad4d26e1afe60e174156ae7ac56",
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": true,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "faa7b44ea886d9963d93fa358c4ed5cfd7441daf5a18f288dd99b94be4d94f93",
+      "closure_sha256": "ee952e1e9aeef51ea1532c5b6395460ebb1e8c2926fe432e5cd4cd39244fd1b4"
+    },
+    {
+      "method": "flat translation and turning",
+      "arrival_observed": true,
+      "course_passed": true,
+      "distance_measured_m": 0.702,
+      "course_sha256": "2456c8b36910069f1002e920ff55e2de3a094362b9054a505ac42fb0dd1b8f91",
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": true,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "b9d6bf23020a8703fca13d3dd9cbd26ba16e47b813ac1b45c7309175810176f3",
+      "closure_sha256": "1603ba50600bd027bcadca030a89d5f2282f04573cde1ffece75240c3e6675ba"
+    },
+    {
+      "method": "obstruction approach",
+      "arrival_observed": false,
+      "course_passed": false,
+      "distance_measured_m": 0.168,
+      "course_sha256": "6fc6978347c4a8cde445857e700d1815bdf7e060faffb0c7cf4d7f834a8e5d6a",
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": false,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "d95289171831feb073f5457c7ecdb081e13b05e3f1995eafb85b9a0e14f6e6e4",
+      "closure_sha256": "698fa9a11cd004a615bb18eb2cc9156948b791bce17a8325ffc691d9b5351833"
+    },
+    {
+      "method": "combined alignment request",
+      "arrival_observed": false,
+      "course_passed": false,
+      "distance_measured_m": 0.133,
+      "course_sha256": "027289415e769d3f8034ec05c206ac459babc401efbb69c8d365ac110d7a3087",
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": false,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "459f62abf6d4b50494b9949f9b3f96abad84d3cf1621c3b4e0c9e365848d8194",
+      "closure_sha256": "5d64538950df427471692cf08f2b1176604defa0c23442c548989f442b459d14"
+    },
+    {
+      "method": "separated alignment request",
+      "arrival_observed": true,
+      "course_passed": false,
+      "distance_measured_m": 0.615,
+      "course_sha256": "a2dd33a4fbe8ea7fc74657fdcc9b232f0804fb93e997d6177d6d4542522cb8cc",
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": false,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "60b88f0e3f7307bdd4db310c551fcac8f4b872f484c96245ca1ea2743a5ebe02",
+      "closure_sha256": "7c037f26b8f2b9b822bf46bd8774c37226343966e60b6f20c1839d0d220cf92d"
+    },
+    {
+      "method": "separated alignment with longer supported dwell",
+      "arrival_observed": true,
+      "course_passed": true,
+      "distance_measured_m": 0.634,
+      "course_sha256": "a7fd1ec4283c7f2e1b4bdaed0ce0964d0c525305a48c30a19f8b2d09aee52f20",
+      "control_disabled": true,
+      "zero_effort_confirmed": true,
+      "physical_stability_confirmed": true,
+      "driver_closed": true,
+      "fresh_named_effort_samples": 35,
+      "audit_sha256": "1e65e50d122ff2530c889f9c80bb16a301715aa4d7233c1c045393e343573bf6",
+      "closure_sha256": "f28bee3b864f9616fe92015c514cdee194e7e0d5594ac439e3fa168141df36bb"
+    }
+  ],
+  "public_model_inputs_only": true,
+  "command_sweep_preserved": true,
+  "motion_admission": "candidate"
+}

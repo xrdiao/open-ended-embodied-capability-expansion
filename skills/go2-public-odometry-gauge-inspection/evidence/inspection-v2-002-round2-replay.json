@@ -1,0 +1,14 @@
+{
+  "schema": "paired_go2_geometry_replay_v1",
+  "source_sha256": "f5c3a6b11c527436f960555cb5985b8b3367ee1398d0bc1c16aadf9c098db261",
+  "default_rejected_both": true,
+  "alternate_accepted_both": true,
+  "verified_endpoints": true,
+  "all_three_paths_passed_dense_sweep": true,
+  "candidate_trials": [
+    "effective"
+  ],
+  "direct_trials": [
+    "exact"
+  ]
+}

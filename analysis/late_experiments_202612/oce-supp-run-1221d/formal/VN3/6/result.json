@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 13.34, "steps": 667, "status": "done", "events": [], "reported": {"tag": "P-67FEK", "readings": [71]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 0.6403655480826274}

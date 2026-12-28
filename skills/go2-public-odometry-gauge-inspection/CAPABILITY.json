@@ -1,0 +1,168 @@
+{
+  "scope": "pipeline",
+  "provides": [
+    "go2_partial_color_gauge_inspection",
+    "go2_public_odometry_effort_alignment",
+    "go2_same_run_scale_reading_replay",
+    "go2_same_run_multi_gauge_report",
+    "go2_guarded_separated_yaw_forward_tracking"
+  ],
+  "requires": [
+    "public_go2_named_effort_bridge",
+    "public_go2_onboard_state_v2",
+    "source_paired_rgbd_and_lidar",
+    "public_inspection_capture_services",
+    "visually_verified_scale_calibration"
+  ],
+  "validated": [
+    {
+      "condition": "Go2 public onboard odometry and source-paired RGB-D produced an independently reread official image for one gauge. Physical stability after release remained unconfirmed.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/formal-partial-1.json",
+      "evidence_sha256": "2caff8e737fc16fd98b86d83e00a02a3bc5226a8da2f714db4042c4a81a3a5c0",
+      "task": "inspection_v2_001"
+    },
+    {
+      "condition": "Go2 public onboard odometry and per-request footprint screening reached two readable views in one formal run. Formal receipt hashes, two readings, independent zero effort, physical settling and driver closure were checked.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/formal-partial-4.json",
+      "evidence_sha256": "a1e647e127249251fbc4d68f2e2cbca6504b61c639de300a7a82720035024d5c",
+      "task": "inspection_v2_001"
+    },
+    {
+      "condition": "Two public practice runs verified supported stance and physical settling. One of those runs included short forward travel and yaw before the settling check.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-boundaries.json",
+      "evidence_sha256": "72cd82af3446c3ee7ae11ba13f7a90401ab0a850926993fdf78a052daeaedbbd",
+      "task": "inspection_v2_001"
+    },
+    {
+      "condition": "The same three official RGB-D captures, rectification and marked tick inputs reproduced the legacy numeric result at full precision. A mismatched target was rejected.",
+      "level": "replay",
+      "evidence_path": "evidence/same-source-replay.json",
+      "evidence_sha256": "6174ecae6ee4cccb79613fe7c4c047989e1dff13fcf2c81eeb9a970fb19cfcf8",
+      "task": "inspection_v2_001"
+    },
+    {
+      "condition": "A guarded approach produced a verified onboard gauge reading. Control disabled, zero measured effort, and driver closure were confirmed. The physical settling check did not pass.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/inspection-v2-002-formal-1.json",
+      "evidence_sha256": "5bbed3f20d5a3bcf14be489837bc9b66913e834a01ada3c8eb5409d5280cf320",
+      "task": "inspection_v2_002"
+    },
+    {
+      "condition": "Two distinct gauges were read in a single Go2 ROS attempt. A visually reviewed farther view supplied one official capture after the closer path was blocked. Control disabled, zero measured effort, physical settling, and driver closure were confirmed.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/inspection-v2-002-formal-2.json",
+      "evidence_sha256": "84173b630f165e24667b0f1fdaf656b7dd884dfc2cfe12318056b3d2ae4e0405",
+      "task": "inspection_v2_002"
+    },
+    {
+      "condition": "Target-specific separated yaw and forward tracking reached a visible oblique gauge. A local source-conditioned observer obtained the official frame. The replay verified the reading. Physical settling after release did not pass.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/inspection-v2-002-formal-4.json",
+      "evidence_sha256": "226a3d45fb58a42d1d47a0ec2b9975b035f235650539ee744459116702a7339a",
+      "task": "inspection_v2_002"
+    },
+    {
+      "condition": "Live Go2 practice compared blended and separated heading tracking on the same short alignment course. Separated tracking reached the target region in two trials. The longer supported dwell trial verified settling after release.",
+      "level": "ros",
+      "evidence_path": "evidence/inspection-v2-002-practice.json",
+      "evidence_sha256": "5bfce957adb4911e08f70d43cd28cb9462d23ae0853ef24d576fc9c46cd4cc91",
+      "task": "inspection_v2_002"
+    },
+    {
+      "condition": "Four official RGB-D captures reproduced the direct reading numerically. Three reported sets were reproduced by the candidate batch entry. It rejected cross-run receipts, duplicate targets, and a mismatched target.",
+      "level": "replay",
+      "evidence_path": "evidence/inspection-v2-002-replay.json",
+      "evidence_sha256": "69c3376f29e8511fdf4dee84442aacaa26ba981650cec6095f8776165f369566",
+      "task": "inspection_v2_002"
+    },
+    {
+      "level": "ros",
+      "condition": "Repeated live Go2 practice confirmed a supported stance and a short translation with turning followed by physical settling. The separated heading alignment and the legacy floor approach reached zero effort but failed the terminal posture audit.",
+      "evidence_path": "evidence/inspection-v2-002-round2-practice.json",
+      "evidence_sha256": "8042efc12fa75227347874ceb6a71f311a2b12467d140269fbb961dc29b865be",
+      "task": "inspection_v2_002"
+    },
+    {
+      "level": "ros",
+      "condition": "From passive onboard RGB-D and LiDAR, a point route existed to a viewpoint whose whole oriented footprint failed support certification. An observation-derived alternate viewpoint had an exact geometric detour that passed the independent swept footprint check.",
+      "evidence_path": "evidence/inspection-v2-002-round2-geometry.json",
+      "evidence_sha256": "7361fde6ef2a41aead07e90ae7ed68ffeaeaca761c949d84f40cdb336ae92f3c",
+      "task": "inspection_v2_002"
+    },
+    {
+      "level": "replay",
+      "condition": "On the same public range-derived map, both the original OMPL path planner and its unified wrapper rejected the default viewpoint and returned densely checked routes to the alternate viewpoint.",
+      "evidence_path": "evidence/inspection-v2-002-round2-replay.json",
+      "evidence_sha256": "1dd77036bcbc3d0dfc9def3b4d5b583f4a9b6b6860d620457884a17a54f116c3",
+      "task": "inspection_v2_002"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "A nearby target leaves the forward field of view while the robot approaches the viewpoint or adjusts heading.",
+      "observed_effect": "The protected planner cycled between look directions and blocked requests. A third formal view did not become available.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-boundaries.json"
+    },
+    {
+      "condition": "The gait arrives at the edge of an obstacle or disturbed stance and lowering is interrupted.",
+      "observed_effect": "Disabled control, zero command and zero measured effort were independently confirmed. The physical settling check passed in some attempts and failed in others.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-boundaries.json"
+    },
+    {
+      "condition": "Observed approach support cuts off or the gauge passes through the frame during a turn.",
+      "observed_effect": "The standard centered capture can miss a readable view. A supplemental source-conditioned capture verified a visible gauge without resolving the transition to the other targets.",
+      "level": "ros",
+      "evidence_path": "evidence/inspection-v2-002-formal-boundaries.json"
+    },
+    {
+      "condition": "An arrival is followed by interrupted lowering or failed balance recovery.",
+      "observed_effect": "The go2 controller can disable and reach measured zero effort while the physical settling check fails.",
+      "level": "ros",
+      "evidence_path": "evidence/inspection-v2-002-practice.json"
+    },
+    {
+      "condition": "A visible marker has a center-point route to the nominal viewing region while its oriented footprint includes unsupported or unknown cells.",
+      "observed_effect": "The goal is rejected by whole-footprint planning. Testing nearby view headings and stand-off distances from the same observed marker can yield a valid geometric route.",
+      "level": "ros",
+      "evidence_path": "evidence/inspection-v2-002-round2-geometry.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-color-gauge-evidence-coverage",
+    "go2-observed-terrain-route-continuity",
+    "go2-goal-navigation-gait-bridge",
+    "go2-post-instability-stop-physical-state"
+  ],
+  "entry": "entry:run",
+  "signature": {
+    "api": 2,
+    "goal": "Json",
+    "output": "Json",
+    "motion": false,
+    "dependencies": [
+      "analog-gauge-reading",
+      "go2-onboard-gauge-inspection",
+      "go2-rough-effort-locomotion",
+      "robot-skill-runtime"
+    ],
+    "keywords": [
+      "Go2",
+      "gauge",
+      "RGB-D",
+      "official capture",
+      "pressure gauge",
+      "odometry"
+    ],
+    "optional": {
+      "receipt": "Json",
+      "calibration": "Json",
+      "reviews": "Json"
+    },
+    "inputs": {}
+  }
+}

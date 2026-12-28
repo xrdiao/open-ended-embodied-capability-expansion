@@ -1,0 +1,49 @@
+{
+  "task": "core8-p08-demos",
+  "scope": "native token telemetry snapshot through last recorded event at receipt time",
+  "thread": "01a27c42-369c-7c51-abfb-4c9c95fa14ae",
+  "turn": "01a27c6b-37c1-7e52-abc7-dd537513902f",
+  "source": "/home/lihe/.codex/sessions/2026/12/15/rollout-2026-12-15T16-30-43-01a27c42-369c-7c51-abfb-4c9c95fa14ae.jsonl",
+  "previous_record": {
+    "timestamp": "2026-12-16T00:41:57.783Z",
+    "cumulative": {
+      "input_tokens": 4272561,
+      "cached_input_tokens": 4156990,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 24691,
+      "reasoning_output_tokens": 2757,
+      "total_tokens": 4297252
+    }
+  },
+  "first_turn_record": {
+    "timestamp": "2026-12-16T01:15:44.261Z",
+    "cumulative": {
+      "input_tokens": 4400944,
+      "cached_input_tokens": 4281022,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 25122,
+      "reasoning_output_tokens": 2757,
+      "total_tokens": 4426066
+    }
+  },
+  "latest_record": {
+    "timestamp": "2026-12-16T01:39:25.554Z",
+    "cumulative": {
+      "input_tokens": 27684388,
+      "cached_input_tokens": 27423824,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 77836,
+      "reasoning_output_tokens": 17824,
+      "total_tokens": 27762224
+    }
+  },
+  "token_event_count": 109,
+  "turn_delta": {
+    "input_tokens": 23411827,
+    "cached_input_tokens": 23266834,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 53145,
+    "reasoning_output_tokens": 15067,
+    "total_tokens": 23464972
+  }
+}

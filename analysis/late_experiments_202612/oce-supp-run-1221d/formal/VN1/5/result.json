@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 18.8, "steps": 940, "status": "done", "events": [], "reported": {"tag": "P-M4QT8", "readings": [54]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 0.9087958849268034}

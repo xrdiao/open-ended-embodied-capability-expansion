@@ -1,0 +1,279 @@
+{
+  "p01": {
+    "0": {
+      "init_index": 0,
+      "seed": 20261215,
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "budget": 220,
+      "start_state_sha256": "795c456432924c9c03ea0c427b672a6922d0693a5e729d42fe00d3821559bbe1",
+      "fixed_state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "init_file_state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "initial_robot_state": [
+        -0.21124163269996643,
+        -0.011090601794421673,
+        1.174249529838562,
+        3.140895366668701,
+        -0.00284781982190907,
+        -0.08773931115865707,
+        0.03872336447238922,
+        -0.0387222021818161
+      ],
+      "initial_image_sha256": {
+        "agentview": "64480591014488d5a37553f68b81e63b01af97acc2c2712feb49c4a360fed04e",
+        "robot0_eye_in_hand": "9e080ec93c28fe8024cc005eff6e70af1c8394facb4216328ad5c1b3e53a72b7"
+      },
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "agentview",
+        "robot0_eye_in_hand"
+      ],
+      "remaining_control_steps": 220,
+      "seconds": 11.068408966064453
+    },
+    "2": {
+      "init_index": 2,
+      "seed": 20261217,
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "budget": 220,
+      "start_state_sha256": "37765325d6e4cbe4d214749aa5c7eccddf38e6b0232572e0e90659ac52169599",
+      "fixed_state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0",
+      "init_file_state_sha256": "a5d4b6d871eb48c276a3fc8499e1429ec1c59df278466aa82de44a93260087a0",
+      "initial_robot_state": [
+        -0.20050133764743805,
+        -0.003268494037911296,
+        1.187241792678833,
+        3.1415317058563232,
+        -0.004455361049622297,
+        -0.08624181151390076,
+        0.038726069033145905,
+        -0.03871957212686539
+      ],
+      "initial_image_sha256": {
+        "agentview": "b21808288662da312dcad4870894451f063fe6410b7fe0184a4ba4816732fe84",
+        "robot0_eye_in_hand": "cf31a243c162ac2944872988f7e15524de1682f2490824ec72500ef4f5502b16"
+      },
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "agentview",
+        "robot0_eye_in_hand"
+      ],
+      "remaining_control_steps": 220,
+      "seconds": 1.8202977180480957
+    },
+    "3": {
+      "init_index": 3,
+      "seed": 20261218,
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "budget": 220,
+      "start_state_sha256": "929b1ca3011d4676ae84acd54294b84031b0a73050dfa479078f754124f34c4c",
+      "fixed_state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588",
+      "init_file_state_sha256": "c12064bdc97da3ba4ca3675548ba9c76ed096ea772bbec9ca9422628c41b1588",
+      "initial_robot_state": [
+        -0.2163240760564804,
+        -0.011194121092557907,
+        1.166517972946167,
+        3.1406567096710205,
+        0.001781271304935217,
+        -0.09198799729347229,
+        0.038722723722457886,
+        -0.03872283175587654
+      ],
+      "initial_image_sha256": {
+        "agentview": "a6df578536e81a8a400a07d7bee2a06ee66f130c438b5a2087d61abe4a7b69f6",
+        "robot0_eye_in_hand": "b70dcc2580bb5f734118ef1bd70418ae02584b183f96262289cc17f1c47fbdff"
+      },
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "agentview",
+        "robot0_eye_in_hand"
+      ],
+      "remaining_control_steps": 220,
+      "seconds": 1.8522777557373047
+    },
+    "4": {
+      "init_index": 4,
+      "seed": 20261219,
+      "language": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "budget": 220,
+      "start_state_sha256": "ce75f6a48565e9db62ed12e521243a1c44b23d0867e911c4864663ea781029d9",
+      "fixed_state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536",
+      "init_file_state_sha256": "63dbd6b627e35e377a62f3e791055bc9051a74cab6fef9eadce7892671160536",
+      "initial_robot_state": [
+        -0.20834693312644958,
+        0.002468888182193041,
+        1.164408564567566,
+        3.139695882797241,
+        -2.1858582840650342e-05,
+        -0.09092704951763153,
+        0.038722019642591476,
+        -0.03872356936335564
+      ],
+      "initial_image_sha256": {
+        "agentview": "b4dfcaf1834fbbe50b56492fcd6ad90b6bc81c16e277d51f686c61a17a6bc40a",
+        "robot0_eye_in_hand": "00f043d8ed3d82ecf9fc914f71c7e836d19406ba0886e07d277617e0e26e8624"
+      },
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "agentview",
+        "robot0_eye_in_hand"
+      ],
+      "remaining_control_steps": 220,
+      "seconds": 1.8366315364837646
+    }
+  },
+  "storage": {
+    "state0": {
+      "state": "state0",
+      "model": "/home/sysu/atest/franka_agent_trial/scenes/panda_storage_tidy_001/model_state0.xml",
+      "model_sha256": "6ff0ed21cc389d981b9b741345a08e0704224ea18d0a1f808dc42888618ef9f5",
+      "language": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "budget": 36000,
+      "initial_task_status": "FAIL",
+      "initial_lid_angle_rad": 1.9,
+      "initial_robot_state": [
+        0.5544995069503784,
+        -6.5943841773363536e-34,
+        0.624502420425415,
+        2.221550464630127,
+        2.221332311630249,
+        1.744019927270719e-16,
+        0.03999999910593033,
+        0.03999999910593033
+      ],
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "oblique",
+        "overhead"
+      ],
+      "remaining_control_steps": 36000,
+      "seconds": 0.986975908279419
+    },
+    "state1": {
+      "state": "state1",
+      "model": "/home/sysu/atest/franka_agent_trial/scenes/panda_storage_tidy_001/model_state1.xml",
+      "model_sha256": "b4b319d509795126b2d0930e512061693786e7c258b8cfca882636db796902f3",
+      "language": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "budget": 36000,
+      "initial_task_status": "FAIL",
+      "initial_lid_angle_rad": 1.9,
+      "initial_robot_state": [
+        0.5544995069503784,
+        -6.5943841773363536e-34,
+        0.624502420425415,
+        2.221550464630127,
+        2.221332311630249,
+        1.744019927270719e-16,
+        0.03999999910593033,
+        0.03999999910593033
+      ],
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "oblique",
+        "overhead"
+      ],
+      "remaining_control_steps": 36000,
+      "seconds": 0.2408132553100586
+    },
+    "state2": {
+      "state": "state2",
+      "model": "/home/sysu/atest/franka_agent_trial/scenes/panda_storage_tidy_001/model_state2.xml",
+      "model_sha256": "05926c8713a5cd3473941920684421f10ec4bc61185d155f5e7c3b7f8a23bc50",
+      "language": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "budget": 36000,
+      "initial_task_status": "FAIL",
+      "initial_lid_angle_rad": 1.9,
+      "initial_robot_state": [
+        0.5544995069503784,
+        -6.5943841773363536e-34,
+        0.624502420425415,
+        2.221550464630127,
+        2.221332311630249,
+        1.744019927270719e-16,
+        0.03999999910593033,
+        0.03999999910593033
+      ],
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "oblique",
+        "overhead"
+      ],
+      "remaining_control_steps": 36000,
+      "seconds": 0.2229909896850586
+    },
+    "state4": {
+      "state": "state4",
+      "model": "/home/sysu/atest/franka_agent_trial/scenes/panda_storage_tidy_001/model_state4.xml",
+      "model_sha256": "55722416c7f002b7f50cc9642ae5a1a6fd88a0b5d03c9dc9a95bbfd7f5270e82",
+      "language": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "budget": 36000,
+      "initial_task_status": "FAIL",
+      "initial_lid_angle_rad": 1.9,
+      "initial_robot_state": [
+        0.5544995069503784,
+        -6.5943841773363536e-34,
+        0.624502420425415,
+        2.221550464630127,
+        2.221332311630249,
+        1.744019927270719e-16,
+        0.03999999910593033,
+        0.03999999910593033
+      ],
+      "observe_keys": [
+        "episode_closed",
+        "images",
+        "rejected_actions",
+        "remaining_control_steps",
+        "state"
+      ],
+      "image_keys": [
+        "oblique",
+        "overhead"
+      ],
+      "remaining_control_steps": 36000,
+      "seconds": 0.21870756149291992
+    }
+  },
+  "elapsed_seconds": 18.67233443260193
+}

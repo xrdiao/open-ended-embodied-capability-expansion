@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 18.06, "steps": 903, "status": "done", "events": [], "reported": {"tag": "P-JZUB2", "readings": [84]}, "visits": [-1], "pressed": [], "recorded": false, "seconds": 0.86373038997408}

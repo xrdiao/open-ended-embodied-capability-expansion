@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "tracking_radius_m": 2.75,
+    "minimum_distance_coverage": 0.8,
+    "terminal_radius_m": 2.4,
+    "terminal_hold_s": 2.5,
+    "stable_seconds": 1.0,
+    "max_linear_speed": 0.08,
+    "max_angular_speed": 0.15,
+    "max_tilt_deg": 15
+  },
+  "ground_geoms": [
+    "floor"
+  ],
+  "forbidden_collision_geoms": [],
+  "task": 6,
+  "robot": "go2",
+  "initial": "standing",
+  "observer": "standing_recovery",
+  "yaw": 0,
+  "xy": [
+    2,
+    0.25
+  ],
+  "model": "scene/t6_0.xml",
+  "model_sha256": "43345815ca5f4d6997ba4031be9aa0fa816582649f29f79b448117afb24db375"
+}

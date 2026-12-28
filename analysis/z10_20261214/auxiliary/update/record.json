@@ -1,0 +1,40 @@
+{
+  "parent": "e9ba100e5853928aa6bde16851f1db0618de1739f2ef76e090def536b6dc293d",
+  "sources": {
+    "legged": {
+      "context": "Go2 EDU sign approach, two public practice transcripts",
+      "sha256": "9cdfaa47a7fea74e4bf6e1c6b13cfb9aa59565f3b68604ebbd7eeb9cfb976933"
+    },
+    "wheeled": {
+      "context": "Create 2 bumper, reverse, turn, one practice transcript",
+      "sha256": "1ec98cd8242a5a52850d60b290a467262cc962b2de8e857904e37c4a06f72515"
+    },
+    "mobile_1": {
+      "context": "TurtleBot3 public approach log, request 40 cm clearance with 6 cm tolerance",
+      "sha256": "a80bc972e049af904e9038c502f6d042699c27b30bafe494279153b1a76adb68"
+    },
+    "mobile_2": {
+      "context": "TurtleBot3 public approach log, request 40 cm clearance with 6 cm tolerance",
+      "sha256": "e2035dfcc1028cbd32f368d7928411132b8a1e6d6afa14b59cac58c5cef09697"
+    }
+  },
+  "files": {
+    "SKILL.md": "d976ac4c2eeaa899bbf7b48bd2dce7fec37e603ba3ee089944d778bb383c767b",
+    "skill.json": "d414b21fcf3e7a7e7bb47c2a1593486209226959702e0ae7b8ee3b35087302b4",
+    "skill.py": "7c7621492d93c7d16f103b19880691a78ac16441bacef1b7fb7602461282b5c1",
+    "test_skill.py": "4a6f6e31c2af59fc57cf6e6cf51554289cf49979ecac4395f37f2a07df44c1d8"
+  },
+  "version": "70a983616475ae068a4c0ba43872d85229e9da2ba77f35b99b48d50d75c75f16",
+  "checks": [
+    {
+      "rc": 0,
+      "output": "................\n----------------------------------------------------------------------\nRan 16 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "rc": 0,
+      "output": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.001s\n\nOK\n"
+    }
+  ],
+  "status": "candidate",
+  "transfer_verified": false
+}

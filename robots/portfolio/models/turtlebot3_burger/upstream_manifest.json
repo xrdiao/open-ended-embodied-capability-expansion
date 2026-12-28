@@ -1,0 +1,30 @@
+{
+  "LICENSE": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/c5b08c4e58327617071a9438c8dca7d289fe480a/LICENSE",
+    "sha256": "f9946796a8a5bd5981565142fa42e3b0cc36aef6f80e86beaf5905b3c0fef1b5"
+  },
+  "upstream/turtlebot3_burger.urdf": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/c5b08c4e58327617071a9438c8dca7d289fe480a/turtlebot3_description/urdf/turtlebot3_burger.urdf",
+    "sha256": "bc453d08d6a3f2da1530201a15807edafffa5158c291dc40f5edb19ae35ca603"
+  },
+  "upstream/model.sdf": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3_simulations/9be186fb03d84ed4f293e5c0db71d8c05bbc91f3/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf",
+    "sha256": "1f0d0ecda42cf5481de780c42e6aef15054951eb23c736714df1306e789ed771"
+  },
+  "meshes/burger_base.stl": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/c5b08c4e58327617071a9438c8dca7d289fe480a/turtlebot3_description/meshes/bases/burger_base.stl",
+    "sha256": "7d7f3329a437b43bbcbbec59f9a2d1df1d88b59c3882c543d979baf73670f025"
+  },
+  "meshes/left_tire.stl": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/c5b08c4e58327617071a9438c8dca7d289fe480a/turtlebot3_description/meshes/wheels/left_tire.stl",
+    "sha256": "578c9452ee51c2f71e5e6723b503d784e58a6ac317fa53ee308e645f204c8d6a"
+  },
+  "meshes/right_tire.stl": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/c5b08c4e58327617071a9438c8dca7d289fe480a/turtlebot3_description/meshes/wheels/right_tire.stl",
+    "sha256": "407aaf271ba7051c6186b220e1dc36b2a6eca688fced66a3347f49747b684596"
+  },
+  "meshes/lds.stl": {
+    "url": "https://raw.githubusercontent.com/ROBOTIS-GIT/turtlebot3/c5b08c4e58327617071a9438c8dca7d289fe480a/turtlebot3_description/meshes/sensors/lds.stl",
+    "sha256": "98f0bd7046159f83caab9509293112ef13534368535669124b91b5114c3132f6"
+  }
+}

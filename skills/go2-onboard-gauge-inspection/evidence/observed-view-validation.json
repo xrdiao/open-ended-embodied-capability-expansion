@@ -1,0 +1,74 @@
+{
+  "code_sha256": {
+    "adaptive_inspection.py": "cccb73a857a942dc52e1370b17992488052f9e1648bf749fa18fe2f77e226d95",
+    "tiered_terrain.py": "268db05fb7ef7587fe880123f626b32c8eadc176fbc2c8cf9470f77b7bfdbbab",
+    "tiered_inspection.py": "72e942d05ee2e4be9b5180ee54986ae6ff1584d17cebdde67228e5fcfcfbabe6",
+    "view_inspection.py": "fe974c7a03752a9befb738de6702c28a17d64a5b3116fb7e267637fcc82e3bf8",
+    "mission.py": "8231ebb746459bcf3fb00791ad5e01064edac5f2763159300bebeb2acd587c68",
+    "go2_io.py": "186128b908c362cd750570cb67a6f2c3d1e653ef1e63efcddce236eb66337e2a",
+    "verify_report.py": "26007b4e9d383c6703fa19fac455998e2bf1890da193f9c79e84bc61857c5344"
+  },
+  "locomotion_release": "IsaacSim_pretrained_models unitree_go2_rough at 0af4c8bfd2d049e67ba99886c5e35d3e926a8248",
+  "runtime": "onnxruntime 1.23.2 and imageio 2.37.0",
+  "offline": [
+    "Step-limited routing connects adjacent low steps and rejects a higher isolated face.",
+    "The optical depth plane fit orients a vertical marker normal toward the observed side."
+  ],
+  "ros_attempts": [
+    {
+      "variant": "mission",
+      "formal_captures": 0,
+      "peak_tilt_deg": 26.06,
+      "control_disabled": true,
+      "zero_effort": true,
+      "physical_stability_confirmed": false,
+      "synchronized_post_stop_samples": 49,
+      "driver_closed": true,
+      "public_motion_sha256": "8859735ee9cef04f790eb77319c7537823e64e3280f3ed364244c38597d05619",
+      "public_stop_sha256": "14cd7c3f518023607418a79fe4a4b6cd6391ac6e9b8dee1c72b70c46243800ab"
+    },
+    {
+      "variant": "recent_relief",
+      "formal_captures": 0,
+      "peak_tilt_deg": 7.83,
+      "control_disabled": true,
+      "zero_effort": true,
+      "physical_stability_confirmed": false,
+      "synchronized_post_stop_samples": 49,
+      "driver_closed": true,
+      "public_motion_sha256": "3a37a869b0821c9918a670256773eb4cd6ad139daae14b84576ae9e0165a3c66",
+      "public_stop_sha256": "feceb35b2ac01a03016aa45d1a4a9dd22cbfaaad79715cfd82785c04162b9035"
+    },
+    {
+      "variant": "tiered",
+      "formal_captures": 0,
+      "peak_tilt_deg": 13.71,
+      "control_disabled": true,
+      "zero_effort": true,
+      "physical_stability_confirmed": true,
+      "synchronized_post_stop_samples": 49,
+      "driver_closed": true,
+      "public_motion_sha256": "8e135c72bcdba009ff1f9b90bef12d3e18adf0a8ef3b437efb7f7dc906d3d95f",
+      "public_stop_sha256": "63cab16351ccde45c10ba9818afd118fb6dc9da9a1e5f18eb2f5532f4d72ffe9"
+    },
+    {
+      "variant": "front_view",
+      "formal_captures": 2,
+      "peak_tilt_deg": 28.64,
+      "control_disabled": true,
+      "zero_effort": true,
+      "physical_stability_confirmed": false,
+      "synchronized_post_stop_samples": 0,
+      "driver_closed": true,
+      "public_motion_sha256": "5c9de354295ab5f58c90368a9b97af7e2a0e8c2def7c6eca7aa65d4a8af91596",
+      "public_stop_sha256": "f5d753e9e9a70c5adb3130ef02f33de508a5777685d61d5eaf88843ae425c6ed"
+    }
+  ],
+  "gauge_effect": {
+    "verified_target_count": 1,
+    "independent_source_frames": 2,
+    "source_and_hash_verified": true,
+    "cross_frame_reading_difference_under_one_unit": true,
+    "report_sha256": "415c435704e088f2fc1b3ddb729c7d83c993f9fda0b100a3b1472b372ff47712"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "pid": 1009812,
+  "sampled_at": 1797935317.6745868,
+  "mem_available_bytes": 14367109120,
+  "reserved_bytes": 4294967296,
+  "cpu_percent": 0.9,
+  "load1": 1.6826171875,
+  "cores": 8,
+  "active_launches": [
+    "a05-1-c1",
+    "h07-0-c1",
+    "p01-2-c1",
+    "p01-3-c1",
+    "p01-4-c1",
+    "p02-2-c1",
+    "p02-3-c1",
+    "p02-4-c1",
+    "p08-1-c1"
+  ],
+  "terminal_count": 42,
+  "eligible_c1": [],
+  "cross_host_execution": "authorized native RD session required"
+}

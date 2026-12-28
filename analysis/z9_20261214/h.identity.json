@@ -1,0 +1,46 @@
+{
+  "thread": "01a274b3-6c77-7720-bc76-0b48505e1db8",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "service_tier": null,
+  "turn_id": "01a274b3-71dc-7190-b0d6-f39bc7656b0a",
+  "cwd": "/home/lihe/atest/oce-z9-h",
+  "started": 1797254245.1510732,
+  "end": [
+    1797255256.1663678,
+    0
+  ],
+  "hashes": {
+    "argv": "e8aa65f5bd92a98b225ec87b1081835b944bd9c0cb41acacbb2942f8a69c347c",
+    "h.prompt": "79cfaefa0162090f50f04543ee7d384ee0d21f0864423ebaa5a33c9437c0ba0e",
+    "native.jsonl": "23af8e5305e9c40ccccba896177fc1cd94a1bfe31bffba11dec6500620e4fa09",
+    "cli.py": "87b5db91a5c6a2a0c96fbf0ed9242fe125928bcb82463e3f67b51fda68c50fd4"
+  },
+  "calls": [
+    "36ab6f5537654134bbd80afc749d1bf9",
+    "ef8b913600e24d6f90b9410dcd1453a3",
+    "4af0c6b9a4a940728d1a28e2f57cf887",
+    "e60488b25b614794993a5f81ae1042b4",
+    "52b87677281c41cbae923aaca9d59989",
+    "6671d723baac4a63993e832d5bb5d237",
+    "3e5fd149873848bfb887b73bd1c4acec",
+    "edb979053792465cbc2bed8ffebbef32",
+    "b04bed12463d46008e45676249f72d85",
+    "670372fe7c674f9d8f238afdc7611ff9",
+    "6ab026c280dd4857a3a8b4d5485a50b3",
+    "7040e2cebee54b88a7cee0be627e84c2",
+    "974387bf224746a08dfbc3ef798d916f",
+    "f52eb3218f234c45993c6e70900a0029",
+    "9dc0f15a2a124ea7bfd51f33d51abdc2",
+    "c5110106915140f6a798bd1c650e50b5",
+    "41dac76c707440429b521ef5f7597fd1",
+    "90bf228a998447a89e2ff1713b439717",
+    "b6ead3391854450d8fe5bd51dfd0ee69",
+    "effde4bf90474f5d93cc2d14bc7b18df",
+    "929db0424b4a4e82a8b5082fc50dbdd7",
+    "3ef338dc6bb84a14913a8add1cf7ccdf",
+    "fa084783141647be800384bf766a5e32",
+    "b912119f75e7426f818c09ffe8bcf8a0",
+    "289471dc278d4469bd540038ddbb7bb5"
+  ]
+}

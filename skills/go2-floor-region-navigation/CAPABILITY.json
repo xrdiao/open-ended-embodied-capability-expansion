@@ -1,0 +1,134 @@
+{
+  "scope": "component",
+  "provides": [
+    "public_go2_rgbd_floor_region",
+    "go2_supported_goal_dwell_check",
+    "go2_named_effort_shutdown_audit"
+  ],
+  "requires": [
+    "public_go2_named_effort_bridge",
+    "source_paired_rgbd_and_lidar",
+    "public_contact_imu_and_joint_feedback",
+    "matching_velocity_gait_checkpoint"
+  ],
+  "validated": [
+    {
+      "condition": "Independent synthetic sources verified metric ground color projection and rejection of a raised patch. The dwell loop accepted supported inside samples and rejected an outside fixture.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "6778ccd736f8f17ef750ecb5ebc1d7e8dec28a43981ed03e7b1295fc62772f3a",
+      "task": "go2-navigation-001"
+    },
+    {
+      "condition": "Onboard RGB-D localized the requested floor region in public Go2 ROS simulation. The gait followed part of an observed approach. Named actuator feedback confirmed zero effort after control disable.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "6778ccd736f8f17ef750ecb5ebc1d7e8dec28a43981ed03e7b1295fc62772f3a",
+      "task": "go2-navigation-001"
+    },
+    {
+      "condition": "The existing rise and controlled lowering reached a quiet supported stance and a measured stable zero-effort terminal state in two public Go2 practice layouts.",
+      "level": "ros",
+      "evidence_path": "evidence/practice-stance-and-motion-limits.json",
+      "evidence_sha256": "1968a918afa47ac8c6ece81638774023e4616dcd9a078e0cc7e6b7dcb330da0c",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "condition": "Exercised a planted torso viewpoint change in twelve public plane-model configurations, including source-independent injected command delay. Verified source loss protection in a separate fixture.",
+      "level": "offline",
+      "evidence_path": "evidence/quasistatic-view-transfer-round2.json",
+      "evidence_sha256": "4a9dd2a62e4d4a06ad4e4e2ef643a30bb85a448c1511ff9e641ab18d043c7b01",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "condition": "Force-verified tripod transfer and single-foot placement completed on observed flat practice support. The local unified stream confirmed arrival, independent zero effort and a stable terminal state.",
+      "level": "ros",
+      "evidence_path": "evidence/quasistatic-view-transfer-round2.json",
+      "evidence_sha256": "4a9dd2a62e4d4a06ad4e4e2ef643a30bb85a448c1511ff9e641ab18d043c7b01",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "condition": "A bounded planted-body change with unchanged footholds produced measured heading and body-view displacement in a course and a frozen layout. Source-paired RGB-D and observed sweep checks were active.",
+      "level": "ros",
+      "evidence_path": "evidence/quasistatic-view-transfer-round2.json",
+      "evidence_sha256": "4a9dd2a62e4d4a06ad4e4e2ef643a30bb85a448c1511ff9e641ab18d043c7b01",
+      "task": "go2-navigation-dev-001"
+    },
+    {
+      "condition": "Practice-local background range refresh preserved fresh named effort feedback in two existing Go2 gaits and enabled stable quiet lowering on the exercised courses.",
+      "level": "ros",
+      "evidence_path": "evidence/asynchronous-range-and-effort-audit.json",
+      "evidence_sha256": "c29590add2b0907a22a7e5c8f2f2386e8949749c867197e3365bcf7b80dae116",
+      "task": "go2-navigation-dev-002"
+    },
+    {
+      "condition": "Public Go2 course with screened diagonal velocity and named effort feedback. One sustained interval measured a meter by contact odometry. A separate earlier handoff confirmed a shorter displacement by RGB-D and contact pose and verified a stable zero-effort stop.",
+      "level": "ros",
+      "evidence_path": "evidence/directional-moe-and-support-freshness.json",
+      "evidence_sha256": "94b892015d38c5b5258bd0509b1cb387ccd6cabf2a038f510501a759d04cf2aa",
+      "task": "go2-navigation-dev-002"
+    },
+    {
+      "condition": "Replayed published MoE targets through both the existing direct inference adapter and the local registered runtime on the original source-aligned practice states.",
+      "level": "replay",
+      "evidence_path": "evidence/directional-moe-and-support-freshness.json",
+      "evidence_sha256": "94b892015d38c5b5258bd0509b1cb387ccd6cabf2a038f510501a759d04cf2aa",
+      "task": "go2-navigation-dev-002"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "The velocity gait runs through the public sampled effort interface while tracking an observed approach.",
+      "observed_effect": "Live trials have aborted on tilt and loss of stable support. Offline motion with the public model did not predict reliable live locomotion.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "A motion controller invokes stop following instability.",
+      "observed_effect": "Control can be disabled and independent actuator feedback can confirm zero effort while the physical terminal posture remains unstable.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "A guarded floor approach continues after forward progress slows with the pinned rough gait.",
+      "observed_effect": "The run crossed the instability guard. Fresh disabled and zero-effort feedback was available, while the physical terminal state did not stabilize.",
+      "level": "ros",
+      "evidence_path": "evidence/practice-stance-and-motion-limits.json"
+    },
+    {
+      "condition": "A short forward request is capped and followed by a measured nominal stance handoff.",
+      "observed_effect": "The robot released torque from a stable stance, but the measured displacement fell below the course criterion.",
+      "level": "ros",
+      "evidence_path": "evidence/practice-stance-and-motion-limits.json"
+    },
+    {
+      "condition": "The controller attempts chained foot placements with injected actuator delay or regulated support near the boundary.",
+      "observed_effect": "Multi-step translation could not complete consistently. The controller protected on anchor disagreement, angular speed or force before it could demonstrate a full dynamic route.",
+      "level": "offline",
+      "evidence_path": "evidence/quasistatic-view-transfer-round2.json"
+    },
+    {
+      "condition": "Body clearance and prospective foot support are updated from separately sampled onboard sources.",
+      "observed_effect": "An incomplete floor-support refresh once interrupted the motion despite recent obstacle returns. Using independent freshness checks allowed bounded single-foot placement and normal shutdown.",
+      "level": "ros",
+      "evidence_path": "evidence/quasistatic-view-transfer-round2.json"
+    },
+    {
+      "condition": "A reverse request extends beyond floor support in the current onboard map.",
+      "observed_effect": "The geometric screen rejects the request. Retesting slower screened commands did not recover sufficient continuous reverse progress.",
+      "level": "ros",
+      "evidence_path": "evidence/asynchronous-range-and-effort-audit.json"
+    },
+    {
+      "condition": "The velocity course reaches a changed support datum or its independent terrain-plane observation ages out between map updates.",
+      "observed_effect": "Protection interrupted the combined one-meter and stable stop objective. The shorter range-audited bound stopped stably. Independent plane refresh was exercised on an offline fixture.",
+      "level": "ros",
+      "evidence_path": "evidence/directional-moe-and-support-freshness.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-observed-terrain-route-continuity",
+    "go2-post-instability-stop-physical-state",
+    "go2-support-plane-source-freshness"
+  ]
+}

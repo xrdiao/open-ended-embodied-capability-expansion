@@ -1,0 +1,11 @@
+{
+  "status": "degraded",
+  "source_frames": 8,
+  "identical_crop_pixels": 4,
+  "equivalent_normalized_detections": true,
+  "formal_report_match": true,
+  "wrong_color_review_rejected": true,
+  "verified_color_count": 1,
+  "requested_color_count": 3,
+  "manifest_sha256": "fc7bb2f43732e04f2bd2247b0910715f58ef41909d20a88872dc8ebff8ff9407"
+}

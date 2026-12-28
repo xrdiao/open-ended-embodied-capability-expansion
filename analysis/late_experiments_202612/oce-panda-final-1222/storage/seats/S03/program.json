@@ -1,0 +1,18 @@
+{
+  "ctl.py": {
+    "sha256": "ef84b8722a8ee78d9f303e3335668699084a094067f617c04a136311621d28c1",
+    "mode": 384
+  },
+  "run.sh": {
+    "sha256": "919f97bd86f16864efc3e36932663dfddef404e75ccc6a62192102e249da673f",
+    "mode": 448
+  },
+  "tidy.py": {
+    "sha256": "019421d6fbe7aa46d1e36af101ab8180fba20eb021db3bce0b75609aba510d04",
+    "mode": 384
+  },
+  "vision.py": {
+    "sha256": "6c9ec5df022903612a3a3347df82ade5378e0d7d903b175faa51180d967897de",
+    "mode": 384
+  }
+}

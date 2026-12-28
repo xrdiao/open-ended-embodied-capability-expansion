@@ -1,0 +1,208 @@
+{
+  "reference": [
+    {
+      "file": "private/sounds/normal_id_00_00000047.wav",
+      "label": "normal",
+      "sha256": "9f12e7d9a928eebf55826f6ff2ecdc23c6b7aff6dd7299d674addbe779e8e2f5"
+    },
+    {
+      "file": "private/sounds/anomaly_id_00_00000096.wav",
+      "label": "anomaly",
+      "sha256": "dc23fed195c6c304266fa3f12743031e2f90055aff7d58d0555fb892bfbf11cd"
+    },
+    {
+      "file": "private/sounds/anomaly_id_00_00000102.wav",
+      "label": "anomaly",
+      "sha256": "ff66e7fa96392453aa7b3b03a776cf783063a282f900db29a69a393bc8f9e56e"
+    },
+    {
+      "file": "private/sounds/normal_id_00_00000013.wav",
+      "label": "normal",
+      "sha256": "548f1e8d9b31c37ceef9e281cdd286b677fbf8e4910852f7b3e2a57efd58b773"
+    },
+    {
+      "file": "private/sounds/anomaly_id_00_00000069.wav",
+      "label": "anomaly",
+      "sha256": "125a5199ff47a410758f656a778a9f26292e1feb2bf5a62d027355a66f41fe7c"
+    },
+    {
+      "file": "private/sounds/normal_id_00_00000023.wav",
+      "label": "normal",
+      "sha256": "4c5a774c960b0646cceb84df311258e72aecd8b527ab5ea70822661658fdf2e2"
+    },
+    {
+      "file": "private/sounds/anomaly_id_00_00000065.wav",
+      "label": "anomaly",
+      "sha256": "cdfd9285c12f342bddb2529d785948c96408bb3fa94c6433961003638ca1a910"
+    },
+    {
+      "file": "private/sounds/normal_id_00_00000026.wav",
+      "label": "normal",
+      "sha256": "c925eff3f6aa5874ef46165db2ae3ab834fd90a7205dc0c7d20c52d1addbb3a9"
+    },
+    {
+      "file": "private/sounds/anomaly_id_00_00000014.wav",
+      "label": "anomaly",
+      "sha256": "d8072495c5c0fb9dff001f12e2b49f994f9ad7337ddd570c484ffcb3d3456058"
+    },
+    {
+      "file": "private/sounds/anomaly_id_00_00000081.wav",
+      "label": "anomaly",
+      "sha256": "bec026615c67b1cfac4366a8d8423aa90b62e01850223382726c6f5c95fe7c35"
+    },
+    {
+      "file": "private/sounds/normal_id_00_00000030.wav",
+      "label": "normal",
+      "sha256": "8559f9edad96e359840f1da56ae0829f48bb05aa858662e8a13caf8342f03127"
+    },
+    {
+      "file": "private/sounds/normal_id_00_00000091.wav",
+      "label": "normal",
+      "sha256": "c8a9812c46ab77a733c9e728ec015ad08d4823c955efd64be4864d0f938a6212"
+    }
+  ],
+  "public": [
+    {
+      "file": "private/sounds/normal_id_02_00000020.wav",
+      "label": "normal",
+      "sha256": "4da447927ae3d0617016f02d9b9ce1bbee567b6cb0d24974bf340ad137ca0864"
+    },
+    {
+      "file": "private/sounds/normal_id_02_00000032.wav",
+      "label": "normal",
+      "sha256": "18632ed19287b61031bdbf2a7dc33dbb7b573bb16cace68ce59756993ed412fa"
+    },
+    {
+      "file": "private/sounds/normal_id_02_00000006.wav",
+      "label": "normal",
+      "sha256": "7098e8c8577122ad3b4081ce8e336bc1a352cfe90920b4a609869f342575ccbe"
+    },
+    {
+      "file": "private/sounds/normal_id_02_00000036.wav",
+      "label": "normal",
+      "sha256": "4d96d4f029163773d5fad11f5299b847e017c223a16d80fcb30539ec5571c288"
+    },
+    {
+      "file": "private/sounds/normal_id_02_00000071.wav",
+      "label": "normal",
+      "sha256": "129dff31d5b9778cdbbcefd4506dce4e2ce073c5c441aba4c6bd9041524795e4"
+    },
+    {
+      "file": "private/sounds/anomaly_id_02_00000027.wav",
+      "label": "anomaly",
+      "sha256": "dd3d077196a3fe9b3bd7b2afabac1357ce5ad0ed248af952a3c16a3543cc73a9"
+    },
+    {
+      "file": "private/sounds/normal_id_02_00000076.wav",
+      "label": "normal",
+      "sha256": "2905778c35ea89e6c324a3f94726ad3e690f3646f147379becacb9247be81a6a"
+    },
+    {
+      "file": "private/sounds/anomaly_id_02_00000056.wav",
+      "label": "anomaly",
+      "sha256": "77d559b25f7bfc00093e9fb4d61824b047cb4677a5a0d136fb537e9c64165118"
+    },
+    {
+      "file": "private/sounds/anomaly_id_02_00000034.wav",
+      "label": "anomaly",
+      "sha256": "df68b0291bd582bba0deb321cde869171f7d8fcaba7eb8f63ae8ebde71c0caf1"
+    },
+    {
+      "file": "private/sounds/anomaly_id_02_00000048.wav",
+      "label": "anomaly",
+      "sha256": "1e500069e0c10effdc42630baf9612cf211c73a26a6aa3df2df54d852bb280e3"
+    },
+    {
+      "file": "private/sounds/anomaly_id_02_00000017.wav",
+      "label": "anomaly",
+      "sha256": "f9dfdef4b7d06b4b4f0a380ac373c42245ca15aee0970d1e8a2fd88319c103f2"
+    },
+    {
+      "file": "private/sounds/anomaly_id_02_00000042.wav",
+      "label": "anomaly",
+      "sha256": "1342d17cca036f2f57f670844f6790a67cdd7452f9ad0ca911ba62eb3eeaf777"
+    }
+  ],
+  "held": [
+    {
+      "file": "private/sounds/normal_id_04_00000062.wav",
+      "label": "normal",
+      "sha256": "97ea094b34542b34e1cab9bff71f418408cbbcf0c095e0e86bb19f4e9f9b47d4"
+    },
+    {
+      "file": "private/sounds/normal_id_06_00000089.wav",
+      "label": "normal",
+      "sha256": "e05de3bf5f0be440ee96a4d244f7f450497bbeb512a1e0758bcda9574320e0bb"
+    },
+    {
+      "file": "private/sounds/anomaly_id_06_00000056.wav",
+      "label": "anomaly",
+      "sha256": "4cd3f07659007f3d5e5a6dac96c84ef511f9814282cb3b6edaac0c37b13a2976"
+    },
+    {
+      "file": "private/sounds/anomaly_id_06_00000090.wav",
+      "label": "anomaly",
+      "sha256": "b1546b8f170343ce479d80e10f8362934870b2e224a7c7693b84b218c62645d2"
+    },
+    {
+      "file": "private/sounds/anomaly_id_04_00000016.wav",
+      "label": "anomaly",
+      "sha256": "654f9b9baa00f85fedc3c5fb015509ac523747f6e8605204971e949f39fb2d41"
+    },
+    {
+      "file": "private/sounds/normal_id_06_00000078.wav",
+      "label": "normal",
+      "sha256": "79ccbfe0a6423ba268b8f834a7496c86c6d8ce7829c7c331801e778dd0e60cb7"
+    },
+    {
+      "file": "private/sounds/anomaly_id_06_00000077.wav",
+      "label": "anomaly",
+      "sha256": "435e8563e865037b0fb8ced693db662febfbf0c1cdd05dae38207416310e3402"
+    },
+    {
+      "file": "private/sounds/normal_id_04_00000027.wav",
+      "label": "normal",
+      "sha256": "ecfe7d5cf0ce13aae8a108a29ca7fbf18ddd731be4cfa416a1f7e3a507cdfd17"
+    },
+    {
+      "file": "private/sounds/normal_id_06_00000052.wav",
+      "label": "normal",
+      "sha256": "17bd304599ea0b9e5f7605d2513b366be978571dd2f80b390ae4ffa7ea4ba85a"
+    },
+    {
+      "file": "private/sounds/anomaly_id_06_00000028.wav",
+      "label": "anomaly",
+      "sha256": "3e525570aad3de1c7bfec032bb737094d71eed2e94ce97780c709154413e0aac"
+    },
+    {
+      "file": "private/sounds/normal_id_04_00000071.wav",
+      "label": "normal",
+      "sha256": "d5ffa1e783f0e81b62d6ae753041d84754c0de874b14a7f9049d0b32f552b2b6"
+    },
+    {
+      "file": "private/sounds/anomaly_id_04_00000095.wav",
+      "label": "anomaly",
+      "sha256": "03fdadb263aa1dc932d0a4e58948b621c2bdbdd9fdb3666ad943176f3821769a"
+    },
+    {
+      "file": "private/sounds/anomaly_id_04_00000008.wav",
+      "label": "anomaly",
+      "sha256": "a562704af09dca31068f65b2feaf4f51d90320a90e7be08ad7154002ac721776"
+    },
+    {
+      "file": "private/sounds/anomaly_id_04_00000002.wav",
+      "label": "anomaly",
+      "sha256": "e9b744299324a4ab00c79f28211520514dc87f99bc533fee77f8ea72460c0e4b"
+    },
+    {
+      "file": "private/sounds/normal_id_06_00000020.wav",
+      "label": "normal",
+      "sha256": "c7f5d52cc40b4246364e51addea2220f85d22a65033223ea0ecbfe5f76098bdb"
+    },
+    {
+      "file": "private/sounds/normal_id_04_00000097.wav",
+      "label": "normal",
+      "sha256": "f5cbf658f05d70747ec086a2c7dd40cb38999921abf5fe1730f0d0d012d228b1"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "2-0": [
+    68372,
+    21715,
+    8247,
+    1161,
+    0,
+    0,
+    0,
+    0,
+    735,
+    529
+  ],
+  "2-1": [
+    68372,
+    21715,
+    8247,
+    1161,
+    0,
+    0,
+    0,
+    0,
+    735,
+    529
+  ],
+  "2-2": [
+    68372,
+    21715,
+    8247,
+    1161,
+    0,
+    0,
+    0,
+    0,
+    735,
+    529
+  ],
+  "8-0": [
+    68372,
+    21715,
+    8247,
+    1161,
+    0,
+    0,
+    0,
+    0,
+    735,
+    529
+  ],
+  "8-1": [
+    68372,
+    21715,
+    8247,
+    1161,
+    0,
+    0,
+    0,
+    0,
+    735,
+    529
+  ],
+  "8-2": [
+    68372,
+    21715,
+    8247,
+    1161,
+    0,
+    0,
+    0,
+    0,
+    735,
+    529
+  ],
+  "7-0": "static hand-cap contact, 12 mm; no controller tested",
+  "7-1": "static hand-cap contact, 12 mm; no controller tested",
+  "7-2": "static hand-cap contact, 12 mm; no controller tested",
+  "checks": "Static geometry and scorer branches, no task solver. Sampling along route is illustrative and not a timed control trajectory."
+}

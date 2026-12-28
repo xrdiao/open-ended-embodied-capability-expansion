@@ -1,0 +1,7 @@
+﻿id,prior,prior_sha,prior_command_lines,identical_functions,n_identical,child_functions,child_match_fraction,median_independent_match,prior_imported
+VY1,BA1,54e998d0798fd8a78a9651292ee317f47c04c96c795f48400dbd8be306b737c8,"[7, 17, 66]",read_ifc step_string clamp log main sequence unit_scale vector placement,9,12,0.7897,0.175,0
+VY2,BA2,102fe7f74d9e9e9c27df1301e85028c7fec0d41058419919912b5bfbdab184ce,"[7, 16, 52]",decode_step_string step_arguments clip yaw_of drive temperature_value main decode_unicode vector placement stair_speed tick,12,14,0.9064,0.126,0
+VY3,BA3,1bb6366a9d6e81ee4d43bc910b80535de2c6eee39a18c8ce7d1e59f69f8782e6,"[7, 17, 45]",log read_arguments read_ifc placement_matrix direction clamp yaw_from_q world_velocity go_to main __init__ change_phase step,13,14,0.936,0.195,0
+TY1,VY1,9f66ce3a92c81f9e20ec4d5f38d4bdf87bbea4601b619ef53a279fcbf9529a35,"[5, 9, 27, 59]",read_ifc step_string clamp log main sequence unit_scale vector placement __init__,10,13,0.8934,0.166,0
+TY2,VY2,4086ca8779478fb7ac2f4349c5c6655aaa5e9d9c18af25bf79774fb267412df8,"[7, 14]",decode_step_string step_arguments clip yaw_of drive temperature_value main decode_unicode vector placement stair_speed,11,14,0.9102,0.166,0
+TY3,VY3,1278cd6bac78d128b24317f4f9a5803956e80e8ae9eb9786c30348cb1cabe13f,"[8, 20]",log read_arguments read_ifc placement_matrix direction clamp yaw_from_q world_velocity go_to main __init__ change_phase,12,16,0.8893,0.172,0

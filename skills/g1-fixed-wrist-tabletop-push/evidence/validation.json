@@ -1,0 +1,30 @@
+{
+  "interface": "G1 29-DoF public SDK2 and ROS 2 simulator",
+  "checks": [
+    {
+      "check": "same-surface tabletop pushing",
+      "conditions": "visible colored cube and patch, horizontal table and reachable edge",
+      "result": "both mirrored arm configurations moved the cube into the observed patch"
+    },
+    {
+      "check": "independent post-withdrawal RGB-D",
+      "conditions": "source-aligned RGB, depth and transforms",
+      "result": "four successive frames confirmed the contained footprint on both public table variants"
+    },
+    {
+      "check": "retreat path",
+      "conditions": "fixed wrist and floating base",
+      "result": "reversing the checked sweep and ingress retained double support"
+    },
+    {
+      "check": "forward corridor navigation and positive visual result",
+      "conditions": "desk initially above camera field of view on flat ground, unobstructed straight corridor from the starting heading",
+      "result": "raised view located the cube and patch, forward LiDAR guard allowed the approach, and wrist push and reverse withdrawal completed"
+    },
+    {
+      "check": "cropped cube footprint reconstruction",
+      "conditions": "two visible orthogonal cube faces, usable near and lateral patch edges, and wider view of the far patch edge",
+      "result": "four saved post-withdrawal frames yielded stable cube footprints inside the visible patch under plane registration"
+    }
+  ]
+}

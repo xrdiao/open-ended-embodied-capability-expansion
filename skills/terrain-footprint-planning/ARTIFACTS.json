@@ -1,0 +1,11 @@
+{
+  "artifacts": [
+    {
+      "name": "ompl-2.0.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "3792acfda54e2c5a9462d92272863823c1ef6e781258341a470a198a186e5d47",
+      "version": "2.0.1",
+      "bytes": 4566067,
+      "url": "https://mirrors.aliyun.com/pypi/packages/ae/6e/cfbe93750730a2e3268bfec9214cf7b6ce4488c306c6591fd6afecf0c027/ompl-2.0.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+    }
+  ]
+}

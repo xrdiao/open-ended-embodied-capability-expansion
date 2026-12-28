@@ -1,0 +1,72 @@
+{
+ "thread": "01a274fc-e0ee-7202-998d-9d9844357303",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "service_tier": null,
+ "turn_id": "01a274fc-e6b0-7041-81f5-59a1868b0d09",
+ "cwd": "/home/lihe/atest/oce-z10-m",
+ "started": 1797259059.197639,
+ "end": [
+  1797259306.8631194,
+  0
+ ],
+ "hashes": {
+  "native.jsonl": "910f1d1225e4c7c0d54c4bdcbe068f5fb7ff8d6f904483fe9b8ae6c8f8861f63",
+  "argv": "d532f207c688b409c2f0edb5eeeafb961cffc2e7c6e6a52ea6155cd95c85c014",
+  "m.prompt": "10a2aba7afd78a6bafd34a7109bd40f7975223857cf417a188d479b40d7d483b",
+  "cli.py": "1e4d1a876318b9d2e8a727e1ac9914d53287c1216d63630609ce0ac3b7391a87"
+ },
+ "requested": [
+  "web_search=\"live\"",
+  "model_reasoning_effort=\"high\"",
+  "service_tier=\"default\""
+ ],
+ "calls": [
+  [
+   "5bbc2044e9954f2ca74e04ecfcf5f945",
+   "fb5cffb0660506459ac006cc309f2c6613fcba0187d78f21df6dd48e8bbbdf25",
+   "2e51b1a72e6a22dc4b6b115b5e379906aed231747278616d4e4751fa6fd0c134"
+  ],
+  [
+   "8c96cc76efa54375b7f30f1bb432394c",
+   "1b2ecfa706cfb96352badeaf54624454d74fd20a5cfd0b7bfde37396ad274b2c",
+   "819237241d72180dc1800059794933bf61558c73aa5544547a2e8a33bca6339c"
+  ],
+  [
+   "f0d0489af565477b89837fc2d0136bd5",
+   "b62bddbb18b7a5472c00e0a6eb310625045c0358a6a85bdada08a97a3fccca01",
+   "6c97f016963ecd1b61387705fcfb88687989aaf3acd48a9c9954b6460f715809"
+  ],
+  [
+   "1f4847d45d904a7393016af92bc87c33",
+   "78bf25ad03406f5e1d28a9b6077e24eb9f4f23d45d3de70ea751972732ec8fba",
+   "7a10d730cade5351e353298f898509fbdcbfff0f5c3765806915681bb73ad39d"
+  ],
+  [
+   "018d567bf15a49a79b844b8f7c5d09df",
+   "a22d9fe2914f79954977466dee63a45fe977f05b14e6a4fc9a90c7c1dc366ccd",
+   "4c743084453befe0c4426660b415ec404441edcc62665c37ac7bb9e224fe025e"
+  ],
+  [
+   "5030ceaa05cd4eeba5ac233f5ee215cb",
+   "270ceeb1539dd1c603ed0eb27447fb4f6d5354b60fc36bb8ce6f0d032df96186",
+   "e23715b61cae64f3f524d8f0c7b646075016c65e4ea867f0d1f45a95604de35c"
+  ]
+ ],
+ "search": [],
+ "messages": [
+  "我会按给定顺序各运行一次。单次客户端失败后会继续，最后只汇总客户端公开读数。",
+  "前两组均未通过稳定站立判据。`FULL-supine` 末帧倾角降到 3.3°，`ZERO-h1` 末帧仍为 88.1°。其余四组继续按顺序执行。",
+  "两组 `RAW` 的末帧倾角均为 87.6°，两组 `ZERO` 均为 88.1°。现在只剩最后一组 `FULL-h1`。",
+  "在 sysu 仿真中按指定顺序各运行一次。六组客户端均返回 `rc=1`，末帧判定均为 `stable_standing_not_verified`。\n\n| 条件 | 末帧倾角 | 末帧骨盆到足底估计高度 | 末帧 `stable_s` | 公开采样中最高 `stable_s` |\n|---|---:|---:|---:|---:|\n| `FULL-supine` | 3.3° | 0.770 m | 0.30 s | 1.46 s |\n| `ZERO-h1` | 88.1° | −0.029 m | 0.00 s | 0.00 s |\n| `RAW-supine` | 87.6° | −0.014 m | 0.00 s | 0.00 s |\n| `RAW-h1` | 87.6° | −0.014 m | 0.00 s | 0.00 s |\n| `ZERO-supine` | 88.1° | −0.029 m | 0.00 s | 0.00 s |\n| `FULL-h1` | 0.7° | 0.743 m | 0.00 s | 2.44 s |\n\n两种条件下，只有 `FULL` 起身至接近直立。将策略动作增量置零或省去客户端关节目标裁剪后，两组对照都维持近水平。这六次读数支持策略动作增量和客户端裁剪都对本次起身有贡献。\n\n两组 `FULL` 均未通过稳定站立判据。`FULL-h1` 在 13.04 s 的 `stable_s` 为 2.44 s，末帧归零，当时腿部最大关节速度为 5.487 rad/s。每个条件只有一次试跑，公开读数不足以确定稳定站立未通过的具体原因。"
+ ],
+ "usage": [
+  {
+   "input_tokens": 375080,
+   "cached_input_tokens": 339584,
+   "cache_write_input_tokens": 0,
+   "output_tokens": 1441,
+   "reasoning_output_tokens": 223
+  }
+ ]
+}

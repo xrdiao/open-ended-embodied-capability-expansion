@@ -1,0 +1,21 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+  "executable": "/home/sysu/atest/franka_agent_trial/analysis/embodied_comparison_20261215/.fast/bin/python",
+  "versions": {
+    "mujoco": "3.3.7",
+    "robosuite": "1.4.0",
+    "hf-libero": "0.1.6",
+    "torch": "2.7.1+cpu",
+    "numpy": "2.2.6",
+    "numba": "0.61.2"
+  },
+  "input_sha256": {
+    "scene.py": "f36c80e6a70d37ae655a5b4802d566e0f66340c0afc9e1ed0baa198a80a135dd",
+    "evaluate.py": "605d536a571713ec0457e3e39dab034c8e0c1797a70b11b22677cf48c99c5783",
+    "run.sh": "7a6899cd06f5cee1f6ac764f276b0e0394a6c8fd9980cd1a2dc8d2576a63ce20",
+    "PROTOCOL.md": "2ef81f31aa91f7550c63e34e96c1585e74509ee5bc98626253bb8d364e4597e5",
+    "REPORT.md": "ee6ef1dff9237cec4971c7fd506a972b69c64d355ca17077a03e126077b598cc",
+    "REPORT_BASELINES.md": "3b501ad164fd578ae2cdefeb9f8c56e296a6e39406f7e33782e0781930d27027"
+  },
+  "loader_sha256": "d78c5b7c30c3cd1888f880e212a868cfe5ef38c1de885da90264fb6c4fba3d7d"
+}

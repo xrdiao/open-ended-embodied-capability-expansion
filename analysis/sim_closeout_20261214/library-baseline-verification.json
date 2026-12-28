@@ -1,0 +1,12 @@
+{
+  "tag": "sim-baseline-20261213",
+  "target_commit": "19e22d48252c54d36a815be371d34be5a0856973",
+  "entry_path": "skills/go2-edu-yellow-marker-follow/follow_go2.py",
+  "entry_sha256": "89e5a3e4e2618f4cd86228643e0c1990f638653ee99a5017c78d0b00c33d184f",
+  "matching_entries": [
+    "skills/go2-edu-yellow-marker-follow"
+  ],
+  "entries_count": 1,
+  "new_capabilities": 0,
+  "skill_entries_modified_this_round": false
+}

@@ -1,0 +1,38 @@
+{
+  "method": "M1 original",
+  "revision": "current verification",
+  "historical_sources": {
+    "admission": {
+      "file": "baselines/admission.json",
+      "sha256": "a49f395505a435cd8de787793b94e3b88d20d800a68b1df0873f6c978b2112ed"
+    },
+    "case_index": {
+      "file": "baselines/formal-cases.csv",
+      "sha256": "8055f3365327a68ceccf5bf3198f489ba5903525566c5d56941d35502f1ec77e"
+    }
+  },
+  "stock_formal": {
+    "T03": {
+      "planned": 5,
+      "started": 0,
+      "valid": 0,
+      "reason": "Stock ROSClaw cannot register its eight tools in the installed OpenClaw because its manifest lacks the required tool and hook declarations. Its stock Twist publisher also conflicts with the frozen Burger TwistStamped contract. The separately declared M1-compat variant is tracked separately."
+    },
+    "Q03": {
+      "planned": 5,
+      "started": 0,
+      "valid": 0,
+      "reason": "Stock ROSClaw lacks the required tool and hook declarations for the installed OpenClaw. The frozen Go2 exposes native SDK2 JPEG, point-cloud/state and sport controls, while the stock ROSClaw Go2 profile needs ROS topics and commands. A transparent SDK2-to-ROS binding is an adaptation; no stock rollout qualified."
+    }
+  },
+  "native_backend": "The main verified the lihe native GPT-6.2-Sol high/default backend end-to-end on an independent T03 practice seat, through the declared compatibility package.",
+  "practice_receipt": {
+    "thread_id": "01a27c74-c7e7-7343-9ef4-46cb4b1a5ddf",
+    "turn_id": "01a27c74-c810-7d80-b466-b5fc2aade196",
+    "native_tool": "ros2_subscribe_once",
+    "topic": "/scan",
+    "rays": 360
+  },
+  "adapted_method_case_index": "baselines/formal-cases-m1-compat.csv",
+  "observed_t03_type_conflict": "public/T03/m1-loopback-04/evidence/native-rosclaw.log"
+}

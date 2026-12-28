@@ -1,0 +1,1 @@
+{"goal": false, "safe": false, "success": false, "limits": {"sim_s": 180, "steps": 9000, "wall_s": 600, "cpu_s": 360}, "simulation_seconds": 20.56, "steps": 1028, "status": "safety", "events": ["nonfoot_contact"], "reported": {}, "visits": [], "pressed": [], "recorded": false, "seconds": 1.5563412749907002}

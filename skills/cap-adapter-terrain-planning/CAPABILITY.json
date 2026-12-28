@@ -1,0 +1,52 @@
+{
+  "scope": "component",
+  "provides": [
+    "OMPL 2.0.1 SE(2) 几何路线；使用既有定向足迹和地形判据，不提供动态控制。",
+    "type:PlanarPath"
+  ],
+  "requires": [
+    "public current sensor/goal contract",
+    "pinned upstream dependency",
+    "type:LocalMap",
+    "type:Pose2D",
+    "type:OMPLRuntime"
+  ],
+  "validated": [
+    {
+      "condition": "Live observed support grid yielded an exact geometrical path; independent dense sweep and rejected outside goal. No gait or dynamic route-tracking claim.",
+      "level": "ros",
+      "evidence_path": "evidence/independent-practice.json",
+      "evidence_sha256": "c7e04758e861a6ac1771d130ecd9bad0cafaa0bfdd541199ead33b04cc294125",
+      "task": "batch7-independent-practice"
+    }
+  ],
+  "failure_modes": [],
+  "open_gaps": [],
+  "entry": "entry:plan",
+  "signature": {
+    "inputs": {
+      "goal": "Pose2D",
+      "map": "LocalMap",
+      "start": "Pose2D",
+      "footprint": "Json"
+    },
+    "optional": {
+      "seconds": "Json"
+    },
+    "output": "PlanarPath",
+    "motion": false,
+    "dependencies": [
+      "terrain-footprint-planning",
+      "robot-skill-runtime"
+    ],
+    "keywords": [
+      "planning",
+      "route",
+      "navigation",
+      "footprint",
+      "obstacle",
+      "规划",
+      "绕障"
+    ]
+  }
+}

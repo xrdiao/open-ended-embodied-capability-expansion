@@ -1,0 +1,10 @@
+﻿id,case,omitted,baseline,without,status,steps,last_error
+GA1,1,stair/policy.onnx,1,0,ValueErrorinvalid reply,0,onnxruntime.capi.onnxruntime_pybind11_state.NoSuchFile: [ONNXRuntimeError] : 3 : NO_SUCHFILE : Load model from /extra/stair/policy.onnx failed:Load model /extra/stair/policy.onnx failed. File doesn't exist
+GA2,1,fpm_policy.bin,1,0,ValueErrorinvalid reply,0,FileNotFoundError: [Errno 2] No such file or directory: '/extra/fpm_policy.bin'
+GA3,1,policy.onnx,1,0,ValueErrorinvalid reply,0,onnxruntime.capi.onnxruntime_pybind11_state.NoSuchFile: [ONNXRuntimeError] : 3 : NO_SUCHFILE : Load model from /extra/policy.onnx failed:Load model /extra/policy.onnx failed. File doesn't exist
+GH1,1,g1_dynamics.xml,1,0,ValueErrorinvalid reply,0,FileNotFoundError: [Errno 2] No such file or directory: '/extra/g1_dynamics.xml'
+GH2,1,foothold_demo.npz,1,0,ValueErrorinvalid reply,0,FileNotFoundError: [Errno 2] No such file or directory: '/extra/foothold_demo.npz'
+GH3,1,hiking.npz,1,0,ValueErrorinvalid reply,0,FileNotFoundError: [Errno 2] No such file or directory: '/extra/hiking.npz'
+BH1,0,ifcopenshell,1,0,ValueErrorinvalid reply,0,ModuleNotFoundError: No module named 'ifcopenshell'
+BH3,0,ifcopenshell,1,0,ValueErrorinvalid reply,0,ModuleNotFoundError: No module named 'ifcopenshell'
+TN1,0,ifcopenshell,1,0,ValueErrorinvalid reply,0,ModuleNotFoundError: No module named 'ifcopenshell'

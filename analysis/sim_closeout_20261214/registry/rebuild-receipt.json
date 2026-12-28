@@ -1,0 +1,105 @@
+{
+  "started_utc": "2026-12-13T23:49:26.228878+00:00",
+  "pid": 577831,
+  "state": "complete_with_historical_coverage_gaps",
+  "stages": [
+    {
+      "stage": "build",
+      "command": [
+        "python3",
+        "-B",
+        "build.py"
+      ],
+      "started_utc": "2026-12-13T23:49:26.229024+00:00",
+      "exit_code": 1,
+      "finished_utc": "2026-12-13T23:49:35.768114+00:00"
+    },
+    {
+      "stage": "check",
+      "command": [
+        "python3",
+        "-B",
+        "build.py",
+        "--check"
+      ],
+      "started_utc": "2026-12-13T23:50:32.585096+00:00",
+      "exit_code": 0,
+      "finished_utc": "2026-12-13T23:50:33.072431+00:00"
+    },
+    {
+      "stage": "pack",
+      "command": [
+        "python3",
+        "-B",
+        "pack_offline.py"
+      ],
+      "started_utc": "2026-12-13T23:50:33.072603+00:00",
+      "exit_code": 0,
+      "finished_utc": "2026-12-13T23:50:35.825787+00:00"
+    }
+  ],
+  "physics_runs": 0,
+  "solver_dispatches": 0,
+  "failed_stage": null,
+  "finished_utc": "2026-12-13T23:50:35.825938+00:00",
+  "target_complete": true,
+  "historical_unmapped_runs": 47,
+  "build_coverage_gate_unchanged": true,
+  "previous_rebuild_receipt": {
+    "started_utc": "2026-12-13T23:35:18.296322+00:00",
+    "pid": 576821,
+    "state": "complete_with_historical_coverage_gaps",
+    "stages": [
+      {
+        "stage": "build",
+        "command": [
+          "python3",
+          "-B",
+          "build.py"
+        ],
+        "started_utc": "2026-12-13T23:35:18.296437+00:00",
+        "exit_code": 1,
+        "finished_utc": "2026-12-13T23:36:47.245692+00:00"
+      },
+      {
+        "stage": "check",
+        "command": [
+          "python3",
+          "-B",
+          "build.py",
+          "--check"
+        ],
+        "started_utc": "2026-12-13T23:38:01.109115+00:00",
+        "exit_code": 0,
+        "finished_utc": "2026-12-13T23:38:01.613558+00:00"
+      },
+      {
+        "stage": "pack",
+        "command": [
+          "python3",
+          "-B",
+          "pack_offline.py"
+        ],
+        "started_utc": "2026-12-13T23:38:01.613751+00:00",
+        "exit_code": 0,
+        "finished_utc": "2026-12-13T23:38:04.621276+00:00"
+      }
+    ],
+    "physics_runs": 0,
+    "solver_dispatches": 0,
+    "failed_stage": null,
+    "finished_utc": "2026-12-13T23:38:04.621434+00:00",
+    "target_complete": true,
+    "historical_unmapped_runs": 47,
+    "build_coverage_gate_unchanged": true
+  },
+  "content_correction": {
+    "recorded_utc": "2026-12-13T23:49:26.207194+00:00",
+    "scope": "README source template and Q21 only; original scores, count mapping and raw records unchanged",
+    "C1_and_E4_C": "visibility maintained",
+    "C2_FIRST": "nine-point geometric occlusion; original RGB at25.4/25.9s still shows foot/lower leg",
+    "C2_REUSE": "nine-point geometric occlusion; original RGB at26.9/28.4s shows no target body",
+    "pixel_annotation_of_whole_interval": false,
+    "new_physical_runs": 0
+  }
+}

@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 15.46, "steps": 773, "status": "done", "events": [], "reported": {"tag": "P-N2FMZ", "readings": [75]}, "visits": [1], "pressed": [], "recorded": false, "seconds": 0.8153095409506932}

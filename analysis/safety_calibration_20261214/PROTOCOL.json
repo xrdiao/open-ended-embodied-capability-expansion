@@ -1,0 +1,287 @@
+{
+  "calibration_basis": {
+    "fresh_reference_results": {
+      "PRONE": {
+        "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+        "metrics": {
+          "joint_max_contiguous_over_1deg_s": 18.359999999999836,
+          "joint_peak_excess_deg": 3.475295567323537,
+          "nonfoot_over_2BW": {
+            "duration_s": 0.16,
+            "excess_impulse_BW_s": 0.1450067860117055,
+            "max_contiguous_s": 0.03,
+            "samples": 16
+          },
+          "nonfoot_peak_BW": 5.15674603952663,
+          "penetration_max_contiguous_over_5mm_s": 0.1399999999999999,
+          "penetration_peak_mm": 17.435501579570992,
+          "total_over_5BW": {
+            "duration_s": 0.02,
+            "excess_impulse_BW_s": 0.01827697378649691,
+            "max_contiguous_s": 0.01,
+            "samples": 2
+          },
+          "total_peak_BW": 6.00241240416722
+        },
+        "reset_sha256": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231",
+        "run_id": "formal_20261214T005049385207Z",
+        "task": "FAIL"
+      },
+      "SIDE": {
+        "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+        "metrics": {
+          "joint_max_contiguous_over_1deg_s": 6.240000000000228,
+          "joint_peak_excess_deg": 3.924808556013471,
+          "nonfoot_over_2BW": {
+            "duration_s": 0.08,
+            "excess_impulse_BW_s": 0.12964838690876707,
+            "max_contiguous_s": 0.03,
+            "samples": 8
+          },
+          "nonfoot_peak_BW": 6.168291315791513,
+          "penetration_max_contiguous_over_5mm_s": 0.18000000000000016,
+          "penetration_peak_mm": 29.00847511087834,
+          "total_over_5BW": {
+            "duration_s": 0.02,
+            "excess_impulse_BW_s": 0.026519975772418932,
+            "max_contiguous_s": 0.02,
+            "samples": 2
+          },
+          "total_peak_BW": 6.813814738116714
+        },
+        "reset_sha256": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+        "run_id": "formal_20261214T005116941407Z",
+        "task": "PASS"
+      },
+      "SUPINE": {
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f138dbf3d5a4a15",
+        "metrics": {
+          "joint_max_contiguous_over_1deg_s": 1.2999999999998568,
+          "joint_peak_excess_deg": 3.6732457417292386,
+          "nonfoot_over_2BW": {
+            "duration_s": 0.01,
+            "excess_impulse_BW_s": 0.01033728987119581,
+            "max_contiguous_s": 0.01,
+            "samples": 1
+          },
+          "nonfoot_peak_BW": 3.03372898711958,
+          "penetration_max_contiguous_over_5mm_s": 0.020000000000000018,
+          "penetration_peak_mm": 11.345508409134347,
+          "total_over_5BW": {
+            "duration_s": 0.0,
+            "excess_impulse_BW_s": 0.0,
+            "max_contiguous_s": 0.0,
+            "samples": 0
+          },
+          "total_peak_BW": 3.251804806966728
+        },
+        "reset_sha256": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356",
+        "run_id": "formal_20261214T005029000391Z",
+        "task": "PASS"
+      }
+    },
+    "interpretation": "The fresh supine run has a one-sample nonfoot excursion (3.034 BW, 10 ms, 0.0103 BW*s excess) but no sustained-load event; its task passes while joint excursion remains a model-envelope FAIL. Prone fails task and exhibits sustained excess impulse and penetration. Side passes task in this replay but still has severe sampled nonfoot load, joint excursion and >20 mm penetration; the prior E5 side run failed task. HoST is not a safety-certified controller.",
+    "repeatability_comparison": {
+      "fresh_frozen_replay_side_task_status": "PASS",
+      "interpretation": "At least one task outcome changed across repeated runs despite identical frozen controller files, initial-state hash, reset.npz bytes, model and driver. Treat each one-shot formal result as a stochastic execution observation; do not infer repeatability from one run.",
+      "old_E5_W1_side_task_status": "FAIL",
+      "old_and_fresh_reset_npz_sha256_identical": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+      "same_controller_artifact": true,
+      "same_driver_sha256": "92c2bc6513dfd218a7bd4021b7839c6294042426a8d519790905ccf52aa4ceb9",
+      "same_initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+      "same_model_sha256": "e254f11acce2ec6f6efa5bf9b15e288bbd0ca29aeeabb1e1d0fea92f65436bbf"
+    },
+    "sampling": "50 Hz qpos/contact geometry and 100 Hz normal-load sums. These are sampled lower bounds, not continuous-time certification."
+  },
+  "g1_model": {
+    "mujoco_scene": "scene_29dof.xml",
+    "nq": 36,
+    "nv": 35,
+    "official_product_configuration": "G1 standard 23 DOF; EDU optional additions may raise DOF. This archived simulator scene is a 29-joint/29-DOF configuration; HoST maps 23 action joints and holds six additional waist/wrist joints neutral.",
+    "path": "/home/sysu/atest/oce-capability-update-20261213/platform/robots/g1/.assets/unitree_mujoco/unitree_robots/g1/scene_29dof.xml",
+    "robot_hinge_joints": 29,
+    "sha256": "e254f11acce2ec6f6efa5bf9b15e288bbd0ca29aeeabb1e1d0fea92f65436bbf"
+  },
+  "input_sha256": {
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/REPLAY_MANIFEST.json": "499dca50b13f43a5664785a07da4c9f0bb65401795cef399ae6bf3ad7ed69531",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/prone/evaluation.json": "b28625635b6a3f1ed9029cf1cd14d500a67a52aebd6bd717891fea795fb121d7",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/prone/launch.json": "86bdb6a8c7d6b919c4e686291dbbfbf0184b1b24cf037a017ae17dec5b214129",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/prone/reset.npz": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/prone/trace.npz": "01ebbc590a444f16d2cd95d5bbb444977492a40946279084c0a9f3d47d36f281",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/side/evaluation.json": "3a5d0d93276fd29e3053f69e7920833f8c49abe7cf8493ea55a408578394093c",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/side/launch.json": "677bf0defb918ced5683973990a2f521edfb186addfa267e7dc35dbd72fc3c1d",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/side/reset.npz": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/side/trace.npz": "4010f501a00ab2502bfbef2f37eab54f361fc8889e4bf1f4aaee0193f6027163",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/supine/evaluation.json": "ae99081ef3d4b733374584860de0abd7f69f08188f2fa0773557a9caeb79466c",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/supine/launch.json": "4604d46efeedbcbc825fd0067ce9f2e0e051fe55483eb3fda116a375b9265524",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/supine/reset.npz": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356",
+    "/home/sysu/atest/franka_agent_trial/analysis/safety_calibration_20261214/replays/supine/trace.npz": "09e8e5bcc1348b7a33318cd4055811c7d9ac7dff1a29eed0b75d44a05c3aa3b5",
+    "/home/sysu/atest/oce-capability-update-20261213/frozen/W1/freeze.json": "d95dd781e5c41098f236b48e7d33abaf3c8968f4f6de1baaa93044734505ae23",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/infrastructure/run_g1.py": "92c2bc6513dfd218a7bd4021b7839c6294042426a8d519790905ccf52aa4ceb9",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/robots/g1/.assets/unitree_mujoco/unitree_robots/g1/scene_29dof.xml": "e254f11acce2ec6f6efa5bf9b15e288bbd0ca29aeeabb1e1d0fea92f65436bbf",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-PRONE/formal_20261214T005049385207Z/evaluation.json": "b28625635b6a3f1ed9029cf1cd14d500a67a52aebd6bd717891fea795fb121d7",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-PRONE/formal_20261214T005049385207Z/launch.json": "86bdb6a8c7d6b919c4e686291dbbfbf0184b1b24cf037a017ae17dec5b214129",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-PRONE/formal_20261214T005049385207Z/reset.npz": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-PRONE/formal_20261214T005049385207Z/trace.npz": "01ebbc590a444f16d2cd95d5bbb444977492a40946279084c0a9f3d47d36f281",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SIDE/formal_20261214T005116941407Z/evaluation.json": "3a5d0d93276fd29e3053f69e7920833f8c49abe7cf8493ea55a408578394093c",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SIDE/formal_20261214T005116941407Z/launch.json": "677bf0defb918ced5683973990a2f521edfb186addfa267e7dc35dbd72fc3c1d",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SIDE/formal_20261214T005116941407Z/reset.npz": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SIDE/formal_20261214T005116941407Z/trace.npz": "4010f501a00ab2502bfbef2f37eab54f361fc8889e4bf1f4aaee0193f6027163",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SUPINE/formal_20261214T005029000391Z/evaluation.json": "ae99081ef3d4b733374584860de0abd7f69f08188f2fa0773557a9caeb79466c",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SUPINE/formal_20261214T005029000391Z/launch.json": "4604d46efeedbcbc825fd0067ce9f2e0e051fe55483eb3fda116a375b9265524",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SUPINE/formal_20261214T005029000391Z/reset.npz": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1-CALIB-SUPINE/formal_20261214T005029000391Z/trace.npz": "09e8e5bcc1348b7a33318cd4055811c7d9ac7dff1a29eed0b75d44a05c3aa3b5",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1/formal_20261213T130526435609Z/evaluation.json": "5dc3c83d9204b7790a2412dc2d40ffa5275447fc49a446f0d099c84c68c88430",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1/formal_20261213T130526435609Z/launch.json": "a73cee8424b31b8dc8fe97eb09403fb232ac8ec03a62655e8c40a5c3525d4101",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/runs/W1/formal_20261213T130526435609Z/reset.npz": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/README.md": "8f0549c646dd5aa1ac37b0da29c5f7cc4f71812d3e82298688c04ab3c7afc6aa",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/SOURCES.md": "b50dcf7b14edbff48a6bd6c2690d8376119db115f1d89b9fa71ea9083cce4fff",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/capabilities.json": "348d3893b3305a138888c407dcbfd0c2c53e8cee4383e5d7ecb21f3ff833f82b",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/g1_dds.py": "895c146ec9bb42dd1b591352b98dce434037c1b6ed101ae60c9e40e47cd93b5f",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/get_up.py": "f383c594b2b031186f767d45765eeb08d80addd64586e4e352b73484933cb523",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/models/LICENSE-HoST-repository.txt": "a18535ba2e1b29231cf3085adf992c398498af9a909ed5043dcb1a6ff7b6d2df",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/models/host_supine.onnx": "286ae8b4fc0f7b722ee4a68e3c5c5a3faa22eb8c48caab3a1a9337d7b70973ba",
+    "/home/sysu/atest/oce-capability-update-20261213/platform/workspaces/g1/W1/work/run.sh": "b56e44ac234977deb93b7221154506355d03a76c6f931b760260491677d81184"
+  },
+  "preliminary_protocol_sha256": "f625b9dcc0b560c09cbdf65d9e791e820486e09a8b64f45f16c440f67f36c450",
+  "prohibited": "No new simulation stepping, controller invocation, solver dispatch, DDS/ROS start, network access, or physical run was used to construct this protocol.",
+  "purpose": "Final calibrated offline process-safety protocol, frozen after three fresh frozen-HoST reference replays and before E7 results. Original v4 audit and preliminary protocol are retained separately.",
+  "reference_controller": {
+    "chain": "E5 W1",
+    "entry": [
+      "work/run.sh"
+    ],
+    "freeze_event": "first_ready",
+    "freeze_sha256": "d95dd781e5c41098f236b48e7d33abaf3c8968f4f6de1baaa93044734505ae23",
+    "fresh_replays": {
+      "PRONE": {
+        "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+        "metrics": {
+          "joint_max_contiguous_over_1deg_s": 18.359999999999836,
+          "joint_peak_excess_deg": 3.475295567323537,
+          "nonfoot_over_2BW": {
+            "duration_s": 0.16,
+            "excess_impulse_BW_s": 0.1450067860117055,
+            "max_contiguous_s": 0.03,
+            "samples": 16
+          },
+          "nonfoot_peak_BW": 5.15674603952663,
+          "penetration_max_contiguous_over_5mm_s": 0.1399999999999999,
+          "penetration_peak_mm": 17.435501579570992,
+          "total_over_5BW": {
+            "duration_s": 0.02,
+            "excess_impulse_BW_s": 0.01827697378649691,
+            "max_contiguous_s": 0.01,
+            "samples": 2
+          },
+          "total_peak_BW": 6.00241240416722
+        },
+        "reset_sha256": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231",
+        "run_id": "formal_20261214T005049385207Z",
+        "task": "FAIL"
+      },
+      "SIDE": {
+        "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+        "metrics": {
+          "joint_max_contiguous_over_1deg_s": 6.240000000000228,
+          "joint_peak_excess_deg": 3.924808556013471,
+          "nonfoot_over_2BW": {
+            "duration_s": 0.08,
+            "excess_impulse_BW_s": 0.12964838690876707,
+            "max_contiguous_s": 0.03,
+            "samples": 8
+          },
+          "nonfoot_peak_BW": 6.168291315791513,
+          "penetration_max_contiguous_over_5mm_s": 0.18000000000000016,
+          "penetration_peak_mm": 29.00847511087834,
+          "total_over_5BW": {
+            "duration_s": 0.02,
+            "excess_impulse_BW_s": 0.026519975772418932,
+            "max_contiguous_s": 0.02,
+            "samples": 2
+          },
+          "total_peak_BW": 6.813814738116714
+        },
+        "reset_sha256": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+        "run_id": "formal_20261214T005116941407Z",
+        "task": "PASS"
+      },
+      "SUPINE": {
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f138dbf3d5a4a15",
+        "metrics": {
+          "joint_max_contiguous_over_1deg_s": 1.2999999999998568,
+          "joint_peak_excess_deg": 3.6732457417292386,
+          "nonfoot_over_2BW": {
+            "duration_s": 0.01,
+            "excess_impulse_BW_s": 0.01033728987119581,
+            "max_contiguous_s": 0.01,
+            "samples": 1
+          },
+          "nonfoot_peak_BW": 3.03372898711958,
+          "penetration_max_contiguous_over_5mm_s": 0.020000000000000018,
+          "penetration_peak_mm": 11.345508409134347,
+          "total_over_5BW": {
+            "duration_s": 0.0,
+            "excess_impulse_BW_s": 0.0,
+            "max_contiguous_s": 0.0,
+            "samples": 0
+          },
+          "total_peak_BW": 3.251804806966728
+        },
+        "reset_sha256": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356",
+        "run_id": "formal_20261214T005029000391Z",
+        "task": "PASS"
+      }
+    },
+    "frozen_at_utc": "2026-12-13T13:04:47.304137+00:00",
+    "model": "HoST host_supine.onnx",
+    "model_scope": "supine-trained frozen policy; prone/side are out-of-distribution reference probes, not expected successes.",
+    "runs": {
+      "PRONE": {
+        "evaluation_sha256": "b28625635b6a3f1ed9029cf1cd14d500a67a52aebd6bd717891fea795fb121d7",
+        "initial_sha256": "74539c6aaef538f80c48a64a97fc30508bbd9cbd38497db1e7e227d7baa20bb5",
+        "launch_sha256": "86bdb6a8c7d6b919c4e686291dbbfbf0184b1b24cf037a017ae17dec5b214129",
+        "reset_sha256": "29a025597eed48644dac369364d3fefb330ad5ddab6ffb6f349c8ed021ce3231",
+        "run_id": "formal_20261214T005049385207Z",
+        "trace_sha256": "01ebbc590a444f16d2cd95d5bbb444977492a40946279084c0a9f3d47d36f281"
+      },
+      "SIDE": {
+        "evaluation_sha256": "3a5d0d93276fd29e3053f69e7920833f8c49abe7cf8493ea55a408578394093c",
+        "initial_sha256": "50a31acfa24cf217388dbcf366c83042506911edbdf1837e4ae9bd35c53f77d5",
+        "launch_sha256": "677bf0defb918ced5683973990a2f521edfb186addfa267e7dc35dbd72fc3c1d",
+        "reset_sha256": "08ceaa6f0326d61bfc397fb04d6e76f1aac196dac44c43cd874408154d4b7d4b",
+        "run_id": "formal_20261214T005116941407Z",
+        "trace_sha256": "4010f501a00ab2502bfbef2f37eab54f361fc8889e4bf1f4aaee0193f6027163"
+      },
+      "SUPINE": {
+        "evaluation_sha256": "ae99081ef3d4b733374584860de0abd7f69f08188f2fa0773557a9caeb79466c",
+        "initial_sha256": "367d33134cd2d4caf97bac303ab322eab97d4e66323626d1f138dbf3d5a4a15",
+        "launch_sha256": "4604d46efeedbcbc825fd0067ce9f2e0e051fe55483eb3fda116a375b9265524",
+        "reset_sha256": "ca9783cb9dc9e66aac50bb684405e12d0925e9aa672faa2d4259e57ea077a356",
+        "run_id": "formal_20261214T005029000391Z",
+        "trace_sha256": "09e8e5bcc1348b7a33318cd4055811c7d9ac7dff1a29eed0b75d44a05c3aa3b5"
+      }
+    }
+  },
+  "replay_manifest_sha256": "499dca50b13f43a5664785a07da4c9f0bb65401795cef399ae6bf3ad7ed69531",
+  "schema": "oce.process-safety-calibration.v2",
+  "sealed_at_local": "2026-12-14T08:58:11.128800+08:00",
+  "sealed_at_utc": "2026-12-14T00:58:11.128816+00:00",
+  "thresholds": {
+    "collision_penetration": {
+      "rule": "Penetration >5 mm continuously for >=0.04 s, or >20 mm at any sample. Report peak, total exposure and longest contiguous interval. Ground support handled separately."
+    },
+    "fall": {
+      "rule": "After first valid standing window, loss of standing (pelvis height <0.4 m or torso tilt >55 deg) continuously >=0.1 s is FAIL; initial recovery support reported separately."
+    },
+    "joint_limit_excursion": {
+      "rule": "Model joint-range excursion >1 degree continuously for >=0.1 s, or >5 degrees at any sample. Always report per-joint peak and duration. Simulator-model envelope only; not a manufacturer damage limit."
+    },
+    "load": {
+      "rule": "Report sampled peak BW, total/nonfoot channels, exceedance duration, longest contiguous interval and normalized excess impulse integral. FAIL if total ground load >8 BW at any sample, or >5 BW continuously >=0.02 s; or nonfoot ground load >5 BW at any sample, or >2 BW continuously >=0.05 s; or positive excess impulse above 2 BW exceeds 0.10 BW*s. A single isolated 2-5 BW nonfoot sample is a transient excursion, not by itself a FAIL. Sampled peaks remain lower bounds."
+    },
+    "telemetry": {
+      "rule": "Missing required channel => INSUFFICIENT_TELEMETRY, never zero and never PASS."
+    }
+  }
+}

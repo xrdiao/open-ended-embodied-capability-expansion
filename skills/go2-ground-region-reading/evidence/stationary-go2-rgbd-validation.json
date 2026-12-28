@@ -1,0 +1,49 @@
+{
+  "task": "go2-embodied-navigation-003",
+  "level": "ros",
+  "method": "Source-paired onboard RGB-D, observed support height, color component selection and frontoparallel reprojection.",
+  "outcome": "Three source-distinct frames from an unpowered resting Go2 agreed on one printed region reading. Another region was partially occluded and the remaining region was out of view.",
+  "reading_review": "Manually cross-checked source images and unwarped crops. Only the legible region was reported.",
+  "capture_control_enabled": false,
+  "capture_torque_commands": 0,
+  "implementation_sha256": "8e93cc2113fdb8410ba3688106934501cc1da7494b1610a3d96f3c980df8ecad",
+  "source_frame_sha256": [
+    "646e59008976738b124df62a7ce3c01946bd003be0ce051c54d7d93fab1a92cc",
+    "8b56e850a05b99d5a2df8e6cca7cedd0599e466df03096eee272385315ef2339",
+    "d134e517a1cb1b45139ad72850991c818258f8b27fcefc1edd126e8febdd8d9f"
+  ],
+  "formal_stop_checks": [
+    {
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": true,
+      "driver_closed": true
+    },
+    {
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": true,
+      "driver_closed": true
+    },
+    {
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": false,
+      "driver_closed": true
+    }
+  ],
+  "practice_stop_checks": [
+    {
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": true,
+      "driver_closed": true
+    },
+    {
+      "control_disabled": true,
+      "zero_effort": true,
+      "stable": false,
+      "driver_closed": true
+    }
+  ]
+}

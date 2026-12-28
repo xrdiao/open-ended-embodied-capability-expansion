@@ -1,0 +1,7 @@
+<mujoco model="Burger neutral flat-floor commissioning scene">
+  <include file="burger.xml"/>
+  <worldbody>
+    <geom name="floor" type="plane" size="0 0 0.05"/>
+    <geom name="scan_fixture" type="box" pos="1.4 0 0.22" size="0.05 0.3 0.22"/>
+  </worldbody>
+</mujoco>

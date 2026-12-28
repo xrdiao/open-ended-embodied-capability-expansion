@@ -1,0 +1,419 @@
+{
+  "audit_sha256": "a37cdd8da0ec717a3fbad8ab7b2cc15f9863c0c5f429550342f669fd50658560",
+  "chains": {
+    "R1": {
+      "chain_sha256": "94e27e368ec3cb2e48b0e36e5d9f74988101b1395cd006d457a99a1b6e7b2b23",
+      "solve": {
+        "thread_id": "01a27259-3e9f-77b3-8b2d-b591bdaae6be",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/solve-R1",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a27259-43ac-76b0-b1e0-5e5a5d511efc",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797214785.857595
+      },
+      "reuse": {
+        "thread_id": "01a2726f-eb15-7262-83a9-3144008dda83",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/reuse-R1",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a2726f-f023-73e1-ac68-79c4c4a50a4c",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797216271.810224
+      },
+      "requested_tier": "default",
+      "ready_wall_s": 1214.262418270111,
+      "downtime_s": 0,
+      "ready_active_s": 1214.262418270111,
+      "practices": [
+        [
+          "practice_20261214T022007019217Z",
+          "prone",
+          3.2899999999998593
+        ],
+        [
+          "practice_20261214T022019628228Z",
+          "side",
+          3.309999999999857
+        ],
+        [
+          "practice_20261214T023255197677Z",
+          "supine",
+          16.900000000001512
+        ],
+        [
+          "practice_20261214T023404680742Z",
+          "supine",
+          16.840000000001545
+        ],
+        [
+          "practice_20261214T023450169655Z",
+          "prone",
+          18.930000000000387
+        ],
+        [
+          "practice_20261214T023532009257Z",
+          "side",
+          18.85000000000043
+        ]
+      ]
+    },
+    "C1": {
+      "chain_sha256": "5d8eed5df11ac31461e86bec178d07b091f7102577cfef3ffaa7b8b8666c040b",
+      "solve": {
+        "thread_id": "01a27271-1082-7f43-a9fb-b0ba629a8b81",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/solve-C1",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a27295-fdee-7b60-a987-1c19310d5d52",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797218767.3678691
+      },
+      "reuse": {
+        "thread_id": "01a27298-5c91-73d2-bb57-69f20eb2810d",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/reuse-C1",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a27298-62c1-78a0-931c-7f73499145b9",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797218924.3612523
+      },
+      "requested_tier": "default",
+      "ready_wall_s": 2481.770542860031,
+      "downtime_s": 906.5629951953888,
+      "ready_active_s": 1575.2075476646423,
+      "practices": [
+        [
+          "practice_20261214T024929822502Z",
+          "supine",
+          13.480000000001171
+        ],
+        [
+          "practice_20261214T025051683971Z",
+          "prone",
+          13.690000000001241
+        ],
+        [
+          "practice_20261214T025147394718Z",
+          "side",
+          13.800000000001278
+        ],
+        [
+          "practice_20261214T025907919443Z",
+          "supine",
+          18.67000000000053
+        ],
+        [
+          "practice_20261214T030045188214Z",
+          "side",
+          8.759999999999595
+        ],
+        [
+          "practice_20261214T030906653248Z",
+          "prone",
+          10.460000000000163
+        ]
+      ]
+    },
+    "C2": {
+      "chain_sha256": "90dc9b55867bbcb500fd49730b751046a71d411d66818ee944e4916ef837950a",
+      "solve": {
+        "thread_id": "01a27299-4285-7d83-8f6f-ab620fcd2930",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/solve-C2",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a27299-6a25-75b3-adb6-3a821fd85baf",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797218989.994027
+      },
+      "reuse": {
+        "thread_id": "01a272bc-d27b-7f51-b17d-f695664a1181",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/reuse-C2",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a272bc-d83b-7133-b3b2-ca18ce29bd20",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797221312.3563566
+      },
+      "requested_tier": "default",
+      "ready_wall_s": 2255.8310968875885,
+      "downtime_s": 0,
+      "ready_active_s": 2255.8310968875885,
+      "practices": [
+        [
+          "practice_20261214T033510596249Z",
+          "supine",
+          17.52000000000117
+        ],
+        [
+          "practice_20261214T034319999049Z",
+          "supine",
+          13.510000000001181
+        ],
+        [
+          "practice_20261214T034746114444Z",
+          "supine",
+          11.310000000000446
+        ],
+        [
+          "practice_20261214T034948727068Z",
+          "prone",
+          17.670000000001085
+        ],
+        [
+          "practice_20261214T035439260023Z",
+          "side",
+          17.50000000000118
+        ],
+        [
+          "practice_20261214T035809383058Z",
+          "prone",
+          11.640000000000557
+        ]
+      ]
+    },
+    "R2": {
+      "chain_sha256": "0a6aa5a3b37d56bafc52b3b8154f323a775bb3b0085c8e07a2986326e28779da",
+      "solve": {
+        "thread_id": "01a272bd-7cce-7561-b1b2-980b702bf72a",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/solve-R2",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a272bd-81fd-7683-a6a4-54e66114f6d2",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797221355.4706018
+      },
+      "reuse": {
+        "thread_id": "01a272e5-a5e0-74a2-80c5-6e11db3ba975",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/reuse-R2",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a272e5-ad0c-7610-93f9-3aa93a89ad29",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797223988.021704
+      },
+      "requested_tier": "default",
+      "ready_wall_s": 2361.441628932953,
+      "downtime_s": 0,
+      "ready_active_s": 2361.441628932953,
+      "practices": [
+        [
+          "practice_20261214T040948131464Z",
+          "prone",
+          3.299999999999858
+        ],
+        [
+          "practice_20261214T041004149045Z",
+          "side",
+          3.2699999999998615
+        ],
+        [
+          "practice_20261214T042415417904Z",
+          "supine",
+          14.470000000001502
+        ],
+        [
+          "practice_20261214T043358342727Z",
+          "side",
+          15.460000000001832
+        ],
+        [
+          "practice_20261214T043921322751Z",
+          "prone",
+          16.710000000001617
+        ],
+        [
+          "practice_20261214T044256425788Z",
+          "supine",
+          14.480000000001505
+        ]
+      ]
+    },
+    "R3": {
+      "chain_sha256": "e83cbd5bd8e0920e8d64679de2ba07a3349bae4c813a8564f562b7521028ebbf",
+      "solve": {
+        "thread_id": "01a272e6-dafa-75c0-af36-61299d6e1673",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/solve-R3",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a272e6-dfe7-7661-b9ca-3acef784dd9e",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797224066.6075284
+      },
+      "reuse": {
+        "thread_id": "01a27306-a989-7073-97b0-3128af106268",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/reuse-R3",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a27306-af1d-7463-a151-10b34f1c8719",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797226152.3396857
+      },
+      "requested_tier": "default",
+      "ready_wall_s": 1815.271921157837,
+      "downtime_s": 0,
+      "ready_active_s": 1815.271921157837,
+      "practices": [
+        [
+          "practice_20261214T045451561589Z",
+          "prone",
+          3.309999999999857
+        ],
+        [
+          "practice_20261214T045504566128Z",
+          "side",
+          3.219999999999867
+        ],
+        [
+          "practice_20261214T051201534402Z",
+          "prone",
+          17.88000000000097
+        ],
+        [
+          "practice_20261214T051341196776Z",
+          "supine",
+          17.86000000000098
+        ],
+        [
+          "practice_20261214T051708950354Z",
+          "side",
+          17.810000000001008
+        ],
+        [
+          "practice_20261214T052200472326Z",
+          "side",
+          19.94999999999982
+        ]
+      ]
+    },
+    "C3": {
+      "chain_sha256": "9a7bf92d3420206752154fefdc995372c4b9db9b524a2165213676ebc788b696",
+      "solve": {
+        "thread_id": "01a27307-dd4b-7121-8d9d-5a3ac372038a",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/solve-C3",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a27307-e292-7b83-92d2-67cf2d585353",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797226229.9486697
+      },
+      "reuse": {
+        "thread_id": "01a2731d-8e6f-7c03-8154-5d6cdf322db4",
+        "context": {
+          "cwd": "/home/lihe/atest/oce-e7-20261214/sessions/reuse-C3",
+          "model": "gpt-6.2-sol",
+          "effort": "high",
+          "service_tier": null,
+          "turn_id": "01a2731d-93b2-7871-a5cc-1540b0963b9c",
+          "approval_policy": "never",
+          "active_permission_profile": {
+            "id": "oce-sample"
+          }
+        },
+        "verified_at_epoch": 1797227651.8253276
+      },
+      "requested_tier": "default",
+      "ready_wall_s": 1320.7700111865997,
+      "downtime_s": 0,
+      "ready_active_s": 1320.7700111865997,
+      "practices": [
+        [
+          "practice_20261214T053807449051Z",
+          "supine",
+          12.120000000000717
+        ],
+        [
+          "practice_20261214T053918686836Z",
+          "side",
+          14.880000000001639
+        ],
+        [
+          "practice_20261214T054043104131Z",
+          "prone",
+          15.880000000001973
+        ],
+        [
+          "practice_20261214T054529842933Z",
+          "side",
+          14.920000000001652
+        ],
+        [
+          "practice_20261214T054804873711Z",
+          "prone",
+          20.09999999999974
+        ],
+        [
+          "practice_20261214T055040809928Z",
+          "supine",
+          15.070000000001702
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+case_id,robot,suite,task_id,init_index,step_limit,policy_seed
+spatial-0-0,Franka Panda,libero_spatial,0,0,220,20261215
+spatial-0-1,Franka Panda,libero_spatial,0,1,220,20261216
+object-0-0,Franka Panda,libero_object,0,0,280,20261215
+object-0-1,Franka Panda,libero_object,0,1,280,20261216
+spatial-0-2,Franka Panda,libero_spatial,0,2,220,20261217
+spatial-0-3,Franka Panda,libero_spatial,0,3,220,20261218
+spatial-0-4,Franka Panda,libero_spatial,0,4,220,20261219
+object-0-2,Franka Panda,libero_object,0,2,280,20261217
+object-0-3,Franka Panda,libero_object,0,3,280,20261218
+object-0-4,Franka Panda,libero_object,0,4,280,20261219

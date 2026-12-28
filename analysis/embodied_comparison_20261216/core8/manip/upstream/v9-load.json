@@ -1,0 +1,9 @@
+{
+  "method": "V9",
+  "revision": "27aff44aa5fdde6442ecfbb38cfa41d6a8edbd4f",
+  "weights_sha256": "6fe4fbeb8d5f9c5bf4a865c2d2385f67364816b197683757e580bc66a52aa7a2",
+  "device": "cpu",
+  "torch": "2.7.1+cu118",
+  "parameter_count": 51613582,
+  "adaptation": "overhead_cam RGB bilinearly resized to 640×480; native joint order; ALOHA 2 finger actuator range mapped to original normalized [0,1]; preserve arm identities; sample 50 Hz original chunks on the 20 Hz arena grid, 100 originals per each 40 arena steps."
+}

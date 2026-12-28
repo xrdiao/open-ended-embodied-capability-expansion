@@ -1,0 +1,47 @@
+{
+  "rc": 1,
+  "output": "box Box(center=array([ 0.53822941, -0.24554188]), axis=array([0.96584284, 0.25912857]), length=0.31573997743156135, depth=0.2178414863969756, is_open=True)\nvisible [('green', [147.5, 66.4]), ('blue', [108.0, 117.5]), ('yellow', [159.8, 134.1]), ('jar', [179.5, 131.0]), ('mug', [180.0, 99.0]), ('tube', [119.5, 144.5])]\npick mug [0.631 0.098] 0.145 1\nretry mug\nvisible [('green', [147.5, 66.4]), ('blue', [108.0, 117.5]), ('yellow', [159.8, 134.1]), ('jar', [180.0, 131.0]), ('mug', [177.0, 98.0]), ('tube', [119.0, 144.5])]\npick jar [ 0.636 -0.01 ] 0.122 1\nretry jar\nvisible [('green', [147.5, 66.4]), ('blue', [108.0, 117.5]), ('yellow', [159.8, 134.1]), ('mug', [175.0, 96.0]), ('tube', [119.5, 144.5])]\npick green [0.515 0.228] 0.12 1\npacked green\nvisible [('blue', [108.0, 117.5]), ('yellow', [159.8, 134.1]), ('brown', [146.3, 68.2]), ('mug', [169.0, 93.0]), ('tube', [119.2, 144.6])]\npick brown [0.511 0.224] 0.117 1\nretry brown\nvisible [('blue', [108.0, 117.5]), ('yellow', [159.8, 134.1]), ('mug', [167.0, 92.0]), ('tube', [118.7, 144.2])]\npick tube [ 0.408 -0.061] 0.139 1\npacked tube\nvisible [('blue', [108.0, 117.5]), ('yellow', [159.8, 134.1]), ('mug', [161.0, 91.0])]\npick blue [0.367 0.038] 0.124 1\npacked blue\nvisible [('yellow', [159.8, 134.1]), ('mug', [155.0, 92.0])]\npick yellow [ 0.561 -0.025] 0.127 1\nretry yellow\nvisible [('yellow', [162.0, 134.4]), ('jar', [181.0, 136.5]), ('mug', [153.0, 94.0])]\npick mug [0.529 0.118] 0.146 2\nretry mug\nvisible [('yellow', [162.0, 134.4]), ('jar', [181.0, 136.5]), ('mug', [150.0, 95.0])]\npick jar [ 0.642 -0.034] 0.121 2\npacked jar\nvisible [('yellow', [162.0, 134.4]), ('jar', [199.5, 171.5]), ('mug', [146.0, 99.0])]\npick yellow [ 0.57  -0.026] 0.121 2\nretry yellow\nvisible [('yellow', [165.0, 137.5]), ('jar', [199.5, 171.5]), ('mug', [159.0, 62.0])]\npick mug [0.559 0.232] 0.143 3\npacked mug\nvisible [('yellow', [165.0, 137.5]), ('brown', [160.5, 103.0]), ('mug', [141.0, 105.0])]\npick brown [0.569 0.087] 0.115 2\nretry brown\nvisible [('blue', [203.1, 173.0]), ('yellow', [165.7, 137.9]), ('brown', [159.9, 101.9]), ('mug', [140.0, 108.0])]\npick brown [0.556 0.101] 0.117 3\nretry brown\nvisible [('blue', [202.4, 172.5]), ('yellow', [165.7, 137.9]), ('brown', [160.5, 102.5]), ('mug', [141.0, 109.0])]\npick yellow [ 0.582 -0.036] 0.136 3\nretry yellow\nvisible [('blue', [203.0, 172.9]), ('yellow', [166.5, 139.0]), ('brown', [160.5, 102.5]), ('mug', [141.0, 111.0])]\npick brown [0.574 0.1  ] 0.12 4\nretry brown\nvisible [('yellow', [166.5, 139.0]), ('brown', [159.0, 101.5]), ('jar', [200.5, 171.5]), ('mug', [27.0, 29.0])]\npick yellow [ 0.59  -0.046] 0.132 4\nretry yellow\nvisible [('blue', [203.1, 173.4]), ('brown', [159.5, 101.5]), ('mug', [143.0, 116.0]), ('tube', [169.2, 139.3])]\npick brown [0.561 0.092] 0.115 5\nretry brown\nvisible [('blue', [202.3, 172.8]), ('brown', [159.8, 103.1]), ('mug', [145.0, 118.0]), ('tube', [169.2, 139.3])]\npick brown [0.552 0.088] 0.123 6\nretry brown\nvisible [('blue', [202.3, 170.8]), ('brown', [159.5, 101.5]), ('mug', [147.0, 122.0]), ('tube', [169.2, 139.3])]\npick brown [0.566 0.102] 0.116 7\npacked brown\nvisible [('blue', [203.2, 173.3]), ('yellow', [168.8, 140.2]), ('mug', [150.0, 125.0])]\nvisible [('yellow', [168.8, 140.2]), ('mug', [150.0, 125.0])]\nplaced ['blue', 'brown', 'green', 'jar', 'mug', 'tube']\nlid closed: False\n",
+  "wall_seconds": 439.10529119404964,
+  "robot_result": {
+    "task": "storage",
+    "state": "state2",
+    "practice": false,
+    "success": false,
+    "task_status": "FAIL",
+    "control_steps": 6537,
+    "sim_seconds": 326.85000000083255,
+    "model_sha256": "8c48b1913f36943199fd24328c8162b1efecc37effbc93830a21fbdf76840b6e",
+    "request": "unknown",
+    "evaluator": "storage_review_current",
+    "rejected_actions": 81
+  },
+  "task_status": "FAIL",
+  "complete": true,
+  "strict": false,
+  "items_contained": 4,
+  "strict_volume_count": 3,
+  "lid_closed_stable": true,
+  "grasp_lift": {
+    "definition": "simultaneous contact with both finger bodies at a sampled control step",
+    "threshold_m": 0.034,
+    "peak_elevation_m": {
+      "item_01": 0.43932325665490796,
+      "item_06": 0.4505489807166392,
+      "item_07": 0.43158988872522813,
+      "item_02": 0.005139248045301717,
+      "item_03": 0.427937008236345,
+      "item_04": 0.4152185751761963,
+      "item_05": 0.0
+    },
+    "items": [
+      "item_01",
+      "item_06",
+      "item_07",
+      "item_03",
+      "item_04"
+    ]
+  },
+  "seat": "S03",
+  "start_label": "state2",
+  "ended": 1797925311.7997186
+}

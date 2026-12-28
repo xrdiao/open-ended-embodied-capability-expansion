@@ -1,0 +1,20 @@
+{
+  "schema": "cap-practice-evidence-v1",
+  "independent": true,
+  "practice": true,
+  "live_observation": true,
+  "declared_effect_confirmed": true,
+  "scope": "Live gravity-aligned point-cloud mapping recovered independently specified practice height bands and retained unknown cells; no moving-map claim.",
+  "evidence_sha256": "424f5349126e2941ed4548ab99810b9a9075010a3fe8cfe5697c22b14b211159",
+  "trace_sha256": "90c50d8ed7a92fd549bb6103b7e8dd5a05a76abdd59f7f82b9f95f24e998c23a",
+  "metrics": {
+    "status": "pass",
+    "call_status": "effective",
+    "reason": "Static live height-band comparison to independently specified practice geometry; no dynamic mapping claim.",
+    "floor_cells": 52,
+    "raised_cells": 54,
+    "height_difference_m": 0.09991012149999999,
+    "known_cells": 984,
+    "unknown_cells": 3505
+  }
+}

@@ -1,0 +1,5 @@
+# Third-party components
+
+- `g1_kin.xml` adapts the Unitree Robotics G1 29-DOF MuJoCo model. This copy retains inertial and kinematic data, omits meshes, and adds sole and palm sites. The accompanying BSD 3-Clause license is in `ROBOT_MODEL_LICENSE`. [Unitree MuJoCo, November 2025 revision](https://github.com/unitreerobotics/unitree_mujoco/blob/1a37b051a10be723405b7ed6dc839361af036d88/unitree_robots/g1/g1_29dof.xml)
+- `walk.onnx` is the unmodified Unitree Robotics G1 velocity checkpoint, used for initial stabilization. Its Apache 2.0 license is in `WALK_POLICY_LICENSE`. [Unitree RL Lab, November 2025 revision](https://github.com/unitreerobotics/unitree_rl_lab/tree/4960b84732b0c2ec593dccbfe963fda1bcd7b1e3/deploy/robots/g1_29dof/config/policy/velocity/v0)
+- `homie.onnx` is the unmodified OpenHomie G1 checkpoint by Qingwei Ben, Feiyu Jia, Jia Zeng, Junting Dong, Dahua Lin, and Jiangmiao Pang. Its CC BY-NC 4.0 license is in `HOMIE_LICENSE`. [OpenHomie, September 2025 revision](https://github.com/InternRobotics/OpenHomie/blob/cefcd85fcf81f529e8be065795fb2a7273e69435/HomieDeploy/deploy.onnx), [HOMIE paper](https://arxiv.org/abs/2502.13013)

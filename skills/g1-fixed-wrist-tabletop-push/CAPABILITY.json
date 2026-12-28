@@ -1,0 +1,53 @@
+{
+  "scope": "pipeline",
+  "provides": [
+    "source-paired RGB-D tabletop localization",
+    "G1 fixed-wrist same-surface pushing",
+    "post-withdrawal visual verification"
+  ],
+  "requires": [
+    "public G1 29-DoF SDK2 and ROS 2",
+    "aligned RGB-D and transforms",
+    "public G1 kinematic model",
+    "GR00T decoupled ONNX weights",
+    "clear approach to a reachable tabletop"
+  ],
+  "validated": [
+    {
+      "condition": "Two public simulation layouts with a horizontal tabletop, a color-distinct cube and a nearby patch. Both mirrored arms completed the push and withdrew with double support.",
+      "level": "cross_scene",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "d0e5ef3934c8d23336ea14c2e57144364656d02ae0cced749a94cc86e9f09ac6",
+      "task": "g1-tabletop-move-001"
+    },
+    {
+      "condition": "Formal simulation with an initially obscured elevated target and a clear forward corridor. Camera pitch scan, guarded approach, wrist push and withdrawal completed.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "d0e5ef3934c8d23336ea14c2e57144364656d02ae0cced749a94cc86e9f09ac6",
+      "task": "g1-tabletop-move-001"
+    },
+    {
+      "condition": "Cube partly beyond the top of the image after withdrawal. Two visible side faces and co-registered patch edges verify footprint containment across multiple captures.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "d0e5ef3934c8d23336ea14c2e57144364656d02ae0cced749a94cc86e9f09ac6",
+      "task": "g1-tabletop-move-001"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "The image contains floor checkerboard with blue-like color or target depth falls below camera near range.",
+      "observed_effect": "Hue segmentation alone can select the floor or underestimate the cube footprint. Check elevation, source alignment and compare to a complete earlier observation.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "Fixed-arm wrist reach is evaluated in isolation on a floating-base robot.",
+      "observed_effect": "A Cartesian endpoint can be reachable while its ingress or retreat intersects the desk or torso. Check the full path against the public model and observed desk.",
+      "level": "physical_closed_loop",
+      "evidence_path": "evidence/validation.json"
+    }
+  ],
+  "open_gaps": []
+}

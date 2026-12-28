@@ -1,0 +1,22 @@
+{
+  "artifacts": [
+    {
+      "name": "policy.onnx",
+      "version": "0af4c8bfd2d049e67ba99886c5e35d3e926a8248",
+      "sha256": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough/exported/policy.onnx",
+      "bytes": 11320,
+      "bundle": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+      "legacy_resource": true
+    },
+    {
+      "name": "policy.onnx.data",
+      "version": "0af4c8bfd2d049e67ba99886c5e35d3e926a8248",
+      "sha256": "48c2e1ea4fb3cad2acc36ce2989cea9ac674c1ccd1e93544611860a673237e3e",
+      "url": "https://raw.githubusercontent.com/tatsuya-ogawa/IsaacSim_pretrained_models/0af4c8bfd2d049e67ba99886c5e35d3e926a8248/unitree_go2_rough/exported/policy.onnx.data",
+      "bytes": 1146368,
+      "bundle": "a2a7a5a3ba44a52719f741cda8d7ceb2e44a41c9032cde921133be901ae4c41b",
+      "legacy_resource": true
+    }
+  ]
+}

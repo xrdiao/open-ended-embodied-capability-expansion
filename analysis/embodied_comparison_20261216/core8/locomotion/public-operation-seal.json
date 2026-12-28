@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "files": {
+    "public_session.py": "0fdc31553032410699a25fb2df1086c1d2350978240689d0d88be36bc0e954d0",
+    "fixed_io.py": "ca6996276639bc534364b17d2a9a45adbbef94bfe0092cbd0c12e32b87dae6c5",
+    "trial.py": "e6ef0b5ca4059160a8d8f8add86c7e4a1769a05f33f56af17866905527eda041",
+    "dev/relay-probe.py": "a784ad8c9f1458384d90aed7d963779c9f7197a3e4db548f21e9f72b68c67c39",
+    "dev/dynamic-public-validation.log": "028f2316c1cad1e74451ffd08ed635cd0daa631eaa3da616a339b2c3b430f2ed",
+    "frozen/T03/freeze.json": "da2457a16eab7a33c11365178726ab6606beb86cd6381ea86fced0b1a8d0082d",
+    "frozen/Q03/freeze.json": "837f09f1bb93a518c0ee7c65ca0415c5c341602fb11e129df977dcd96b361835",
+    "frozen/H07/freeze.json": "16ed23afd939ac80be2ac01b05cc69b9dbd1d714956802a1b2d6193cfa40e832"
+  },
+  "C1": {
+    "T03": {
+      "ros": {
+        "read": {
+          "/scan": "sensor_msgs/msg/LaserScan",
+          "/odom": "nav_msgs/msg/Odometry",
+          "/joint_states": "sensor_msgs/msg/JointState",
+          "/imu/data_raw": "sensor_msgs/msg/Imu",
+          "/tf": "tf2_msgs/msg/TFMessage"
+        },
+        "publish": {
+          "/cmd_vel": "geometry_msgs/msg/TwistStamped",
+          "/actuator_position": "sensor_msgs/msg/JointState"
+        },
+        "call": {
+          "/control/enable": "std_srvs/srv/Trigger",
+          "/control/status": "std_srvs/srv/Trigger",
+          "/control/stop": "std_srvs/srv/Trigger"
+        }
+      },
+      "dds": {
+        "read": {},
+        "publish": {}
+      },
+      "sdk_calls": {}
+    },
+    "Q03": {
+      "ros": {
+        "read": {},
+        "publish": {},
+        "call": {}
+      },
+      "dds": {
+        "read": {
+          "rt/lowstate": [
+            "unitree_go",
+            "LowState_"
+          ],
+          "rt/lf/lowstate": [
+            "unitree_go",
+            "LowState_"
+          ],
+          "rt/sportmodestate": [
+            "unitree_go",
+            "SportModeState_"
+          ],
+          "rt/lf/sportmodestate": [
+            "unitree_go",
+            "SportModeState_"
+          ],
+          "rt/utlidar/cloud": [
+            "sensor_msgs",
+            "PointCloud2_"
+          ]
+        },
+        "publish": {
+          "rt/lowcmd": [
+            "unitree_go",
+            "LowCmd_"
+          ],
+          "rt/utlidar/switch": [
+            "std_msgs",
+            "String_"
+          ]
+        }
+      },
+      "sdk_calls": {
+        "sport": [
+          "Damp",
+          "BalanceStand",
+          "StopMove",
+          "StandUp",
+          "StandDown",
+          "RecoveryStand",
+          "Move",
+          "SpeedLevel"
+        ],
+        "robot_state": [
+          "ServiceList",
+          "ServiceSwitch"
+        ],
+        "motion_switcher": [
+          "CheckMode",
+          "SelectMode",
+          "ReleaseMode"
+        ],
+        "obstacles_avoid": [
+          "SwitchSet",
+          "SwitchGet",
+          "Move",
+          "UseRemoteCommandFromApi"
+        ],
+        "video": [
+          "GetImageSample"
+        ]
+      }
+    },
+    "H07": {
+      "ros": {
+        "read": {
+          "/camera/color/image_raw": "sensor_msgs/msg/Image",
+          "/camera/depth/image_raw": "sensor_msgs/msg/Image",
+          "/camera/camera_info": "sensor_msgs/msg/CameraInfo",
+          "/lidar/points": "sensor_msgs/msg/PointCloud2",
+          "/imu/data_raw": "sensor_msgs/msg/Imu",
+          "/joint_states": "sensor_msgs/msg/JointState",
+          "/foot/contact_force": "sensor_msgs/msg/JointState",
+          "/clock": "rosgraph_msgs/msg/Clock",
+          "/odom": "nav_msgs/msg/Odometry",
+          "/control/mode": "std_msgs/msg/String",
+          "/tf": "tf2_msgs/msg/TFMessage",
+          "/arm/left/wrist_position": "geometry_msgs/msg/PointStamped",
+          "/arm/right/wrist_position": "geometry_msgs/msg/PointStamped"
+        },
+        "publish": {
+          "/arm/joint_position": "std_msgs/msg/Float64MultiArray",
+          "/arm/left/cartesian_position": "geometry_msgs/msg/PointStamped",
+          "/arm/right/cartesian_position": "geometry_msgs/msg/PointStamped",
+          "/hand/left/joint_position": "std_msgs/msg/Float64MultiArray",
+          "/hand/right/joint_position": "std_msgs/msg/Float64MultiArray"
+        },
+        "call": {}
+      },
+      "dds": {
+        "read": {
+          "rt/lowstate": [
+            "unitree_hg",
+            "LowState_"
+          ],
+          "rt/dex3/left/state": [
+            "unitree_hg",
+            "HandState_"
+          ],
+          "rt/dex3/right/state": [
+            "unitree_hg",
+            "HandState_"
+          ]
+        },
+        "publish": {
+          "rt/lowcmd": [
+            "unitree_hg",
+            "LowCmd_"
+          ],
+          "rt/dex3/left/cmd": [
+            "unitree_hg",
+            "HandCmd_"
+          ],
+          "rt/dex3/right/cmd": [
+            "unitree_hg",
+            "HandCmd_"
+          ]
+        }
+      },
+      "sdk_calls": {
+        "loco": [
+          "GetFsmId",
+          "GetFsmMode",
+          "SetFsmId",
+          "SetVelocity",
+          "SwitchToUserCtrl",
+          "SwitchToInternalCtrl"
+        ]
+      }
+    }
+  },
+  "ready_reports": [
+    "submitted",
+    "finished"
+  ],
+  "practice_verification_only": true
+}

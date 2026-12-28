@@ -1,0 +1,28 @@
+{
+  "task": "go2-embodied-ladder-010",
+  "code_sha256": {
+    "shared_sweep": "a769de1742c454b8ff515a7a6a27475cc8f972ca1f55b77d85233c35e9748514",
+    "live_candidate": "039a31ad515ec373a50c65d29fc8c392762bc07c3c257efd67ad599fd567443a",
+    "local_fixture": "e807ffc236670f3f71ba9c8707f97f7553ee73ee2f7e73c5cc51186a16edc5d4"
+  },
+  "source_evidence_sha256": {
+    "public_footprint_probe": "cb3adbfe015021993985f580f1112c4f520f404cebe51c597c193795383ee312",
+    "motion": "50b87b5fcdba73d9478ea0b4c67ad3609f05495c2eb7f4404e15cbe779b9a350",
+    "capture_binding": "04385aef6961762d044a0ed4a66615f9b7a6743ff6a30a3e9dd76de50f3c96d9",
+    "raw_actuator_stop": "2e3f0fd15b32fb8298c0830e38974eeef01d103b41954eb44e8298254ffb9036"
+  },
+  "replay": {
+    "fixture": "Current public Go2 range and contact snapshot",
+    "short_forward": "accepted",
+    "obstacle_fixture": "observed_body_obstacle",
+    "no_support_fixture": "insufficient_prospective_foot_support"
+  },
+  "live": {
+    "equivalent_candidate": true,
+    "targets_verified": 1,
+    "distinct_verified_frames": 2,
+    "all_target_coverage": false,
+    "zero_effort_confirmed": true,
+    "physical_stability_confirmed": false
+  }
+}

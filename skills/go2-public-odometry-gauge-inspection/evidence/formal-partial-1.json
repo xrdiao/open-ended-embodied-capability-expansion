@@ -1,0 +1,14 @@
+{
+  "schema": "formal_pipeline_evidence_v1",
+  "run_sha256": "9ed0c44b8b08fd0fc0e9d5d5d07bb6b4baee3f410be8626c9b8ff32e5178a820",
+  "main_flow_sha256": "16e47079e5d700a89394482279db54b1d382be7517dd5d1a62a2358fbee3570c",
+  "verified_gauge_count": 1,
+  "evidence_receipt_sha256": [
+    "557a7214cfbf3504fc2cf7f542322d684ce6756250db703ffeb1bb440b6510b1"
+  ],
+  "report_sha256": "e510976b89c1777309f9aa43976c3ba8c9b6a49fdff6d2f5d72f2bb6bdfab402",
+  "control_disabled": true,
+  "zero_effort_confirmed": true,
+  "physical_stability_confirmed": false,
+  "driver_closed": true
+}

@@ -1,0 +1,582 @@
+{
+  "A0": {
+    "TASK.txt": {
+      "executable": false,
+      "sha256": "56536647af447a6eef55624d5e325f95aa7186b1ea8b07a6038fdd9ea5fe739f"
+    }
+  },
+  "A1": {
+    "META_SKILL.md": {
+      "executable": false,
+      "sha256": "8eb246fac96ef5f626ecf3a90e6be1cd61d5f3f43b0b7728d471f752718ccb8d"
+    },
+    "TASK.txt": {
+      "executable": false,
+      "sha256": "56536647af447a6eef55624d5e325f95aa7186b1ea8b07a6038fdd9ea5fe739f"
+    }
+  },
+  "A2": {
+    "AGENTS.md": {
+      "executable": false,
+      "sha256": "12675dfa0dae425c39643d87e84a4ab82ae201f34e8f08d20c273caf633dc818"
+    },
+    "CAPABILITY_INDEX.md": {
+      "link": "skills/CAPABILITY_INDEX.md"
+    },
+    "META_SKILL.md": {
+      "link": "skills/autonomous-robot-task-execution/SKILL.md"
+    },
+    "TASK.txt": {
+      "executable": false,
+      "sha256": "56536647af447a6eef55624d5e325f95aa7186b1ea8b07a6038fdd9ea5fe739f"
+    },
+    "artifact-cache": {
+      "link": "artifact_store"
+    },
+    "artifact_store": {
+      "directory": true
+    },
+    "artifact_store/bundles": {
+      "directory": true
+    },
+    "artifact_store/locks": {
+      "directory": true
+    },
+    "artifact_store/sha256": {
+      "directory": true
+    },
+    "cap": {
+      "executable": true,
+      "sha256": "a633488d70370ebebc3d61f1fdb4a7e27e56aa397559adfbb49e86153db2bcff"
+    },
+    "env.sh": {
+      "executable": false,
+      "sha256": "8ecb6454c33d482be3c696c2c8dc9856ead9e6d43a78a8f3047b8069f1169e35"
+    },
+    "evidence": {
+      "directory": true
+    },
+    "skills": {
+      "directory": true
+    },
+    "skills/CAPABILITY_INDEX.md": {
+      "executable": false,
+      "sha256": "52901cf8fe8363b6c10887ee187ecf69e86951e33e9400da57550120b9497ff4"
+    },
+    "skills/autonomous-robot-task-execution": {
+      "directory": true
+    },
+    "skills/autonomous-robot-task-execution/SKILL.md": {
+      "executable": false,
+      "sha256": "8eb246fac96ef5f626ecf3a90e6be1cd61d5f3f43b0b7728d471f752718ccb8d"
+    },
+    "skills/autonomous-robot-task-execution/knowledge_records.py": {
+      "executable": false,
+      "sha256": "f3bd908a000b9eda52b889a0a1829c0673418694e8947464241d2fe13aae57b3"
+    },
+    "skills/autonomous-robot-task-execution/references": {
+      "directory": true
+    },
+    "skills/autonomous-robot-task-execution/references/execution_boundaries.md": {
+      "executable": false,
+      "sha256": "efee37c9d2b586e6300a6e24f07d20adfe9359ae8ecf9ba1d79a56f71f8e8295"
+    },
+    "skills/autonomous-robot-task-execution/references/methods.md": {
+      "executable": false,
+      "sha256": "f0654ffa95cc53888b96f2701f45508f9c7b9397ce80194ed4f3fe0fd967b107"
+    },
+    "skills/autonomous-robot-task-execution/references/records.md": {
+      "executable": false,
+      "sha256": "e41d0a4db870fd1224b32522b4d05c2161210a7fba84d2baa7ba70c599006417"
+    },
+    "skills/capability-acquisition": {
+      "directory": true
+    },
+    "skills/capability-acquisition/CAPABILITY.json": {
+      "executable": false,
+      "sha256": "056734f7154dc2030697c34d014afde5b39fb2e54b90607ac627c9277cc01cc7"
+    },
+    "skills/capability-acquisition/SKILL.md": {
+      "executable": false,
+      "sha256": "cb8b8a442be11192dc10e29a60914c33d837a8120b3560a274aeddde33f2ec01"
+    },
+    "skills/capability-acquisition/evidence": {
+      "directory": true
+    },
+    "skills/capability-acquisition/evidence/validation.json": {
+      "executable": false,
+      "sha256": "50b80f41c198ab9995ff010773cd0010b0731818c1b2a3d0798840004d75d4bf"
+    },
+    "skills/knowledge.schema.json": {
+      "executable": false,
+      "sha256": "ede6b09868579d4efdacaf082966fb475308ec2b835bf60b804f299704b7547e"
+    },
+    "skills/robot-skill-runtime": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/SKILL.md": {
+      "executable": false,
+      "sha256": "a68defab5e69b1ec34e73d0267da8078ba5286a51fb0e394440a45480933660e"
+    },
+    "skills/robot-skill-runtime/cap.py": {
+      "executable": false,
+      "sha256": "31ab2d20775a036bdecc6ab277aebf7652090398da7cb372df4426e450ce4696"
+    },
+    "skills/robot-skill-runtime/cap_contract.py": {
+      "executable": false,
+      "sha256": "9337fba46eaa149d2079194e07e6b4a4baaaf3ac867bc5fd8bb9498749524e19"
+    },
+    "skills/robot-skill-runtime/inline_source.py": {
+      "executable": false,
+      "sha256": "6a747b74e551764dfa666dc9f9a9b24524df0d07f372f94ca071e165a7ee6105"
+    },
+    "skills/robot-skill-runtime/prepare.py": {
+      "executable": false,
+      "sha256": "68f0a0ca89aaffde21b849feee0f8fd4ac5b74fbde290705e610574027217348"
+    },
+    "skills/robot-skill-runtime/robot_artifact_store.py": {
+      "executable": false,
+      "sha256": "d8758a25db9b2e7bf4df9b05dcec233505c453d6e2193e7fe1f4a8321c2300fb"
+    },
+    "skills/robot-skill-runtime/robot_provenance.py": {
+      "executable": false,
+      "sha256": "da632cea72c16b4b83e85b99e34947ce5302cb1f9ea30c06c909b19dfa3240d2"
+    },
+    "skills/robot-skill-runtime/robot_runtime": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/robot_runtime/__init__.py": {
+      "executable": false,
+      "sha256": "0e55057f55084631dfa8b68e1d2f109bae72c4274fef7d2dcb149661a4173338"
+    },
+    "skills/robot-skill-runtime/robot_runtime/adapter_support.py": {
+      "executable": false,
+      "sha256": "61507065168f0c574e87262d99a2c7c2974994f2b2667d6ede8091e53b3f6412"
+    },
+    "skills/robot-skill-runtime/robot_runtime/artifacts.py": {
+      "executable": false,
+      "sha256": "f13d073686c2ea5a37eb6431caad0ddd924c7525cd7d74d192071f9b0a5aba44"
+    },
+    "skills/robot-skill-runtime/robot_runtime/cap_dispatch.py": {
+      "executable": false,
+      "sha256": "5b29532628e599eb14e7d33a69b614f851ed68df4778cd60b0869a4e2d62c75d"
+    },
+    "skills/robot-skill-runtime/robot_runtime/cap_plan.py": {
+      "executable": false,
+      "sha256": "749af9411424216c020f7ea22f5c098000fc258d3826dbe8790ad133e5f222e6"
+    },
+    "skills/robot-skill-runtime/robot_runtime/cap_registry.py": {
+      "executable": false,
+      "sha256": "e6cc4d6d1e52d89a8c674f1ba76273be5a49e1eaffae2a44cc40aa038968473f"
+    },
+    "skills/robot-skill-runtime/robot_runtime/cap_stream.py": {
+      "executable": false,
+      "sha256": "d5750ae15bcae31f2b7c7a5c62531e331aece3e3a781422ab0e867deb96f3124"
+    },
+    "skills/robot-skill-runtime/robot_runtime/cap_types.py": {
+      "executable": false,
+      "sha256": "e577a5401d385ac6667766e54eaa969b8ef29a90529f6bfd13a394c8debc11b2"
+    },
+    "skills/robot-skill-runtime/robot_runtime/context.py": {
+      "executable": false,
+      "sha256": "5af10173472ec84de2ac586869faa8ca6bb90e273f2087d8b2730df8e752392a"
+    },
+    "skills/robot-skill-runtime/robot_runtime/g1.py": {
+      "executable": false,
+      "sha256": "d8faa37432f21d53e9ff28f6c7dc0297d9c6b82fd61725af368414881225b2e4"
+    },
+    "skills/robot-skill-runtime/robot_runtime/motion.py": {
+      "executable": false,
+      "sha256": "99566ccbd5f9613f481648107dcc3619c527567e3ed21b75a442c9ffc167fbeb"
+    },
+    "skills/robot-skill-runtime/robot_runtime/tracing.py": {
+      "executable": false,
+      "sha256": "a62d3d29e0a3788c1c6180b5675d490868c9f1b10af85334dab4211ab1815bcb"
+    },
+    "skills/robot-skill-runtime/sitecustomize.py": {
+      "executable": false,
+      "sha256": "c7adbd2a0472cd8bebc1840d177c7ef1185607e05c3da42a8c27799834b434ea"
+    },
+    "skills/robot-skill-runtime/tests": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/.gitignore": {
+      "executable": false,
+      "sha256": "1c449d8bcd69e6f1cff5c76620421b96bbd4d0a66823f34a36c6f2c79c8500a9"
+    },
+    "skills/robot-skill-runtime/vendor/aspire": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/aspire/LICENSE": {
+      "executable": false,
+      "sha256": "4f321b887d0350e672e06c8a8bc85cff17ee2d1f3c360617079041ceee324c81"
+    },
+    "skills/robot-skill-runtime/vendor/aspire/NOTICE": {
+      "executable": false,
+      "sha256": "720ea9aa05340560f996e73d9890e7e312d1e078ee363960a936ecd72864a809"
+    },
+    "skills/robot-skill-runtime/vendor/aspire/cap_harness": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/aspire/cap_harness/__init__.py": {
+      "executable": false,
+      "sha256": "e263fbbd4bbb08ea8133d15ede449a246b5c222aa287cd7845ff29228afca9eb"
+    },
+    "skills/robot-skill-runtime/vendor/aspire/cap_harness/artifacts.py": {
+      "executable": false,
+      "sha256": "b6b52b237bad968a6d8524360ad1ed8f4aa64c104529013ef719f95f0d47482a"
+    },
+    "skills/robot-skill-runtime/vendor/aspire/cap_harness/contracts.py": {
+      "executable": false,
+      "sha256": "5afec874da32bd7464180d81eb824eb0b65d28460d05c0f172e186023b8d21df"
+    },
+    "skills/robot-skill-runtime/vendor/aspire/cap_harness/errors.py": {
+      "executable": false,
+      "sha256": "df449011a4ec80495c633225e8418592852528c137cdee0f7ed6f7ba82de3b22"
+    },
+    "skills/robot-skill-runtime/vendor/provenance.json": {
+      "executable": false,
+      "sha256": "3ff584fb8959f4819e70c8ea219f58863fde433c44f24aa9bcd4fc7cc2570211"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/bin": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/bin/imageio_download_bin": {
+      "executable": true,
+      "sha256": "ed3a0462efa22a9bd3b20c71ec9c19599fb7084c836190a81176c205cf8f5a78"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/bin/imageio_remove_bin": {
+      "executable": true,
+      "sha256": "03e761885af779a5e860ce8d8c11b2f11e6e1506995b3746b14cd9b420fca7b2"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/INSTALLER": {
+      "executable": false,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/LICENSE": {
+      "executable": false,
+      "sha256": "ae599ea50a494efb725e420aab35d1f759200cfe4186b6c64a30ba49db3fd064"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/METADATA": {
+      "executable": false,
+      "sha256": "19db5dbb951509ea68d789a05c914c8a2ffd595c5f8171e96a521509c71a3248"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/RECORD": {
+      "executable": false,
+      "sha256": "12627718bb45ddf58964d2160c899a39c8f02091f31c0fdc5d38ec7edff86e7b"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/REQUESTED": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/WHEEL": {
+      "executable": false,
+      "sha256": "b59a1e1a3b56c5645f769944ec4ddde3954f94b3509ef6ca8989f1ee0c00cbc0"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/direct_url.json": {
+      "executable": false,
+      "sha256": "e09aac7907064b834c6614d9c26c22094af1d4feddd31418d68c7755dacf055d"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/entry_points.txt": {
+      "executable": false,
+      "sha256": "d3ec81e9719faf1d4e30fc3fc6280fada9937308b93388d7e8be4476bcf43a85"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio-2.37.0.dist-info/top_level.txt": {
+      "executable": false,
+      "sha256": "89252373ec04c3ec5b313bcc3922a0f399f4f84eccb3ef8ca3814b302f89d983"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/__init__.py": {
+      "executable": false,
+      "sha256": "1172993082fa30b2d0fda32e5ce364c5548205c33d6da80db6ba9abb3c332f22"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/__main__.py": {
+      "executable": false,
+      "sha256": "b399e275bf70459e806e29874cf1d42eddec4d73f1e26a8d8a5ebb2891d9bdde"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/config": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/config/__init__.py": {
+      "executable": false,
+      "sha256": "f0d3a92f978fae48a2a096fd851070debc9d73888d664330a7b55d4253f88c37"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/config/extensions.py": {
+      "executable": false,
+      "sha256": "ffe8e97dd448f0fb442c47ea94a18464d8633b6ef2a7a4ee6767255057a1ce7f"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/config/extensions.pyi": {
+      "executable": false,
+      "sha256": "b0bac0fb0b74f643c704324fefdb46b44397ed74dc1048d1cc0ef43bc042b03d"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/config/plugins.py": {
+      "executable": false,
+      "sha256": "7e1e00899a1fe19fdc8698b18428b7ece1d912735a96de7cbfa0a9ae012694e1"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/config/plugins.pyi": {
+      "executable": false,
+      "sha256": "a731fca5a72a539ba576cbd839e7bf9e17761e4937991f15401b637959e49076"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/__init__.py": {
+      "executable": false,
+      "sha256": "3d29061fc2bbea7b525a1c0ce23ed6e3d52609265ffce19a4a5f5f35b40feee4"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/fetching.py": {
+      "executable": false,
+      "sha256": "afcd7206c24caa4c005de540b90b80cdb93d7ad5b14141147b8fff5148e94297"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/findlib.py": {
+      "executable": false,
+      "sha256": "66b86cd2b132a7ca7c89222e0a805ca34742681e5dc49559e25460bfcd92aa6d"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/format.py": {
+      "executable": false,
+      "sha256": "82541c24e64710e493deed2339adf7f19c49057fdd6847bac65efe50ac6e53a1"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/format.pyi": {
+      "executable": false,
+      "sha256": "e41645fb1c29e41986f02e5a85f2f8f33fdad8c213374e74f547fa7f5a61651c"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/imopen.py": {
+      "executable": false,
+      "sha256": "480e0e263f77074f421ec29220b747d70df37555af452a29356946952d1fe2dd"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/imopen.pyi": {
+      "executable": false,
+      "sha256": "f232c8dad2944ea15eefd99c730f797d10086a724f1e2ea0426cc1d829444a59"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/legacy_plugin_wrapper.py": {
+      "executable": false,
+      "sha256": "09819784963ed7c1e4558ab2ce57a933b35c67d54bbc18c58cd8fae07381a813"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/legacy_plugin_wrapper.pyi": {
+      "executable": false,
+      "sha256": "10d99db61fc0be9db24f3bb22271964f6417800bfbd91ac545de901fbd4b56a5"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/request.py": {
+      "executable": false,
+      "sha256": "b9d6ec7923ee54dbaff0001a9b68f943a50d5e7800855ab5e53da5d36d1a98a6"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/request.pyi": {
+      "executable": false,
+      "sha256": "8afa805ecdd47f186e5d07e0f2ab00b44572982b29a4fc1a773b45cd25e9200a"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/util.py": {
+      "executable": false,
+      "sha256": "9535493086f117ee9f227c741312ee09e30349531f49489273a59374fd1bb773"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/core/v3_plugin_api.py": {
+      "executable": false,
+      "sha256": "c3cc148e54fbfcde9a53be83606177b9b6187d41d3c9f4adbcae7fc68b192cf4"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/freeze.py": {
+      "executable": false,
+      "sha256": "862f4c359cfeae276040159c02a9ddf76b142de9369609814939aea2db7996eb"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/__init__.py": {
+      "executable": false,
+      "sha256": "192c6d8a8d298794073f66ac74bbf2cd6f2555f891a8e8a2f246aa62c04ef421"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/_bsdf.py": {
+      "executable": false,
+      "sha256": "6fe423919bf3f433c36f28222a179efb8ecb77678eab1a5811d6759a7ad13c9e"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/_dicom.py": {
+      "executable": false,
+      "sha256": "3475d41f47b48107d6a5bf1e7f1320e21747d0efed04f723b650fb0e3a6dbb9a"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/_freeimage.py": {
+      "executable": false,
+      "sha256": "183db966aaaf6c59c120b3d1607ad36f9a9b16cbd70552affea204df5dfd0faf"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/_swf.py": {
+      "executable": false,
+      "sha256": "921dc7daff7c6e01e955a80635b846528761d2cfb07a2112ada5faab33270f69"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/_tifffile.py": {
+      "executable": false,
+      "sha256": "27f8f6daa3332fc9514fce72906445186900e4b3d18b7614cfaeb0207e2ab7dd"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/bsdf.py": {
+      "executable": false,
+      "sha256": "b29212bcb2d51f7d7dc0327c62161cbc34da25ed9a704960592be0a8492977f8"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/dicom.py": {
+      "executable": false,
+      "sha256": "99060d6d3cae9b88d5863650f1353ee00e5cb07a507d3f814410423f97eee99b"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/example.py": {
+      "executable": false,
+      "sha256": "e0f39bfcb0d0b52c475b189f946a8628a28aae922da8b20541e53cc7bb6ba3e7"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/feisem.py": {
+      "executable": false,
+      "sha256": "00ac19bfb65a734fe0ae7afec27cd4ed1d197f629251ef75934e9ebcf6b5348f"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/ffmpeg.py": {
+      "executable": false,
+      "sha256": "37c42ad5353982bed4f4833e14212e33d548cb526ff3be4e0bf5e8ad2b6838f2"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/fits.py": {
+      "executable": false,
+      "sha256": "5e7966782efdb088883ddffb203c74e7ea77f9bdae9cee02551d27580038a61d"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/freeimage.py": {
+      "executable": false,
+      "sha256": "4aecd8b86bc2b592225c8af9d5d5914e5e42013cd152a6fca4d092220f5866ff"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/freeimagemulti.py": {
+      "executable": false,
+      "sha256": "ee35b79895fe6559c3a9edaf788bd4f703d8ff1d0404e98f28ff29a4fc513bf3"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/gdal.py": {
+      "executable": false,
+      "sha256": "af6531ecc41e1c252c99d93468610dcc65fc339842054ecd26899c7fa1bc1425"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/grab.py": {
+      "executable": false,
+      "sha256": "83a29b295414aae1eba3f056e877bb34d9a2bd557e52d72c089a03b77add972d"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/lytro.py": {
+      "executable": false,
+      "sha256": "577753a04f9e57a8cb86d69edbafee1c780ec7a3b52ec3a8d219bb9e7469b4c3"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/npz.py": {
+      "executable": false,
+      "sha256": "ed942bfb895010a6df8da17aace9a9abda508034d41ef9196bf347664256050a"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/opencv.py": {
+      "executable": false,
+      "sha256": "0b69c14101435eecfa2cec89d4fdfe4ba7bfee1fa92602e8c3b87bc384a2dad8"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/pillow.py": {
+      "executable": false,
+      "sha256": "e2c8ae47450435a75f420750db3e5b1565f8eb828cccc71fa8810a1010f3b7a3"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/pillow_info.py": {
+      "executable": false,
+      "sha256": "06de6226d427021ea619588f2318714503cd89da9acbdfba065780259921375c"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/pillow_legacy.py": {
+      "executable": false,
+      "sha256": "d2d824fbc6f981db858ef3503795a82bffbb11b549f62dfefe451585a44b5676"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/pillowmulti.py": {
+      "executable": false,
+      "sha256": "fb0b16a6ad23d965c381019bc94bb30a6c3b8aa483cfb7ba018a9886ce3a644f"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/pyav.py": {
+      "executable": false,
+      "sha256": "47fb2108cf6add056f74ab6e1f9de371fb4b7cd48bfb61b48c014aa425b14245"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/rawpy.py": {
+      "executable": false,
+      "sha256": "a37e16930a14d0b2e9343863da436e3d2f63bba7fb08137e8ca63d9f48cb783b"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/simpleitk.py": {
+      "executable": false,
+      "sha256": "95d4168e48824993e852737ceccb54a9120c31c20a9a4f1951ec83090867a46d"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/spe.py": {
+      "executable": false,
+      "sha256": "5325e01d957ede0c3053e4662548600e727ce37c2df47dd2dc58ecf387dacf7f"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/swf.py": {
+      "executable": false,
+      "sha256": "d01f5ff87179dbc39c1d74c81779e9b6848952ee06348774deb14b7c514e6859"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/tifffile.py": {
+      "executable": false,
+      "sha256": "9bcaa0372fa5264c07c0a932a77a599f6c58b27451c19f0554ca4cf8122ce9d2"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/plugins/tifffile_v3.py": {
+      "executable": false,
+      "sha256": "56cda7801069b54a09e90a53f448f235de3e76287ccf3184bdcab69913581578"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/py.typed": {
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/testing.py": {
+      "executable": false,
+      "sha256": "b6444fc596691baf2afcc008bb1f1613c41e29b85babaac33d57c20eca1fd4cb"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/typing.py": {
+      "executable": false,
+      "sha256": "aabbf216b548b36d5b642134c7cd3697547ec425780e508d693ccf8891196f37"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/v2.py": {
+      "executable": false,
+      "sha256": "d4a279cfc262da79c0772fcadef229cac1b62a0eeb21c3e269d346d69c0ac7e1"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/v2.pyi": {
+      "executable": false,
+      "sha256": "44e6b36f0bb5ad224b05a12d5e6506da84fd04cafb665cb25b6eadc20156c791"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/v3.py": {
+      "executable": false,
+      "sha256": "644d0894444f4ffe30af262a50e0f8f8b2dce9d5690d95d5e8de89110b5b3224"
+    },
+    "skills/robot-skill-runtime/vendor/python_deps/imageio/v3.pyi": {
+      "executable": false,
+      "sha256": "02d2cfd085aa4beb17d6a0f21cf76308222c286c17539cf8d57397cd48f6a464"
+    },
+    "skills/robot-skill-runtime/vendor/rax": {
+      "directory": true
+    },
+    "skills/robot-skill-runtime/vendor/rax/LICENSE": {
+      "executable": false,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    "skills/robot-skill-runtime/vendor/rax/runtime.py": {
+      "executable": false,
+      "sha256": "0d64503e6286457fc2d4a7c973058dc245ebbda61b04cc3d2f2701db78c5d247"
+    },
+    "skills/robot-skill-runtime/vendor/requirements.txt": {
+      "executable": false,
+      "sha256": "840cef0553b52d14ca332041bd9c329833a19ca924c41deb8187f45dd923e9db"
+    },
+    "skills/robot-task-harness": {
+      "directory": true
+    },
+    "skills/robot-task-harness/SKILL.md": {
+      "executable": false,
+      "sha256": "99858fff80e6dd247a537ab22221503595e64f5b3c2dcb12db1e3b22f9660be2"
+    },
+    "skills/robot-task-harness/task_harness.py": {
+      "executable": false,
+      "sha256": "2f16aabfcd19b229668d8794b86a20d6dad07e9d5ee646890f1177f540512d87"
+    },
+    "skills/robot-task-harness/tests": {
+      "directory": true
+    },
+    "skills/robot-task-harness/tests/test_lifecycle.py": {
+      "executable": false,
+      "sha256": "66f5a8e8e29f2d945160ebfa84a6754f9cc93be35e16156159fc0c0261dfc939"
+    },
+    "skills/update_index.py": {
+      "executable": false,
+      "sha256": "08259d6ffd7073b9844a7efbffa8a19c8dc20343bd388d023253f7483ab21e0a"
+    },
+    "work": {
+      "directory": true
+    }
+  }
+}

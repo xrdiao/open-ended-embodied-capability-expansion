@@ -1,0 +1,51 @@
+{
+  "scope": "component",
+  "provides": [
+    "instantaneous_xyz_scan_odometry",
+    "translation_degeneracy_screen",
+    "scan_odom_epoch_signal"
+  ],
+  "requires": [
+    "calibrated_sensor_extrinsics",
+    "source_stamped_xyz_point_clouds",
+    "kiss_icp_cpu_bindings"
+  ],
+  "validated": [
+    {
+      "condition": "The public Python entry imported from isolated dependencies and registered thirty-five of thirty-six frames after anchoring on a feature-rich sparse synthetic scan sequence.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "bab7b1964457fa0f1b8f7bc69b33c31ed60c1fcf1de457cb9c242da6929ab01e",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "Constructed Go2 message fixtures exercised raw XYZ decoding, wrong-frame rejection and re-anchoring after loss of usable source feedback.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "bab7b1964457fa0f1b8f7bc69b33c31ed60c1fcf1de457cb9c242da6929ab01e",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "A pair of hash-verified onboard camera frames showed improved held-out geometric alignment. This does not establish drift on sequential onboard LiDAR.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "bab7b1964457fa0f1b8f7bc69b33c31ed60c1fcf1de457cb9c242da6929ab01e",
+      "task": "go2-embodied-ladder-009"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "A corridor has no axial geometric constraint.",
+      "observed_effect": "The detector rejected the full sequence without emitting pose estimates.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "Source timing is interrupted or usable frames are absent for too long.",
+      "observed_effect": "The public entry changes the estimation epoch. Previously projected map coordinates require a fresh anchor.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json"
+    }
+  ],
+  "open_gaps": []
+}

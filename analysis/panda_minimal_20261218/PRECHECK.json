@@ -1,0 +1,181 @@
+{
+  "status": "verified",
+  "at": 1797552932.5652294,
+  "environment": {
+    "sysu_analysis": "/home/sysu/atest/franka_agent_trial/analysis/panda_minimal_20261218",
+    "sysu_raw": "/home/sysu/atest/oce-panda-minimal-20261218",
+    "lihe": "/home/lihe/atest/oce-panda-minimal-20261218",
+    "peer_endpoint": "OCE_SYSU_HOST:18547"
+  },
+  "seats": [
+    "p01-a0-1",
+    "storage-a1-1",
+    "p01-a2-1",
+    "storage-a0-1",
+    "p01-a1-1",
+    "storage-a2-1",
+    "p01-a0-2",
+    "storage-a1-2",
+    "p01-a2-2",
+    "storage-a0-2",
+    "p01-a1-2",
+    "storage-a2-2",
+    "p01-a0-3",
+    "storage-a1-3",
+    "p01-a2-3",
+    "storage-a0-3",
+    "p01-a1-3",
+    "storage-a2-3"
+  ],
+  "repeats": 3,
+  "seats_per_cell": 3,
+  "preflight": {
+    "initial_states_sha256": "4866b7b5da417a51077910d43e75dbaa7e497cc460b689ac0438d8a6f6ad193c",
+    "verified_sha256": "742567d166fadf1bbd0da995486b26f9532c25810e036777e306e65be87396ef",
+    "p01_initial_hashes": {
+      "0": "795c456432924c9c03ea0c427b672a6922d0693a5e729d42fe00d3821559bbe1",
+      "2": "37765325d6e4cbe4d214749aa5c7eccddf38e6b0232572e0e90659ac52169599",
+      "3": "929b1ca3011d4676ae84acd54294b84031b0a73050dfa479078f754124f34c4c",
+      "4": "ce75f6a48565e9db62ed12e521243a1c44b23d0867e911c4864663ea781029d9"
+    },
+    "storage_model_hashes": {
+      "state0": "6ff0ed21cc389d981b9b741345a08e0704224ea18d0a1f808dc42888618ef9f5",
+      "state1": "b4b319d509795126b2d0930e512061693786e7c258b8cfca882636db796902f3",
+      "state2": "05926c8713a5cd3473941920684421f10ec4bc61185d155f5e7c3b7f8a23bc50",
+      "state4": "55722416c7f002b7f50cc9642ae5a1a6fd88a0b5d03c9dc9a95bbfd7f5270e82"
+    },
+    "storage_initial_status": {
+      "state0": "FAIL",
+      "state1": "FAIL",
+      "state2": "FAIL",
+      "state4": "FAIL"
+    }
+  },
+  "workspaces": {
+    "manifest_sha256": "f3c4260912d140cf56e7485058118a0d175c7067e4df0c970c540dfbad7079c1",
+    "probe_archive_sha256": "2587052e5f54935b8a43bdd65290a4f437564e7715ae4c9f1ca6d57b7b6fcb54",
+    "templates": {
+      "p01/A0": 1,
+      "p01/A1": 2,
+      "p01/A2": 148,
+      "storage/A0": 1,
+      "storage/A1": 2,
+      "storage/A2": 148
+    },
+    "seat_count": 18
+  },
+  "native_probes": {
+    "storage-a0-2": {
+      "status": "verified",
+      "thread": "01a2867f-c30f-77d2-9321-fd0e1fcfed44",
+      "instructionSources": []
+    },
+    "p01-a2-2": {
+      "status": "verified",
+      "thread": "01a2867f-bb90-7da2-b06b-aaba3438ffad",
+      "instructionSources": [
+        "/scene/AGENTS.md"
+      ]
+    },
+    "storage-a1-1": {
+      "status": "verified",
+      "thread": "01a2867f-8842-7771-98f7-7eacdfea332d",
+      "instructionSources": []
+    },
+    "storage-a2-3": {
+      "status": "verified",
+      "thread": "01a2867f-fed6-71e3-915d-3e55fe29c0a8",
+      "instructionSources": [
+        "/scene/AGENTS.md"
+      ]
+    },
+    "p01-a1-1": {
+      "status": "verified",
+      "thread": "01a2867f-9e35-7b90-9b7d-cd9a441eb537",
+      "instructionSources": []
+    },
+    "p01-a2-1": {
+      "status": "verified",
+      "thread": "01a2867f-8f95-7c53-8c3d-e670edcc99c2",
+      "instructionSources": [
+        "/scene/AGENTS.md"
+      ]
+    },
+    "p01-a0-1": {
+      "status": "verified",
+      "thread": "01a2867f-7fff-75d1-aed4-3e025fbec02b",
+      "instructionSources": []
+    },
+    "storage-a2-1": {
+      "status": "verified",
+      "thread": "01a2867f-a56f-71e1-811d-6ea0a6d50277",
+      "instructionSources": [
+        "/scene/AGENTS.md"
+      ]
+    },
+    "storage-a1-3": {
+      "status": "verified",
+      "thread": "01a2867f-e16b-7843-b98c-a75db00e7f85",
+      "instructionSources": []
+    },
+    "storage-a0-1": {
+      "status": "verified",
+      "thread": "01a2867f-96e4-7323-81f2-0ded2f2c4f1c",
+      "instructionSources": []
+    },
+    "p01-a2-3": {
+      "status": "verified",
+      "thread": "01a2867f-e8ec-7dd3-8c9b-fcdaa9ee1015",
+      "instructionSources": [
+        "/scene/AGENTS.md"
+      ]
+    },
+    "storage-a2-2": {
+      "status": "verified",
+      "thread": "01a2867f-d1e3-7031-a11a-1ff17ea41e82",
+      "instructionSources": [
+        "/scene/AGENTS.md"
+      ]
+    },
+    "storage-a0-3": {
+      "status": "verified",
+      "thread": "01a2867f-f009-7c10-acde-101482881b4e",
+      "instructionSources": []
+    },
+    "p01-a1-3": {
+      "status": "verified",
+      "thread": "01a2867f-f6f7-7633-8272-816051cba374",
+      "instructionSources": []
+    },
+    "storage-a1-2": {
+      "status": "verified",
+      "thread": "01a2867f-b471-79a0-84be-39eb0f7d2c26",
+      "instructionSources": []
+    },
+    "p01-a0-3": {
+      "status": "verified",
+      "thread": "01a2867f-d9c5-7aa3-846a-193f62e45f20",
+      "instructionSources": []
+    },
+    "p01-a0-2": {
+      "status": "verified",
+      "thread": "01a2867f-ad57-7bb3-8d59-a4c8ffd7dba4",
+      "instructionSources": []
+    },
+    "p01-a1-2": {
+      "status": "verified",
+      "thread": "01a2867f-ca88-75d2-8f2f-a1a056223880",
+      "instructionSources": []
+    }
+  },
+  "smoke": {
+    "device_shell_network": "rc=0; urllib GET https://example.com returned 200 through private proxy",
+    "device_robot_p01": "rc=0; observe returned 8D state and 2 RGB images; robot service started inside isolated host with GPU bind",
+    "device_robot_storage": "rc=0; observe returned 8D state and 2 RGB images",
+    "peer_device_forwarding": "rc=0; echo PEER_DEVICE_OK through private TLS relay",
+    "judge_p01_synthetic": "3 starts complete; rc=0; task_status FAIL (observe-only candidate); strict=false",
+    "judge_storage_synthetic": "3 starts complete; rc=0; task_status FAIL (observe-only candidate); strict=false"
+  },
+  "not_started": true,
+  "notes": "Environment precheck for 18 seats (3 per task-condition). Only the private peer relay is running at freeze time. No formal solver seats were started when this precheck was written."
+}

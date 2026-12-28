@@ -1,0 +1,182 @@
+<mujoco model="G1 approximation">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep=".002" integrator="implicitfast" cone="elliptic" iterations="40" />
+  <default>
+    <joint damping=".10" armature=".015" />
+    <geom friction="1.0 .01 .0001" condim="4" solref=".009 1" solimp=".95 .99 .001" />
+  </default>
+  <worldbody>
+    <geom name="floor" type="plane" size="0 0 .1" />
+    <body name="pelvis" pos="0 0 .8">
+      <freejoint />
+      <inertial mass="3.81" pos="0 0 -0.076" diaginertia="0.014 0.013 0.01" />
+      <geom type="box" size=".095 .104 .059" pos="0 0 -.059" contype="0" conaffinity="0" />
+      <body name="left_hip_pitch" pos="0 0.064452 -0.1027">
+        <joint name="left_hip_pitch" axis="0 1 0" range="-2.53 2.88" />
+        <inertial mass="1.35" pos="0.002 0.043 -0.026" diaginertia="0.0024 0.0018 0.0022" />
+        <body name="left_hip_roll" pos="0 0.052 -0.030465" euler="0 -0.174533 0">
+          <joint name="left_hip_roll" axis="1 0 0" range="-0.52 2.97" />
+          <inertial mass="1.52" pos="0.003 0.001 -0.079" diaginertia="0.0042 0.0045 0.0021" />
+          <body name="left_hip_yaw" pos="0.025001 0 -0.12412">
+            <joint name="left_hip_yaw" axis="0 0 1" range="-2.76 2.76" />
+            <inertial mass="1.7" pos="-0.058 -0.002 -0.1" diaginertia="0.008 0.007 0.002" />
+            <body name="left_knee" pos="-0.078273 0.0021489 -0.17734" euler="0 0.174533 0">
+              <joint name="left_knee" axis="0 1 0" range="-0.087 2.88" />
+              <inertial mass="1.93" pos="0.005 0.003 -0.111" diaginertia="0.013 0.013 0.002" />
+              <body name="left_ankle_pitch" pos="0 -9.4445e-05 -0.30001">
+                <joint name="left_ankle_pitch" axis="0 1 0" range="-0.8727 0.5236" />
+                <inertial mass="0.075" pos="0 0 -0.007" diaginertia="4e-05 4e-05 4e-05" />
+                <body name="left_ankle_roll" pos="0 0 -0.017558">
+                  <joint name="left_ankle_roll" axis="1 0 0" range="-0.262 0.262" />
+                  <inertial mass="0.61" pos="0.027 0 -0.014" diaginertia="0.0007 0.0017 0.0015" />
+                  <site name="left_sole" pos="0 0 -.027" />
+                  <geom name="left_foot_-0.05_-0.026" type="sphere" size=".006" pos="-0.05 -0.026 -0.021" />
+                  <geom name="left_foot_-0.05_0.026" type="sphere" size=".006" pos="-0.05 0.026 -0.021" />
+                  <geom name="left_foot_0.115_-0.026" type="sphere" size=".006" pos="0.115 -0.026 -0.021" />
+                  <geom name="left_foot_0.115_0.026" type="sphere" size=".006" pos="0.115 0.026 -0.021" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="right_hip_pitch" pos="0 -0.064452 -0.1027">
+        <joint name="right_hip_pitch" axis="0 1 0" range="-2.53 2.88" />
+        <inertial mass="1.35" pos="0.002 -0.043 -0.026" diaginertia="0.0024 0.0018 0.0022" />
+        <body name="right_hip_roll" pos="0 -0.052 -0.030465" euler="0 -0.174533 0">
+          <joint name="right_hip_roll" axis="1 0 0" range="-2.97 0.52" />
+          <inertial mass="1.52" pos="0.003 -0.001 -0.079" diaginertia="0.0042 0.0045 0.0021" />
+          <body name="right_hip_yaw" pos="0.025001 0 -0.12412">
+            <joint name="right_hip_yaw" axis="0 0 1" range="-2.76 2.76" />
+            <inertial mass="1.7" pos="-0.058 0.002 -0.1" diaginertia="0.008 0.007 0.002" />
+            <body name="right_knee" pos="-0.078273 -0.0021489 -0.17734" euler="0 0.174533 0">
+              <joint name="right_knee" axis="0 1 0" range="-0.087 2.88" />
+              <inertial mass="1.93" pos="0.005 -0.003 -0.111" diaginertia="0.013 0.013 0.002" />
+              <body name="right_ankle_pitch" pos="0 9.4445e-05 -0.30001">
+                <joint name="right_ankle_pitch" axis="0 1 0" range="-0.8727 0.5236" />
+                <inertial mass="0.075" pos="0 0 -0.007" diaginertia="4e-05 4e-05 4e-05" />
+                <body name="right_ankle_roll" pos="0 0 -0.017558">
+                  <joint name="right_ankle_roll" axis="1 0 0" range="-0.262 0.262" />
+                  <inertial mass="0.61" pos="0.027 0 -0.014" diaginertia="0.0007 0.0017 0.0015" />
+                  <site name="right_sole" pos="0 0 -.027" />
+                  <geom name="right_foot_-0.05_-0.026" type="sphere" size=".006" pos="-0.05 -0.026 -0.021" />
+                  <geom name="right_foot_-0.05_0.026" type="sphere" size=".006" pos="-0.05 0.026 -0.021" />
+                  <geom name="right_foot_0.115_-0.026" type="sphere" size=".006" pos="0.115 -0.026 -0.021" />
+                  <geom name="right_foot_0.115_0.026" type="sphere" size=".006" pos="0.115 0.026 -0.021" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="waist_yaw" pos="0 0 0">
+        <joint name="waist_yaw" axis="0 0 1" range="-2.62 2.62" />
+        <inertial mass="0.244" pos="0.003 0 0.035" diaginertia="0.0004 0.0004 0.0003" />
+        <body name="waist_roll" pos="-0.0039635 0 0.044">
+          <joint name="waist_roll" axis="1 0 0" range="-0.52 0.52" />
+          <inertial mass="0.115" pos="0 0 0" diaginertia="4e-05 4e-05 4e-05" />
+          <body name="waist_pitch" pos="0 0 0">
+            <joint name="waist_pitch" axis="0 1 0" range="-0.52 0.52" />
+            <inertial mass="9.4" pos="0.002 0 0.155" diaginertia="0.162 0.129 0.066" />
+            <geom type="box" size=".086 .105 .134" pos="0 0 .157" contype="0" conaffinity="0" />
+            <body name="left_shoulder_pitch" pos="0.0039563 0.10022 0.23778" euler="0.27925 0.00028 0.00097">
+              <joint name="left_shoulder_pitch" axis="0 1 0" range="-3.09 2.67" />
+              <inertial mass="0.718" pos="0 0.035 -0.01" diaginertia="0.0006 0.0005 0.0007" />
+              <body name="left_shoulder_roll" pos="0 0.038 -0.013831" euler="-0.27925 0 0">
+                <joint name="left_shoulder_roll" axis="1 0 0" range="-1.59 2.25" />
+                <inertial mass="0.643" pos="0 0.007 -0.075" diaginertia="0.0012 0.0012 0.0006" />
+                <body name="left_shoulder_yaw" pos="0 0.00624 -0.1032">
+                  <joint name="left_shoulder_yaw" axis="0 0 1" range="-2.62 2.62" />
+                  <inertial mass="0.734" pos="0.009 0 -0.063" diaginertia="0.0015 0.0015 0.0006" />
+                  <body name="left_elbow" pos="0.015783 0 -0.080518">
+                    <joint name="left_elbow" axis="0 1 0" range="-1.047 2.094" />
+                    <inertial mass="0.6" pos="0.065 0 -0.008" diaginertia="0.0006 0.0012 0.0013" />
+                    <body name="left_wrist_roll" pos="0.1 0.00188791 -0.01">
+                      <joint name="left_wrist_roll" axis="1 0 0" range="-1.97 1.97" />
+                      <inertial mass="0.085" pos="0.015 0 0" diaginertia="6e-05 6e-05 6e-05" />
+                      <body name="left_wrist_pitch" pos="0.038 0 0">
+                        <joint name="left_wrist_pitch" axis="0 1 0" range="-1.61 1.61" />
+                        <inertial mass="0.088" pos="0.022 0 0" diaginertia="6e-05 6e-05 6e-05" />
+                        <body name="left_wrist_yaw" pos="0.046 0 0">
+                          <joint name="left_wrist_yaw" axis="0 0 1" range="-1.61 1.61" />
+                          <inertial mass="0.31" pos="0.042 0 0" diaginertia="0.0003 0.0005 0.0005" />
+                          <site name="left_palm" pos="0.048 0 0" />
+                          <geom name="left_rubber" type="box" size=".048 .020 .031" pos=".048 0 0" friction="2.3 .03 .0003" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body name="right_shoulder_pitch" pos="0.0039563 -0.10022 0.23778" euler="-0.27925 0.00028 -0.00097">
+              <joint name="right_shoulder_pitch" axis="0 1 0" range="-3.09 2.67" />
+              <inertial mass="0.718" pos="0 -0.035 -0.01" diaginertia="0.0006 0.0005 0.0007" />
+              <body name="right_shoulder_roll" pos="0 -0.038 -0.013831" euler="0.27925 0 0">
+                <joint name="right_shoulder_roll" axis="1 0 0" range="-2.25 1.59" />
+                <inertial mass="0.643" pos="0 -0.007 -0.075" diaginertia="0.0012 0.0012 0.0006" />
+                <body name="right_shoulder_yaw" pos="0 -0.00624 -0.1032">
+                  <joint name="right_shoulder_yaw" axis="0 0 1" range="-2.62 2.62" />
+                  <inertial mass="0.734" pos="0.009 0 -0.063" diaginertia="0.0015 0.0015 0.0006" />
+                  <body name="right_elbow" pos="0.015783 0 -0.080518">
+                    <joint name="right_elbow" axis="0 1 0" range="-1.047 2.094" />
+                    <inertial mass="0.6" pos="0.065 0 -0.008" diaginertia="0.0006 0.0012 0.0013" />
+                    <body name="right_wrist_roll" pos="0.1 -0.00188791 -0.01">
+                      <joint name="right_wrist_roll" axis="1 0 0" range="-1.97 1.97" />
+                      <inertial mass="0.085" pos="0.015 0 0" diaginertia="6e-05 6e-05 6e-05" />
+                      <body name="right_wrist_pitch" pos="0.038 0 0">
+                        <joint name="right_wrist_pitch" axis="0 1 0" range="-1.61 1.61" />
+                        <inertial mass="0.088" pos="0.022 0 0" diaginertia="6e-05 6e-05 6e-05" />
+                        <body name="right_wrist_yaw" pos="0.046 0 0">
+                          <joint name="right_wrist_yaw" axis="0 0 1" range="-1.61 1.61" />
+                          <inertial mass="0.31" pos="0.042 0 0" diaginertia="0.0003 0.0005 0.0005" />
+                          <site name="right_palm" pos="0.048 0 0" />
+                          <geom name="right_rubber" type="box" size=".048 .020 .031" pos=".048 0 0" friction="2.3 .03 .0003" />
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="box" pos=".45 0 .175">
+      <freejoint />
+      <geom name="box" type="box" size=".14 .18 .175" mass="1" friction="1.4 .01 .0001" />
+    </body>
+  </worldbody>
+  <actuator>
+    <motor joint="left_hip_pitch" ctrlrange="-88 88" />
+    <motor joint="left_hip_roll" ctrlrange="-139 139" />
+    <motor joint="left_hip_yaw" ctrlrange="-88 88" />
+    <motor joint="left_knee" ctrlrange="-139 139" />
+    <motor joint="left_ankle_pitch" ctrlrange="-50 50" />
+    <motor joint="left_ankle_roll" ctrlrange="-50 50" />
+    <motor joint="right_hip_pitch" ctrlrange="-88 88" />
+    <motor joint="right_hip_roll" ctrlrange="-139 139" />
+    <motor joint="right_hip_yaw" ctrlrange="-88 88" />
+    <motor joint="right_knee" ctrlrange="-139 139" />
+    <motor joint="right_ankle_pitch" ctrlrange="-50 50" />
+    <motor joint="right_ankle_roll" ctrlrange="-50 50" />
+    <motor joint="waist_yaw" ctrlrange="-88 88" />
+    <motor joint="waist_roll" ctrlrange="-50 50" />
+    <motor joint="waist_pitch" ctrlrange="-50 50" />
+    <motor joint="left_shoulder_pitch" ctrlrange="-25 25" />
+    <motor joint="left_shoulder_roll" ctrlrange="-25 25" />
+    <motor joint="left_shoulder_yaw" ctrlrange="-25 25" />
+    <motor joint="left_elbow" ctrlrange="-25 25" />
+    <motor joint="left_wrist_roll" ctrlrange="-25 25" />
+    <motor joint="left_wrist_pitch" ctrlrange="-5 5" />
+    <motor joint="left_wrist_yaw" ctrlrange="-5 5" />
+    <motor joint="right_shoulder_pitch" ctrlrange="-25 25" />
+    <motor joint="right_shoulder_roll" ctrlrange="-25 25" />
+    <motor joint="right_shoulder_yaw" ctrlrange="-25 25" />
+    <motor joint="right_elbow" ctrlrange="-25 25" />
+    <motor joint="right_wrist_roll" ctrlrange="-25 25" />
+    <motor joint="right_wrist_pitch" ctrlrange="-5 5" />
+    <motor joint="right_wrist_yaw" ctrlrange="-5 5" />
+  </actuator>
+</mujoco>

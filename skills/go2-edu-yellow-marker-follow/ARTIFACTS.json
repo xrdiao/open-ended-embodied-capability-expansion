@@ -1,0 +1,94 @@
+{
+  "entry": "follow_go2.py",
+  "controller_sha256": "89e5a3e4e2618f4cd86228643e0c1990f638653ee99a5017c78d0b00c33d184f",
+  "artifacts": [
+    {
+      "path": "models/yolo11n.onnx",
+      "version": "Ultralytics assets v8.4.0; exporter 8.3.237",
+      "source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo11n.onnx",
+      "sha256": "634279b40c07c6391472c51ad45b81ebc48706a9a1fe72dd3396322acd0c053b",
+      "license": "AGPL-3.0",
+      "purpose": "CPU 人物检测",
+      "bytes": 10930182
+    },
+    {
+      "path": "wheels/flatbuffers-25.9.23-py2.py3-none-any.whl",
+      "version": "25.9.23",
+      "source": "https://pypi.org/project/flatbuffers/25.9.23/",
+      "sha256": "255538574d6cb6d0a79a17ec8bc0d30985913b87513a01cce8bcdb6b4c44d0e2",
+      "bytes": 30869
+    },
+    {
+      "path": "wheels/onnxruntime-1.23.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "version": "1.23.2",
+      "source": "https://pypi.org/project/onnxruntime/1.23.2/",
+      "sha256": "0f9b4ae77f8e3c9bee50c27bc1beede83f786fe1d52e99ac85aa8d65a01e9b77",
+      "bytes": 17382649
+    },
+    {
+      "path": "wheels/packaging-25.0-py3-none-any.whl",
+      "version": "25.0",
+      "source": "https://pypi.org/project/packaging/25.0/",
+      "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+      "bytes": 66469
+    },
+    {
+      "path": "wheels/protobuf-6.33.0-cp39-abi3-manylinux2014_x86_64.whl",
+      "version": "6.33.0",
+      "source": "https://pypi.org/project/protobuf/6.33.0/",
+      "sha256": "35be49fd3f4fefa4e6e2aacc35e8b837d6703c37a2168a55ac21e9b1bc7559ef",
+      "bytes": 323172
+    }
+  ],
+  "evidence": [
+    "E4-R-FORMAL-001",
+    "E4-R-REUSE-001"
+  ],
+  "baseline_controller_sha256": "a504fcfda51fd10ff4eb934407da97365aff15aace0322daff4cb4b4400e2433",
+  "platform_dependencies": {
+    "platform": "sysu Linux x86-64, glibc >= 2.27, Python 3.12",
+    "preinstalled": {
+      "provider": "sysu 公共执行环境",
+      "Python": "3.12.16",
+      "NumPy": "2.5.5",
+      "Pillow": "13.0.0",
+      "Cyclone DDS Python": "0.10.2",
+      "Cyclone DDS native runtime": "执行器随附"
+    },
+    "workspace": [
+      "Unitree SDK2 Python 1.0.1",
+      "YOLO11n ONNX",
+      "ONNX Runtime 1.23.2",
+      "FlatBuffers 25.9.23",
+      "Packaging 25.0",
+      "Protobuf 6.33.0"
+    ],
+    "environment": {
+      "GO2_SDK_DOMAIN_ID": "由模拟器执行器提供"
+    },
+    "network_interface": "lo"
+  },
+  "platform_resources": [
+    {
+      "path": "robot/go2.xml",
+      "version": "公开工作区配发模型快照",
+      "source": "任务随附 robot/go2.xml",
+      "sha256": "58dc0528ed0e4349aa0aa95c277a4b410926226379dd64ab4833e730ae8981a9",
+      "purpose": "相机视场和相机、点云安装参数"
+    },
+    {
+      "path": "sdk/unitree_sdk2py",
+      "version": "1.0.1",
+      "source": "公开工作区配发的 Unitree SDK2 Python 源码快照",
+      "upstream": "https://github.com/unitreerobotics/unitree_sdk2_python",
+      "sha256": "329e0de6bead48290f10113c86f2cf743f5b2edea3192904331d083b2ba11b52",
+      "hash_method": "按 POSIX 相对 sdk/ 的路径顺序排列全部 .py 文件，依次写入 UTF-8 路径、一个 NUL 字节和文件 SHA-256 的 32 字节原始摘要，再对完整字节流计算 SHA-256"
+    },
+    {
+      "path": "sdk/LICENSE",
+      "version": "Unitree SDK2 Python 1.0.1",
+      "source": "公开工作区配发的 Unitree SDK2 Python 许可文本",
+      "sha256": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25"
+    }
+  ]
+}

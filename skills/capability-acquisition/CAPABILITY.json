@@ -1,0 +1,31 @@
+{
+  "scope": "component",
+  "provides": [
+    "external_capability_acquisition",
+    "candidate_compatibility_comparison",
+    "independent_capability_effect_verification"
+  ],
+  "requires": [
+    "authorized_candidate_access",
+    "observable_effect_contract",
+    "execution_evidence_access"
+  ],
+  "validated": [
+    {
+      "condition": "The written procedure was reapplied to a separate software capability. Candidate compatibility was checked, a pinned external implementation was installed and invoked, and an observed failure was corrected with a small adapter and verified.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "50b80f41c198ab9995ff010773cd0010b0731818c1b2a3d0798840004d75d4bf",
+      "task": "go2-embodied-ladder-009"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "A convenience interface returns payload from incomplete input.",
+      "observed_effect": "Return values alone did not verify completeness. A dedicated status check plus a truncated input fixture exposed the gap.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json"
+    }
+  ],
+  "open_gaps": []
+}

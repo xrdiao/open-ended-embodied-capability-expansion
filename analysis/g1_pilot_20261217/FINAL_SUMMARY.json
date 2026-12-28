@@ -1,0 +1,57 @@
+{
+  "scope": "G1 minimal three-condition ablation; one task, two frozen starts, three target seats per condition",
+  "counts": {
+    "target_seats": 9,
+    "attempts": 10,
+    "valid_formal": 9,
+    "facility_missing": 1,
+    "passed_both_starts": 8,
+    "failed_both_starts": 1,
+    "valid_starts": 18,
+    "passed_starts": 16,
+    "failed_starts": 2
+  },
+  "conditions": {
+    "A0": {
+      "target_seats": 3,
+      "attempts": 3,
+      "valid_formal": 3,
+      "passed_both_starts": 3,
+      "failed_method": 0,
+      "facility_missing": 0
+    },
+    "A1": {
+      "target_seats": 3,
+      "attempts": 4,
+      "valid_formal": 3,
+      "passed_both_starts": 2,
+      "failed_method": 1,
+      "facility_missing": 1
+    },
+    "A2": {
+      "target_seats": 3,
+      "attempts": 3,
+      "valid_formal": 3,
+      "passed_both_starts": 3,
+      "failed_method": 0,
+      "facility_missing": 0
+    }
+  },
+  "safety_statuses": [
+    "NOT_FULLY_EVALUATED"
+  ],
+  "checks": {
+    "acceptance_sha256": "7dd29afd2bda58e42d011799a5fabc9b9433db69dd2b3d6f3fc81a616d1b5c0c",
+    "raw_result_files_compared": 18,
+    "raw_results_match_acceptance": true,
+    "report_verdicts": [
+      "consistent"
+    ]
+  },
+  "notes": [
+    "Original a1-1 facility missing is preserved separately and is not in the valid denominator.",
+    "a1-1-r1 is the A1 target-seat replacement and is counted as a method failure.",
+    "A0-1 is the original v1 pass and was not retested.",
+    "All safety_status values are NOT_FULLY_EVALUATED."
+  ]
+}

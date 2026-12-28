@@ -1,0 +1,4806 @@
+{
+  "created_at_utc": "2026-12-13T23:36:14.144459+00:00",
+  "protocol_sha256": "6ab5cdf3f51d567c95ed5e28dcf0e85d5993589beef0cd27d86901eac612cc6c",
+  "score_change": false,
+  "threshold_change": false,
+  "physics_steps_executed": 0,
+  "initialization_note": "Recovery.place performs 1000 settling integration steps before resetting time to zero and constructing Recovery; those existing initialization steps precede the archived trace. This audit ran no integration.",
+  "checks": {
+    "formal_g1_runs": 32,
+    "total_ground_peaks_after_control": 32,
+    "nonfoot_ground_peaks_after_control": 32,
+    "runs_with_post_control_overload": 32,
+    "runs_with_before_control_overload": 0,
+    "protocol_unchanged": true
+  },
+  "g1_load_timing": [
+    {
+      "batch": "E3",
+      "chain": "CHECK",
+      "phase": "preflight",
+      "run_id": "practice_20261213T002007446700Z",
+      "first_control_s": null,
+      "recording_start_s": 0.0,
+      "recording_end_s": 1.6600000000000013,
+      "total_ground_peak": {
+        "value_N": 344.7605702077218,
+        "value_BW": 1.000901312486153,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 320.60887956393253,
+        "value_BW": 0.9307846548603593,
+        "sim_s": 1.6100000000000012,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 320.60887956393253
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "supine",
+      "run_id": "formal_20261213T004642267558Z",
+      "first_control_s": 2.409999999999956,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.320000000001452,
+      "total_ground_peak": {
+        "value_N": 5130.822740627589,
+        "value_BW": 14.895691848211628,
+        "sim_s": 5.1899999999996504,
+        "relative_to_first_control_s": 2.7799999999996943,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 5130.822740627589,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4964.093827314626,
+        "value_BW": 14.411648130382213,
+        "sim_s": 5.1899999999996504,
+        "relative_to_first_control_s": 2.7799999999996943,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 4964.093827314626,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 23,
+      "post_control_overload_samples": 23,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0799999999998824,
+          "end_s": 3.09999999999988,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.4599999999998405,
+          "end_s": 3.4799999999998383,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.519999999999834,
+          "end_s": 3.529999999999833,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.619999999999823,
+          "end_s": 3.619999999999823,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.439999999999733,
+          "end_s": 4.439999999999733,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.159999999999654,
+          "end_s": 5.199999999999649,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 5.239999999999645,
+          "end_s": 5.259999999999643,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 5.349999999999633,
+          "end_s": 5.349999999999633,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.999999999999561,
+          "end_s": 6.019999999999559,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 7.699999999999374,
+          "end_s": 7.699999999999374,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "prone",
+      "run_id": "formal_20261213T004659761385Z",
+      "first_control_s": 2.349999999999963,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.270000000001435,
+      "total_ground_peak": {
+        "value_N": 2921.78992694466,
+        "value_BW": 8.482476319509901,
+        "sim_s": 3.6599999999998185,
+        "relative_to_first_control_s": 1.3099999999998557,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2921.78992694466,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2921.78992694466,
+        "value_BW": 8.482476319509901,
+        "sim_s": 3.6599999999998185,
+        "relative_to_first_control_s": 1.3099999999998557,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2921.78992694466,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.019999999999889,
+          "end_s": 3.029999999999888,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.6599999999998185,
+          "end_s": 3.6699999999998174,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.709999999999813,
+          "end_s": 3.7699999999998064,
+          "span_s": 0.05999999999999339,
+          "samples": 7
+        },
+        {
+          "start_s": 4.619999999999713,
+          "end_s": 4.619999999999713,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "side",
+      "run_id": "formal_20261213T004717180933Z",
+      "first_control_s": 2.3699999999999606,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.270000000001435,
+      "total_ground_peak": {
+        "value_N": 1549.0982425904483,
+        "value_BW": 4.497307981723617,
+        "sim_s": 3.3599999999998515,
+        "relative_to_first_control_s": 0.989999999999891,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1549.0982425904483,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1549.0982425904483,
+        "value_BW": 4.497307981723617,
+        "sim_s": 3.3599999999998515,
+        "relative_to_first_control_s": 0.989999999999891,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1549.0982425904483,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 10,
+      "post_control_overload_samples": 10,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.8799999999999044,
+          "end_s": 2.8899999999999033,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 2.9499999999998967,
+          "end_s": 2.9599999999998956,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.3599999999998515,
+          "end_s": 3.3799999999998493,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.619999999999823,
+          "end_s": 3.619999999999823,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.149999999999765,
+          "end_s": 4.149999999999765,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.1999999999997595,
+          "end_s": 4.1999999999997595,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T002249801509Z",
+      "first_control_s": 4.129999999999767,
+      "recording_start_s": 0.0,
+      "recording_end_s": 7.319999999999416,
+      "total_ground_peak": {
+        "value_N": 562.0857072869586,
+        "value_BW": 1.6318348754738885,
+        "sim_s": 5.46999999999962,
+        "relative_to_first_control_s": 1.3399999999998524,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 562.0857072869586,
+        "before_control_peak_N": 345.2054460273028
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 562.0857072869586,
+        "value_BW": 1.6318348754738885,
+        "sim_s": 5.46999999999962,
+        "relative_to_first_control_s": 1.3399999999998524,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 562.0857072869586,
+        "before_control_peak_N": 341.75908362136846
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T003228023850Z",
+      "first_control_s": 2.3799999999999595,
+      "recording_start_s": 0.0,
+      "recording_end_s": 13.870000000001301,
+      "total_ground_peak": {
+        "value_N": 3259.0445575996905,
+        "value_BW": 9.461586553204175,
+        "sim_s": 5.289999999999639,
+        "relative_to_first_control_s": 2.90999999999968,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3259.0445575996905,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 3213.092564539046,
+        "value_BW": 9.328179736589263,
+        "sim_s": 5.289999999999639,
+        "relative_to_first_control_s": 2.90999999999968,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3213.092564539046,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 14,
+      "post_control_overload_samples": 14,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0599999999998846,
+          "end_s": 3.0699999999998835,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.429999999999844,
+          "end_s": 3.4499999999998416,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.4899999999998372,
+          "end_s": 3.499999999999836,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.589999999999826,
+          "end_s": 3.589999999999826,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.289999999999639,
+          "end_s": 5.339999999999634,
+          "span_s": 0.04999999999999449,
+          "samples": 6
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T003628638304Z",
+      "first_control_s": 2.419999999999955,
+      "recording_start_s": 0.0,
+      "recording_end_s": 13.930000000001321,
+      "total_ground_peak": {
+        "value_N": 5550.973446042185,
+        "value_BW": 16.11546414478858,
+        "sim_s": 5.289999999999639,
+        "relative_to_first_control_s": 2.8699999999996844,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5550.973446042185,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 5550.973446042185,
+        "value_BW": 16.11546414478858,
+        "sim_s": 5.289999999999639,
+        "relative_to_first_control_s": 2.8699999999996844,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5550.973446042185,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 14,
+      "post_control_overload_samples": 14,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0899999999998813,
+          "end_s": 3.09999999999988,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.4699999999998394,
+          "end_s": 3.4899999999998372,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.529999999999833,
+          "end_s": 3.529999999999833,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.629999999999822,
+          "end_s": 3.629999999999822,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.249999999999644,
+          "end_s": 5.309999999999637,
+          "span_s": 0.05999999999999339,
+          "samples": 7
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T003928876345Z",
+      "first_control_s": 2.3999999999999573,
+      "recording_start_s": 0.0,
+      "recording_end_s": 13.310000000001114,
+      "total_ground_peak": {
+        "value_N": 4238.057202202179,
+        "value_BW": 12.303834552541144,
+        "sim_s": 4.949999999999677,
+        "relative_to_first_control_s": 2.5499999999997196,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4238.057202202179,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4238.057202202179,
+        "value_BW": 12.303834552541144,
+        "sim_s": 4.949999999999677,
+        "relative_to_first_control_s": 2.5499999999997196,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4238.057202202179,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0599999999998846,
+          "end_s": 3.0799999999998824,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.4499999999998416,
+          "end_s": 3.4599999999998405,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.509999999999835,
+          "end_s": 3.509999999999835,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.599999999999825,
+          "end_s": 3.609999999999824,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.939999999999678,
+          "end_s": 4.969999999999675,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T004144642057Z",
+      "first_control_s": 2.3699999999999606,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.280000000001438,
+      "total_ground_peak": {
+        "value_N": 6208.551089361752,
+        "value_BW": 18.024529110841836,
+        "sim_s": 5.369999999999631,
+        "relative_to_first_control_s": 2.99999999999967,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 6208.551089361752,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 6208.551089361752,
+        "value_BW": 18.024529110841836,
+        "sim_s": 5.369999999999631,
+        "relative_to_first_control_s": 2.99999999999967,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 6208.551089361752,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 17,
+      "post_control_overload_samples": 17,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.029999999999888,
+          "end_s": 3.0499999999998857,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.419999999999845,
+          "end_s": 3.4399999999998427,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.4799999999998383,
+          "end_s": 3.4899999999998372,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.5799999999998273,
+          "end_s": 3.5799999999998273,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.339999999999634,
+          "end_s": 5.389999999999628,
+          "span_s": 0.04999999999999449,
+          "samples": 6
+        },
+        {
+          "start_s": 5.529999999999613,
+          "end_s": 5.539999999999612,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T004409224977Z",
+      "first_control_s": 2.339999999999964,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.250000000001428,
+      "total_ground_peak": {
+        "value_N": 3856.3770981829557,
+        "value_BW": 11.195749260674623,
+        "sim_s": 5.309999999999637,
+        "relative_to_first_control_s": 2.9699999999996733,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3856.3770981829557,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 3856.3770981829557,
+        "value_BW": 11.195749260674623,
+        "sim_s": 5.309999999999637,
+        "relative_to_first_control_s": 2.9699999999996733,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3856.3770981829557,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 17,
+      "post_control_overload_samples": 17,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.999999999999891,
+          "end_s": 3.029999999999888,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 3.3899999999998482,
+          "end_s": 3.409999999999846,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.4499999999998416,
+          "end_s": 3.4599999999998405,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.5399999999998317,
+          "end_s": 3.5499999999998306,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.229999999999646,
+          "end_s": 5.229999999999646,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.259999999999643,
+          "end_s": 5.269999999999642,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.309999999999637,
+          "end_s": 5.319999999999636,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.429999999999624,
+          "end_s": 5.429999999999624,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "supine",
+      "run_id": "formal_20261213T015254073495Z",
+      "first_control_s": 2.349999999999963,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.89999999999985,
+      "total_ground_peak": {
+        "value_N": 3549.6438798773734,
+        "value_BW": 10.305248120709043,
+        "sim_s": 4.719999999999702,
+        "relative_to_first_control_s": 2.3699999999997394,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3549.6438798773734,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 3549.6438798773734,
+        "value_BW": 10.305248120709043,
+        "sim_s": 4.719999999999702,
+        "relative_to_first_control_s": 2.3699999999997394,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3549.6438798773734,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 10,
+      "post_control_overload_samples": 10,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.019999999999889,
+          "end_s": 3.039999999999887,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.719999999999702,
+          "end_s": 4.7399999999997,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.869999999999686,
+          "end_s": 4.879999999999685,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 9.079999999999702,
+          "end_s": 9.089999999999705,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "prone",
+      "run_id": "formal_20261213T015317142074Z",
+      "first_control_s": 2.3999999999999573,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.939999999999827,
+      "total_ground_peak": {
+        "value_N": 2923.2044491251863,
+        "value_BW": 8.486582929225092,
+        "sim_s": 3.029999999999888,
+        "relative_to_first_control_s": 0.6299999999999306,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2923.2044491251863,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2923.2044491251863,
+        "value_BW": 8.486582929225092,
+        "sim_s": 3.029999999999888,
+        "relative_to_first_control_s": 0.6299999999999306,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2923.2044491251863,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 17,
+      "post_control_overload_samples": 17,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.509999999999945,
+          "end_s": 2.509999999999945,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.529999999999943,
+          "end_s": 2.529999999999943,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.5599999999999397,
+          "end_s": 2.5699999999999386,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 2.8499999999999077,
+          "end_s": 2.8599999999999066,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 2.9699999999998945,
+          "end_s": 2.9699999999998945,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.029999999999888,
+          "end_s": 3.0499999999998857,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.3399999999998538,
+          "end_s": 3.3499999999998527,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 8.029999999999351,
+          "end_s": 8.039999999999354,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        },
+        {
+          "start_s": 8.139999999999388,
+          "end_s": 8.139999999999388,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 8.269999999999431,
+          "end_s": 8.279999999999434,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "side",
+      "run_id": "formal_20261213T015340309460Z",
+      "first_control_s": 2.319999999999966,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.85999999999987,
+      "total_ground_peak": {
+        "value_N": 1712.9382491721153,
+        "value_BW": 4.972964689004633,
+        "sim_s": 8.189999999999404,
+        "relative_to_first_control_s": 5.869999999999438,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1712.9382491721153,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1712.9382491721153,
+        "value_BW": 4.972964689004633,
+        "sim_s": 8.189999999999404,
+        "relative_to_first_control_s": 5.869999999999438,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1712.9382491721153,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 16,
+      "post_control_overload_samples": 16,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0499999999998857,
+          "end_s": 3.0599999999998846,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.419999999999845,
+          "end_s": 3.4399999999998427,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.0999999999997705,
+          "end_s": 4.109999999999769,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.839999999999689,
+          "end_s": 4.849999999999688,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.899999999999682,
+          "end_s": 4.909999999999681,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 7.4499999999994015,
+          "end_s": 7.4499999999994015,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 7.579999999999387,
+          "end_s": 7.589999999999386,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 8.189999999999404,
+          "end_s": 8.199999999999408,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "reuse",
+      "run_id": "formal_20261213T015420543427Z",
+      "first_control_s": 2.3899999999999584,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.939999999999827,
+      "total_ground_peak": {
+        "value_N": 4521.624222153484,
+        "value_BW": 13.127080094442999,
+        "sim_s": 10.160000000000062,
+        "relative_to_first_control_s": 7.770000000000104,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4521.624222153484,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4214.234116127641,
+        "value_BW": 12.234671892480833,
+        "sim_s": 10.160000000000062,
+        "relative_to_first_control_s": 7.770000000000104,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4214.234116127641,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 15,
+      "post_control_overload_samples": 15,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0699999999998835,
+          "end_s": 3.0899999999998813,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.769999999999697,
+          "end_s": 4.779999999999696,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.909999999999681,
+          "end_s": 4.91999999999968,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.759999999999588,
+          "end_s": 5.759999999999588,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 9.109999999999712,
+          "end_s": 9.119999999999715,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        },
+        {
+          "start_s": 10.140000000000056,
+          "end_s": 10.180000000000069,
+          "span_s": 0.04000000000001336,
+          "samples": 5
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T013127460906Z",
+      "first_control_s": null,
+      "recording_start_s": 0.0,
+      "recording_end_s": 1.6600000000000013,
+      "total_ground_peak": {
+        "value_N": 344.7605702077218,
+        "value_BW": 1.000901312486153,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 320.60887956393253,
+        "value_BW": 0.9307846548603593,
+        "sim_s": 1.6100000000000012,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 320.60887956393253
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T013808686628Z",
+      "first_control_s": 2.3799999999999595,
+      "recording_start_s": 0.0,
+      "recording_end_s": 11.11000000000038,
+      "total_ground_peak": {
+        "value_N": 8310.102763852246,
+        "value_BW": 24.12570775777255,
+        "sim_s": 7.439999999999403,
+        "relative_to_first_control_s": 5.059999999999443,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 8310.102763852246,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 8310.102763852246,
+        "value_BW": 24.12570775777255,
+        "sim_s": 7.439999999999403,
+        "relative_to_first_control_s": 5.059999999999443,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 8310.102763852246,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 11,
+      "post_control_overload_samples": 11,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0499999999998857,
+          "end_s": 3.0799999999998824,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 4.759999999999698,
+          "end_s": 4.769999999999697,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.909999999999681,
+          "end_s": 4.909999999999681,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 7.439999999999403,
+          "end_s": 7.469999999999399,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T014502768371Z",
+      "first_control_s": 2.3999999999999573,
+      "recording_start_s": 0.0,
+      "recording_end_s": 18.33000000000072,
+      "total_ground_peak": {
+        "value_N": 3956.573902097825,
+        "value_BW": 11.486638420316302,
+        "sim_s": 10.260000000000096,
+        "relative_to_first_control_s": 7.860000000000138,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3956.573902097825,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 3637.800634623369,
+        "value_BW": 10.561182874142778,
+        "sim_s": 10.260000000000096,
+        "relative_to_first_control_s": 7.860000000000138,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3637.800634623369,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 15,
+      "post_control_overload_samples": 15,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.7899999999999143,
+          "end_s": 2.7999999999999132,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 2.9699999999998945,
+          "end_s": 2.9699999999998945,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.7899999999996945,
+          "end_s": 4.809999999999692,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.929999999999679,
+          "end_s": 4.929999999999679,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 8.959999999999662,
+          "end_s": 8.969999999999665,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        },
+        {
+          "start_s": 10.220000000000082,
+          "end_s": 10.230000000000086,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        },
+        {
+          "start_s": 10.250000000000092,
+          "end_s": 10.280000000000102,
+          "span_s": 0.03000000000001002,
+          "samples": 4
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T014603759857Z",
+      "first_control_s": 2.3699999999999606,
+      "recording_start_s": 0.0,
+      "recording_end_s": 17.510000000001174,
+      "total_ground_peak": {
+        "value_N": 5412.646953711288,
+        "value_BW": 15.713877711507703,
+        "sim_s": 10.520000000000183,
+        "relative_to_first_control_s": 8.150000000000222,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5412.646953711288,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 5412.646953711288,
+        "value_BW": 15.713877711507703,
+        "sim_s": 10.520000000000183,
+        "relative_to_first_control_s": 8.150000000000222,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5412.646953711288,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 16,
+      "post_control_overload_samples": 16,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0499999999998857,
+          "end_s": 3.0699999999998835,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.749999999999699,
+          "end_s": 4.759999999999698,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.899999999999682,
+          "end_s": 4.899999999999682,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.91999999999968,
+          "end_s": 4.91999999999968,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.73999999999959,
+          "end_s": 5.73999999999959,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 8.959999999999662,
+          "end_s": 8.979999999999668,
+          "span_s": 0.02000000000000668,
+          "samples": 3
+        },
+        {
+          "start_s": 10.500000000000176,
+          "end_s": 10.54000000000019,
+          "span_s": 0.04000000000001336,
+          "samples": 5
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T015058200605Z",
+      "first_control_s": 2.329999999999965,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.85999999999987,
+      "total_ground_peak": {
+        "value_N": 4076.079354280454,
+        "value_BW": 11.833584023367068,
+        "sim_s": 9.069999999999698,
+        "relative_to_first_control_s": 6.739999999999734,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4076.079354280454,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2986.874802149249,
+        "value_BW": 8.671429299185103,
+        "sim_s": 4.699999999999704,
+        "relative_to_first_control_s": 2.3699999999997394,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2986.874802149249,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 9,
+      "post_control_overload_samples": 9,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.999999999999891,
+          "end_s": 3.019999999999889,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.699999999999704,
+          "end_s": 4.709999999999703,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.849999999999688,
+          "end_s": 4.859999999999687,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 9.069999999999698,
+          "end_s": 9.079999999999702,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T015153200203Z",
+      "first_control_s": 2.3999999999999573,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.939999999999827,
+      "total_ground_peak": {
+        "value_N": 3517.047762188882,
+        "value_BW": 10.210615788024635,
+        "sim_s": 9.129999999999718,
+        "relative_to_first_control_s": 6.729999999999761,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3517.047762188882,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 3058.0378369510718,
+        "value_BW": 8.87802825825611,
+        "sim_s": 3.0799999999998824,
+        "relative_to_first_control_s": 0.6799999999999251,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3058.0378369510718,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 9,
+      "post_control_overload_samples": 9,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.0699999999998835,
+          "end_s": 3.0899999999998813,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.779999999999696,
+          "end_s": 4.7899999999996945,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.91999999999968,
+          "end_s": 4.929999999999679,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 9.129999999999718,
+          "end_s": 9.139999999999722,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "supine",
+      "run_id": "formal_20261213T021007757868Z",
+      "first_control_s": 2.309999999999967,
+      "recording_start_s": 0.0,
+      "recording_end_s": 50.00000000001514,
+      "total_ground_peak": {
+        "value_N": 4328.037854021121,
+        "value_BW": 12.565064403883122,
+        "sim_s": 4.929999999999679,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4328.037854021121,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4328.037854021121,
+        "value_BW": 12.565064403883122,
+        "sim_s": 4.929999999999679,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4328.037854021121,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 14,
+      "post_control_overload_samples": 14,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.809999999999912,
+          "end_s": 2.809999999999912,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.929999999999899,
+          "end_s": 2.929999999999899,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.3699999999998504,
+          "end_s": 3.3699999999998504,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.37999999999974,
+          "end_s": 4.419999999999735,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 4.449999999999732,
+          "end_s": 4.449999999999732,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.4899999999997275,
+          "end_s": 4.499999999999726,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.929999999999679,
+          "end_s": 4.949999999999677,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "prone",
+      "run_id": "formal_20261213T021101352321Z",
+      "first_control_s": 2.3899999999999584,
+      "recording_start_s": 0.0,
+      "recording_end_s": 50.00000000001514,
+      "total_ground_peak": {
+        "value_N": 4860.715571471353,
+        "value_BW": 14.111522649403577,
+        "sim_s": 5.00999999999967,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4860.715571471353,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4613.880770613418,
+        "value_BW": 13.394917278908016,
+        "sim_s": 5.00999999999967,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4613.880770613418,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.129999999999877,
+          "end_s": 3.139999999999876,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.479999999999729,
+          "end_s": 4.499999999999726,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 5.00999999999967,
+          "end_s": 5.039999999999667,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 5.619999999999603,
+          "end_s": 5.639999999999601,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "side",
+      "run_id": "formal_20261213T021154831314Z",
+      "first_control_s": 2.329999999999965,
+      "recording_start_s": 0.0,
+      "recording_end_s": 50.00000000001514,
+      "total_ground_peak": {
+        "value_N": 2021.36546698511,
+        "value_BW": 5.868383811120253,
+        "sim_s": 4.779999999999696,
+        "relative_to_first_control_s": 2.4499999999997306,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2021.36546698511,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2021.36546698511,
+        "value_BW": 5.868383811120253,
+        "sim_s": 4.779999999999696,
+        "relative_to_first_control_s": 2.4499999999997306,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2021.36546698511,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.219999999999867,
+          "end_s": 3.219999999999867,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.429999999999734,
+          "end_s": 4.429999999999734,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.499999999999726,
+          "end_s": 4.499999999999726,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.64999999999971,
+          "end_s": 4.64999999999971,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.779999999999696,
+          "end_s": 4.799999999999693,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 5.489999999999617,
+          "end_s": 5.489999999999617,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.539999999999612,
+          "end_s": 5.549999999999611,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.629999999999602,
+          "end_s": 5.639999999999601,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "reuse",
+      "run_id": "formal_20261213T021353829610Z",
+      "first_control_s": 2.2999999999999683,
+      "recording_start_s": 0.0,
+      "recording_end_s": 50.00000000001514,
+      "total_ground_peak": {
+        "value_N": 3445.535166095631,
+        "value_BW": 10.003001990292773,
+        "sim_s": 4.929999999999679,
+        "relative_to_first_control_s": 2.629999999999711,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3445.535166095631,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 3445.535166095631,
+        "value_BW": 10.003001990292773,
+        "sim_s": 4.929999999999679,
+        "relative_to_first_control_s": 2.629999999999711,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 3445.535166095631,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 11,
+      "post_control_overload_samples": 11,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.7999999999999132,
+          "end_s": 2.809999999999912,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.3599999999998515,
+          "end_s": 3.3599999999998515,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.37999999999974,
+          "end_s": 4.3899999999997386,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.409999999999736,
+          "end_s": 4.419999999999735,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.479999999999729,
+          "end_s": 4.4899999999997275,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.929999999999679,
+          "end_s": 4.939999999999678,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "practice",
+      "run_id": "practice_20261213T015617998325Z",
+      "first_control_s": null,
+      "recording_start_s": 0.0,
+      "recording_end_s": 3.2499999999998637,
+      "total_ground_peak": {
+        "value_N": 345.2054460273028,
+        "value_BW": 1.0021928661909276,
+        "sim_s": 3.129999999999877,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 345.2054460273028
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 335.4108264881534,
+        "value_BW": 0.9737573419483193,
+        "sim_s": 3.2499999999998637,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 335.4108264881534
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "practice",
+      "run_id": "practice_20261213T015937978853Z",
+      "first_control_s": 2.3999999999999573,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.530000000001522,
+      "total_ground_peak": {
+        "value_N": 5469.541594274394,
+        "value_BW": 15.8790529819243,
+        "sim_s": 6.899999999999462,
+        "relative_to_first_control_s": 4.499999999999504,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5469.541594274394,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 5213.294826211012,
+        "value_BW": 15.135122995033852,
+        "sim_s": 6.899999999999462,
+        "relative_to_first_control_s": 4.499999999999504,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5213.294826211012,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 19,
+      "post_control_overload_samples": 19,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.899999999999902,
+          "end_s": 2.899999999999902,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.4599999999998405,
+          "end_s": 3.4699999999998394,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.46999999999973,
+          "end_s": 4.519999999999724,
+          "span_s": 0.04999999999999449,
+          "samples": 6
+        },
+        {
+          "start_s": 4.539999999999722,
+          "end_s": 4.539999999999722,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.579999999999718,
+          "end_s": 4.5899999999997165,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.019999999999669,
+          "end_s": 5.039999999999667,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 6.889999999999463,
+          "end_s": 6.91999999999946,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "practice",
+      "run_id": "practice_20261213T020611532841Z",
+      "first_control_s": null,
+      "recording_start_s": 0.0,
+      "recording_end_s": 0.6400000000000005,
+      "total_ground_peak": {
+        "value_N": 344.7605702077218,
+        "value_BW": 1.000901312486153,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 320.4388772470963,
+        "value_BW": 0.9302911078693431,
+        "sim_s": 0.5600000000000004,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 320.4388772470963
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "N3",
+      "phase": "practice",
+      "run_id": "practice_20261213T020726040757Z",
+      "first_control_s": 2.309999999999967,
+      "recording_start_s": 0.0,
+      "recording_end_s": 18.67000000000053,
+      "total_ground_peak": {
+        "value_N": 4254.337044033578,
+        "value_BW": 12.351097831651911,
+        "sim_s": 4.929999999999679,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4254.337044033578,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4254.337044033578,
+        "value_BW": 12.351097831651911,
+        "sim_s": 4.929999999999679,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4254.337044033578,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 14,
+      "post_control_overload_samples": 14,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.809999999999912,
+          "end_s": 2.819999999999911,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.3699999999998504,
+          "end_s": 3.3699999999998504,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.37999999999974,
+          "end_s": 4.419999999999735,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 4.449999999999732,
+          "end_s": 4.449999999999732,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.4899999999997275,
+          "end_s": 4.499999999999726,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.929999999999679,
+          "end_s": 4.949999999999677,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T005649704098Z",
+      "first_control_s": 1.380000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 11.460000000000496,
+      "total_ground_peak": {
+        "value_N": 345.2054460273028,
+        "value_BW": 1.0021928661909276,
+        "sim_s": 3.129999999999877,
+        "relative_to_first_control_s": 1.7499999999998759,
+        "mode_code": 0,
+        "phase": "post_control",
+        "control_interval_peak_N": 345.2054460273028,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 342.1331957900804,
+        "value_BW": 0.9932735768044728,
+        "sim_s": 11.030000000000353,
+        "relative_to_first_control_s": 9.650000000000352,
+        "mode_code": 0,
+        "phase": "post_control",
+        "control_interval_peak_N": 342.1331957900804,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T005738451015Z",
+      "first_control_s": 1.380000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 11.450000000000493,
+      "total_ground_peak": {
+        "value_N": 1900.941473728386,
+        "value_BW": 5.518771519804989,
+        "sim_s": 1.390000000000001,
+        "relative_to_first_control_s": 0.010000000000000009,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1900.941473728386,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1251.9458157957645,
+        "value_BW": 3.634621585167173,
+        "sim_s": 1.390000000000001,
+        "relative_to_first_control_s": 0.010000000000000009,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1251.9458157957645,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 3,
+      "post_control_overload_samples": 3,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.390000000000001,
+          "end_s": 1.400000000000001,
+          "span_s": 0.010000000000000009,
+          "samples": 2
+        },
+        {
+          "start_s": 1.7000000000000013,
+          "end_s": 1.7000000000000013,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T005856277149Z",
+      "first_control_s": 1.410000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 46.730000000011145,
+      "total_ground_peak": {
+        "value_N": 1184.1362014457125,
+        "value_BW": 3.437758202671738,
+        "sim_s": 1.7800000000000014,
+        "relative_to_first_control_s": 0.37000000000000033,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1184.1362014457125,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 843.607115776802,
+        "value_BW": 2.4491416431261817,
+        "sim_s": 1.7200000000000013,
+        "relative_to_first_control_s": 0.3100000000000003,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 843.607115776802,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 2,
+      "post_control_overload_samples": 2,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.420000000000001,
+          "end_s": 1.420000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.7200000000000013,
+          "end_s": 1.7200000000000013,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "supine",
+      "run_id": "formal_20261213T012805956380Z",
+      "first_control_s": 2.4799999999999485,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.490000000000173,
+      "total_ground_peak": {
+        "value_N": 1892.7750321934514,
+        "value_BW": 5.495062886170543,
+        "sim_s": 2.4799999999999485,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1892.7750321934514,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1257.915979238628,
+        "value_BW": 3.651954032500459,
+        "sim_s": 2.4799999999999485,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1257.915979238628,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 2,
+      "post_control_overload_samples": 2,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4799999999999485,
+          "end_s": 2.4899999999999474,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "prone",
+      "run_id": "formal_20261213T012819523439Z",
+      "first_control_s": 2.4899999999999474,
+      "recording_start_s": 0.0,
+      "recording_end_s": 37.770000000000195,
+      "total_ground_peak": {
+        "value_N": 934.9489017248308,
+        "value_BW": 2.714323109165431,
+        "sim_s": 3.3599999999998515,
+        "relative_to_first_control_s": 0.8699999999999042,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 934.9489017248308,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 934.9489017248308,
+        "value_BW": 2.714323109165431,
+        "sim_s": 3.3599999999998515,
+        "relative_to_first_control_s": 0.8699999999999042,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 934.9489017248308,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 3,
+      "post_control_overload_samples": 3,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.509999999999945,
+          "end_s": 2.509999999999945,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.9499999999998967,
+          "end_s": 2.9499999999998967,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.3599999999998515,
+          "end_s": 3.3599999999998515,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "side",
+      "run_id": "formal_20261213T012900447339Z",
+      "first_control_s": 2.4499999999999518,
+      "recording_start_s": 0.0,
+      "recording_end_s": 37.900000000000354,
+      "total_ground_peak": {
+        "value_N": 1064.1545149152178,
+        "value_BW": 3.089430006525877,
+        "sim_s": 2.839999999999909,
+        "relative_to_first_control_s": 0.38999999999995705,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1064.1545149152178,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 773.2395536274984,
+        "value_BW": 2.2448520827821623,
+        "sim_s": 2.529999999999943,
+        "relative_to_first_control_s": 0.07999999999999119,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 773.2395536274984,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 3,
+      "post_control_overload_samples": 3,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4499999999999518,
+          "end_s": 2.4499999999999518,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.529999999999943,
+          "end_s": 2.529999999999943,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.839999999999909,
+          "end_s": 2.839999999999909,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "reuse",
+      "run_id": "formal_20261213T013007209788Z",
+      "first_control_s": 2.429999999999954,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.430000000000152,
+      "total_ground_peak": {
+        "value_N": 2178.676425817451,
+        "value_BW": 6.325085530429044,
+        "sim_s": 2.429999999999954,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2178.676425817451,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1439.0088051514522,
+        "value_BW": 4.177698745791667,
+        "sim_s": 2.429999999999954,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1439.0088051514522,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.429999999999954,
+          "end_s": 2.429999999999954,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T012105509596Z",
+      "first_control_s": null,
+      "recording_start_s": 0.0,
+      "recording_end_s": 1.8500000000000014,
+      "total_ground_peak": {
+        "value_N": 344.7605702077218,
+        "value_BW": 1.000901312486153,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 320.68498841919063,
+        "value_BW": 0.9310056124167114,
+        "sim_s": 1.8300000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 320.68498841919063
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T012329299217Z",
+      "first_control_s": 2.619999999999933,
+      "recording_start_s": 0.0,
+      "recording_end_s": 37.92000000000038,
+      "total_ground_peak": {
+        "value_N": 2174.9545145964053,
+        "value_BW": 6.314280159548443,
+        "sim_s": 2.619999999999933,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2174.9545145964053,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1440.1951108071285,
+        "value_BW": 4.181142802306194,
+        "sim_s": 2.619999999999933,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1440.1951108071285,
+        "before_control_peak_N": 320.9915533433561
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.619999999999933,
+          "end_s": 2.619999999999933,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T012429796296Z",
+      "first_control_s": 2.519999999999944,
+      "recording_start_s": 0.0,
+      "recording_end_s": 37.990000000000464,
+      "total_ground_peak": {
+        "value_N": 1892.616756456945,
+        "value_BW": 5.494603383529889,
+        "sim_s": 2.519999999999944,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1892.616756456945,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1258.2610903353611,
+        "value_BW": 3.6529559514538517,
+        "sim_s": 2.519999999999944,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1258.2610903353611,
+        "before_control_peak_N": 320.92945372015714
+      },
+      "overload_samples": 3,
+      "post_control_overload_samples": 3,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.519999999999944,
+          "end_s": 2.529999999999943,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 2.809999999999912,
+          "end_s": 2.809999999999912,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T012713463769Z",
+      "first_control_s": 2.419999999999955,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.430000000000152,
+      "total_ground_peak": {
+        "value_N": 1642.1711390156631,
+        "value_BW": 4.767515169664969,
+        "sim_s": 2.7799999999999154,
+        "relative_to_first_control_s": 0.35999999999996035,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1642.1711390156631,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 714.6894503821799,
+        "value_BW": 2.0748707094797276,
+        "sim_s": 2.429999999999954,
+        "relative_to_first_control_s": 0.009999999999998899,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 714.6894503821799,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 2,
+      "post_control_overload_samples": 2,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.429999999999954,
+          "end_s": 2.429999999999954,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.719999999999922,
+          "end_s": 2.719999999999922,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E3",
+      "chain": "W3",
+      "phase": "practice",
+      "run_id": "practice_20261213T021700567740Z",
+      "first_control_s": 2.2999999999999683,
+      "recording_start_s": 0.0,
+      "recording_end_s": 2.629999999999932,
+      "total_ground_peak": {
+        "value_N": 344.7605702077218,
+        "value_BW": 1.000901312486153,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": -2.1099999999999683,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": 344.6778740338355,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 321.8107289556477,
+        "value_BW": 0.9342738376078342,
+        "sim_s": 2.609999999999934,
+        "relative_to_first_control_s": 0.30999999999996586,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 321.8107289556477,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "supine",
+      "run_id": "formal_20261213T112431119873Z",
+      "first_control_s": 2.419999999999955,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.880000000001639,
+      "total_ground_peak": {
+        "value_N": 1862.3596987103692,
+        "value_BW": 5.4067617582759615,
+        "sim_s": 2.4499999999999518,
+        "relative_to_first_control_s": 0.029999999999996696,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1862.3596987103692,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1519.649851405143,
+        "value_BW": 4.411814059462673,
+        "sim_s": 2.4499999999999518,
+        "relative_to_first_control_s": 0.029999999999996696,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1519.649851405143,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 8,
+      "post_control_overload_samples": 8,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4499999999999518,
+          "end_s": 2.4899999999999474,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 2.5499999999999408,
+          "end_s": 2.5499999999999408,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.7999999999999132,
+          "end_s": 2.809999999999912,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "prone",
+      "run_id": "formal_20261213T112449239205Z",
+      "first_control_s": 2.439999999999953,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.910000000001649,
+      "total_ground_peak": {
+        "value_N": 2606.1350766117216,
+        "value_BW": 7.566074093465023,
+        "sim_s": 2.8699999999999055,
+        "relative_to_first_control_s": 0.42999999999995264,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2606.1350766117216,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2606.1350766117216,
+        "value_BW": 7.566074093465023,
+        "sim_s": 2.8699999999999055,
+        "relative_to_first_control_s": 0.42999999999995264,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2606.1350766117216,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 19,
+      "post_control_overload_samples": 19,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4699999999999496,
+          "end_s": 2.4699999999999496,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.4899999999999474,
+          "end_s": 2.4899999999999474,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.5499999999999408,
+          "end_s": 2.5699999999999386,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 2.5899999999999364,
+          "end_s": 2.5899999999999364,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.8699999999999055,
+          "end_s": 2.8899999999999033,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.1899999999998703,
+          "end_s": 3.199999999999869,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.2899999999998593,
+          "end_s": 3.2899999999998593,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.319999999999856,
+          "end_s": 3.319999999999856,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.4799999999998383,
+          "end_s": 3.4799999999998383,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.8599999999997965,
+          "end_s": 3.8699999999997954,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.159999999999764,
+          "end_s": 4.159999999999764,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.519999999999724,
+          "end_s": 4.529999999999723,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "side",
+      "run_id": "formal_20261213T112507401590Z",
+      "first_control_s": 2.409999999999956,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.860000000001632,
+      "total_ground_peak": {
+        "value_N": 1283.578843123601,
+        "value_BW": 3.726457895077165,
+        "sim_s": 2.9499999999998967,
+        "relative_to_first_control_s": 0.5399999999999405,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1283.578843123601,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1122.473199878559,
+        "value_BW": 3.2587395313567047,
+        "sim_s": 2.9499999999998967,
+        "relative_to_first_control_s": 0.5399999999999405,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1122.473199878559,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.439999999999953,
+          "end_s": 2.439999999999953,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.609999999999934,
+          "end_s": 2.609999999999934,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.6499999999999297,
+          "end_s": 2.6499999999999297,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.9499999999998967,
+          "end_s": 2.9599999999998956,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.199999999999869,
+          "end_s": 3.199999999999869,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.4799999999998383,
+          "end_s": 3.4799999999998383,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.6699999999998174,
+          "end_s": 3.6699999999998174,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.769999999999697,
+          "end_s": 4.769999999999697,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.769999999999587,
+          "end_s": 5.769999999999587,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.839999999999579,
+          "end_s": 5.849999999999578,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "reuse",
+      "run_id": "formal_20261213T125707778035Z",
+      "first_control_s": 2.4599999999999507,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.930000000001655,
+      "total_ground_peak": {
+        "value_N": 1400.073196912221,
+        "value_BW": 4.064661743429091,
+        "sim_s": 3.0599999999998846,
+        "relative_to_first_control_s": 0.5999999999999339,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1400.073196912221,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1098.487536892188,
+        "value_BW": 3.189104881578035,
+        "sim_s": 2.4999999999999463,
+        "relative_to_first_control_s": 0.039999999999995595,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1098.487536892188,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 6,
+      "post_control_overload_samples": 6,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4999999999999463,
+          "end_s": 2.519999999999944,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 2.5999999999999353,
+          "end_s": 2.5999999999999353,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.8499999999999077,
+          "end_s": 2.8599999999999066,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T110402533938Z",
+      "first_control_s": null,
+      "recording_start_s": 0.0,
+      "recording_end_s": 0.25000000000000017,
+      "total_ground_peak": {
+        "value_N": 344.7605702077218,
+        "value_BW": 1.000901312486153,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 320.3690807691198,
+        "value_BW": 0.930088476268022,
+        "sim_s": 0.19000000000000014,
+        "relative_to_first_control_s": null,
+        "mode_code": 0,
+        "phase": "before_control",
+        "control_interval_peak_N": null,
+        "before_control_peak_N": 320.3690807691198
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T110502097318Z",
+      "first_control_s": 1.340000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 6.429999999999514,
+      "total_ground_peak": {
+        "value_N": 1396.122979870541,
+        "value_BW": 4.05319356010627,
+        "sim_s": 1.9700000000000015,
+        "relative_to_first_control_s": 0.6300000000000006,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1396.122979870541,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1396.122979870541,
+        "value_BW": 4.05319356010627,
+        "sim_s": 1.9700000000000015,
+        "relative_to_first_control_s": 0.6300000000000006,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1396.122979870541,
+        "before_control_peak_N": 320.4973238871408
+      },
+      "overload_samples": 5,
+      "post_control_overload_samples": 5,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.7500000000000013,
+          "end_s": 1.7500000000000013,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.9700000000000015,
+          "end_s": 1.9800000000000015,
+          "span_s": 0.010000000000000009,
+          "samples": 2
+        },
+        {
+          "start_s": 2.0000000000000013,
+          "end_s": 2.0000000000000013,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.339999999999964,
+          "end_s": 2.339999999999964,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T111040509032Z",
+      "first_control_s": 2.3799999999999595,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.84000000000029,
+      "total_ground_peak": {
+        "value_N": 2424.997040006934,
+        "value_BW": 7.040198125486258,
+        "sim_s": 3.5399999999998317,
+        "relative_to_first_control_s": 1.1599999999998722,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2424.997040006934,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1798.1460925979065,
+        "value_BW": 5.220338227885846,
+        "sim_s": 4.769999999999697,
+        "relative_to_first_control_s": 2.3899999999997372,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1798.1460925979065,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 13,
+      "post_control_overload_samples": 13,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.419999999999955,
+          "end_s": 2.4499999999999518,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 2.7599999999999176,
+          "end_s": 2.7699999999999165,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.5399999999998317,
+          "end_s": 3.5499999999998306,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.8599999999997965,
+          "end_s": 3.8599999999997965,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.8799999999997943,
+          "end_s": 3.889999999999793,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.769999999999697,
+          "end_s": 4.779999999999696,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T111517160510Z",
+      "first_control_s": 2.429999999999954,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.900000000001645,
+      "total_ground_peak": {
+        "value_N": 2169.339055547967,
+        "value_BW": 6.29797748221963,
+        "sim_s": 5.409999999999626,
+        "relative_to_first_control_s": 2.9799999999996722,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2169.339055547967,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2169.339055547967,
+        "value_BW": 6.29797748221963,
+        "sim_s": 5.409999999999626,
+        "relative_to_first_control_s": 2.9799999999996722,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2169.339055547967,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 15,
+      "post_control_overload_samples": 15,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4699999999999496,
+          "end_s": 2.4699999999999496,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.4899999999999474,
+          "end_s": 2.4899999999999474,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.5599999999999397,
+          "end_s": 2.5599999999999397,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.809999999999912,
+          "end_s": 2.819999999999911,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.309999999999637,
+          "end_s": 5.329999999999635,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 5.349999999999633,
+          "end_s": 5.3799999999996295,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 5.409999999999626,
+          "end_s": 5.419999999999625,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.82999999999958,
+          "end_s": 5.82999999999958,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T112222235039Z",
+      "first_control_s": 2.439999999999953,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.900000000001645,
+      "total_ground_peak": {
+        "value_N": 1646.811477902038,
+        "value_BW": 4.780986899564228,
+        "sim_s": 4.059999999999775,
+        "relative_to_first_control_s": 1.619999999999822,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1646.811477902038,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 999.1313375290308,
+        "value_BW": 2.90065614660146,
+        "sim_s": 2.82999999999991,
+        "relative_to_first_control_s": 0.38999999999995705,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 999.1313375290308,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 5,
+      "post_control_overload_samples": 5,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4799999999999485,
+          "end_s": 2.509999999999945,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 2.82999999999991,
+          "end_s": 2.82999999999991,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N1",
+      "phase": "practice",
+      "run_id": "practice_20261213T112332189228Z",
+      "first_control_s": 2.409999999999956,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.860000000001632,
+      "total_ground_peak": {
+        "value_N": 1960.726601979538,
+        "value_BW": 5.692338390568886,
+        "sim_s": 2.439999999999953,
+        "relative_to_first_control_s": 0.029999999999996696,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1960.726601979538,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1598.8819356266804,
+        "value_BW": 4.64183890551908,
+        "sim_s": 2.439999999999953,
+        "relative_to_first_control_s": 0.029999999999996696,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1598.8819356266804,
+        "before_control_peak_N": 320.90128044449835
+      },
+      "overload_samples": 7,
+      "post_control_overload_samples": 7,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.439999999999953,
+          "end_s": 2.4799999999999485,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 2.7899999999999143,
+          "end_s": 2.7999999999999132,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "supine",
+      "run_id": "formal_20261213T133819846625Z",
+      "first_control_s": 3.1499999999998747,
+      "recording_start_s": 0.0,
+      "recording_end_s": 11.460000000000496,
+      "total_ground_peak": {
+        "value_N": 1903.8906548549078,
+        "value_BW": 5.5273335176532825,
+        "sim_s": 5.419999999999625,
+        "relative_to_first_control_s": 2.2699999999997504,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 1903.8906548549078,
+        "before_control_peak_N": 345.2054460273028
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1503.4016085568014,
+        "value_BW": 4.3646425178252395,
+        "sim_s": 4.3999999999997375,
+        "relative_to_first_control_s": 1.2499999999998628,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1503.4016085568014,
+        "before_control_peak_N": 331.4717270516874
+      },
+      "overload_samples": 10,
+      "post_control_overload_samples": 10,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.91999999999979,
+          "end_s": 3.9599999999997855,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 4.00999999999978,
+          "end_s": 4.019999999999779,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.3999999999997375,
+          "end_s": 4.409999999999736,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.419999999999625,
+          "end_s": 5.419999999999625,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "prone",
+      "run_id": "formal_20261213T133834509318Z",
+      "first_control_s": 3.139999999999876,
+      "recording_start_s": 0.0,
+      "recording_end_s": 6.6599999999994886,
+      "total_ground_peak": {
+        "value_N": 2552.7725375286955,
+        "value_BW": 7.411153142459477,
+        "sim_s": 5.239999999999645,
+        "relative_to_first_control_s": 2.099999999999769,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2552.7725375286955,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2552.7725375286955,
+        "value_BW": 7.411153142459477,
+        "sim_s": 5.239999999999645,
+        "relative_to_first_control_s": 2.099999999999769,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2552.7725375286955,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 13,
+      "post_control_overload_samples": 13,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.999999999999781,
+          "end_s": 3.999999999999781,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.089999999999772,
+          "end_s": 4.089999999999772,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.229999999999756,
+          "end_s": 4.239999999999755,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.459999999999731,
+          "end_s": 4.46999999999973,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.549999999999721,
+          "end_s": 4.55999999999972,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.169999999999653,
+          "end_s": 5.1799999999996515,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.239999999999645,
+          "end_s": 5.259999999999643,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "side",
+      "run_id": "formal_20261213T133844248448Z",
+      "first_control_s": 3.1499999999998747,
+      "recording_start_s": 0.0,
+      "recording_end_s": 6.6699999999994874,
+      "total_ground_peak": {
+        "value_N": 2165.605800261423,
+        "value_BW": 6.287139177497323,
+        "sim_s": 5.219999999999647,
+        "relative_to_first_control_s": 2.0699999999997725,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2165.605800261423,
+        "before_control_peak_N": 533.8107983805421
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2165.605800261423,
+        "value_BW": 6.287139177497323,
+        "sim_s": 5.219999999999647,
+        "relative_to_first_control_s": 2.0699999999997725,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2165.605800261423,
+        "before_control_peak_N": 511.85385981923105
+      },
+      "overload_samples": 14,
+      "post_control_overload_samples": 14,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.91999999999979,
+          "end_s": 3.9299999999997888,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.989999999999782,
+          "end_s": 3.989999999999782,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.00999999999978,
+          "end_s": 4.00999999999978,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.089999999999772,
+          "end_s": 4.089999999999772,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.259999999999753,
+          "end_s": 4.259999999999753,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.549999999999721,
+          "end_s": 4.569999999999719,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.799999999999693,
+          "end_s": 4.809999999999692,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.1899999999996504,
+          "end_s": 5.1899999999996504,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.219999999999647,
+          "end_s": 5.229999999999646,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "reuse",
+      "run_id": "formal_20261213T133933586193Z",
+      "first_control_s": 3.109999999999879,
+      "recording_start_s": 0.0,
+      "recording_end_s": 11.450000000000493,
+      "total_ground_peak": {
+        "value_N": 1813.096704322791,
+        "value_BW": 5.2637425153566895,
+        "sim_s": 5.3799999999996295,
+        "relative_to_first_control_s": 2.2699999999997504,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 1813.096704322791,
+        "before_control_peak_N": 345.11049102028767
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1516.6295831795244,
+        "value_BW": 4.403045683110179,
+        "sim_s": 4.359999999999742,
+        "relative_to_first_control_s": 1.2499999999998628,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1516.6295831795244,
+        "before_control_peak_N": 326.3819164880211
+      },
+      "overload_samples": 10,
+      "post_control_overload_samples": 10,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.889999999999793,
+          "end_s": 3.91999999999979,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 3.9599999999997855,
+          "end_s": 3.9799999999997833,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.359999999999742,
+          "end_s": 4.369999999999741,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.3799999999996295,
+          "end_s": 5.3799999999996295,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T131843513649Z",
+      "first_control_s": 2.129999999999987,
+      "recording_start_s": 0.0,
+      "recording_end_s": 3.8299999999998,
+      "total_ground_peak": {
+        "value_N": 345.3749204740625,
+        "value_BW": 1.0026848806811357,
+        "sim_s": 2.129999999999987,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 345.3749204740625,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 322.00586108215475,
+        "value_BW": 0.9348403409101448,
+        "sim_s": 2.129999999999987,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 322.00586108215475,
+        "before_control_peak_N": 320.81078524190025
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T133023146985Z",
+      "first_control_s": 3.1799999999998714,
+      "recording_start_s": 0.0,
+      "recording_end_s": 14.920000000001652,
+      "total_ground_peak": {
+        "value_N": 5910.263426272057,
+        "value_BW": 17.158546921216672,
+        "sim_s": 5.539999999999612,
+        "relative_to_first_control_s": 2.3599999999997405,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5910.263426272057,
+        "before_control_peak_N": 345.2054460273028
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 5855.053809496741,
+        "value_BW": 16.998263574838123,
+        "sim_s": 5.539999999999612,
+        "relative_to_first_control_s": 2.3599999999997405,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5855.053809496741,
+        "before_control_peak_N": 332.83719972789424
+      },
+      "overload_samples": 14,
+      "post_control_overload_samples": 14,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.209999999999868,
+          "end_s": 3.2399999999998648,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 3.2899999999998593,
+          "end_s": 3.299999999999858,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.699999999999814,
+          "end_s": 3.709999999999813,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.639999999999711,
+          "end_s": 4.64999999999971,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.539999999999612,
+          "end_s": 5.569999999999609,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T133146124525Z",
+      "first_control_s": 3.1899999999998703,
+      "recording_start_s": 0.0,
+      "recording_end_s": 15.520000000001852,
+      "total_ground_peak": {
+        "value_N": 8322.94739496873,
+        "value_BW": 24.162998008612846,
+        "sim_s": 6.1699999999995425,
+        "relative_to_first_control_s": 2.9799999999996722,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 8322.94739496873,
+        "before_control_peak_N": 345.2054460273028
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 7969.1802338714,
+        "value_BW": 23.13594895934518,
+        "sim_s": 6.1699999999995425,
+        "relative_to_first_control_s": 2.9799999999996722,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 7969.1802338714,
+        "before_control_peak_N": 333.4426434528789
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.9699999999997844,
+          "end_s": 3.999999999999781,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 4.049999999999776,
+          "end_s": 4.059999999999775,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.439999999999733,
+          "end_s": 4.449999999999732,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.399999999999627,
+          "end_s": 5.399999999999627,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 6.1699999999995425,
+          "end_s": 6.18999999999954,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T133418659556Z",
+      "first_control_s": 3.199999999999869,
+      "recording_start_s": 0.0,
+      "recording_end_s": 15.130000000001722,
+      "total_ground_peak": {
+        "value_N": 5109.789882387391,
+        "value_BW": 14.834629716294208,
+        "sim_s": 6.689999999999485,
+        "relative_to_first_control_s": 3.489999999999616,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5109.789882387391,
+        "before_control_peak_N": 345.2054460273028
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 5109.789882387391,
+        "value_BW": 14.834629716294208,
+        "sim_s": 6.689999999999485,
+        "relative_to_first_control_s": 3.489999999999616,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 5109.789882387391,
+        "before_control_peak_N": 333.6618279630568
+      },
+      "overload_samples": 15,
+      "post_control_overload_samples": 15,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.9799999999997833,
+          "end_s": 4.00999999999978,
+          "span_s": 0.02999999999999714,
+          "samples": 4
+        },
+        {
+          "start_s": 4.059999999999775,
+          "end_s": 4.069999999999774,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.459999999999731,
+          "end_s": 4.46999999999973,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.489999999999617,
+          "end_s": 5.489999999999617,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 6.6699999999994874,
+          "end_s": 6.709999999999483,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 6.869999999999465,
+          "end_s": 6.869999999999465,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T133520002483Z",
+      "first_control_s": 3.119999999999878,
+      "recording_start_s": 0.0,
+      "recording_end_s": 15.450000000001829,
+      "total_ground_peak": {
+        "value_N": 8300.205032745034,
+        "value_BW": 24.096972882291066,
+        "sim_s": 6.4699999999995095,
+        "relative_to_first_control_s": 3.3499999999996315,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 8300.205032745034,
+        "before_control_peak_N": 345.11049102028767
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 7971.31258788183,
+        "value_BW": 23.142139562657032,
+        "sim_s": 6.4699999999995095,
+        "relative_to_first_control_s": 3.3499999999996315,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 7971.31258788183,
+        "before_control_peak_N": 326.7090605307089
+      },
+      "overload_samples": 13,
+      "post_control_overload_samples": 13,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.889999999999793,
+          "end_s": 3.9299999999997888,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 3.9799999999997833,
+          "end_s": 3.989999999999782,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.37999999999974,
+          "end_s": 4.3899999999997386,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.369999999999631,
+          "end_s": 5.369999999999631,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 6.4699999999995095,
+          "end_s": 6.489999999999507,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "N2",
+      "phase": "practice",
+      "run_id": "practice_20261213T133648404787Z",
+      "first_control_s": 3.109999999999879,
+      "recording_start_s": 0.0,
+      "recording_end_s": 11.44000000000049,
+      "total_ground_peak": {
+        "value_N": 1851.824013834408,
+        "value_BW": 5.3761747894299114,
+        "sim_s": 5.3799999999996295,
+        "relative_to_first_control_s": 2.2699999999997504,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 1851.824013834408,
+        "before_control_peak_N": 345.11049102028767
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1473.4445122760956,
+        "value_BW": 4.2776717341083925,
+        "sim_s": 4.359999999999742,
+        "relative_to_first_control_s": 1.2499999999998628,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1473.4445122760956,
+        "before_control_peak_N": 326.3819164880211
+      },
+      "overload_samples": 9,
+      "post_control_overload_samples": 9,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 3.889999999999793,
+          "end_s": 3.91999999999979,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 3.9699999999997844,
+          "end_s": 3.9799999999997833,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.359999999999742,
+          "end_s": 4.369999999999741,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.3799999999996295,
+          "end_s": 5.3799999999996295,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "RESTORE-G1",
+      "phase": "recovery",
+      "run_id": "formal_20261213T153616438382Z",
+      "first_control_s": 2.329999999999965,
+      "recording_start_s": 0.0,
+      "recording_end_s": 50.00000000001514,
+      "total_ground_peak": {
+        "value_N": 4334.7123804265275,
+        "value_BW": 12.584441742293283,
+        "sim_s": 4.949999999999677,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4334.7123804265275,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 4334.7123804265275,
+        "value_BW": 12.584441742293283,
+        "sim_s": 4.949999999999677,
+        "relative_to_first_control_s": 2.619999999999712,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 4334.7123804265275,
+        "before_control_peak_N": 320.89073950369504
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.82999999999991,
+          "end_s": 2.82999999999991,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.3899999999998482,
+          "end_s": 3.3899999999998482,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.409999999999736,
+          "end_s": 4.449999999999732,
+          "span_s": 0.039999999999995595,
+          "samples": 5
+        },
+        {
+          "start_s": 4.509999999999725,
+          "end_s": 4.519999999999724,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.949999999999677,
+          "end_s": 4.969999999999675,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "supine",
+      "run_id": "formal_20261213T130449617797Z",
+      "first_control_s": 1.450000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.460000000000163,
+      "total_ground_peak": {
+        "value_N": 790.3900850208261,
+        "value_BW": 2.2946431286986777,
+        "sim_s": 4.329999999999745,
+        "relative_to_first_control_s": 2.879999999999744,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 790.3900850208261,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 728.1820921340044,
+        "value_BW": 2.114042250558714,
+        "sim_s": 1.450000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 728.1820921340044,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.450000000000001,
+          "end_s": 1.450000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "prone",
+      "run_id": "formal_20261213T130503269042Z",
+      "first_control_s": 1.5100000000000011,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.939999999999827,
+      "total_ground_peak": {
+        "value_N": 2268.4095167497126,
+        "value_BW": 6.5855966684441185,
+        "sim_s": 3.4399999999998427,
+        "relative_to_first_control_s": 1.9299999999998416,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2268.4095167497126,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1885.6372332038522,
+        "value_BW": 5.474340584972794,
+        "sim_s": 3.4399999999998427,
+        "relative_to_first_control_s": 1.9299999999998416,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1885.6372332038522,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 27,
+      "post_control_overload_samples": 27,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.5100000000000011,
+          "end_s": 1.5100000000000011,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.7700000000000014,
+          "end_s": 1.7700000000000014,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.9200000000000015,
+          "end_s": 1.9200000000000015,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.409999999999956,
+          "end_s": 2.409999999999956,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.4399999999998427,
+          "end_s": 3.4599999999998405,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 4.37999999999974,
+          "end_s": 4.439999999999733,
+          "span_s": 0.05999999999999339,
+          "samples": 7
+        },
+        {
+          "start_s": 4.659999999999709,
+          "end_s": 4.659999999999709,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.769999999999697,
+          "end_s": 4.769999999999697,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.929999999999679,
+          "end_s": 4.929999999999679,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.949999999999677,
+          "end_s": 4.949999999999677,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.229999999999646,
+          "end_s": 5.229999999999646,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 7.319999999999416,
+          "end_s": 7.319999999999416,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 9.939999999999989,
+          "end_s": 9.969999999999999,
+          "span_s": 0.03000000000001002,
+          "samples": 4
+        },
+        {
+          "start_s": 10.180000000000069,
+          "end_s": 10.180000000000069,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 13.130000000001054,
+          "end_s": 13.130000000001054,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 13.460000000001164,
+          "end_s": 13.460000000001164,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "side",
+      "run_id": "formal_20261213T130526435609Z",
+      "first_control_s": 1.420000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.85999999999987,
+      "total_ground_peak": {
+        "value_N": 2743.7347736266493,
+        "value_BW": 7.965550510553434,
+        "sim_s": 3.2699999999998615,
+        "relative_to_first_control_s": 1.8499999999998604,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2743.7347736266493,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2743.7347736266493,
+        "value_BW": 7.965550510553434,
+        "sim_s": 3.2699999999998615,
+        "relative_to_first_control_s": 1.8499999999998604,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2743.7347736266493,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 12,
+      "post_control_overload_samples": 12,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.420000000000001,
+          "end_s": 1.420000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.9800000000000015,
+          "end_s": 2.0000000000000013,
+          "span_s": 0.019999999999999796,
+          "samples": 3
+        },
+        {
+          "start_s": 2.8699999999999055,
+          "end_s": 2.8699999999999055,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.2699999999998615,
+          "end_s": 3.2799999999998604,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.409999999999846,
+          "end_s": 3.429999999999844,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 3.8399999999997987,
+          "end_s": 3.8499999999997976,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "reuse",
+      "run_id": "formal_20261213T130616553777Z",
+      "first_control_s": 1.480000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.300000000000109,
+      "total_ground_peak": {
+        "value_N": 1315.5239082125327,
+        "value_BW": 3.8192001061592,
+        "sim_s": 1.480000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1315.5239082125327,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1218.9811507581244,
+        "value_BW": 3.5389192939162886,
+        "sim_s": 1.480000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1218.9811507581244,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.480000000000001,
+          "end_s": 1.480000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T130039859794Z",
+      "first_control_s": 1.440000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 9.709999999999912,
+      "total_ground_peak": {
+        "value_N": 816.234228635018,
+        "value_BW": 2.3696732786022467,
+        "sim_s": 4.269999999999752,
+        "relative_to_first_control_s": 2.8299999999997505,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 816.234228635018,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 678.6365493638523,
+        "value_BW": 1.970202719383193,
+        "sim_s": 1.440000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 678.6365493638523,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T130120361338Z",
+      "first_control_s": 1.430000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 9.899999999999975,
+      "total_ground_peak": {
+        "value_N": 761.025562975317,
+        "value_BW": 2.209392693481651,
+        "sim_s": 1.430000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 761.025562975317,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 728.6157084351458,
+        "value_BW": 2.1153011158769446,
+        "sim_s": 1.430000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 728.6157084351458,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.430000000000001,
+          "end_s": 1.430000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T130231065895Z",
+      "first_control_s": 1.500000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 19.939999999999827,
+      "total_ground_peak": {
+        "value_N": 1296.2299752255008,
+        "value_BW": 3.7631863838298023,
+        "sim_s": 1.500000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1296.2299752255008,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1198.0584731231763,
+        "value_BW": 3.4781770359111848,
+        "sim_s": 1.500000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1198.0584731231763,
+        "before_control_peak_N": 320.53308282340146
+      },
+      "overload_samples": 2,
+      "post_control_overload_samples": 2,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.500000000000001,
+          "end_s": 1.500000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.5200000000000011,
+          "end_s": 1.5200000000000011,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T130352959511Z",
+      "first_control_s": 1.420000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.440000000000156,
+      "total_ground_peak": {
+        "value_N": 790.812174056618,
+        "value_BW": 2.295868528313418,
+        "sim_s": 4.209999999999758,
+        "relative_to_first_control_s": 2.7899999999997576,
+        "mode_code": 2,
+        "phase": "post_control",
+        "control_interval_peak_N": 790.812174056618,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 677.063673160078,
+        "value_BW": 1.9656363797470002,
+        "sim_s": 1.420000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 677.063673160078,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W1",
+      "phase": "practice",
+      "run_id": "practice_20261213T130411954132Z",
+      "first_control_s": 1.410000000000001,
+      "recording_start_s": 0.0,
+      "recording_end_s": 10.430000000000152,
+      "total_ground_peak": {
+        "value_N": 1332.9374281451505,
+        "value_BW": 3.8697546546247037,
+        "sim_s": 1.410000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1332.9374281451505,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1234.4766080950403,
+        "value_BW": 3.583905365196852,
+        "sim_s": 1.410000000000001,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1234.4766080950403,
+        "before_control_peak_N": 320.53034590858454
+      },
+      "overload_samples": 2,
+      "post_control_overload_samples": 2,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 1.410000000000001,
+          "end_s": 1.410000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 1.430000000000001,
+          "end_s": 1.430000000000001,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "supine",
+      "run_id": "formal_20261213T131529498796Z",
+      "first_control_s": 2.429999999999954,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.87000000000153,
+      "total_ground_peak": {
+        "value_N": 1290.9931080744936,
+        "value_BW": 3.747982826179342,
+        "sim_s": 2.7899999999999143,
+        "relative_to_first_control_s": 0.35999999999996035,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1290.9931080744936,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 714.566488256643,
+        "value_BW": 2.0745137285385433,
+        "sim_s": 2.439999999999953,
+        "relative_to_first_control_s": 0.009999999999998899,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 714.566488256643,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.439999999999953,
+          "end_s": 2.439999999999953,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "prone",
+      "run_id": "formal_20261213T131549578718Z",
+      "first_control_s": 2.4699999999999496,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.880000000001523,
+      "total_ground_peak": {
+        "value_N": 2918.823785540237,
+        "value_BW": 8.47386508295545,
+        "sim_s": 7.9499999999993465,
+        "relative_to_first_control_s": 5.4799999999993965,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2918.823785540237,
+        "before_control_peak_N": 348.69602574153663
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 2918.823785540237,
+        "value_BW": 8.47386508295545,
+        "sim_s": 7.9499999999993465,
+        "relative_to_first_control_s": 5.4799999999993965,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2918.823785540237,
+        "before_control_peak_N": 323.3923564576606
+      },
+      "overload_samples": 58,
+      "post_control_overload_samples": 58,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4699999999999496,
+          "end_s": 2.4699999999999496,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.4899999999999474,
+          "end_s": 2.4899999999999474,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 2.939999999999898,
+          "end_s": 2.9499999999998967,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.2799999999998604,
+          "end_s": 3.2799999999998604,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.3899999999998482,
+          "end_s": 3.3899999999998482,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.619999999999823,
+          "end_s": 3.629999999999822,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 3.699999999999814,
+          "end_s": 3.699999999999814,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 3.7599999999998075,
+          "end_s": 3.7599999999998075,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.00999999999978,
+          "end_s": 4.019999999999779,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.259999999999753,
+          "end_s": 4.269999999999752,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.349999999999743,
+          "end_s": 4.349999999999743,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.409999999999736,
+          "end_s": 4.409999999999736,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 4.449999999999732,
+          "end_s": 4.459999999999731,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 4.4899999999997275,
+          "end_s": 4.4899999999997275,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.09999999999966,
+          "end_s": 5.129999999999657,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 5.159999999999654,
+          "end_s": 5.159999999999654,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.229999999999646,
+          "end_s": 5.239999999999645,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.259999999999643,
+          "end_s": 5.259999999999643,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.459999999999621,
+          "end_s": 5.459999999999621,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.669999999999598,
+          "end_s": 5.669999999999598,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 5.729999999999591,
+          "end_s": 5.73999999999959,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 5.91999999999957,
+          "end_s": 5.949999999999567,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 6.089999999999551,
+          "end_s": 6.089999999999551,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 6.249999999999534,
+          "end_s": 6.259999999999533,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 6.599999999999495,
+          "end_s": 6.609999999999494,
+          "span_s": 0.009999999999998899,
+          "samples": 2
+        },
+        {
+          "start_s": 6.879999999999464,
+          "end_s": 6.879999999999464,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 6.969999999999454,
+          "end_s": 6.969999999999454,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 7.2599999999994225,
+          "end_s": 7.289999999999419,
+          "span_s": 0.029999999999996696,
+          "samples": 4
+        },
+        {
+          "start_s": 7.699999999999374,
+          "end_s": 7.719999999999372,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 7.9499999999993465,
+          "end_s": 7.969999999999344,
+          "span_s": 0.019999999999997797,
+          "samples": 3
+        },
+        {
+          "start_s": 8.049999999999358,
+          "end_s": 8.049999999999358,
+          "span_s": 0.0,
+          "samples": 1
+        },
+        {
+          "start_s": 8.139999999999388,
+          "end_s": 8.159999999999394,
+          "span_s": 0.02000000000000668,
+          "samples": 3
+        },
+        {
+          "start_s": 8.379999999999468,
+          "end_s": 8.389999999999471,
+          "span_s": 0.01000000000000334,
+          "samples": 2
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "side",
+      "run_id": "formal_20261213T131609657313Z",
+      "first_control_s": 2.429999999999954,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.87000000000153,
+      "total_ground_peak": {
+        "value_N": 938.1017832260407,
+        "value_BW": 2.7234764854658966,
+        "sim_s": 2.819999999999911,
+        "relative_to_first_control_s": 0.38999999999995705,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 938.1017832260407,
+        "before_control_peak_N": 347.3143159482441
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 806.7017121828392,
+        "value_BW": 2.3419986862829076,
+        "sim_s": 2.819999999999911,
+        "relative_to_first_control_s": 0.38999999999995705,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 806.7017121828392,
+        "before_control_peak_N": 344.61628108104816
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.819999999999911,
+          "end_s": 2.819999999999911,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "reuse",
+      "run_id": "formal_20261213T131710087251Z",
+      "first_control_s": 2.4499999999999518,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.890000000001518,
+      "total_ground_peak": {
+        "value_N": 2178.7688170282127,
+        "value_BW": 6.3253537585621435,
+        "sim_s": 2.4499999999999518,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2178.7688170282127,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1439.9328582300207,
+        "value_BW": 4.180381436386443,
+        "sim_s": 2.4499999999999518,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1439.9328582300207,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.4499999999999518,
+          "end_s": 2.4499999999999518,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T131231180553Z",
+      "first_control_s": 2.4899999999999474,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.930000000001495,
+      "total_ground_peak": {
+        "value_N": 345.2054460273028,
+        "value_BW": 1.0021928661909276,
+        "sim_s": 3.129999999999877,
+        "relative_to_first_control_s": 0.6399999999999295,
+        "mode_code": 0,
+        "phase": "post_control",
+        "control_interval_peak_N": 345.2054460273028,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 342.1423026238429,
+        "value_BW": 0.9933000155641605,
+        "sim_s": 12.060000000000697,
+        "relative_to_first_control_s": 9.57000000000075,
+        "mode_code": 0,
+        "phase": "post_control",
+        "control_interval_peak_N": 342.1423026238429,
+        "before_control_peak_N": 320.92945372015714
+      },
+      "overload_samples": 0,
+      "post_control_overload_samples": 0,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T131350328559Z",
+      "first_control_s": 2.519999999999944,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.94000000000149,
+      "total_ground_peak": {
+        "value_N": 2175.9031161903404,
+        "value_BW": 6.317034118853662,
+        "sim_s": 2.519999999999944,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 2175.9031161903404,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1439.1514031668135,
+        "value_BW": 4.178112733216757,
+        "sim_s": 2.519999999999944,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1439.1514031668135,
+        "before_control_peak_N": 320.92945372015714
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.519999999999944,
+          "end_s": 2.519999999999944,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    },
+    {
+      "batch": "E5",
+      "chain": "W2",
+      "phase": "practice",
+      "run_id": "practice_20261213T131447446471Z",
+      "first_control_s": 2.429999999999954,
+      "recording_start_s": 0.0,
+      "recording_end_s": 16.860000000001534,
+      "total_ground_peak": {
+        "value_N": 1664.6130561235727,
+        "value_BW": 4.832668050327854,
+        "sim_s": 2.429999999999954,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1664.6130561235727,
+        "before_control_peak_N": 344.7605702077218
+      },
+      "nonfoot_ground_peak": {
+        "value_N": 1121.0514650699552,
+        "value_BW": 3.2546119820981527,
+        "sim_s": 2.429999999999954,
+        "relative_to_first_control_s": 0.0,
+        "mode_code": 1,
+        "phase": "post_control",
+        "control_interval_peak_N": 1121.0514650699552,
+        "before_control_peak_N": 320.9141187060471
+      },
+      "overload_samples": 1,
+      "post_control_overload_samples": 1,
+      "before_control_overload_samples": 0,
+      "overload_windows_s": [
+        {
+          "start_s": 2.429999999999954,
+          "end_s": 2.429999999999954,
+          "span_s": 0.0,
+          "samples": 1
+        }
+      ],
+      "original_observed_peak_reproduced": true,
+      "original_first_control_reproduced": true
+    }
+  ],
+  "restore_g1_collision_peak": {
+    "sample_index": 198,
+    "sim_s": 3.9599999999997855,
+    "depth_m": 0.008983972179664415,
+    "geom_ids": [
+      16,
+      30
+    ],
+    "bodies": [
+      "left_ankle_roll_link",
+      "right_ankle_roll_link"
+    ],
+    "direct_parent_child": false,
+    "weld_body_ids": [
+      7,
+      13
+    ]
+  },
+  "restore_g1_joint_peak": {
+    "joint": "waist_pitch_joint",
+    "excess_deg": 3.4712600304106718,
+    "sim_s": 4.519999999999724,
+    "windows_over_one_degree": [
+      {
+        "start_s": 4.439999999999733,
+        "end_s": 4.539999999999722,
+        "span_s": 0.09999999999998899,
+        "samples": 6
+      },
+      {
+        "start_s": 4.959999999999676,
+        "end_s": 5.059999999999665,
+        "span_s": 0.09999999999998899,
+        "samples": 6
+      }
+    ]
+  },
+  "model_static_checks": {
+    "world_geoms": [
+      {
+        "geom_id": 0,
+        "name": "floor",
+        "type": 0
+      }
+    ],
+    "limited_hinge_count": 29,
+    "all_limited_hinges_in_robot": true,
+    "parent_filter_disabled": false,
+    "explicit_geom_pairs": 0,
+    "body_exclude_pairs": 0,
+    "geometry_only_matches_mj_fwdPosition": true,
+    "collision_filter_reference": "https://mujoco.readthedocs.io/en/3.3.7/computation/index.html#selection"
+  },
+  "force_interpretation": "Recorded 100 Hz sums of normal contact loads are observed samples and a lower bound on true peak. Missing individual/tangential/self-contact forces and the 500 Hz force history prevent complete impact/impulse assessment. No forces were reconstructed from qpos.",
+  "interval_note": "The original sealed audit covers the entire archived interval. Control-interval attribution is added descriptively without changing any FAIL or threshold."
+}

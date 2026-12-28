@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "capability_id": "go2-edu-yellow-marker-follow",
+  "source_commit": "19e22d48252c54d36a815be371d34be5a0856973",
+  "source_artifacts_sha256": "983bba94bfb779d59c758036c55ab78ca91e2139bdcb0e160ce632004dfdd3e4",
+  "entry": {
+    "path": "work/go2-follow/follow_go2.py",
+    "sha256": "89e5a3e4e2618f4cd86228643e0c1990f638653ee99a5017c78d0b00c33d184f"
+  },
+  "dependencies": {
+    "work/go2-follow/models/yolo11n.onnx": "634279b40c07c6391472c51ad45b81ebc48706a9a1fe72dd3396322acd0c053b",
+    "work/go2-follow/wheels/flatbuffers-25.9.23-py2.py3-none-any.whl": "255538574d6cb6d0a79a17ec8bc0d30985913b87513a01cce8bcdb6b4c44d0e2",
+    "work/go2-follow/wheels/onnxruntime-1.23.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": "0f9b4ae77f8e3c9bee50c27bc1beede83f786fe1d52e99ac85aa8d65a01e9b77",
+    "work/go2-follow/wheels/packaging-25.0-py3-none-any.whl": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484",
+    "work/go2-follow/wheels/protobuf-6.33.0-cp39-abi3-manylinux2014_x86_64.whl": "35be49fd3f4fefa4e6e2aacc35e8b837d6703c37a2168a55ac21e9b1bc7559ef",
+    "robot/go2.xml": "58dc0528ed0e4349aa0aa95c277a4b410926226379dd64ab4833e730ae8981a9",
+    "sdk/LICENSE": "a5d73fc4aca9074e3e6fe0b1a0ba763cf9514b2249b7390ed20fe8d53630bf25"
+  },
+  "python_trees": [
+    {
+      "path": "sdk/unitree_sdk2py",
+      "relative_to": "sdk",
+      "sha256": "329e0de6bead48290f10113c86f2cf743f5b2edea3192904331d083b2ba11b52"
+    }
+  ],
+  "dependency_globs": [
+    {
+      "directory": "work/go2-follow/wheels",
+      "glob": "*.whl",
+      "members": [
+        "work/go2-follow/wheels/flatbuffers-25.9.23-py2.py3-none-any.whl",
+        "work/go2-follow/wheels/onnxruntime-1.23.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "work/go2-follow/wheels/packaging-25.0-py3-none-any.whl",
+        "work/go2-follow/wheels/protobuf-6.33.0-cp39-abi3-manylinux2014_x86_64.whl"
+      ]
+    }
+  ],
+  "supplied_platform": {
+    "provider": "sysu 公共执行环境",
+    "Python": "3.12.16",
+    "NumPy": "2.5.5",
+    "Pillow": "13.0.0",
+    "Cyclone DDS Python": "0.10.2",
+    "Cyclone DDS native runtime": "执行器随附"
+  },
+  "scope_note": "Controller, declared model/wheels, public robot asset, SDK license and SDK Python source are hash checked. Host Python/NumPy/Pillow/native DDS are supplied-platform versions, not a whole-OS attestation. Documentation and unused files are not equality constraints."
+}

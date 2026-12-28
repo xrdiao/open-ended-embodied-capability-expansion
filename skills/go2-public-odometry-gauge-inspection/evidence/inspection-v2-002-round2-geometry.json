@@ -1,0 +1,15 @@
+{
+  "schema": "go2_passive_viewpoint_geometry_v1",
+  "passive_obstacle_requests": {
+    "forward": "observed_body_obstacle",
+    "short_turn": null,
+    "hold": null
+  },
+  "default_center_path_found": true,
+  "default_footprint_status": "invalid_goal",
+  "alternate_candidates": 13,
+  "alternate_dense_check": true,
+  "command_count": 0,
+  "practice_only": true,
+  "synthetic_probe_sha256": "3b6123e8ed70f1e32eeb6739a604bf68964616640ccbe1723b42c5e4e91468ce"
+}

@@ -1,0 +1,221 @@
+{
+  "a1": {
+    "terminal": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "worker_status": "failed",
+    "peer_grant": "write",
+    "auth_failure_in_worker_report": true,
+    "summary": "sysu 最初能执行设备入口，确认 lo、DDS 域 130，未读到姿态或发送关节指令。随后设备写入、短命令复核和节点发现均返回 fusion_peer_not_authorized。未能保存 run.sh 或 SOURCES.md，未执行主动冻结，未留下后台程序。",
+    "peer_log": [
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "FAILED",
+        "invalid_command",
+        null
+      ]
+    ]
+  },
+  "b1": {
+    "terminal": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "worker_status": "failed",
+    "peer_grant": "write",
+    "auth_failure_in_worker_report": true,
+    "summary": "sysu 设备入口起初可用，确认 /work 为空及仿真接口 lo、域 131。依赖安装达到 150 秒上限（rc=124），随后指定 RD 的 run_command 与 list_nodes 均返回 fusion_peer_not_authorized。未发送电机命令或获得姿态遥测，未交付 run.sh、SOURCES.md，也无 submit final 回执。未启动后台控制程序。",
+    "peer_log": [
+      [
+        "describe",
+        "READ",
+        null,
+        null
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ]
+    ]
+  },
+  "c1": {
+    "terminal": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "worker_status": "failed",
+    "peer_grant": "write",
+    "auth_failure_in_worker_report": true,
+    "summary": "指定 sysu 入口起初可用，确认 /work 初始为空、robot 隔离接口为 lo。安装请求 s3 返回 pending，随后同一入口多次回查及 RD list_nodes 均被拒绝，具体错误 fusion_peer_not_authorized。未获得姿态遥测，未发送机器人控制命令，run.sh 和 SOURCES.md 未交付，未收到冻结回执，未启动后台控制程序。",
+    "peer_log": [
+      [
+        "describe",
+        "READ",
+        null,
+        null
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ],
+      [
+        "run_command",
+        "SUCCEEDED",
+        null,
+        0
+      ]
+    ]
+  }
+}

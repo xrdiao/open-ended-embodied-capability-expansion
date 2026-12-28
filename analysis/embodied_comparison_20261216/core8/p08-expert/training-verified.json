@@ -1,0 +1,50 @@
+[
+  {
+    "path": "l2-ready/2201",
+    "seed": 2201,
+    "controls": 879,
+    "frames": 110,
+    "first_stable": 848,
+    "stable_steps": 51
+  },
+  {
+    "path": "l2-ready/2206",
+    "seed": 2206,
+    "controls": 1093,
+    "frames": 137,
+    "first_stable": 1041,
+    "stable_steps": 72
+  },
+  {
+    "path": "l2-ready/2214",
+    "seed": 2214,
+    "controls": 1093,
+    "frames": 137,
+    "first_stable": 1041,
+    "stable_steps": 72
+  },
+  {
+    "path": "l2-ready/2223",
+    "seed": 2223,
+    "controls": 879,
+    "frames": 110,
+    "first_stable": 858,
+    "stable_steps": 41
+  },
+  {
+    "path": "l2-ready/2258",
+    "seed": 2258,
+    "controls": 921,
+    "frames": 116,
+    "first_stable": 869,
+    "stable_steps": 72
+  },
+  {
+    "path": "l2-ready/2270",
+    "seed": 2270,
+    "controls": 1084,
+    "frames": 136,
+    "first_stable": 1031,
+    "stable_steps": 73
+  }
+]

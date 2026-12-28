@@ -1,0 +1,46 @@
+{
+  "rc": 0,
+  "output": "scan 0 opened True {'mint packet': [0.515, 0.243], 'blue carton': [0.361, 0.039], 'metal mug': [0.645, 0.112], 'blue tin': [0.554, -0.009], 'small bottle': [0.404, -0.069]}\npick small bottle attempt 1 [ 0.4035 -0.0686] 0.12 yaw 90.0\ndescent stalled [ 0.41022 -0.07087  0.12666  2.20318  2.19657  0.03681  0.02015  0.02013] rejected 0 steps left 35830\nscan 1 opened True {'mint packet': [0.515, 0.243], 'blue carton': [0.361, 0.039], 'metal mug': [0.638, 0.124], 'blue tin': [0.554, -0.009]}\npick metal mug attempt 1 [0.6376 0.124 ] 0.131 yaw 12.6\ngrip [6.37370e-01 1.27650e-01 1.30750e-01 3.14235e+00 1.32000e-03 1.36000e-03\n 2.70300e-02 2.70300e-02] rejected 0 steps left 35606\nlift [6.36280e-01 7.96200e-02 2.23410e-01 3.58987e+00 1.41400e-02 9.70000e-04\n 2.70700e-02 2.70700e-02] rejected 0 steps left 35560\nover box [ 4.96470e-01 -3.20950e-01  5.25890e-01  3.59053e+00  2.04800e-02\n -1.40000e-03  2.70700e-02  2.70700e-02] rejected 0 steps left 35363\nrelease [ 0.49827 -0.323    0.20987  3.57909  0.01575  0.02289  0.03998  0.03998] rejected 0 steps left 35276\nscan 2 opened True {'mint packet': [0.515, 0.243], 'blue carton': [0.361, 0.039], 'blue tin': [0.554, -0.009], 'small bottle': [0.423, -0.059]}\npick mint packet attempt 1 [0.5151 0.2434] 0.14 yaw 142.0\ngrip [ 5.14810e-01  2.43210e-01  1.39870e-01  1.02446e+00  2.97106e+00\n -1.04000e-03  3.00100e-02  3.00100e-02] rejected 0 steps left 35058\nlift [ 0.51482  0.24321  0.25595  1.02537  2.97264 -0.00335  0.03005  0.03005] rejected 0 steps left 35020\nover box [ 6.25280e-01 -2.75330e-01  5.46820e-01  1.02087e+00  2.97550e+00\n -2.92000e-03  3.00800e-02  3.00800e-02] rejected 0 steps left 34801\nrelease [ 0.62725 -0.27602  0.20324  1.01866  2.95621 -0.0046   0.03998  0.03998] rejected 0 steps left 34721\nscan 3 opened True {'blue carton': [0.361, 0.039], 'coral packet': [0.516, 0.243], 'blue tin': [0.554, -0.009]}\npick coral packet attempt 1 [0.5162 0.2432] 0.117 yaw 143.1\ngrip [ 5.15960e-01  2.43010e-01  1.16860e-01  9.92960e-01  2.97917e+00\n -1.33000e-03  3.40600e-02  3.40600e-02] rejected 0 steps left 34492\nlift [ 0.51597  0.24301  0.25596  0.99423  2.98094 -0.00345  0.03401  0.03401] rejected 0 steps left 34449\nover box [ 0.53412 -0.23907  0.54672  0.96225  2.99236 -0.00461  0.03405  0.03405] rejected 0 steps left 34247\nrelease [ 0.53582 -0.26096  0.22086  1.04022  2.92156 -0.01453  0.03998  0.03998] rejected 0 steps left 34150\nscan 4 opened True {'blue carton': [0.361, 0.039], 'blue tin': [0.554, -0.009]}\npick blue carton attempt 1 [0.3614 0.0391] 0.124 yaw 14.7\ngrip [ 3.61610e-01  3.89100e-02  1.25250e-01  3.11083e+00  4.10850e-01\n -6.40000e-04  2.40200e-02  2.40200e-02] rejected 0 steps left 33956\nlift [ 0.36178  0.0391   0.25695  3.10237  0.4266  -0.02499  0.02402  0.02402] rejected 0 steps left 33919\nover box [ 0.45787 -0.25801  0.54537  3.09373  0.44079 -0.04241  0.02431  0.02431] rejected 0 steps left 33757\nrelease [ 0.45578 -0.27277  0.20983  3.09146  0.37618 -0.00937  0.03997  0.03997] rejected 0 steps left 33663\nscan 5 opened True {'blue tin': [0.554, -0.009], 'small bottle': [0.458, -0.059]}\npick blue tin attempt 1 [ 0.5543 -0.0085] 0.118 yaw 13.2\ndescent stalled [ 0.5596  -0.11616  0.21033  2.76649  0.02178  0.53205  0.03967  0.03968] rejected 0 steps left 33431\nscan 6 opened False {'yellow packet': [0.554, -0.01], 'blue tin': [0.65, -0.017], 'small bottle': [0.445, -0.039]}\nlid seated at [ 0.50278 -0.32737  0.23328  2.1641   2.20913 -0.02039  0.01336  0.01396] rejected 0 steps left 33253\nconfirmed releases ['blue carton', 'coral packet', 'metal mug', 'mint packet']\nfinal [ 0.24222 -0.26517  0.47991  2.22116  2.22563 -0.00297  0.03994  0.03994] rejected 0 steps left 33165\n",
+  "wall_seconds": 49.76635908894241,
+  "robot_result": {
+    "task": "storage",
+    "state": "state2",
+    "practice": false,
+    "success": false,
+    "task_status": "FAIL",
+    "control_steps": 2835,
+    "sim_seconds": 141.74999999994873,
+    "model_sha256": "8c48b1913f36943199fd24328c8162b1efecc37effbc93830a21fbdf76840b6e",
+    "request": "unknown",
+    "evaluator": "storage_review_current",
+    "rejected_actions": 0
+  },
+  "task_status": "FAIL",
+  "complete": true,
+  "strict": false,
+  "items_contained": 4,
+  "strict_volume_count": 4,
+  "lid_closed_stable": false,
+  "grasp_lift": {
+    "definition": "simultaneous contact with both finger bodies at a sampled control step",
+    "threshold_m": 0.034,
+    "peak_elevation_m": {
+      "item_01": 0.4201453073285291,
+      "item_06": 0.4228383870601971,
+      "item_07": 0.39884964547337626,
+      "item_02": 0.40422222040450145,
+      "item_03": 0.0,
+      "item_04": 0.0,
+      "item_05": 0.0
+    },
+    "items": [
+      "item_01",
+      "item_06",
+      "item_07",
+      "item_02"
+    ]
+  },
+  "seat": "S01",
+  "start_label": "state2",
+  "ended": 1797924804.1427646
+}

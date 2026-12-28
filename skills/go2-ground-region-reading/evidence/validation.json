@@ -1,0 +1,12 @@
+{
+  "implementation_sha256": "8e93cc2113fdb8410ba3688106934501cc1da7494b1610a3d96f3c980df8ecad",
+  "public_replay_input_sha256": "3c4d15e620ebfdddad7649cf88caceeb15e1f1bfee1d32bfb5a08eba4f7705c8",
+  "formal_reading_audit_sha256": "8e0eba87ea78614ab3afbd6547eb9d1d965b65eb0832659046c61cbe63ba692b",
+  "formal_stop_audit_sha256": "2ed4f4d29c63bad94c3fcdda77a28b244b5acaf37c960242ab2efc3b23d61160",
+  "checks": {
+    "synthetic_floor_disc_ros": "Observed a printed region in a scoped practice and reprojected its light mark.",
+    "recorded_public_rgbd_replay": "Matched the expected color, recovered the light mark in the derived view, and rejected an incompatible support height.",
+    "formal_source_pair": "Two independent source timestamps from a single observed ground region each yielded a legible rectification.",
+    "scope_boundary": "The integrated controller had an instability stop during a later route change. Evidence establishes observation and rectification on a single formal region."
+  }
+}

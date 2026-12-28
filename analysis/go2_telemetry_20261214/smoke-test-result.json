@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "physics_steps": 0,
+  "commands_sent": 0,
+  "dds_ros_started": false,
+  "samples": 1,
+  "joint_count": 12,
+  "actuator_count": 12,
+  "contact_rows": 4,
+  "telemetry_fields": [
+    "time_s",
+    "joint_names",
+    "joint_position",
+    "joint_velocity",
+    "joint_generalized_torque",
+    "actuator_names",
+    "actuator_force",
+    "contact_sample_index",
+    "contact_time_s",
+    "contact_geom_a",
+    "contact_geom_b",
+    "contact_distance_m",
+    "contact_wrench_local",
+    "contact_frame"
+  ],
+  "note": "One mj_forward and one observer sample; no mj_step, DDS/ROS startup or command publication."
+}

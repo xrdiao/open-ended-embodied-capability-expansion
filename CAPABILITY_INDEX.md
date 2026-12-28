@@ -1,0 +1,1 @@
+skills/CAPABILITY_INDEX.md

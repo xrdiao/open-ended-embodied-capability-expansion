@@ -1,0 +1,54 @@
+{
+  "source": "/home/lihe/atest/oce-capability-update-20261213/results.json",
+  "field": "runs[].visibility",
+  "read_date": "2026-12-14",
+  "observations": [
+    {
+      "chain": "C1",
+      "phase": "first",
+      "run_id": "E6-C1-FIRST-001",
+      "visibility": []
+    },
+    {
+      "chain": "C1",
+      "phase": "reuse",
+      "run_id": "E6-C1-REUSE-001",
+      "visibility": []
+    },
+    {
+      "chain": "C2",
+      "phase": "first",
+      "run_id": "E6-C2-FIRST-001",
+      "visibility": [
+        {
+          "began_sim_s": 24.69999999999719,
+          "last_blocked_sim_s": 25.99999999999647,
+          "previously_visible": true,
+          "reappeared_sim_s": 27.499999999995637,
+          "first_within_2_75_after_reappearance_sim_s": 27.499999999995637,
+          "distance_at_start_m": 1.8663949682854217,
+          "distance_at_last_full_block_m": 1.8219060103172469,
+          "distance_at_reappearance_m": 1.6266350062064927
+        }
+      ]
+    },
+    {
+      "chain": "C2",
+      "phase": "reuse",
+      "run_id": "E6-C2-REUSE-001",
+      "visibility": [
+        {
+          "began_sim_s": 24.799999999997134,
+          "last_blocked_sim_s": 28.89999999999486,
+          "previously_visible": true,
+          "reappeared_sim_s": 30.099999999994196,
+          "first_within_2_75_after_reappearance_sim_s": 33.79999999999534,
+          "distance_at_start_m": 1.9667532154310112,
+          "distance_at_last_full_block_m": 2.56616192547007,
+          "distance_at_reappearance_m": 2.8374197382934363
+        }
+      ]
+    }
+  ],
+  "interpretation": "C1 formal/reuse have no full geometric occlusion event. C2 formal/reuse each have a full geometric occlusion/reappearance event. Do not generalize C1 or E4 C's visibility-preserving detour to all E6 C chains. Onboard image verification is recorded separately."
+}

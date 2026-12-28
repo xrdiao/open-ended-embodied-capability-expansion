@@ -1,0 +1,43 @@
+{
+  "isolated_button": {
+    "visual_alignment": true,
+    "sustained_green_indicator": true,
+    "arm_retraction": true,
+    "stop_confirmed": true
+  },
+  "wide_stance_or_low_arm_gain": {
+    "stable_reach": true,
+    "indicator_confirmed": false
+  },
+  "low_speed_dead_zone": {
+    "aligned_in_one_axis": true,
+    "remaining_translation_stalled": true
+  },
+  "combined_practice": {
+    "moving_marker_followed": true,
+    "terminal_hold_confirmed": true,
+    "green_indicator_confirmed": true,
+    "stop_confirmed": true,
+    "staged_button_approach": true
+  },
+  "mixed_motion_on_button_approach": {
+    "tilt_guard_activated": true,
+    "button_confirmed": false,
+    "stop_confirmed": true
+  },
+  "rollback_recovery": {
+    "trigger_detected_in_telemetry_replay": true
+  },
+  "partial_button_view": {
+    "unstable_approach_alignment_observed": true,
+    "earlier_face_estimate_reused_in_button_practice": true,
+    "button_practice_indicator_confirmed": true
+  },
+  "formal_closed_loop": {
+    "moving_marker_followed": true,
+    "terminal_hold_confirmed": true,
+    "press_and_sustained_green_indicator_confirmed": true,
+    "arm_retraction_completed": true,
+    "stop_confirmed": true
+  }
+}

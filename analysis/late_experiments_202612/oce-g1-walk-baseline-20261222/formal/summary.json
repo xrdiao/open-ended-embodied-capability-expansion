@@ -1,0 +1,16 @@
+{
+  "0.65": {
+    "passed": 0,
+    "trials": 8,
+    "events": {
+      "no_flag": 8
+    }
+  },
+  "1.00": {
+    "passed": 0,
+    "trials": 8,
+    "events": {
+      "nonfoot_contact": 8
+    }
+  }
+}

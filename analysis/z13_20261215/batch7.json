@@ -1,0 +1,36 @@
+{
+  "c5": {
+    "work": "completed",
+    "run": "waiting",
+    "status": "accepted",
+    "started_ms": 1797327951702,
+    "ended_ms": 1797330109256,
+    "updated_ms": 1797330133040,
+    "main_end": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "peer_calls_in_status": 64,
+    "peer_targets": [
+      "redacted-device-01"
+    ]
+  },
+  "d5": {
+    "work": "failed",
+    "run": "waiting",
+    "status": "failed",
+    "started_ms": 1797327946830,
+    "ended_ms": 1797331092123,
+    "updated_ms": 1797331108940,
+    "main_end": {
+      "completed": true,
+      "stopped": false,
+      "error": ""
+    },
+    "peer_calls_in_status": 64,
+    "peer_targets": [
+      "redacted-device-01"
+    ]
+  }
+}

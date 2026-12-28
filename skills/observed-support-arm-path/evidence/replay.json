@@ -1,0 +1,10 @@
+{
+  "source": "OMPL 2.0.1 RRT-Connect",
+  "python_wheel_sha256": "3792acfda54e2c5a9462d92272863823c1ef6e781258341a470a198a186e5d47",
+  "adapter_sha256": "21dba225cf3b79af36a8c26af5d3054e951139edea2202e040297046b12fb364",
+  "model_sha256": "21444152235a36fe368819caeded78c4fdc5f3eb89e2624ecd0969a9cebf3a58",
+  "replay_evidence_sha256": "fd7cfcef82c0edddefff9ca6e34d76227c5dc4236595c7fe64162dd89688dfd5",
+  "finger_state_counterfactual_sha256": "8a0e2369df2eee816c63fd7352d9318c1eccfc0827cad0964c6b3f9c13689f8f",
+  "observed_result": "Alternative arm route passed dense model replay when a straight interpolation intersected the observed support.",
+  "invalidation_boundary": "Changing the finger configuration during arm transit changed modeled hand and hip overlap. Preserve validated finger state and recheck on transitions."
+}

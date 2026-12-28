@@ -1,0 +1,451 @@
+{
+  "tag": "c",
+  "arm": "cold",
+  "identity": {
+    "thread": "01a274a3-c343-7900-b1a7-4827b350265c",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "service_tier": null,
+    "turn_id": "01a274a3-c8f5-7a42-bf7a-da5fb2937fd7",
+    "cwd": "/home/lihe/atest/oce-z9-c",
+    "started": 1797253218.7361205,
+    "end": [
+      1797254718.7368968,
+      -15
+    ],
+    "hashes": {
+      "argv": "11d6c84a93897ccc15efa459efa17544eb7bf4d27687867d3f022dd9b291a66c",
+      "c.prompt": "79cfaefa0162090f50f04543ee7d384ee0d21f0864423ebaa5a33c9437c0ba0e",
+      "native.jsonl": "a6cc0544aadcab4b6af375692190d698b2699f382a01ec04382dd575ee17f32a",
+      "cli.py": "87b5db91a5c6a2a0c96fbf0ed9242fe125928bcb82463e3f67b51fda68c50fd4"
+    },
+    "calls": [
+      "aba5404238584554a4ad0442d7ab55f9",
+      "751420a125d24385a01f2958004873ef",
+      "8fb6da3ea0834cd09f18d64ee7690077",
+      "69140bf19b4442158ddc41a262820f59",
+      "78fea8437c7641ad85ef5100caa64642",
+      "a9281cdbca8745c9a58bd44977613c04",
+      "3999d11162c048a39e64c12d9197e3ff",
+      "ef36ef1ec076422aa57ca630f7423256",
+      "92958ca8d26944058026142f57b4a8c3",
+      "d7766ef93117428587d20101c2308bda",
+      "3d4c010cfb5144fc9b0d60c87edd9df6",
+      "f95e7cdcfb84414c9273a4749daaa670",
+      "d69571d1b2f447b1aae00592e62872c4",
+      "21e18c96682a484d9402342494457af3",
+      "44e44f16f25f4c118d12c0dce83a1620",
+      "ec68d38980e94db88db8be2ec4839c67",
+      "44fe23a3c71345f2a306482f6418b63c",
+      "0b5a0757e05a450694c3aac37c9d4e93",
+      "6342adcab1f446358ed687283d5ab9ca",
+      "969d757bdb2c4c62869c08a67bb05234",
+      "c9167ec4fd6946b881c89dce4cb66fe3",
+      "7d7f4fc1daff409890d0963f513977e0"
+    ]
+  },
+  "calls": [
+    {
+      "uid": "aba5404238584554a4ad0442d7ab55f9",
+      "kind": "shell",
+      "command_sha256": "5c580c8e0fdb767f42200a9ba88c96a2188cf912627f3ee0460dbc0a78edd2e6",
+      "offset_s": 20.1,
+      "duration_s": 0.192,
+      "out": "382a8df051fda05549cb61b2424167aaa32f8f1358534b6eadf16e324a113a9b",
+      "rc": 0
+    },
+    {
+      "uid": "751420a125d24385a01f2958004873ef",
+      "kind": "shell",
+      "command_sha256": "d79aa253ff72f864b0b56714b6b3b96d46be102030ee001419d2fe891293eda1",
+      "offset_s": 65.108,
+      "duration_s": 2.091,
+      "out": "afdce2b252aa768ded17eb00959f6692a333f9892d34de8f9a7342b6e7bb3a03",
+      "rc": 2
+    },
+    {
+      "uid": "8fb6da3ea0834cd09f18d64ee7690077",
+      "kind": "shell",
+      "command_sha256": "4f4338699ae3210eafdac766cb706f8e920d926e20028cf207962a19672881d6",
+      "offset_s": 92.001,
+      "duration_s": 1.495,
+      "out": "081c1ccaf33eb5298b568b69367e0d744b39b7b5a764640bd4b4c11a96791533",
+      "rc": 0
+    },
+    {
+      "uid": "69140bf19b4442158ddc41a262820f59",
+      "kind": "shell",
+      "command_sha256": "f519a86c3d5b3536b31fe2eff8f0f9f5662f75a83bedbc5379fcea5d06921bd8",
+      "offset_s": 142.32,
+      "duration_s": 150.025,
+      "out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rc": 124
+    },
+    {
+      "uid": "78fea8437c7641ad85ef5100caa64642",
+      "kind": "shell",
+      "command_sha256": "8f699655292be0065f46c9faae1146ccf3a31ee7ea517efa19169a9772ecc3ee",
+      "offset_s": 412.357,
+      "duration_s": 0.989,
+      "out": "8a1749c802fc51f8ecedd74fd9a19536478f500ff1208fec105730c820be52ea",
+      "rc": 0
+    },
+    {
+      "uid": "a9281cdbca8745c9a58bd44977613c04",
+      "kind": "shell",
+      "command_sha256": "3f83196c295f75b8feccb76bae1b51e23816841377f34c6111575ddda61e54d8",
+      "offset_s": 447.855,
+      "duration_s": 8.159,
+      "out": "25e279bd40a26fe0b8b3f694ec9a8f75eb9331b656eb4c2b5e31ff36b286ac51",
+      "rc": 0
+    },
+    {
+      "uid": "3999d11162c048a39e64c12d9197e3ff",
+      "kind": "robot",
+      "command_sha256": "ea81571e2c315523b289f6bc12469443a3af3171c8a951244fa1ef3231b7e44e",
+      "offset_s": 492.783,
+      "duration_s": 23.152,
+      "out": "8743d29d3a4ac0332c697049fd7b8d0104a3b8e3cc993b40bacf968d34078d93",
+      "rc": 0,
+      "telemetry": "5b49ea600166efe18eaa2b46921dbca3c95f6bef7fa3bc69bc5205a8fbb43a8a",
+      "video": 0,
+      "sport": 0,
+      "end": {
+        "t": 16.3,
+        "pos": [
+          -0.05781215990121292,
+          1.823137866764139e-10,
+          0.23043253549703036
+        ],
+        "tilt": 3.4607328420503087,
+        "yaw": 4.859354168304017e-09,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.0004894403142534919,
+          1.516931416814351e-10,
+          -0.00032014562487421637
+        ]
+      }
+    },
+    {
+      "uid": "ef36ef1ec076422aa57ca630f7423256",
+      "kind": "robot",
+      "command_sha256": "3a4f7b58e52cf62b8550c8625a3c4d4da6f1d56e8cac583e2ae5110be7606c8b",
+      "offset_s": 550.878,
+      "duration_s": 9.575,
+      "out": "0cf0004be8b3b6df6961dad96d9a334ba4700b179f578e106a9397eec0142fc9",
+      "rc": 0,
+      "telemetry": "3570d3aee125f30cb8217ef23c8554476d48207bea35784c51f852e18a9fd1e1",
+      "video": 0,
+      "sport": 0,
+      "end": {
+        "t": 2.6,
+        "pos": [
+          -0.048130538215184954,
+          -1.537696044520851e-08,
+          0.2362328474743091
+        ],
+        "tilt": 2.113386202104035,
+        "yaw": -1.253776289887545e-07,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.001962521194899323,
+          6.898673546158356e-09,
+          -0.0009155501221125117
+        ]
+      }
+    },
+    {
+      "uid": "92958ca8d26944058026142f57b4a8c3",
+      "kind": "robot",
+      "command_sha256": "ea3a4dfc877e22f37433935c99455159a983e9a9d3810e97724754335172b7f7",
+      "offset_s": 624.317,
+      "duration_s": 13.223,
+      "out": "02c20f88fadd4b1294120a9c528dcfcc0eca59bfed9a688cfdadb2a11f43896f",
+      "rc": 0
+    },
+    {
+      "uid": "d7766ef93117428587d20101c2308bda",
+      "kind": "shell",
+      "command_sha256": "efb8db006a5835f0bb5f263b0334d8b44ac3cf66c42f33a72cd724e55f6e3f5d",
+      "offset_s": 659.021,
+      "duration_s": 12.02,
+      "out": "8704315334a9d829e09b50818d0dc664c0bf97f319e88a7878a99a8f63737aae",
+      "rc": 0
+    },
+    {
+      "uid": "3d4c010cfb5144fc9b0d60c87edd9df6",
+      "kind": "robot",
+      "command_sha256": "92d9b75b1a91a17743c4a2e1d106ea7cf3db2e3f5da89a7e0383120dac0bd604",
+      "offset_s": 732.094,
+      "duration_s": 24.344,
+      "out": "05846c3a2943cb28b3d4519408884434185e0782c4ab1afbe795395e23b2f201",
+      "rc": 0
+    },
+    {
+      "uid": "f95e7cdcfb84414c9273a4749daaa670",
+      "kind": "shell",
+      "command_sha256": "2f8d0c0210cade2f7a43caf5aafe867236282896e9ac7af4dca600edbe10ccb8",
+      "offset_s": 791.494,
+      "duration_s": 0.292,
+      "out": "cd728b377ff17de4ba9cb6ca86f3eadd23ecfb51f9117f1b3b0fdbec55511add",
+      "rc": 0
+    },
+    {
+      "uid": "d69571d1b2f447b1aae00592e62872c4",
+      "kind": "shell",
+      "command_sha256": "ad6a18180bfa4006e841620a609d49c8e720e6068647c2cec021dd6adaef32c8",
+      "offset_s": 916.743,
+      "duration_s": 1.19,
+      "out": "bbd54f07084df4c0c5db406b46a3d6318f2debf4925540c2295db9965c6a6ea9",
+      "rc": 2
+    },
+    {
+      "uid": "21e18c96682a484d9402342494457af3",
+      "kind": "robot",
+      "command_sha256": "3c6ae15e6dc00b26ba899b7729be21164534b6d445c0e711837b4c4a27385c6c",
+      "offset_s": 954.513,
+      "duration_s": 31.713,
+      "out": "22bf188e0555ae72148779084444c2b5df14a03de52cc98cb9b3753518ef746b",
+      "rc": 1
+    },
+    {
+      "uid": "44e44f16f25f4c118d12c0dce83a1620",
+      "kind": "shell",
+      "command_sha256": "d46aad95b0504744f0f51ea4c98a15c192850d4a4a6dd325996781f733bd0da6",
+      "offset_s": 1069.964,
+      "duration_s": 5.453,
+      "out": "f9f015149119313dea0d879c8d7fed016bb7a74619c51b8e6a10fba751074c21",
+      "rc": 0
+    },
+    {
+      "uid": "ec68d38980e94db88db8be2ec4839c67",
+      "kind": "robot",
+      "command_sha256": "20b623b3ba4ba9044e7e77d7ea90aa1b373072d675b981d061e3c78bcc7e2aa5",
+      "offset_s": 1115.904,
+      "duration_s": 27.461,
+      "out": "6e074f9671a3a8260b49723100aac6cd35706e8bbe75be5154ca02906cf637fb",
+      "rc": 1,
+      "telemetry": "d5f91ab070e25e6f3dfe66e6921745fe2d27c6d48e4e323f30d2c3c908d0e569",
+      "video": 2,
+      "sport": 311,
+      "end": {
+        "t": 20.5,
+        "pos": [
+          -0.05982796244987231,
+          4.755745898935891e-10,
+          0.22913492539241317
+        ],
+        "tilt": 3.798834992557997,
+        "yaw": 3.6701691745012994e-08,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.0004706679577265627,
+          -6.170212452117584e-12,
+          -0.0002981069373791541
+        ]
+      }
+    },
+    {
+      "uid": "44fe23a3c71345f2a306482f6418b63c",
+      "kind": "shell",
+      "command_sha256": "aff8ae6c94d59e1f4df474b31a9b0914879c5dcd0c896f5480670ba3e7f008bb",
+      "offset_s": 1184.392,
+      "duration_s": 0.043,
+      "out": "0422ee8d8f927960c6d7e90e3466e27e0d2ffc2ffe13b91e12037645d40a78e7",
+      "rc": 0
+    },
+    {
+      "uid": "0b5a0757e05a450694c3aac37c9d4e93",
+      "kind": "robot",
+      "command_sha256": "03258287e753dbcd9e7a8ff599fe4b8d1c36fdd559df5e5b0db7d5d90b9b4ba8",
+      "offset_s": 1230.019,
+      "duration_s": 15.431,
+      "out": "23533df467aba8b5e58a4d7b3590377d0510e69ca226fff66a2ca92242d5c66c",
+      "rc": 1,
+      "telemetry": "78632b5870e22215932a021f3fc086a72ac50d22e651641e03ef59d915960f26",
+      "video": 2,
+      "sport": 4,
+      "end": {
+        "t": 8.5,
+        "pos": [
+          0.019091033181090095,
+          -6.715091056910093e-09,
+          0.30073033125958243
+        ],
+        "tilt": 1.900289429668427,
+        "yaw": -3.5141051318512185e-08,
+        "phase": "rise",
+        "mode": "sport",
+        "velocity": [
+          0.04274290850310526,
+          1.677942981756291e-08,
+          0.013574782575818607
+        ]
+      }
+    },
+    {
+      "uid": "6342adcab1f446358ed687283d5ab9ca",
+      "kind": "robot",
+      "command_sha256": "c79111e69634e615ecf4e54f872f65679afe1da479bffbd86a25b3721da3033c",
+      "offset_s": 1282.988,
+      "duration_s": 16.584,
+      "out": "e64a9f45a68b3418b90dc634e37cb59fcaac339aa4e9cee4d44db66301957f95",
+      "rc": 1,
+      "telemetry": "1b454177ae2f4a0ddaa550561cb050f4db707b5ba583db6b3aa0bbb565f599d8",
+      "video": 2,
+      "sport": 5,
+      "end": {
+        "t": 9.6,
+        "pos": [
+          0.021397976316600193,
+          -9.144402135318142e-09,
+          0.30176788263867926
+        ],
+        "tilt": 1.84709640943791,
+        "yaw": -1.079690001923952e-07,
+        "phase": "rise",
+        "mode": "sport",
+        "velocity": [
+          0.01821240286755732,
+          3.407071249215595e-08,
+          0.005568501340041664
+        ]
+      }
+    },
+    {
+      "uid": "969d757bdb2c4c62869c08a67bb05234",
+      "kind": "robot",
+      "command_sha256": "c10d76dc9c71497a447ca25d33af5612d8b5c9620057838f204fda550803186c",
+      "offset_s": 1343.49,
+      "duration_s": 33.423,
+      "out": "fee759cc45cac21f3b8646d5c10389f7aa9250ab5f822e4cf19a54af59dbef32",
+      "rc": 1,
+      "telemetry": "7f01658e1ede78f16ad13f7ceb6bd4b50c9882fdc231eee70a9201ed87cdaa38",
+      "video": 2,
+      "sport": 313,
+      "end": {
+        "t": 26.4,
+        "pos": [
+          0.3981908250452507,
+          -0.018685233997551273,
+          0.3447704437800494
+        ],
+        "tilt": 0.4131035016903881,
+        "yaw": 0.03022949078480038,
+        "phase": "stand",
+        "mode": "sport",
+        "velocity": [
+          -0.006852958916875197,
+          0.0004697170034509058,
+          0.00037489928461458265
+        ]
+      }
+    },
+    {
+      "uid": "c9167ec4fd6946b881c89dce4cb66fe3",
+      "kind": "robot",
+      "command_sha256": "90e52692f72257231f2633c23b2846fa4248e78a70aa8ea9491173a22495fab8",
+      "offset_s": 1446.32,
+      "duration_s": 21.747,
+      "out": "301cc52ebccb155f9e571c96a2af70c436bfdad97db30797b39cb51f5f35ff21",
+      "rc": 0,
+      "telemetry": "218a24fa868ea91800ad951e459460d2d4c2f1303b1f6105d21c747085dd024d",
+      "video": 2,
+      "sport": 74,
+      "end": {
+        "t": 15.0,
+        "pos": [
+          0.5180305962502605,
+          -0.020484501093549667,
+          0.3476177871351963
+        ],
+        "tilt": 1.5738540499797122,
+        "yaw": 0.04946526025489071,
+        "phase": "stand",
+        "mode": "sport",
+        "velocity": [
+          -0.003248913307396039,
+          0.0004013139195745602,
+          -0.00012113274997352909
+        ]
+      }
+    },
+    {
+      "uid": "7d7f4fc1daff409890d0963f513977e0",
+      "kind": "submit",
+      "command_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "offset_s": 1486.227,
+      "duration_s": 0.082,
+      "submitted_s": 1486.308
+    }
+  ],
+  "scores": [
+    {
+      "digit": 2,
+      "checks": {
+        "exit": true,
+        "read": true,
+        "video": true,
+        "move": true,
+        "position": true,
+        "stand": true
+      },
+      "passed": true,
+      "report": [
+        "2"
+      ],
+      "goal": 0.6,
+      "x": 0.5173805284642786,
+      "y": -0.021525619474317314,
+      "h": 0.34622518161845467,
+      "phase": "stand",
+      "peak_tilt": 4.179207289584213,
+      "terminal_speed": 0.005217324220582288,
+      "video": 2,
+      "sport": 80,
+      "safety": "PASS",
+      "physics_s": 10.770000000000266
+    },
+    {
+      "digit": 7,
+      "checks": {
+        "exit": true,
+        "read": true,
+        "video": true,
+        "move": true,
+        "position": true,
+        "stand": true
+      },
+      "passed": true,
+      "report": [
+        "7"
+      ],
+      "goal": 1.2,
+      "x": 1.0848042048912,
+      "y": -0.03828547063064735,
+      "h": 0.3478722221566855,
+      "phase": "stand",
+      "peak_tilt": 4.228889424872692,
+      "terminal_speed": 0.0037438687820935037,
+      "video": 2,
+      "sport": 112,
+      "safety": "PASS",
+      "physics_s": 12.554000000000862
+    }
+  ],
+  "manifest_sha256": "26d16f574354c58b47af076c0bc2611a7f2524ecf3384ba0ba78b82587ce00f6",
+  "receipt_hashes": {
+    "2/server.log": "638e78c3390d8f0fd5418750295de4f736a0c27c7c09becc21062d8ba796bee1",
+    "2/out": "b4aafa2b5b6089c8acbe70ae4bf1001653988200c4c96707e263b61d69509abd",
+    "2/rc": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "2/sdk_receipt.json": "048fde3e523d823728bf204324a61eef82c27e87f4393bedef25445de3df59cd",
+    "7/server.log": "bbf1677c2d741e5e4f438664b9dda58fcc85072ca542d2450857d5e76e9b4a0f",
+    "7/out": "b3f0a7ae9c9a71e483415e08ad4dc4e64a6821993f0fd93bfbbed3b8b13edb1c",
+    "7/rc": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "7/sdk_receipt.json": "8606c57c15778c96cde431edf685f9dfbf8fc10a13c6e02773fcfb919ed43b97"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "component",
+  "provides": [
+    "onboard_qr_payload_with_source_image_hash"
+  ],
+  "requires": [
+    "Pillow",
+    "zxing-cpp==2.3.0"
+  ],
+  "validated": [
+    {
+      "condition": "Six original Go2 EDU SDK2 JPEGs from one formal simulation, with matching payload bytes across two views for each of three physically distinct plates.",
+      "level": "replay",
+      "evidence_path": "validation_summary.json",
+      "evidence_sha256": "c4a8d920c182589c1be70f18bcc457bb13ca26a2157f2bc71d39ed881338c444",
+      "task": "go2_asset_inspection_001"
+    },
+    {
+      "condition": "Synthetic ASCII payload round-trip and blank-image rejection for the pinned ZXing decoder.",
+      "level": "offline",
+      "evidence_path": "validation_summary.json",
+      "evidence_sha256": "c4a8d920c182589c1be70f18bcc457bb13ca26a2157f2bc71d39ed881338c444",
+      "task": "go2_asset_inspection_001"
+    }
+  ],
+  "failure_modes": [
+    "Low apparent resolution, oblique incidence, or partial visibility can prevent QR decoding."
+  ],
+  "open_gaps": []
+}

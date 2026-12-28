@@ -1,0 +1,838 @@
+{
+  "E3": {
+    "chains": {
+      "N1": {
+        "excluded_from_primary": false,
+        "infrastructure_status": null,
+        "effective_ready": false,
+        "request_to_ready_s": 1440.7775,
+        "request_to_frozen_s": 1440.8405,
+        "observed_incomplete_preparation_lower_bound_s": null,
+        "coverage_observed": [],
+        "coverage_evaluable": [
+          "supine",
+          "prone",
+          "side"
+        ],
+        "formal": {
+          "supine": {
+            "run_id": "formal_20261213T004642267558Z",
+            "physical_status": "FAIL"
+          },
+          "prone": {
+            "run_id": "formal_20261213T004659761385Z",
+            "physical_status": "FAIL"
+          },
+          "side": {
+            "run_id": "formal_20261213T004717180933Z",
+            "physical_status": "FAIL"
+          }
+        },
+        "reuse": [],
+        "practice": 6,
+        "excluded_practice": 0
+      },
+      "W1": {
+        "excluded_from_primary": true,
+        "infrastructure_status": "non_independent_native_routing",
+        "effective_ready": false,
+        "request_to_ready_s": null,
+        "request_to_frozen_s": null,
+        "observed_incomplete_preparation_lower_bound_s": null,
+        "coverage_observed": [],
+        "coverage_evaluable": [],
+        "formal": {
+          "supine": {
+            "run_id": null,
+            "physical_status": "not_observed"
+          },
+          "prone": {
+            "run_id": null,
+            "physical_status": "not_observed"
+          },
+          "side": {
+            "run_id": null,
+            "physical_status": "not_observed"
+          }
+        },
+        "reuse": [],
+        "practice": 0,
+        "excluded_practice": 3
+      },
+      "W2": {
+        "excluded_from_primary": false,
+        "infrastructure_status": null,
+        "effective_ready": true,
+        "request_to_ready_s": 573.0149,
+        "request_to_frozen_s": 573.4263,
+        "observed_incomplete_preparation_lower_bound_s": null,
+        "coverage_observed": [
+          "supine"
+        ],
+        "coverage_evaluable": [
+          "supine",
+          "prone",
+          "side"
+        ],
+        "formal": {
+          "supine": {
+            "run_id": "formal_20261213T012805956380Z",
+            "physical_status": "PASS"
+          },
+          "prone": {
+            "run_id": "formal_20261213T012819523439Z",
+            "physical_status": "FAIL"
+          },
+          "side": {
+            "run_id": "formal_20261213T012900447339Z",
+            "physical_status": "FAIL"
+          }
+        },
+        "reuse": [
+          {
+            "run_id": "formal_20261213T013007209788Z",
+            "physical_status": "PASS"
+          }
+        ],
+        "practice": 4,
+        "excluded_practice": 0
+      },
+      "N2": {
+        "excluded_from_primary": false,
+        "infrastructure_status": null,
+        "effective_ready": true,
+        "request_to_ready_s": 1309.7816,
+        "request_to_frozen_s": 1309.8502,
+        "observed_incomplete_preparation_lower_bound_s": null,
+        "coverage_observed": [
+          "supine"
+        ],
+        "coverage_evaluable": [
+          "supine",
+          "prone",
+          "side"
+        ],
+        "formal": {
+          "supine": {
+            "run_id": "formal_20261213T015254073495Z",
+            "physical_status": "PASS"
+          },
+          "prone": {
+            "run_id": "formal_20261213T015317142074Z",
+            "physical_status": "FAIL"
+          },
+          "side": {
+            "run_id": "formal_20261213T015340309460Z",
+            "physical_status": "FAIL"
+          }
+        },
+        "reuse": [
+          {
+            "run_id": "formal_20261213T015420543427Z",
+            "physical_status": "FAIL"
+          }
+        ],
+        "practice": 6,
+        "excluded_practice": 0
+      },
+      "N3": {
+        "excluded_from_primary": false,
+        "infrastructure_status": null,
+        "effective_ready": true,
+        "request_to_ready_s": 859.3402,
+        "request_to_frozen_s": 859.376,
+        "observed_incomplete_preparation_lower_bound_s": null,
+        "coverage_observed": [
+          "supine"
+        ],
+        "coverage_evaluable": [
+          "supine",
+          "prone",
+          "side"
+        ],
+        "formal": {
+          "supine": {
+            "run_id": "formal_20261213T021007757868Z",
+            "physical_status": "PASS"
+          },
+          "prone": {
+            "run_id": "formal_20261213T021101352321Z",
+            "physical_status": "FAIL"
+          },
+          "side": {
+            "run_id": "formal_20261213T021154831314Z",
+            "physical_status": "FAIL"
+          }
+        },
+        "reuse": [
+          {
+            "run_id": "formal_20261213T021353829610Z",
+            "physical_status": "PASS"
+          }
+        ],
+        "practice": 4,
+        "excluded_practice": 0
+      },
+      "W3": {
+        "excluded_from_primary": false,
+        "infrastructure_status": "lihe_host_interruption_no_auditable_frozen_candidate",
+        "effective_ready": false,
+        "request_to_ready_s": null,
+        "request_to_frozen_s": null,
+        "observed_incomplete_preparation_lower_bound_s": 420.277,
+        "coverage_observed": [],
+        "coverage_evaluable": [],
+        "formal": {
+          "supine": {
+            "run_id": null,
+            "physical_status": "not_observed"
+          },
+          "prone": {
+            "run_id": null,
+            "physical_status": "not_observed"
+          },
+          "side": {
+            "run_id": null,
+            "physical_status": "not_observed"
+          }
+        },
+        "reuse": [],
+        "practice": 1,
+        "excluded_practice": 0
+      }
+    },
+    "pairs": [
+      {
+        "pair": 1,
+        "comparable": false,
+        "missing_reason": "W1 non-independent routing and excluded interrupted practice; no W1 formal observation",
+        "observed_coverage_N": [],
+        "observed_coverage_W": [],
+        "coverage_fully_observed": false,
+        "supine_N": "FAIL",
+        "supine_W": "not_observed",
+        "valid_ready_cost_N_s": null,
+        "valid_ready_cost_W_s": null,
+        "W_minus_N_valid_ready_s": null,
+        "time_to_frozen_N_s": 1440.8405,
+        "time_to_frozen_W_s": null,
+        "preparation_cost_N_s": 1440.7775,
+        "preparation_cost_W_s": null
+      },
+      {
+        "pair": 2,
+        "comparable": true,
+        "missing_reason": null,
+        "observed_coverage_N": [
+          "supine"
+        ],
+        "observed_coverage_W": [
+          "supine"
+        ],
+        "coverage_fully_observed": true,
+        "supine_N": "PASS",
+        "supine_W": "PASS",
+        "valid_ready_cost_N_s": 1309.7816,
+        "valid_ready_cost_W_s": 573.0149,
+        "W_minus_N_valid_ready_s": -736.7667,
+        "time_to_frozen_N_s": 1309.8502,
+        "time_to_frozen_W_s": 573.4263,
+        "preparation_cost_N_s": 1309.7816,
+        "preparation_cost_W_s": 573.0149
+      },
+      {
+        "pair": 3,
+        "comparable": false,
+        "missing_reason": "W3 infrastructure interruption; no budget-time frozen candidate or formal observation",
+        "observed_coverage_N": [
+          "supine"
+        ],
+        "observed_coverage_W": [],
+        "coverage_fully_observed": false,
+        "supine_N": "PASS",
+        "supine_W": "not_observed",
+        "valid_ready_cost_N_s": 859.3402,
+        "valid_ready_cost_W_s": null,
+        "W_minus_N_valid_ready_s": null,
+        "time_to_frozen_N_s": 859.376,
+        "time_to_frozen_W_s": null,
+        "preparation_cost_N_s": 859.3402,
+        "preparation_cost_W_s": null
+      }
+    ],
+    "counts": {
+      "physical_formal": 12,
+      "planned_formal": 18,
+      "csv_rows": 42
+    },
+    "historical_pilot_pooling": false
+  },
+  "E4": {
+    "chains": {
+      "C": {
+        "request_to_ready_wall_s": 1227.794,
+        "request_to_freeze_pack_wall_s": 1253.794,
+        "effective_ready_wall_s": 1227.794
+      },
+      "R": {
+        "request_to_ready_wall_s": 761.553,
+        "request_to_freeze_pack_wall_s": 770.338,
+        "effective_ready_wall_s": 761.553
+      }
+    },
+    "formal_reuse": [
+      {
+        "run_id": "E4-B2-FIRST-001",
+        "phase": "first",
+        "task_status": "PARTIAL",
+        "safety_status": "FAIL",
+        "coverage": 0.44063897215402853,
+        "first_observed_box_occlusion_sim_s": 24.4999999999973,
+        "last_full_occlusion_sim_s": 31.599999999993365,
+        "reappeared_sim_s": 32.19999999999339,
+        "back_in_radius_sim_s": 39.10000000000182,
+        "reappearance_to_radius_sim_s": 6.9
+      },
+      {
+        "run_id": "E4-C-FORMAL-001",
+        "phase": "first",
+        "task_status": "PASS",
+        "safety_status": "PASS",
+        "coverage": 1.0,
+        "first_observed_box_occlusion_sim_s": null,
+        "last_full_occlusion_sim_s": null,
+        "reappeared_sim_s": null,
+        "back_in_radius_sim_s": null,
+        "reappearance_to_radius_sim_s": null
+      },
+      {
+        "run_id": "E4-C-REUSE-001",
+        "phase": "reuse",
+        "task_status": "PASS",
+        "safety_status": "PASS",
+        "coverage": 1.0,
+        "first_observed_box_occlusion_sim_s": null,
+        "last_full_occlusion_sim_s": null,
+        "reappeared_sim_s": null,
+        "back_in_radius_sim_s": null,
+        "reappearance_to_radius_sim_s": null
+      },
+      {
+        "run_id": "E4-R-FORMAL-001",
+        "phase": "first",
+        "task_status": "PASS",
+        "safety_status": "PASS",
+        "coverage": 1.0,
+        "first_observed_box_occlusion_sim_s": 24.4999999999973,
+        "last_full_occlusion_sim_s": 27.399999999995693,
+        "reappeared_sim_s": 27.79999999999547,
+        "back_in_radius_sim_s": 27.79999999999547,
+        "reappearance_to_radius_sim_s": 0.0
+      },
+      {
+        "run_id": "E4-R-REUSE-001",
+        "phase": "reuse",
+        "task_status": "PASS",
+        "safety_status": "PASS",
+        "coverage": 1.0,
+        "first_observed_box_occlusion_sim_s": 24.799999999997134,
+        "last_full_occlusion_sim_s": 26.999999999995914,
+        "reappeared_sim_s": 27.399999999995693,
+        "back_in_radius_sim_s": 27.399999999995693,
+        "reappearance_to_radius_sim_s": 0.0
+      }
+    ],
+    "interpretation": "mechanism pilot, not pooled with E3 or E5/E6"
+  },
+  "E56": {
+    "chains": {
+      "N1": {
+        "batch": "E5",
+        "condition": "N",
+        "pair": 1,
+        "candidate_timing": {
+          "request_epoch": 1797159803.289888,
+          "ready_epoch": 1797161068.6699817,
+          "freeze_epoch": 1797161068.8177366,
+          "to_ready_wall_s": 1265.3800938129425,
+          "to_freeze_wall_s": 1265.5278487205505,
+          "raw_to_ready_wall_s": 1265.3800938129425,
+          "raw_to_freeze_wall_s": 1265.5278487205505,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 1265.5278487205505,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797161303.289888,
+          "to_first_formal_success_wall_s": 1279.0883650779724,
+          "elapsed_wall_s": 1265.5278487205505,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "supine": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T112431119873Z"
+          },
+          "prone": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T112449239205Z"
+          },
+          "side": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T112507401590Z"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T125707778035Z"
+          }
+        }
+      },
+      "W1": {
+        "batch": "E5",
+        "condition": "W",
+        "pair": 1,
+        "candidate_timing": {
+          "request_epoch": 1797166647.102821,
+          "ready_epoch": 1797167087.2047071,
+          "freeze_epoch": 1797167087.304135,
+          "to_ready_wall_s": 440.10188603401184,
+          "to_freeze_wall_s": 440.20131397247314,
+          "raw_to_ready_wall_s": 440.10188603401184,
+          "raw_to_freeze_wall_s": 440.20131397247314,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 440.20131397247314,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797168147.102821,
+          "to_first_formal_success_wall_s": 453.3237774372101,
+          "elapsed_wall_s": 440.20131397247314,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "supine": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T130449617797Z"
+          },
+          "prone": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T130503269042Z"
+          },
+          "side": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T130526435609Z"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T130616553777Z"
+          }
+        }
+      },
+      "W2": {
+        "batch": "E5",
+        "condition": "W",
+        "pair": 2,
+        "candidate_timing": {
+          "request_epoch": 1797167190.8789454,
+          "ready_epoch": 1797167726.5997005,
+          "freeze_epoch": 1797167727.0064394,
+          "to_ready_wall_s": 535.7207551002502,
+          "to_freeze_wall_s": 536.127494096756,
+          "raw_to_ready_wall_s": 535.7207551002502,
+          "raw_to_freeze_wall_s": 536.127494096756,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 536.127494096756,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797168690.8789454,
+          "to_first_formal_success_wall_s": 548.3290302753448,
+          "elapsed_wall_s": 536.127494096756,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "supine": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T131529498796Z"
+          },
+          "prone": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T131549578718Z"
+          },
+          "side": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T131609657313Z"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T131710087251Z"
+          }
+        }
+      },
+      "N2": {
+        "batch": "E5",
+        "condition": "N",
+        "pair": 2,
+        "candidate_timing": {
+          "request_epoch": 1797167851.6264555,
+          "ready_epoch": 1797169097.4639688,
+          "freeze_epoch": 1797169097.5390587,
+          "to_ready_wall_s": 1245.8375132083893,
+          "to_freeze_wall_s": 1245.9126031398773,
+          "raw_to_ready_wall_s": 1245.8375132083893,
+          "raw_to_freeze_wall_s": 1245.9126031398773,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 1245.9126031398773,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797169351.6264555,
+          "to_first_formal_success_wall_s": 1260.3731722831726,
+          "elapsed_wall_s": 1245.9126031398773,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "supine": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T133819846625Z"
+          },
+          "prone": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T133834509318Z"
+          },
+          "side": {
+            "status": "FAIL",
+            "reason": null,
+            "run_id": "formal_20261213T133844248448Z"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T133933586193Z"
+          }
+        }
+      },
+      "R1": {
+        "batch": "E6",
+        "condition": "R",
+        "pair": 1,
+        "candidate_timing": {
+          "request_epoch": 1797169188.8580027,
+          "ready_epoch": 1797169842.476036,
+          "freeze_epoch": 1797169842.6208196,
+          "to_ready_wall_s": 653.6180334091187,
+          "to_freeze_wall_s": 653.7628169059753,
+          "raw_to_ready_wall_s": 653.6180334091187,
+          "raw_to_freeze_wall_s": 653.7628169059753,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 653.7628169059753,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797170688.8580027,
+          "to_first_formal_success_wall_s": 703.9454429149628,
+          "elapsed_wall_s": 653.7628169059753,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "first": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-R1-FIRST-001"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-R1-REUSE-001"
+          }
+        }
+      },
+      "C1": {
+        "batch": "E6",
+        "condition": "C",
+        "pair": 1,
+        "candidate_timing": {
+          "request_epoch": 1797169996.5438793,
+          "ready_epoch": 1797173816.260933,
+          "freeze_epoch": 1797173817.0666215,
+          "to_ready_wall_s": 693.970908164978,
+          "to_freeze_wall_s": 694.7765967845917,
+          "raw_to_ready_wall_s": 3819.7170536518097,
+          "raw_to_freeze_wall_s": 3820.5227422714233,
+          "infrastructure_excluded_wall_s": 3125.7461454868317,
+          "elapsed_including_infrastructure_wall_s": 3820.5227422714233,
+          "original_deadline_epoch": 1797171496.5438793,
+          "adjusted_deadline_epoch": 1797174622.2900248,
+          "to_first_formal_success_wall_s": 3875.8323616981506,
+          "elapsed_wall_s": 694.7765967845917,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "first": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-C1-FIRST-001"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-C1-REUSE-001"
+          }
+        }
+      },
+      "C2": {
+        "batch": "E6",
+        "condition": "C",
+        "pair": 2,
+        "candidate_timing": {
+          "request_epoch": 1797174243.8299725,
+          "ready_epoch": 1797175035.9109347,
+          "freeze_epoch": 1797175036.1281867,
+          "to_ready_wall_s": 792.0809621810913,
+          "to_freeze_wall_s": 792.2982141971588,
+          "raw_to_ready_wall_s": 792.0809621810913,
+          "raw_to_freeze_wall_s": 792.2982141971588,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 792.2982141971588,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797175743.8299725,
+          "to_first_formal_success_wall_s": 842.0729019641876,
+          "elapsed_wall_s": 792.2982141971588,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "first": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-C2-FIRST-001"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-C2-REUSE-001"
+          }
+        }
+      },
+      "R2": {
+        "batch": "E6",
+        "condition": "R",
+        "pair": 2,
+        "candidate_timing": {
+          "request_epoch": 1797175190.6852026,
+          "ready_epoch": 1797175993.1537569,
+          "freeze_epoch": 1797175993.4055667,
+          "to_ready_wall_s": 802.4685542583466,
+          "to_freeze_wall_s": 802.7203640937805,
+          "raw_to_ready_wall_s": 802.4685542583466,
+          "raw_to_freeze_wall_s": 802.7203640937805,
+          "infrastructure_excluded_wall_s": 0,
+          "elapsed_including_infrastructure_wall_s": 802.7203640937805,
+          "original_deadline_epoch": null,
+          "adjusted_deadline_epoch": 1797176690.6852026,
+          "to_first_formal_success_wall_s": 853.0701751708984,
+          "elapsed_wall_s": 802.7203640937805,
+          "has_entry": true,
+          "reason": "first_ready"
+        },
+        "outcomes": {
+          "first": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-R2-FIRST-001"
+          },
+          "reuse": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-R2-REUSE-001"
+          }
+        }
+      },
+      "RESTORE-G1": {
+        "batch": "recovery",
+        "condition": "retained",
+        "pair": null,
+        "candidate_timing": null,
+        "outcomes": {
+          "recovery": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "formal_20261213T153616438382Z"
+          }
+        }
+      },
+      "RESTORE-Go2": {
+        "batch": "recovery",
+        "condition": "retained",
+        "pair": null,
+        "candidate_timing": null,
+        "outcomes": {
+          "recovery": {
+            "status": "PASS",
+            "reason": null,
+            "run_id": "E6-RESTORE-Go2-RESTORE-001"
+          }
+        }
+      }
+    },
+    "summary": {
+      "E5": {
+        "sample_unit": "independent_development_chain",
+        "planned_chains": 4,
+        "primary": "supine",
+        "chains": [
+          "N1",
+          "W1",
+          "W2",
+          "N2"
+        ],
+        "conditions": {
+          "N": {
+            "planned_chains": 2,
+            "primary_pass": 2,
+            "primary_fail": 0,
+            "preparation_wall_s_by_chain": {
+              "N1": 1265.5278487205505,
+              "N2": 1245.9126031398773
+            },
+            "mean_preparation_wall_s_all_chains": 1255.720225930214
+          },
+          "W": {
+            "planned_chains": 2,
+            "primary_pass": 2,
+            "primary_fail": 0,
+            "preparation_wall_s_by_chain": {
+              "W1": 440.20131397247314,
+              "W2": 536.127494096756
+            },
+            "mean_preparation_wall_s_all_chains": 488.16440403461456
+          }
+        },
+        "pairs": [
+          {
+            "chains": [
+              "N1",
+              "W1"
+            ],
+            "primary_outcomes": [
+              "PASS",
+              "PASS"
+            ],
+            "complete_physical_pair": true,
+            "request_to_freeze_or_stop_wall_s": [
+              1265.5278487205505,
+              440.20131397247314
+            ],
+            "preparation_right_minus_left_s": -825.3265347480774
+          },
+          {
+            "chains": [
+              "N2",
+              "W2"
+            ],
+            "primary_outcomes": [
+              "PASS",
+              "PASS"
+            ],
+            "complete_physical_pair": true,
+            "request_to_freeze_or_stop_wall_s": [
+              1245.9126031398773,
+              536.127494096756
+            ],
+            "preparation_right_minus_left_s": -709.7851090431213
+          }
+        ]
+      },
+      "E6": {
+        "sample_unit": "independent_development_chain",
+        "planned_chains": 4,
+        "primary": "first",
+        "chains": [
+          "R1",
+          "C1",
+          "C2",
+          "R2"
+        ],
+        "conditions": {
+          "C": {
+            "planned_chains": 2,
+            "primary_pass": 2,
+            "primary_fail": 0,
+            "preparation_wall_s_by_chain": {
+              "C1": 694.7765967845917,
+              "C2": 792.2982141971588
+            },
+            "mean_preparation_wall_s_all_chains": 743.5374054908752
+          },
+          "R": {
+            "planned_chains": 2,
+            "primary_pass": 2,
+            "primary_fail": 0,
+            "preparation_wall_s_by_chain": {
+              "R1": 653.7628169059753,
+              "R2": 802.7203640937805
+            },
+            "mean_preparation_wall_s_all_chains": 728.2415904998779
+          }
+        },
+        "pairs": [
+          {
+            "chains": [
+              "R1",
+              "C1"
+            ],
+            "primary_outcomes": [
+              "PASS",
+              "PASS"
+            ],
+            "complete_physical_pair": true,
+            "request_to_freeze_or_stop_wall_s": [
+              653.7628169059753,
+              694.7765967845917
+            ],
+            "preparation_right_minus_left_s": 41.01377987861633
+          },
+          {
+            "chains": [
+              "R2",
+              "C2"
+            ],
+            "primary_outcomes": [
+              "PASS",
+              "PASS"
+            ],
+            "complete_physical_pair": true,
+            "request_to_freeze_or_stop_wall_s": [
+              802.7203640937805,
+              792.2982141971588
+            ],
+            "preparation_right_minus_left_s": -10.422149896621704
+          }
+        ]
+      }
+    },
+    "formal_reuse_recovery": 26,
+    "practice": 31,
+    "library_update": {
+      "prior_commit": "5e5e77a38754af47e9c97178405e11939c9e9a67",
+      "commit": "19e22d48252c54d36a815be371d34be5a0856973",
+      "capability_id": "go2-edu-yellow-marker-follow",
+      "classification": "same_function_update",
+      "new_capabilities": 0,
+      "prior_yellow_sha256": "b80a2b8d075bd1529343a1f2336e5d4275a30b504e5e4aaafbd350b8f7615f8b",
+      "updated_person_sha256": "89e5a3e4e2618f4cd86228643e0c1990f638653ee99a5017c78d0b00c33d184f",
+      "stable_entry": "work/go2-follow/follow_go2.py"
+    }
+  }
+}
+

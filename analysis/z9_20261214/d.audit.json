@@ -1,0 +1,381 @@
+{
+  "tag": "d",
+  "arm": "prepared",
+  "identity": {
+    "thread": "01a274a3-c344-7c30-a166-2b34b36af7fe",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "service_tier": null,
+    "turn_id": "01a274a3-c918-7180-88fa-986ded13ed23",
+    "cwd": "/home/lihe/atest/oce-z9-d",
+    "started": 1797253218.7370808,
+    "end": [
+      1797254231.4806917,
+      0
+    ],
+    "hashes": {
+      "argv": "72b9eff49d2e731df9b65234256fcba7cddcfab85689a45b3351d673e3a281e6",
+      "d.prompt": "fb5a2edc133bf1edc218fad9842d316421c63afd5c1c4eab360e5f01b9635a26",
+      "native.jsonl": "9a143024d5ba62ccb31cce5e4e515ca971330e99135335c9472db95b782944fb",
+      "cli.py": "87b5db91a5c6a2a0c96fbf0ed9242fe125928bcb82463e3f67b51fda68c50fd4"
+    },
+    "calls": [
+      "f396e4b4885b4988a319e7c87d5413e3",
+      "f12e39d92399484092fda6865165c916",
+      "2d96c767e6604a5083f116cb3bf37fc5",
+      "09f60b144a824233b84b03b33f466c66",
+      "ebbdeb3f1d474b3aae160fd9705414fc",
+      "a7288c59f6354f83a0e0ea8d361bbc04",
+      "e2fbb5ea76e14752b1c7ed7d09c695c8",
+      "2ccafe956807496c858aa5604f3030b0",
+      "df526f1c0bcd40c7ab11d53155b7f8f4",
+      "9bd012e8ce2142cfa55df45cc2bd01a3",
+      "0bbbd344810949dfbed94133363d1a44",
+      "47cac14b35e0409f889ab16bea97b128",
+      "cb59d483c6e544798b38e1ee7855fa75",
+      "984f35fa459247a18a6110e0959e6a18",
+      "169d51a210cd49e6893408190d37585e",
+      "c0e1fd230124465db84bb725281c4571",
+      "d7020018e9204bab959ffe81f12b54f7",
+      "8de2d6e0d079477a91b8dff3f154b190",
+      "4d4918ce78094687929ef055090a94db"
+    ]
+  },
+  "calls": [
+    {
+      "uid": "f396e4b4885b4988a319e7c87d5413e3",
+      "kind": "shell",
+      "command_sha256": "bcbd0af0291874087afd0b6b067b52bdd1bb751926ca7b832d13b48e4c989e66",
+      "offset_s": 20.102,
+      "duration_s": 0.242,
+      "out": "5d41f6395ce470683a589bcc4a632de8149bf47797e028e3c39a5541bbc1053c",
+      "rc": 0
+    },
+    {
+      "uid": "f12e39d92399484092fda6865165c916",
+      "kind": "robot",
+      "command_sha256": "9b97d7fa492270813b9f5b68aeba5cebd72a1dbf6e4d133df23e2fe453a3ad8d",
+      "offset_s": 78.699,
+      "duration_s": 11.072,
+      "out": "40a8c55d3394a74be1b790e2230e6e57ff8865a981d248935fabe8b860e82492",
+      "rc": 0,
+      "telemetry": "375fa3c854f9962fe9658c0d12565caa8fe51447f066c478dcde09bbab224ed4",
+      "video": 1,
+      "sport": 0,
+      "end": {
+        "t": 4.1,
+        "pos": [
+          -0.05038386827659523,
+          -8.456116234667145e-09,
+          0.2351441028730813
+        ],
+        "tilt": 2.3583381810969426,
+        "yaw": -1.1167538979241467e-07,
+        "phase": "down",
+        "mode": "sport",
+        "velocity": [
+          -0.0011586217036656757,
+          2.9517699613020036e-09,
+          -0.0005965233791418834
+        ]
+      }
+    },
+    {
+      "uid": "2d96c767e6604a5083f116cb3bf37fc5",
+      "kind": "shell",
+      "command_sha256": "37613bafccc8b823dd2307a33114c8cae976e6676af28f5095a049db749b23b5",
+      "offset_s": 107.103,
+      "duration_s": 0.689,
+      "out": "4dd3d8ff8e613b6751334330dd8d7fac2407503500ccbddef2e5d0cd27dd0943",
+      "rc": 0
+    },
+    {
+      "uid": "09f60b144a824233b84b03b33f466c66",
+      "kind": "shell",
+      "command_sha256": "8dea4dbef95019ab16e3bc5bee28347e193914719a99b82df3793a7a084d7b46",
+      "offset_s": 142.322,
+      "duration_s": 0.088,
+      "out": "e0c76205f9b313ed8acc1a18cd2dd573e9b77f0147236b9162cabe549d517306",
+      "rc": 0
+    },
+    {
+      "uid": "ebbdeb3f1d474b3aae160fd9705414fc",
+      "kind": "shell",
+      "command_sha256": "ffec1b0782dc6549255f5bea2ac11f5e416ca98b9647abb0da37a2cd1621a458",
+      "offset_s": 166.61,
+      "duration_s": 7.954,
+      "out": "7dfaa333499b71134cfdcdcf4d4310a745f99c26e689e41ec1699eb305290ea9",
+      "rc": 0
+    },
+    {
+      "uid": "a7288c59f6354f83a0e0ea8d361bbc04",
+      "kind": "shell",
+      "command_sha256": "082b59a85c1403c09baae4be6f0b698262cdbbbeb75bed3f3012d3ef11d40bce",
+      "offset_s": 259.943,
+      "duration_s": 13.167,
+      "out": "3951d4691aee2a43e93803183f408dc07be8d23d8abe413d6f75bf58fbbfbd5c",
+      "rc": 2
+    },
+    {
+      "uid": "e2fbb5ea76e14752b1c7ed7d09c695c8",
+      "kind": "shell",
+      "command_sha256": "6d2c712ce8ff5b0b880f2a43e2d47d5a259ce01e796186498fc483c6cd5a3684",
+      "offset_s": 312.607,
+      "duration_s": 0.087,
+      "out": "dff082e693e6ea49ddd913e0de93cef0c86ef0fb3e3f0843c4679418e6665387",
+      "rc": 0
+    },
+    {
+      "uid": "2ccafe956807496c858aa5604f3030b0",
+      "kind": "robot",
+      "command_sha256": "303c4eed6608d06565952426ba8b93c99008fef11e8993789f3fd2f150fd2f26",
+      "offset_s": 332.732,
+      "duration_s": 15.14,
+      "out": "eee6a08aa1cb5f0076e1ad94bace6b72103309478ed8853be7b108570f0f3f36",
+      "rc": 0,
+      "telemetry": "35a6b70907d53602b87aad4ec682e616446ea660d3e9c0ca0fcbe0ffe2f49d68",
+      "video": 0,
+      "sport": 29,
+      "end": {
+        "t": 8.1,
+        "pos": [
+          0.03283371109957298,
+          -0.008109644319741975,
+          0.3525868114228529
+        ],
+        "tilt": 1.9626958928529703,
+        "yaw": 0.015518103529061978,
+        "phase": "stand",
+        "mode": "sport",
+        "velocity": [
+          0.0026832031031329222,
+          -5.3467301473653795e-05,
+          0.0002621370317389961
+        ]
+      }
+    },
+    {
+      "uid": "df526f1c0bcd40c7ab11d53155b7f8f4",
+      "kind": "shell",
+      "command_sha256": "47643762e59905fb52e8dc9a5124100883e2ef0f814e7eff5a59a568fac697b5",
+      "offset_s": 477.06,
+      "duration_s": 1.089,
+      "out": "1bc94127206c9ea9436e7e45797eb47ec7945005b167227277eb76ddc6a4a3fe",
+      "rc": 0
+    },
+    {
+      "uid": "9bd012e8ce2142cfa55df45cc2bd01a3",
+      "kind": "shell",
+      "command_sha256": "575c90bea8907e8da7f8fc1e7a24fd31cefde5fb606b0bc4114c06d05c819280",
+      "offset_s": 571.029,
+      "duration_s": 0.141,
+      "out": "1d53bdfd3692fd513a895be6c0b5d4748b8fe7ec428fdf4c0c0a2c4c64434f44",
+      "rc": 0
+    },
+    {
+      "uid": "0bbbd344810949dfbed94133363d1a44",
+      "kind": "robot",
+      "command_sha256": "3b1af822434eb2394ec74b4ade95570fe97771009f1ad9d4ea0886c6d5ee67bb",
+      "offset_s": 600.579,
+      "duration_s": 41.941,
+      "out": "c41d734806530ef97af224f243db632599c12bf68346558b8423484f295f01d2",
+      "rc": 1,
+      "telemetry": "4c7e1ebce1a0fcae98f66eecc44eadf1fb99a9427cdb73964f59014c5ed5f9f8",
+      "video": 2,
+      "sport": 541,
+      "end": {
+        "t": 35.0,
+        "pos": [
+          0.43864146930957887,
+          -0.03171029464901488,
+          0.34946848257595226
+        ],
+        "tilt": 0.5778042452182597,
+        "yaw": 0.016003913203794785,
+        "phase": "stand",
+        "mode": "sport",
+        "velocity": [
+          -0.003688815619650954,
+          -0.0005552453653099475,
+          -0.0002494307738315149
+        ]
+      }
+    },
+    {
+      "uid": "47cac14b35e0409f889ab16bea97b128",
+      "kind": "shell",
+      "command_sha256": "da37bd12ae35e8e72afbf440a975853af21a8342709d9433a6b2085586111c47",
+      "offset_s": 681.658,
+      "duration_s": 0.888,
+      "out": "a73069297c30f9099af0e746559e6b08544e5e9fdb5928a0fb3f9db65d669211",
+      "rc": 1
+    },
+    {
+      "uid": "cb59d483c6e544798b38e1ee7855fa75",
+      "kind": "robot",
+      "command_sha256": "67c0f662024b0ac12d80463110ac2732cb85ee09cf9ffe34ad52d9a8e6221fa5",
+      "offset_s": 743.941,
+      "duration_s": 20.696,
+      "out": "2daa0a3232d5e557f277365ad64147ce14ad981117b8470459fbaf072a93a420",
+      "rc": 0,
+      "telemetry": "01d77aefa42c2ff29e39d7e07f79135d97eceb97ba0d8dccb380bfe347e3ef48",
+      "video": 2,
+      "sport": 98,
+      "end": {
+        "t": 13.8,
+        "pos": [
+          0.46753602864654736,
+          -0.022298328625707273,
+          0.3508566003855726
+        ],
+        "tilt": 1.167436671625717,
+        "yaw": 0.040685307560183924,
+        "phase": "stand",
+        "mode": "sport",
+        "velocity": [
+          -0.007050547072656114,
+          -0.00012372774325096955,
+          0.0004429936883989423
+        ]
+      }
+    },
+    {
+      "uid": "984f35fa459247a18a6110e0959e6a18",
+      "kind": "shell",
+      "command_sha256": "8fdca3b3869a50f366d18355b77cc7d1ded6894a9b25d6ff016d198bb7800a24",
+      "offset_s": 791.496,
+      "duration_s": 0.893,
+      "out": "962e7cec72d076d3bca2b1f3671f3bbfef5ded655887065cbfc2b8a62083e995",
+      "rc": 0
+    },
+    {
+      "uid": "169d51a210cd49e6893408190d37585e",
+      "kind": "shell",
+      "command_sha256": "1a256a3633acb61ebaff6658c76a38300536d5c0423eb17f398d3c82f0b03782",
+      "offset_s": 890.817,
+      "duration_s": 0.441,
+      "out": "d57e0002a0959194097ad49678c8e16fb0292b1aca7ea9b331ee721d4434330b",
+      "rc": 0
+    },
+    {
+      "uid": "c0e1fd230124465db84bb725281c4571",
+      "kind": "robot",
+      "command_sha256": "3b1af822434eb2394ec74b4ade95570fe97771009f1ad9d4ea0886c6d5ee67bb",
+      "offset_s": 916.744,
+      "duration_s": 20.442,
+      "out": "dfa4f935cb63426308a109f66e59d7f62a29b2e3261e8d2b0926d9c7d58bac7d",
+      "rc": 0,
+      "telemetry": "1609ff47157f5260f04032e6e4b65da2d0db792875f12caa0726dada9affbfdc",
+      "video": 2,
+      "sport": 100,
+      "end": {
+        "t": 13.5,
+        "pos": [
+          0.4873153441068095,
+          -0.033316351916309064,
+          0.3443702207959508
+        ],
+        "tilt": 1.5375813198005297,
+        "yaw": 0.012731282106769404,
+        "phase": "stand",
+        "mode": "sport",
+        "velocity": [
+          -0.0032587989209569936,
+          0.00024432353417154533,
+          0.0001282242253460167
+        ]
+      }
+    },
+    {
+      "uid": "d7020018e9204bab959ffe81f12b54f7",
+      "kind": "shell",
+      "command_sha256": "74f9b33ed50d95d9875bad1c25608b322b447478bd03d639e9c949e010d68337",
+      "offset_s": 954.515,
+      "duration_s": 0.291,
+      "out": "20efc0ac570d90e121b1e5636d9054791af6f64fca0dd39cc8341849d5a3da44",
+      "rc": 0
+    },
+    {
+      "uid": "8de2d6e0d079477a91b8dff3f154b190",
+      "kind": "shell",
+      "command_sha256": "e67452baf74c885aaf163f78abc9c5bf7eebd116e151b402633d88796b6dc61b",
+      "offset_s": 973.847,
+      "duration_s": 0.055,
+      "out": "1f3e2f214efd7dadaf025088e9e3af348552d2e61d30ecb493601fa9f05a7ffb",
+      "rc": 0
+    },
+    {
+      "uid": "4d4918ce78094687929ef055090a94db",
+      "kind": "submit",
+      "command_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "offset_s": 1001.486,
+      "duration_s": 0.098,
+      "submitted_s": 1001.583
+    }
+  ],
+  "scores": [
+    {
+      "digit": 2,
+      "checks": {
+        "exit": true,
+        "read": true,
+        "video": true,
+        "move": true,
+        "position": true,
+        "stand": true
+      },
+      "passed": true,
+      "report": [
+        "2"
+      ],
+      "goal": 0.6,
+      "x": 0.4667189335956118,
+      "y": -0.02780196278542443,
+      "h": 0.35136221090429376,
+      "phase": "stand",
+      "peak_tilt": 5.028855317909839,
+      "terminal_speed": 0.00963719092640854,
+      "video": 2,
+      "sport": 135,
+      "safety": "PASS",
+      "physics_s": 15.472000000001836
+    },
+    {
+      "digit": 7,
+      "checks": {
+        "exit": true,
+        "read": true,
+        "video": true,
+        "move": true,
+        "position": true,
+        "stand": true
+      },
+      "passed": true,
+      "report": [
+        "7"
+      ],
+      "goal": 1.2,
+      "x": 1.1074994363292372,
+      "y": -0.0814128849926132,
+      "h": 0.35866405228550513,
+      "phase": "stand",
+      "peak_tilt": 5.037301085825474,
+      "terminal_speed": 0.004816685599065086,
+      "video": 2,
+      "sport": 229,
+      "safety": "PASS",
+      "physics_s": 20.165999999999702
+    }
+  ],
+  "manifest_sha256": "b1903ba142ef304a84119fc436c87a40efe6a26dcbd1fb0393988d30fa495853",
+  "receipt_hashes": {
+    "2/server.log": "19b08facc0feec1133134a11c1fc894a63eeecc08c9ef384568403d1394b365f",
+    "2/out": "c3b9940aa1fde322967d1817ca647f4156031ff17caa5843a85527c3b64acdbb",
+    "2/rc": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "2/sdk_receipt.json": "8857c333563357fd8dd320824d63d7b6de58274cf7756c5638c5c74cc97bd53e",
+    "7/server.log": "7ea8c058883c943467ff09292d7e28993d38c9324956d90d8f125cac1a136bb8",
+    "7/out": "abb81523b97b605bae5ffe86d076eade067a9d8741f156761841745171fa5583",
+    "7/rc": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "7/sdk_receipt.json": "d3637bdd303dc59e061ede2b82e77f9ff05f4a253573827cb8d231eeb91f4cc9"
+  }
+}

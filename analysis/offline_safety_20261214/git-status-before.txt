@@ -1,0 +1,29 @@
+ M .gitignore
+ M HANDOFF.md
+ M README.md
+ M infrastructure/go2_edu_sim/bridge.py
+ M infrastructure/go2_edu_sim/observer.py
+ M infrastructure/manage_trial.py
+ M infrastructure/panda_observation.py
+ M infrastructure/program_run.py
+ M infrastructure/run_g1.py
+ M infrastructure/run_go2_follow.py
+ M infrastructure/run_panda.py
+ M infrastructure/task.py
+ M robots/portfolio/arm_server.py
+ M skills/g1-decoupled-position-balance/SKILL.md
+ M skills/g1-decoupled-position-balance/prepare_resources.py
+?? analysis/
+?? infrastructure/PUBLIC_EXECUTION.md
+?? infrastructure/book_geometry.py
+?? infrastructure/experiment_evaluation.py
+?? infrastructure/g1_transfer_observation.py
+?? infrastructure/parallel_practice.py
+?? infrastructure/public_env.sh
+?? infrastructure/public_execution.py
+?? infrastructure/scene_preflight.py
+?? infrastructure/sort_evaluation.py
+?? infrastructure/tests/test_experiment_basis.py
+?? infrastructure/tests/test_public_execution.py
+?? robots/portfolio/arm_initialization.py
+?? skills/g1-decoupled-position-balance/ARTIFACTS.json

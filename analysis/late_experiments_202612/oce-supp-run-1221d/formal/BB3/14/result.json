@@ -1,0 +1,1 @@
+{"goal": true, "safe": true, "success": true, "limits": {"sim_s": 150, "steps": 7500, "wall_s": 510, "cpu_s": 300}, "simulation_seconds": 15.52, "steps": 776, "status": "done", "events": [], "reported": {"tag": "P-2MSUK", "readings": [81]}, "visits": [1], "pressed": [], "recorded": false, "seconds": 0.8571683559566736}

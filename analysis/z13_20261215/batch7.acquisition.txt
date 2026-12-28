@@ -1,0 +1,19 @@
+6a532589e70046157b18ca59a73c6835f278fb564ffcbe94bd1fad15a5a81442  frozen-c5/recover.py
+5935c559fee1fa74835cb4168297d50fb9225ae14313256925a23fd1003926a7  frozen-c5/tracking.py
+4cd62d71f00a676a4ed50c5ee359f4e6cb1e16022a5ebfd377e1d21401612c59  frozen-c5/tracking_weights.bin
+e2c4059e09f2f769b38bfc566098d379ad3cd6587ac8f2f53007f61052d8cda8  frozen-c5/actor.cpp
+6028e6c334ccede34e0ddaaa0fc9694bb0fe1e30af268e670dc84ff838d83c08  frozen-c5/actor.so
+0fdaade4054cd9df704e65114e2bdcf4b1bddf901e1829b4e7d076b42236251d  frozen-c5/getup.bin
+8f7c4cf40baaa8ce414d3c100c973646c6463438ab77e854304ad5831308261a  frozen-c5/motor.py
+aaf10fe6002f802f6fddaeece6e182b0b3aa3c051d34ebd7e7f47f59dfe305f5  frozen-d5/recover.py
+98a6fac503b5ba4409b3b5ac9aae3a55efd42c8021b7cdb4d2bd24a15e18ab7c  frozen-d5/core.py
+4991cd3f6187998b8399c77160fabe40bbf4b1e76e1c02b8e7b0ffa77e5e4c9e  frozen-d5/dds_link.py
+frozen-c5/tracking.py:19:        self.config = json.loads(Path("tracking_config.json").read_text())
+frozen-c5/tracking.py:20:        self.frames = list(struct.iter_unpack("<39f", Path("getup.bin").read_bytes()))
+frozen-c5/tracking.py:21:        self.library = ctypes.CDLL(str(Path("actor.so").resolve()))
+frozen-c5/tracking.py:22:        self.infer = self.library.infer_tracking
+frozen-c5/tracking.py:26:        self.weights = (ctypes.c_float * count).from_buffer_copy(Path("tracking_weights.bin").read_bytes())
+frozen-c5/tracking.py:38:            raise ValueError("non-finite tracking observation")
+frozen-c5/tracking.py:39:        self.infer(self.weights, (ctypes.c_float * 132)(*data), self.output)
+frozen-c5/tracking.py:41:            raise ValueError("non-finite tracking action")
+frozen-c5/recover.py:7:from tracking import BLEND_SECONDS, GAIN_SCALE, REFERENCE_SPEED, GetUpTracker

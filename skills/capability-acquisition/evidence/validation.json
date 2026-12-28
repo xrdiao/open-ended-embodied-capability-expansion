@@ -1,0 +1,21 @@
+{
+  "source": {
+    "origin": "Synthesis of verified acquisition, compatibility repair, interface adaptation and effect checks."
+  },
+  "public_entries": {
+    "SKILL.md": "dddecfe100bc9de51d228d0155fa14566b9876f35816eda6c357e6af46dc8fe8"
+  },
+  "scoped_record_hashes": {
+    "result.json": "34e400252918d7b97601259c06056b848469bcb87250b0eab8d2911d143b080d",
+    "contract.json": "ec6ed989100dca3e3a1e3b463a47c7ad2688fc8eb73900ab0ed75c216b5dcf75",
+    "composed_route.json": "f85911e7ba5e65042aeba33c0fb588cb6f245a3867ec7bdb923d38571c8bb726"
+  },
+  "metrics": {
+    "independent_non_robot_case": true,
+    "evaluated_environment_builtin": true,
+    "wheel_pinned_and_verified": true,
+    "complete_input_verified": true,
+    "truncated_and_trailing_input_rejected": true,
+    "incomplete_candidate_returns_partial_output": true
+  }
+}

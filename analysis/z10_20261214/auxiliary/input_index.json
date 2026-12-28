@@ -1,0 +1,13 @@
+{
+  "parent": null,
+  "sources": {
+    "legged": {
+      "context": "Go2 EDU sign approach, two public practice transcripts",
+      "sha256": "9cdfaa47a7fea74e4bf6e1c6b13cfb9aa59565f3b68604ebbd7eeb9cfb976933"
+    },
+    "wheeled": {
+      "context": "Create 2 bumper, reverse, turn, one practice transcript",
+      "sha256": "1ec98cd8242a5a52850d60b290a467262cc962b2de8e857904e37c4a06f72515"
+    }
+  }
+}

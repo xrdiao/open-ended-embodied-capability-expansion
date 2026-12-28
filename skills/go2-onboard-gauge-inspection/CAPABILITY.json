@@ -1,0 +1,156 @@
+{
+  "scope": "pipeline",
+  "provides": [
+    "go2_source_aligned_effort_interface",
+    "go2_onboard_color_gauge_search",
+    "observed_go2_local_approach",
+    "go2_official_capture_and_report_binding",
+    "go2_independent_actuator_stop_audit",
+    "observed_go2_gauge_front_view",
+    "go2_quiet_stance_lower_before_effort_release",
+    "go2_observed_body_and_foothold_sweep_screen",
+    "type:Go2AlignedFeedback",
+    "type:Go2NamedEffortInterface"
+  ],
+  "requires": [
+    "public_go2_named_effort_bridge",
+    "public_source_stamped_imu_joints_and_foot_force",
+    "public_front_down_rgbd_and_lidar",
+    "go2_rough_onnx_policy",
+    "public_inspection_capture_services",
+    "type:Go2RawIMU",
+    "type:Go2JointState",
+    "type:Go2FootNormalForces",
+    "type:Go2KinematicModel",
+    "type:Go2IMUExtrinsics",
+    "type:Go2EffortBridge"
+  ],
+  "validated": [
+    {
+      "condition": "Live public Go2 ROS with onboard feedback. Verified rising, visual candidate tracking and partial approach through observed terrain in the exercised variant.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "de39f75f7d401c73b9d7f28fb42965af78949627291310863b025ea878b5198a",
+      "task": "go2-embodied-ladder-001"
+    },
+    {
+      "condition": "Independent model-only flat floor practice validated rise, translation and yaw with the fixed external weights.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "de39f75f7d401c73b9d7f28fb42965af78949627291310863b025ea878b5198a",
+      "task": "go2-embodied-ladder-001"
+    },
+    {
+      "condition": "Updated support anchoring retained route availability under a synthetic sole datum shift on real public initial observations.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "de39f75f7d401c73b9d7f28fb42965af78949627291310863b025ea878b5198a",
+      "task": "go2-embodied-ladder-001"
+    },
+    {
+      "condition": "Raw actuator zero-effort audit and matching capture ID checks exercised with offline public-contract fixtures.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "de39f75f7d401c73b9d7f28fb42965af78949627291310863b025ea878b5198a",
+      "task": "go2-embodied-ladder-001"
+    },
+    {
+      "condition": "Observed height transitions were constrained in a synthetic grid. Calibrated RGB-D recovered a camera-facing marker normal.",
+      "level": "offline",
+      "evidence_path": "evidence/observed-view-validation.json",
+      "evidence_sha256": "87b2af71d33c584f658f02af94f077f3f47486e62640b26556526327be07ea46",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "A depth-derived front observation pose and measured lateral velocity tracking produced two readable official source frames of one gauge in a multi-target Go2 task. Original RGB-D and camera metadata hashes matched.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-view-validation.json",
+      "evidence_sha256": "87b2af71d33c584f658f02af94f077f3f47486e62640b26556526327be07ea46",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "Current measured resting joint feedback, a quiet supported stance and a controlled lowering ramp enabled a stable zero-effort stop in one attempt.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-view-validation.json",
+      "evidence_sha256": "87b2af71d33c584f658f02af94f077f3f47486e62640b26556526327be07ea46",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "With synchronized physical samples absent at a fault stop, three fresh named actuator samples independently confirmed zero command and measured effort; control disable and driver closure were also confirmed.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-view-validation.json",
+      "evidence_sha256": "87b2af71d33c584f658f02af94f077f3f47486e62640b26556526327be07ea46",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "level": "replay",
+      "condition": "The independent sweep accepted a short forward request on a public Go2 contact and range snapshot, and rejected observed obstruction and missing prospective support fixtures.",
+      "evidence_path": "evidence/contact-sampled-sweep-validation.json",
+      "evidence_sha256": "7713260ca1e5d9253711f237a2ec3e8e8cecd913d8887d3a25ce6914568396ee",
+      "task": "go2-embodied-ladder-010"
+    },
+    {
+      "level": "ros",
+      "condition": "An equivalent integration of the sweep and early capture reached one legible view, verified two distinct public frames and confirmed zero effort. Full transit coverage and physical stop were not verified.",
+      "evidence_path": "evidence/contact-sampled-sweep-validation.json",
+      "evidence_sha256": "7713260ca1e5d9253711f237a2ec3e8e8cecd913d8887d3a25ce6914568396ee",
+      "task": "go2-embodied-ladder-010"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "Contact odometry elevation disagrees with the accumulated height samples.",
+      "observed_effect": "The local traversability mask can block all nearby routes. Re-anchoring was validated only in replay.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "A source gap exceeds the configured odometry alignment limit.",
+      "observed_effect": "The live controller stopped. Independent actuator confirmation in that case was unavailable in the exercised variant.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "Approach terminates outside the gauge capture range or a marker has not been found.",
+      "observed_effect": "The run can end with zero formal captures and no valid measurements.",
+      "level": "ros",
+      "evidence_path": "evidence/validation.json"
+    },
+    {
+      "condition": "Repeated near-edge replans and changing support observations.",
+      "observed_effect": "A free-cell route does not bound lateral slip. Turning and cross-slope transit can stall near an obstacle or trigger the tilt limit.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-view-validation.json"
+    },
+    {
+      "condition": "The driver is stopped from upright or dynamically unstable support.",
+      "observed_effect": "Zero command and effort do not prove physical stability. A controlled lowering maneuver needs a quiet supported pose.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-view-validation.json"
+    },
+    {
+      "condition": "One front viewing pose produces valid evidence.",
+      "observed_effect": "The next transit can still fail. The candidate pipeline has not demonstrated full multi-target coverage.",
+      "level": "ros",
+      "evidence_path": "evidence/observed-view-validation.json"
+    },
+    {
+      "condition": "Near-field occlusion leaves missing terrain samples under a quiet supported pose.",
+      "observed_effect": "Requiring observed support over the entire body footprint repeatedly suppressed motion despite actual foot contact.",
+      "level": "ros",
+      "evidence_path": "evidence/contact-sampled-sweep-validation.json"
+    },
+    {
+      "condition": "An accepted gait request stalls, or an obstacle blocks the departure from a successful viewing pose.",
+      "observed_effect": "No continuous route to the remaining readable viewpoints was established.",
+      "level": "ros",
+      "evidence_path": "evidence/contact-sampled-sweep-validation.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-observed-terrain-route-continuity",
+    "go2-stop-feedback-after-odometry-gap",
+    "go2-color-gauge-evidence-coverage",
+    "go2-post-instability-stop-physical-state"
+  ]
+}

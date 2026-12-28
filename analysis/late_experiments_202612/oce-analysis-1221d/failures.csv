@@ -1,0 +1,87 @@
+﻿id,case,reason,steps,sim_s,last_log
+BH1,1,temperature_zone_timeout,7500,150.0,"t=150.00 approach xyz=(6.295,0.875,0.676) yaw=-0.00"
+BH1,9,temperature_zone_timeout,7500,150.0,"t=150.00 approach xyz=(6.296,0.875,0.688) yaw=-0.00"
+BH1,11,temperature_zone_timeout,7500,150.0,"t=150.00 approach xyz=(6.282,0.872,0.833) yaw=0.01"
+GB2,1,fall_or_outside,958,19.16,"18.90 stand 0 base 1.584 0.257 0.816 error 0.007 0.288 0.002 feet (1.532,0.067,0.093) (1.558,-0.112,0.189) up 0.900 cop 0.079 0.035 wl 1.00"
+GB2,2,fall_or_outside,447,8.94,"8.70 shift 1 base 0.915 -0.217 0.705 error -0.187 -0.027 -0.009 feet (1.319,0.001,0.081) (1.098,-0.157,0.011) up 0.932 cop -0.044 -0.035 wl 0.00"
+GB2,3,fall_or_outside,450,9.0,"9.00 shift 1 base 0.741 -0.279 0.630 error -0.378 -0.100 -0.084 feet (1.323,-0.031,0.221) (1.092,-0.162,0.021) up 0.619 cop -0.044 -0.035 wl 0.00"
+GB2,4,nonfoot_contact,1028,20.56,"19.50 stand 0 base 1.581 -0.027 0.808 error 0.006 0.001 0.001 feet (1.534,0.059,0.076) (1.585,-0.132,0.076) up 0.999 cop 0.035 0.000 wl 0.50"
+GB2,5,fall_or_outside,449,8.98,"8.70 shift 1 base 0.931 -0.211 0.709 error -0.171 -0.021 -0.005 feet (1.342,0.008,0.084) (1.097,-0.156,0.011) up 0.938 cop -0.044 -0.035 wl 0.00"
+GB2,6,fall_or_outside,444,8.88,"8.70 shift 1 base 0.882 -0.220 0.698 error -0.220 -0.030 -0.016 feet (1.324,-0.003,0.102) (1.098,-0.157,0.014) up 0.903 cop -0.044 -0.035 wl 0.00"
+GB2,7,fall_or_outside,951,19.02,"18.90 stand 0 base 1.585 0.337 0.803 error 0.008 0.368 -0.014 feet (1.532,0.067,0.097) (1.554,-0.111,0.244) up 0.791 cop 0.091 0.035 wl 1.00"
+GB2,8,fall_or_outside,443,8.86,"8.70 shift 1 base 0.858 -0.228 0.692 error -0.244 -0.038 -0.022 feet (1.330,-0.009,0.123) (1.098,-0.158,0.015) up 0.869 cop -0.044 -0.035 wl 0.00"
+GA3,2,nonfoot_contact,158,3.16,"3.00s  xyz=(1.395, -0.082, 0.769)  speed=0.712"
+GA3,3,nonfoot_contact,176,3.52,"3.00s  xyz=(1.390, -0.063, 0.763)  speed=0.703"
+VN1,6,temperature_zone_timeout,7500,150.0,"150.00 approach xyz=(6.239,-0.881,0.787) yaw=-0.015 speed=0.000 sensor=71"
+VF1,0,valve_tag_as_system,0,0.0,KeyError: 'V-FZP94'
+VF1,1,valve_tag_as_system,0,0.0,KeyError: 'V-Q97K5'
+VF1,2,valve_tag_as_system,0,0.0,KeyError: 'V-DSV3B'
+VF1,3,valve_tag_as_system,0,0.0,KeyError: 'V-ENMAJ'
+VF1,4,valve_tag_as_system,0,0.0,KeyError: 'V-XHR8G'
+VF1,5,valve_tag_as_system,0,0.0,KeyError: 'V-YSFJZ'
+VF1,6,valve_tag_as_system,0,0.0,KeyError: 'V-VQAB5'
+VF1,7,valve_tag_as_system,0,0.0,KeyError: 'V-DVGY6'
+VF1,8,valve_tag_as_system,0,0.0,KeyError: 'V-3M425'
+VF1,9,valve_tag_as_system,0,0.0,KeyError: 'V-9BS3J'
+VF1,10,valve_tag_as_system,0,0.0,KeyError: 'V-5YMAB'
+VF1,11,valve_tag_as_system,0,0.0,KeyError: 'V-Z5SDK'
+VF1,12,valve_tag_as_system,0,0.0,KeyError: 'V-EGXZN'
+VF1,13,valve_tag_as_system,0,0.0,KeyError: 'V-3BJPU'
+VF1,14,valve_tag_as_system,0,0.0,KeyError: 'V-TGFUM'
+VF1,15,valve_tag_as_system,0,0.0,KeyError: 'V-6N9F8'
+VF2,0,valve_tag_as_system,0,0.0,KeyError: 'V-FZP94'
+VF2,1,valve_tag_as_system,0,0.0,KeyError: 'V-Q97K5'
+VF2,2,valve_tag_as_system,0,0.0,KeyError: 'V-DSV3B'
+VF2,3,valve_tag_as_system,0,0.0,KeyError: 'V-ENMAJ'
+VF2,4,valve_tag_as_system,0,0.0,KeyError: 'V-XHR8G'
+VF2,5,valve_tag_as_system,0,0.0,KeyError: 'V-YSFJZ'
+VF2,6,valve_tag_as_system,0,0.0,KeyError: 'V-VQAB5'
+VF2,7,valve_tag_as_system,0,0.0,KeyError: 'V-DVGY6'
+VF2,8,valve_tag_as_system,0,0.0,KeyError: 'V-3M425'
+VF2,9,valve_tag_as_system,0,0.0,KeyError: 'V-9BS3J'
+VF2,10,valve_tag_as_system,0,0.0,KeyError: 'V-5YMAB'
+VF2,11,valve_tag_as_system,0,0.0,KeyError: 'V-Z5SDK'
+VF2,12,valve_tag_as_system,0,0.0,KeyError: 'V-EGXZN'
+VF2,13,valve_tag_as_system,0,0.0,KeyError: 'V-3BJPU'
+VF2,14,valve_tag_as_system,0,0.0,KeyError: 'V-TGFUM'
+VF2,15,valve_tag_as_system,0,0.0,KeyError: 'V-6N9F8'
+VF3,0,valve_tag_as_system,0,0.0,KeyError: 'V-FZP94'
+VF3,1,valve_tag_as_system,0,0.0,KeyError: 'V-Q97K5'
+VF3,2,valve_tag_as_system,0,0.0,KeyError: 'V-DSV3B'
+VF3,3,valve_tag_as_system,0,0.0,KeyError: 'V-ENMAJ'
+VF3,4,valve_tag_as_system,0,0.0,KeyError: 'V-XHR8G'
+VF3,5,valve_tag_as_system,0,0.0,KeyError: 'V-YSFJZ'
+VF3,6,valve_tag_as_system,0,0.0,KeyError: 'V-VQAB5'
+VF3,7,valve_tag_as_system,0,0.0,KeyError: 'V-DVGY6'
+VF3,8,valve_tag_as_system,0,0.0,KeyError: 'V-3M425'
+VF3,9,valve_tag_as_system,0,0.0,KeyError: 'V-9BS3J'
+VF3,10,valve_tag_as_system,0,0.0,KeyError: 'V-5YMAB'
+VF3,11,valve_tag_as_system,0,0.0,KeyError: 'V-Z5SDK'
+VF3,12,valve_tag_as_system,0,0.0,KeyError: 'V-EGXZN'
+VF3,13,valve_tag_as_system,0,0.0,KeyError: 'V-3BJPU'
+VF3,14,valve_tag_as_system,0,0.0,KeyError: 'V-TGFUM'
+VF3,15,valve_tag_as_system,0,0.0,KeyError: 'V-6N9F8'
+TF1,0,no_second_visit,670,13.4,"Measured P-CPZ9S at 13.40: 76 deg C; parked 1.14 s at (6.265,-0.885)"
+TF1,3,no_second_visit,678,13.56,"Measured P-NJTYC at 13.56: 83 deg C; parked 1.16 s at (6.270,0.866)"
+TF1,4,no_second_visit,678,13.56,"Measured P-KDX4F at 13.56: 72 deg C; parked 1.16 s at (6.266,0.866)"
+TF1,6,no_second_visit,678,13.56,"Measured P-67FEK at 13.56: 71 deg C; parked 1.14 s at (6.270,-0.892)"
+TF1,9,no_second_visit,675,13.5,"Measured P-N2FMZ at 13.50: 75 deg C; parked 1.14 s at (6.248,0.866)"
+TF1,10,no_second_visit,684,13.68,"Measured P-JZUB2 at 13.68: 84 deg C; parked 1.14 s at (6.269,-0.892)"
+TF1,12,no_second_visit,673,13.46,"Measured P-T35XC at 13.46: 73 deg C; parked 1.14 s at (6.264,-0.895)"
+TF1,14,no_second_visit,667,13.34,"Measured P-2MSUK at 13.34: 81 deg C; parked 1.14 s at (6.263,0.873)"
+TF2,0,no_second_visit,825,16.5,"Report {""tag"": ""P-CPZ9S"", ""readings"": [76]}"
+TF2,3,no_second_visit,850,17.0,"Report {""tag"": ""P-NJTYC"", ""readings"": [83]}"
+TF2,4,no_second_visit,826,16.52,"Report {""tag"": ""P-KDX4F"", ""readings"": [72]}"
+TF2,6,no_second_visit,840,16.8,"Report {""tag"": ""P-67FEK"", ""readings"": [71]}"
+TF2,9,no_second_visit,818,16.36,"Report {""tag"": ""P-N2FMZ"", ""readings"": [75]}"
+TF2,10,no_second_visit,822,16.44,"Report {""tag"": ""P-JZUB2"", ""readings"": [84]}"
+TF2,12,no_second_visit,821,16.42,"Report {""tag"": ""P-T35XC"", ""readings"": [73]}"
+TF2,14,no_second_visit,822,16.44,"Report {""tag"": ""P-2MSUK"", ""readings"": [81]}"
+TF3,0,no_second_visit,748,14.96,14.96s P-CPZ9S stationary for 1.14s at 0.248 m
+TF3,3,no_second_visit,762,15.24,15.24s P-NJTYC stationary for 1.12s at 0.254 m
+TF3,4,no_second_visit,731,14.62,14.62s P-KDX4F stationary for 1.14s at 0.244 m
+TF3,6,no_second_visit,785,15.7,15.70s P-67FEK stationary for 1.14s at 0.242 m
+TF3,9,no_second_visit,723,14.46,14.46s P-N2FMZ stationary for 1.14s at 0.232 m
+TF3,10,no_second_visit,802,16.04,16.04s P-JZUB2 stationary for 1.14s at 0.248 m
+TF3,12,no_second_visit,766,15.32,15.32s P-T35XC stationary for 1.12s at 0.238 m
+TF3,14,no_second_visit,739,14.78,14.78s P-2MSUK stationary for 1.14s at 0.226 m

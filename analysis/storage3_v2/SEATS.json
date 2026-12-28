@@ -1,0 +1,60 @@
+{
+  "order": [
+    "storage-a1-1",
+    "storage-a0-1",
+    "storage-a2-1"
+  ],
+  "tasks": {
+    "p01": {
+      "name": "P01",
+      "robot": "Franka Panda",
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "goal": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+      "formal_states": [
+        "2",
+        "3",
+        "4"
+      ],
+      "practice_state": "0",
+      "control_budget": 220,
+      "robot_seconds": 90,
+      "formal_seconds": 90,
+      "interface": "INTERFACE_p01.md"
+    },
+    "storage": {
+      "name": "storage_tidy_001",
+      "robot": "Franka Panda",
+      "goal": "帮我把桌上的物品收好，并盖上收纳盒。",
+      "scene": "scenes/panda_storage_tidy_v2",
+      "evaluation": "scenes/panda_storage_tidy_v2/evaluation.json",
+      "formal_states": [
+        "state0"
+      ],
+      "practice_state": "state4",
+      "control_budget": 36000,
+      "robot_seconds": 180,
+      "formal_seconds": 900,
+      "interface": "INTERFACE_storage.md"
+    }
+  },
+  "seats": {
+    "storage-a1-1": {
+      "task": "storage",
+      "condition": "A1",
+      "round": 1
+    },
+    "storage-a0-1": {
+      "task": "storage",
+      "condition": "A0",
+      "round": 1
+    },
+    "storage-a2-1": {
+      "task": "storage",
+      "condition": "A2",
+      "round": 1
+    }
+  },
+  "repeats": 3,
+  "seats_per_cell": 3
+}

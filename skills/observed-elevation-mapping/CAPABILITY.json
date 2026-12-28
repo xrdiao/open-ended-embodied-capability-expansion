@@ -1,0 +1,47 @@
+{
+  "scope": "component",
+  "provides": [
+    "observed_xyz_elevation_grid",
+    "observed_grid_high_low_layers",
+    "terrain_slope_step_features"
+  ],
+  "requires": [
+    "gravity_aligned_metric_points",
+    "consistent_local_registration",
+    "fastdem_cpp_17"
+  ],
+  "validated": [
+    {
+      "condition": "The standalone compiled CLI recovered both heights in a synthetic step fixture and retained unsupported cells as unknown.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "72f96f68054b0ec085da02efc64712e2218ed3962ccc398688b16258fe88cdd6",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "The same entry fused a saved synchronized onboard snapshot with front and downward RGB-D and LiDAR, recovering distinct height bands.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "72f96f68054b0ec085da02efc64712e2218ed3962ccc398688b16258fe88cdd6",
+      "task": "go2-embodied-ladder-009"
+    },
+    {
+      "condition": "The same entry fused pose-projected synthetic scans from the independent odometry entry and supplied a usable geometrical planning patch.",
+      "level": "offline",
+      "evidence_path": "evidence/validation.json",
+      "evidence_sha256": "72f96f68054b0ec085da02efc64712e2218ed3962ccc398688b16258fe88cdd6",
+      "task": "go2-embodied-ladder-009"
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "The platform masks support returns below the body in a single observation.",
+      "observed_effect": "Unknown cells remain unknown and may leave no certifiable planning start.",
+      "level": "replay",
+      "evidence_path": "evidence/validation.json"
+    }
+  ],
+  "open_gaps": [
+    "go2-observed-terrain-route-continuity"
+  ]
+}
